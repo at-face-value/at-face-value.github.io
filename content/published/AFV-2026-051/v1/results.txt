@@ -1,0 +1,13 @@
+Table 7 printed component costs ($m): 142.13
+Table 7 reported total cost ($m): 124.86
+Printed cost component/total gap ($m): 17.27
+Table 7 travel-time component sum ($m): 195.53
+Table 7 reported travel-time total ($m): 195.3
+Printed travel-time gap ($m): 0.23
+New I-35 ramp workbook benefit/cost ($m): 52.711013219639994 24.44520177768106
+New I-35 ramp workbook BCR/NPV ($m): 2.156292825848799669248376133 28.265811441958934
+I-35 northbound railroad bridge workbook benefit/cost ($m): 0.25458098378176734 1.9430801413028538
+I-35 northbound railroad bridge workbook BCR/NPV ($m): 0.1310192916752617099815434865 -1.68849915752108646
+Workbook six costs and total ($m): 124.86483708030369962 124.8648370803037
+Workbook travel-time total ($m): 195.53160896294725
+Workbook total benefits/costs/BCR/NPV: 194734714.09697431 124864837.0803037 1.559564074646055433675419432 69869877.01667061

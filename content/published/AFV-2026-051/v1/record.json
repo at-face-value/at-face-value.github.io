@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-051",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Three component entries in an Oklahoma bridge appraisal differ from its public calculation workbook",
+  "work": "Oklahoma Department of Transportation, FY2026 I-35 Oklahoma River Bridge Investment Program BCA narrative, 1 August 2025, Table 7, and companion BCA Calculations workbook.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 7 reports six discounted component costs totaling $124.86 million, including $24.25 million for a new I-35 ramp and $19.4 million for the northbound railroad bridge; total travel-time benefit is $195.3 million.",
+  "reported_result": "Table 7 gives aggregate BCR 1.56 and NPV $69.87 million, with project BCR/NPV rows alongside the cost entries.",
+  "reconstruction": "The six printed costs sum to $142.13 million, $17.27 million above the stated total. The companion workbook Results!C18 and E18 give $24.4452 million and $1.9431 million; its six costs sum to $124.8648 million and reproduce the corresponding project BCRs/NPVs and aggregate BCR/NPV. Three printed travel-time components sum to $195.53 million, matching workbook I7 $195.5316 million rather than printed $195.3 million.",
+  "scope": "The paired official FY2026 narrative and workbook establish three Table 7 component-reporting discrepancies. Published workbook cached results were independently checked against the narrative's other entries; the 30-year model was not rerun or independently audited.",
+  "implications": "The printed cost-row gap equals 13.8% of reported total discounted costs and misstates project-level cost composition. Aggregate 1.56 BCR and $69.87 million NPV reproduce, with no established funding or ranking reversal.",
+  "limitations": "A stale narrative or unmatched workbook revision could explain production history, though Table 7's own ratios and NPVs support the workbook cells. Earlier FY2025 and other grant applications are distinct versions. No applicable FY2026 correction or substantive author response was verified by 13 December 2026. Official source files are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "ODOT FY2026 BCA narrative, Table 7 p.14",
+      "url": "https://oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/bridging-the-gap/budget/BCA%20Narrative.pdf"
+    },
+    {
+      "label": "ODOT FY2026 BCA Calculations workbook, Results worksheet",
+      "url": "https://oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/bridging-the-gap/budget/BCA%20Calculations.xlsx"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-051}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-051/}
+\begin{document}
+\AFVTitle{Three component entries in an Oklahoma bridge appraisal differ from its public calculation workbook}
+\AFVAbstract{Oklahoma's fiscal-year 2026 I-35 bridge benefit--cost narrative reports six discounted project costs summing to \$142.13 million, although its Table 7 total is \$124.86 million. Its accompanying calculation workbook supports the total and identifies two conflicting project-cost entries. A third Table 7 entry understates total travel-time benefits by \$0.23 million relative to both its components and the workbook. These are component-reporting discrepancies. The published aggregate benefit--cost ratio of 1.56 and net present value of \$69.87 million reproduce from the workbook; no change to the overall investment conclusion is established.}
+
+\AFVSection{Published claim and source}
+The Oklahoma Department of Transportation's \emph{Bridging the Gap: Multimodal Connections on I-35 over the Oklahoma River} fiscal-year 2026 Bridge Investment Program application includes a benefit--cost analysis (BCA) narrative dated 1 August 2025 and a companion \emph{BCA Calculations} workbook \cite{narrative,workbook}. The July 2025 resubmittal uses 2023 US dollars and a 7\% discount rate. Table 7 of the narrative (printed p.~14) compares six project elements with No Build and gives present-value (PV) benefits of \$194.73 million, costs of \$124.86 million, a benefit--cost ratio (BCR) of 1.56, and net present value (NPV) of \$69.87 million. This note compares that single application version with its paired public workbook's \texttt{Results} worksheet.
+
+\AFVSection{Reconstruction of Table 7}
+The six project-cost cells printed in Table 7 sum to
+\[
+24.25+0.38+19.40+1.94+40.12+56.04=142.13
+\quad\text{(million 2023 dollars)},
+\]
+exceeding the reported \$124.86 million total by \$17.27 million. The workbook's six \texttt{Results!C18:H18} cached costs sum to \$124.864837 million, matching both \texttt{Results!I18} and the narrative total. Two narrative cells account for the conflict:
+
+\begin{center}\small
+\begin{tabular}{p{0.53\linewidth}rr}
+\toprule
+PV component (\$ million) & Table 7 & Workbook \\
+\midrule
+New I-35 ramp cost & 24.25 & 24.4452 \\
+I-35 northbound railroad bridge cost & 19.40 & 1.9431 \\
+Six project costs, summed & 142.13 & 124.8648 \\
+Reported total project cost & 124.86 & 124.8648 \\
+Total travel-time benefit & 195.30 & 195.5316 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The ramp workbook cost rounds to \$24.45 million at two decimals and, with its \$52.7110 million benefit, gives the Table 7 BCR and NPV: $52.7110/24.4452=2.1563$ and $52.7110-24.4452=28.2658$ million. The northbound railroad bridge workbook cost rounds to \$1.94 million. With \$0.254581 million benefit it gives $0.254581/1.943080=0.1310$ and $0.254581-1.943080=-1.688499$ million, also matching the narrative's project BCR and NPV. The printed \$19.4 million cannot yield those results. Thus the discrepancy is supported independently by Table 7's own related entries, not solely by a potentially revised workbook.
+
+Table 7's three nonzero travel-time project entries are \$51.37, \$46.07 and \$98.09 million. They sum to \$195.53 million, versus its printed \$195.3 million total. Workbook \texttt{Results!I7} is \$195.531609 million. This smaller difference belongs to the same component-reporting issue; the total benefits are lower than travel-time benefits because other benefit categories include negative values.
+
+\AFVSection{Economic significance and limits}
+The \$17.27 million printed cost-row gap is 13.8\% of the narrative's reported total PV costs, and the northbound railroad cost cell is almost ten times the workbook value. These differences materially affect the displayed composition of project costs. They do not demonstrate that the economic model itself used the printed cells. Indeed, the workbook gives aggregate benefits \$194.734714 million and costs \$124.864837 million: their difference is \$69.869877 million and ratio is 1.55956, reproducing Table 7's \$69.87 million NPV and 1.56 BCR. The northbound railroad element remains below BCR 1 under either cost figure, and the aggregate remains above 1.
+
+An unmatched workbook revision or stale narrative entries could explain the production history, but the public application pairs these files and the narrative's own project ratios, NPVs and total support the workbook cells. This check reads published workbook results; it does not rerun the 30-year bridge model, certify underlying traffic or crash inputs, or infer a changed funding decision. Earlier 2025 and other grant-application versions use different figures and do not resolve this version's Table 7. No applicable later public correction was located by 13 December 2026.
+
+\begin{thebibliography}{2}
+\bibitem{narrative} Oklahoma Department of Transportation. \emph{Bridging the Gap: Multimodal Connections on I-35 over the Oklahoma River: Benefit-Cost Analysis Narrative}. Fiscal Year 2026 Bridge Investment Program application, 1 August 2025, Table 7 (printed p.~14). \href{https://oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/bridging-the-gap/budget/BCA%20Narrative.pdf}{Official narrative PDF}.
+\bibitem{workbook} Oklahoma Department of Transportation. \emph{BCA Calculations}, companion workbook to the fiscal-year 2026 I-35 application, \texttt{Results} worksheet, cells \texttt{C18}, \texttt{E18}, \texttt{I7} and \texttt{I17:I20}. \href{https://oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/bridging-the-gap/budget/BCA%20Calculations.xlsx}{Official workbook}.
+\end{thebibliography}
+\end{document}
