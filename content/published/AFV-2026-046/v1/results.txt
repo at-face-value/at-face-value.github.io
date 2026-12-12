@@ -1,0 +1,7 @@
+status quo AUDm: 348.442041
+base: total AUDm 378.955893; increment AUDm 30.513852; additional children 101856.548761
+higher uptake: total AUDm 409.806891; increment AUDm 61.364850; additional children 174275.820158
+upper unit cost: total AUDm 413.838841; increment AUDm 65.396800; additional children 101856.548761
+two way: total AUDm 467.673399; increment AUDm 119.231358; additional children 174275.820158
+abstract vs base: AUDm 66.386148; children 19427.451239
+abstract/base increment ratio: 3.175607
