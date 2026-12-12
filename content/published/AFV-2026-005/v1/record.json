@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-005",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A training-cost omission in Ireland's naloxone benefit-cost estimate",
+  "work": "Evans et al. (2022), HSE evaluation of naloxone administration by addiction and homeless service providers in Ireland, 2018–2020.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The report combines training, supply and administration costs with modelled productivity benefits and reports €2.36 benefit per euro spent.",
+  "reported_result": "Table 4.2 prints total training costs of €112,605, and Table 4.5 carries that figure into aggregate cost €410,419, net benefit €558,131 and benefit-cost ratio 2.36.",
+  "reconstruction": "The four Table 4.2 training rows and three annual totals each sum to €122,200. The €9,595 difference is exactly the displayed materials and equipment row. With this row included and other published inputs held fixed, total cost is €420,014, net benefit €548,536 and ratio 2.31.",
+  "scope": "The omission is an exact same-input cost aggregation inconsistency in the published tables. A secondary €3 annual net-row difference is included in the note, not counted as another finding.",
+  "implications": "The rounded return falls by 0.05 and modelled net benefit by €9,595. Estimated net benefit remains positive under the stated model; no decision reversal is established.",
+  "limitations": "The assumed deaths prevented, survival and productivity valuation were not independently re-estimated. No substantive author response or pertinent revised table was verified for this release.",
+  "sources": [
+    {
+      "label": "HSE Drug Insights Report 2, Tables 4.2 and 4.5",
+      "url": "https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-008",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "Mixed outcome horizons in a CARA economic-benefit summary",
+  "work": "Karavias et al. (2023), CARA domestic violence and abuse police intervention evaluation in two UK areas.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The abstract presents a 2.75–11.1 annual benefit-cost range; the introduction calls Hampshire's approximately £596,066 six-month amount a net benefit.",
+  "reported_result": "West Midlands six-month ratio is 2.75 and Hampshire twelve-month ratio 11.1 in the detailed tables. Hampshire six-month gross avoided-crime benefit is £596,066.44.",
+  "reconstruction": "Aligned twelve-month table operands give West Midlands £282,729.09 / £87,000 = 3.249760 and Hampshire £858,114.40 / £77,250 = 11.108277. Hampshire six-month net is £596,066.44 − £77,250 = £518,816.44.",
+  "scope": "The abstract mixes six- and twelve-month outcome horizons, and the introduction labels a gross benefit as net. The detailed tables provide the needed operands; this is one report-summary issue family.",
+  "implications": "The annual lower endpoint becomes approximately 3.25 when horizons are aligned. Both areas retain positive estimated net benefits in the detailed analysis; no decision reversal follows.",
+  "limitations": "This check does not independently assess the matched comparison design, avoided-crime valuation or causal effects. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Karavias et al. 2023, abstract and Tables 12 and 14",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1063701"
+    },
+    {
+      "label": "Open full text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978512/"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

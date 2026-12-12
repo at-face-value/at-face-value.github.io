@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-008}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-008/}
+\begin{document}
+\AFVTitle{Mixed outcome horizons in a CARA economic-benefit summary}
+\AFVAbstract{A published evaluation describes CARA's benefit--cost ratio as \(2.75\)--\(11.1\) annually across two police areas. Its lower endpoint is the West Midlands six-month ratio, whereas its upper endpoint is Hampshire's twelve-month ratio. The corresponding twelve-month range from the article's tables is \(3.25\)--\(11.11\). The introduction also calls a six-month gross benefit of \pounds596,066 a net benefit; subtracting programme cost gives \pounds518,816.44. The detailed tables retain positive estimated net benefits in both areas.}
+
+\AFVSection{Published summaries and source}
+Karavias and colleagues evaluate the Cautioning and Relationship Abuse (CARA) intervention in West Midlands and Hampshire police areas \cite{karavias}. The abstract calls the \(2.75\)--\(11.1\) pounds of benefit per pound invested an annual range. The introduction describes Hampshire's approximately \pounds596,066 in the first six months as a net benefit. Sections 4.1--4.2 and Tables 12 and 14 provide both six- and twelve-month gross avoided-crime benefit estimates, plus a workshop cost of \pounds250 per participant. These are 2020-price estimates derived from matched comparison groups; the present check concerns the arithmetic and wording of the economic summaries.
+
+\AFVSection{Reconstruction by area and horizon}
+West Midlands workshop cost is \(348\times\pounds250=\pounds87{,}000\); Hampshire's is \(309\times\pounds250=\pounds77{,}250\). For each area and outcome horizon, divide the reported gross benefit by that cost and subtract it to obtain net benefit.
+\begin{center}
+\begin{tabular}{llrrr}
+\toprule
+Area & Horizon & Gross benefit & Cost & Ratio\\
+\midrule
+West Midlands & Six months & \pounds239,775.94 & \pounds87,000 & 2.756\\
+West Midlands & Twelve months & \pounds282,729.09 & \pounds87,000 & 3.250\\
+Hampshire & Six months & \pounds596,066.44 & \pounds77,250 & 7.716\\
+Hampshire & Twelve months & \pounds858,114.40 & \pounds77,250 & 11.108\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+The abstract's lower bound is the article's stated West Midlands six-month ratio of 2.75 (2.756 from displayed operands); its upper bound corresponds to Hampshire at twelve months. For an aligned twelve-month comparison the ratios are
+\[
+ \frac{282{,}729.09}{87{,}000}=3.249760,
+ \qquad \frac{858{,}114.40}{77{,}250}=11.108277.
+\]
+Thus the annual range is approximately \(3.25\)--\(11.11\). Relative to \(2.75\), the twelve-month lower ratio is about 18\% higher. The six-month ratio for Hampshire is 7.72, so the abstract is not an aligned six-month range either.
+
+The introduction's Hampshire six-month \pounds596,066 figure agrees with Table 14's \emph{gross} benefit. The article itself subtracts workshop cost in \S4.2:
+\[
+ \pounds596{,}066.44-\pounds77{,}250=\pounds518{,}816.44
+ \quad\text{net benefit.}
+\]
+Its twelve-month Hampshire net of \pounds780,864.40 and West Midlands six- and twelve-month net results in the detailed text reproduce.
+
+\AFVSection{Economic meaning and limits}
+These discrepancies concern summary wording and horizon alignment. The tables supply the necessary operands, and both areas' gross benefits exceed workshop costs at either horizon. No reversal of the article's positive estimated net-benefit conclusion follows. The same participant cost is applied to each outcome horizon in the article; this reconstruction preserves that convention. It does not assess the matched design's causal identification, the valuation of avoided offences, or generalisability to other sites. A prior CARA report used different annual West Midlands inputs; without an editorial record, it cannot establish why the final article's summary retained 2.75.
+
+\begin{thebibliography}{1}
+\bibitem{karavias} Karavias Y, Bandyopadhyay S, Christie C, et al. Impact evaluation and economic benefit analysis of a domestic violence and abuse UK police intervention. \emph{Frontiers in Psychology}. 2023;14:1063701. \href{https://doi.org/10.3389/fpsyg.2023.1063701}{doi:10.3389/fpsyg.2023.1063701}.
+\end{thebibliography}
+\end{document}

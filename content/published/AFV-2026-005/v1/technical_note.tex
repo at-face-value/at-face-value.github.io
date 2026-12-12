@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\usepackage{textcomp}
+\newcommand{\euro}{\ifmmode\text{\texteuro}\else\texteuro\fi}
+\AFVMeta{AFV-2026-005}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-005/}
+\begin{document}
+\AFVTitle{A training-cost omission in Ireland's naloxone benefit--cost estimate}
+\AFVAbstract{Ireland's 2018--2020 naloxone evaluation reports a return of \(\euro2.36\) per euro spent. Its training-cost total omits a displayed \(\euro9{,}595\) materials and equipment row, although the annual columns include it. Keeping the report's other inputs fixed gives a return of \(\euro2.31\) and net benefit of \(\euro548{,}536\), rather than \(\euro558{,}131\). The reported return remains positive; this check does not re-estimate the assumed deaths prevented.}
+
+\AFVSection{Reported calculation}
+Evans and colleagues' HSE report evaluates naloxone administration by addiction and homeless service providers during 2018--2020 \cite{evans}. The economic numerator is \(\euro968{,}550\) in modelled productivity associated with lives assumed saved over those three years. It is separate from the report's lifetime productivity projection. Table 4.2 (printed p.~21) lists training costs; Table 4.5 (p.~24) combines training, naloxone supply and distribution, and administration costs. The foreword (p.~2) and discussion present a \(\euro2.36\) return per euro spent.
+
+The published grand total for training is \(\euro112{,}605\). With \(\euro281{,}822\) for supply and distribution and \(\euro15{,}992\) for administration, aggregate cost is \(\euro410{,}419\). Hence the reported figures reproduce:
+\[
+ \frac{968{,}550}{410{,}419}=2.359905\simeq 2.36,
+ \qquad 968{,}550-410{,}419=\euro558{,}131.
+\]
+
+\AFVSection{Reconciliation of the training table}
+Four training components are printed in Table 4.2. Their sum, and the independent sum of its annual totals, are both \(\euro122{,}200\).
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Training component, 2018--2020 & Amount (\euro)\\
+\midrule
+Instructor costs & 15,570\\
+Training materials and equipment & 9,595\\
+Lost productivity of trainees & 90,041\\
+Travel and subsistence & 6,994\\
+\midrule
+Sum of components & 122,200\\
+Printed total & 112,605\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+The annual totals \(29{,}001+50{,}478+42{,}721=122{,}200\) include the materials cost. The \(\euro9{,}595\) gap exactly matches that row. Table 4.5 carries the lower grand total forward while retaining the annual amounts.
+
+\AFVSection{Same-input economic consequence}
+Including the cost already present in the component and annual rows changes aggregate cost to \(\euro420{,}014\). With the published three-year benefit held fixed:
+\[
+ \frac{968{,}550}{420{,}014}=2.305995\simeq 2.31,
+ \qquad 968{,}550-420{,}014=\euro548{,}536.
+\]
+This is a cost-aggregation correction under the report's displayed inputs. Excluding training materials deliberately would require excluding them from both the component list and annual totals; the report gives no such convention. A separate \(\euro3\) inconsistency in Table 4.5's 2020 net row is immaterial to the aggregate correction.
+
+The report's positive net result survives. The present calculation does not test the 3.95\% assumed fatality counterfactual, programme attribution, productivity valuation, discounting, or transferability of the result. Those assumptions could affect the evaluation independently of the displayed addition error.
+
+\begin{thebibliography}{1}
+\bibitem{evans} Evans D, Bingham T, Hamza S, Keenan E. \emph{Naloxone Administration by Addiction \& Homeless Service Providers in Ireland: 2018--2020}. HSE Drug Insights Report 2. National Social Inclusion Office; 2022. \url{https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf}.
+\end{thebibliography}
+\end{document}
