@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-053}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-053/}
+\begin{document}
+\AFVTitle{Printed outcome rows do not reproduce a Social Navigators SROI total}
+\AFVAbstract{A final NIHR evaluation of South Tyneside's Social Navigators service reports \pounds1,090,987 base social value and a 2.97:1 social return on \pounds367,278.81 of inputs. Its Table 8 lists three scored outcomes whose displayed counts and per-recipient values sum to \pounds402,165. Adding the stated \pounds590,936 financial gains gives \pounds993,101, a \pounds97,886 gap. Exchanging the two socialising and health-access counts yields \pounds1,090,961, within \pounds26 of the published total, but adjacent prose assigns outcome amounts to crossed labels. The printed rows and headline cannot both describe the same base aggregation as labelled. The underlying mapping is unresolved; neither 2.70:1 from the printed rows nor the count swap is a uniquely corrected result.}
+
+\AFVSection{The stated social value and its components}
+NIHR PHIRST Fusion evaluated a South Tyneside Social Navigators service providing financial and social support to people with complex needs \cite{nihr}. The final July 2024 report's \S5.3 and Table 8 value three scored outcomes using adjusted financial proxies. The report combines those outcomes with participant financial gains of \pounds590,936 and gives total base social value of \pounds1,090,987. Dividing by its \pounds367,278.81 service input cost yields $2.970:1$, consistent with the published 2.97:1 SROI. The later peer-reviewed article repeats this evaluation and its figures \cite{journal}; it is not a separate economic model.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Table 8 scored outcome & Recipients & Value per recipient, \pounds & Product, \pounds\\
+\midrule
+Access to advice & 63 & 2,523 & 158,949\\
+Socialising & 30 & 2,856 & 85,680\\
+Access to health services & 16 & 9,846 & 157,536\\
+\midrule
+Scored-outcome sum & & & 402,165\\
+Participant financial gains & & & 590,936\\
+\midrule
+Combined printed-row value & & & \textbf{993,101}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The combined value is \pounds97,886 below the stated base total, a gap of 9.0\% of that total. At the stated denominator, the literal printed-row calculation gives $993{,}101/367{,}278.81=2.704:1$, whereas the reported total gives $1{,}090{,}987/367{,}278.81=2.970:1$. Rounding the three displayed per-recipient values to pounds cannot bridge a nearly \pounds98,000 difference.
+
+\AFVSection{Cross-checks and alternative mapping}
+The report's sensitivity excluding financial gains is 1.36:1. Subtracting the stated financial gains from the stated total leaves \pounds500,051, and $500{,}051/367{,}278.81=1.3615$, reproducing that sensitivity. The printed scored-outcome sum instead gives 1.095:1 on the same denominator. Thus the headline and sensitivity share a scored-outcome subtotal near \pounds500,000, not the subtotal obtained from Table 8 as labelled.
+
+\newpage
+Exchanging only the printed socialising and health-access recipient counts gives
+\begin{equation*}
+63(2{,}523)+16(2{,}856)+30(9{,}846)+590{,}936
+=\pounds1{,}090{,}961,
+\end{equation*}
+within \pounds26 of the reported value, a difference compatible with rounded per-person proxies. Adjacent prose gives socialising $n=16$ and health access $n=30$, but associates them with \pounds295,378 and \pounds45,696 respectively; those amounts approximately match $30(9{,}846)$ and exactly match $16(2{,}856)$ in the opposite label order. The prose amounts for all three scored outcomes sum to \pounds500,050, just \pounds1 from the headline's implied subtotal. These crossings make a row-count or label transposition plausible, without identifying which outcome mapping was used in the underlying participant-level valuation.
+
+\AFVSection{Economic significance and limits}
+The inconsistency affects the reported composition and magnitude of social value, rather than establishing that the service generated less than its input cost: both 2.97 and the conditional table-literal 2.70 exceed one. The report itself discusses missing matched outcome data and sensitivity to valuation assumptions. Its SROI is an accounting estimate of selected outcomes, not a demonstrated net saving to the council budget or causal attribution of every observed gain to the service. No unique corrected base SROI, participant mapping, or policy reversal follows from the printed cells alone.
+
+The NIHR final report and 2025 article were checked as one publication family. A bounded title/DOI/corrigendum search found no applicable published correction as of 13 December 2026.
+
+\begin{thebibliography}{2}
+\bibitem{nihr} NIHR PHIRST Fusion. \href{https://phirst.nihr.ac.uk/wp-content/uploads/2024/09/South-Tyneside-Social-Navigators-Evaluation-Final-Report.pdf}{An Evaluation of the Social Navigator Project}. Final report, July 2024, \S\S5.2--5.5, Table 8, printed pp.~35--36. \href{https://phirst.nihr.ac.uk/evaluations/social-navigator/}{Evaluation page}.
+\bibitem{journal} van der Graaf P, et al. \href{https://doi.org/10.1136/bmjoq-2024-003290}{Improving local authority financial support services for users with complex health needs: a mixed-method economic evaluation of Social Navigators in South Tyneside, UK}. \emph{BMJ Open Quality}. 2025;14:e003290. DOI: 10.1136/bmjoq-2024-003290. Table 4.
+\end{thebibliography}
+\end{document}
