@@ -1,0 +1,7 @@
+Monetized QALYs (INR trillion): 12.20379768
+Abridged NMB (INR trillion): 8.79979768
+Displayed-input rounding envelope (INR trillion): 8.79844019 8.80115517
+Full-societal NMB (INR trillion): 15.71379768
+Abstract INR 8.21 trillion converted to USD trillion: 0.1044529262086513994910941476
+Results INR 8.80 trillion converted to USD trillion: 0.1119592875318066157760814249
+Abstract USD 1.03 trillion implies INR trillion: 80.9580

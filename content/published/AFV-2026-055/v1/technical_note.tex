@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-055}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-055/}
+\begin{document}
+\AFVTitle{An alcohol-screening abstract misstates net monetary benefit and its dollar scale}
+\AFVAbstract{A 2026 economic evaluation of universal alcohol-use-disorder screening in India reports an abridged-societal gain of INR\,8.21 trillion (US\$1.03 trillion) in its abstract. The same final article's Results give INR\,8.80 trillion for that perspective. Its stated 71.16 million incremental QALYs, INR\,171,498 value per QALY and INR\,3,404 billion incremental direct cost reconstruct INR\,8.7998 trillion; displayed-input rounding cannot yield INR\,8.21 trillion. At the article's exchange rate of INR\,78.60 per US dollar, INR\,8.21 trillion is US\$0.1045 trillion, not US\$1.03 trillion. These are one abstract monetary-reporting issue. The separate fuller-societal INR\,15.71 trillion calculation reproduces, and the screening strategy's positive NMB and stated cost-effectiveness direction are unchanged.}
+
+\AFVSection{The economic claim and its perspective}
+Purohit and colleagues model ten years of annual alcohol-use-disorder screening among people aged 15--74 years in India, with lifetime health consequences, against usual care \cite{purohit}. Their abridged societal perspective counts direct costs; a fuller societal perspective also credits avoided indirect costs. The final article's abstract states an abridged-societal monetary gain of INR\,8.21 trillion, parenthetically US\$1.03 trillion, with an annual GDP comparison of 0.59\%. The Results section gives INR\,8.80 trillion for the \emph{same} abridged perspective and repeats the 0.59\% GDP comparison. These are within one article version, not a comparison of editions or economic perspectives.
+
+\AFVSection{Reconstruction from published inputs}
+The Methods define net monetary benefit (NMB) as monetised incremental QALYs less incremental costs. They use INR\,171,498 per QALY. Results report 71.16 million incremental QALYs, and Table 3 reports INR\,3,404 billion incremental discounted direct cost. Consequently,
+\begin{equation*}
+\begin{aligned}
+\mathrm{NMB}_{\mathrm{abridged}}
+&=(71.16\times10^6)(\mathrm{INR}\,171{,}498)-\mathrm{INR}\,3{,}404\times10^9\\
+&=\mathrm{INR}\,8.79979768\times10^{12}\approx\mathrm{INR}\,8.80\text{ trillion}.
+\end{aligned}
+\end{equation*}
+Even allowing the displayed QALYs to vary by 0.005 million and direct cost by INR\,0.5 billion gives an NMB interval of INR\,8.79844--8.80116 trillion. INR\,8.21 trillion is outside that display-rounding envelope by about INR\,0.59 trillion. Table 4's INR\,6,914 billion avoided indirect costs, added to the reconstructed abridged NMB, give INR\,15.7138 trillion, consistent with the separate fuller-societal INR\,15.71 trillion Results value. A different unlabelled abstract scenario is possible, but no such scope is identified alongside its matching GDP comparison.
+
+\AFVSection{Currency scale}
+The Methods state a 2022 exchange rate of US\$1 = INR\,78.60. Applying it to the abstract's own rupee amount gives
+\begin{equation*}
+\frac{\mathrm{INR}\,8.21\text{ trillion}}{78.60\;\mathrm{INR/US\$}}
+=\mathrm{US\$}\,0.10445\text{ trillion},
+\end{equation*}
+approximately US\$104.5 billion. The abstract's US\$1.03 trillion would instead imply INR\,80.96 trillion at the stated rate. INR\,8.80 trillion is approximately US\$0.112 trillion. Thus the dollar parenthesis cannot be reconciled to either printed rupee value by the article's conversion convention.
+
+\newpage
+\AFVSection{Significance and limits}
+The abridged NMB remains positive under both rupee numbers, and the paper's direct-cost incremental cost per QALY remains below its INR\,171,498 threshold. This check concerns a major monetary summary in the abstract; it does not validate the underlying model, identify a changed screening recommendation, or establish a new benefit--cost ratio. In particular, the discussion's 4.6:1 terminology has an unspecified convention and is not corrected here.
+
+The fuller-societal amount includes indirect cost savings and is not an alternative explanation for the abstract's INR\,8.21 trillion. The final article's displayed inputs settle the reporting mismatch without access to the publisher's model supplement, which was not retrievable through this access route. A bounded DOI/title, publisher and PubMed correction search found no applicable notice as of 13 December 2026; PubMed repeats the abstract wording.
+
+\begin{thebibliography}{1}
+\bibitem{purohit} Purohit N, Singh S, Ambekar A, et al. \href{https://doi.org/10.1111/add.70469}{Health and economic impact of universal screening and management of alcohol use disorders in India: An economic modelling study}. \emph{Addiction}. 2026;121:2341--2352. DOI: 10.1111/add.70469. Abstract, Methods (``Valuation of costs'' and ``Economic analysis''), Tables 3--4, Results (``Economic evaluation results'').
+\end{thebibliography}
+\end{document}

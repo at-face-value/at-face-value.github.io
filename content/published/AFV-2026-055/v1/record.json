@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-055",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "An alcohol-screening abstract misstates net monetary benefit and its dollar scale",
+  "work": "Purohit et al., Addiction 2026;121:2341–2352, DOI 10.1111/add.70469, abstract, Methods, Tables 3–4 and Results.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The final article's abstract describes abridged-societal net monetary gain as INR 8.21 trillion (US$1.03 trillion), with 0.59% annual-GDP comparison; Results give INR 8.80 trillion for the same perspective and GDP comparison.",
+  "reported_result": "The article reports 71.16 million incremental QALYs, INR 171,498 value per QALY, INR 3,404 billion incremental direct costs and an exchange rate of INR 78.60 per US dollar.",
+  "reconstruction": "71.16m×INR171,498−INR3,404bn=INR8.79979768 trillion, reproducing Results INR8.80tn; displayed-input rounding bounds INR8.79844–8.80116tn exclude abstract INR8.21tn. At the stated exchange, INR8.21tn is US$0.10445tn, not US$1.03tn. Adding INR6,914bn avoided indirect costs gives separate full-societal INR15.7138tn.",
+  "scope": "The abstract rupee NMB and its dollar parenthesis conflict with the final article's same-scope Results, inputs and conversion convention. They are one abstract monetary-reporting family, not evidence of an erroneous underlying model or a second scenario.",
+  "implications": "The abstract misstates a large national monetary summary and the currency scale. Abridged NMB remains positive and direct-cost ICUR below the paper's threshold; no screening recommendation or decision reversal is established.",
+  "limitations": "Model supplement was not retrievable in this route; a different unlabelled abstract scenario is conceivable but not identified. The discussion's 4.6:1 benefit-cost terminology is unresolved and not corrected. No applicable correction or substantive author response was verified by 13 December 2026. Article source is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Purohit et al. 2026 final Addiction article",
+      "url": "https://doi.org/10.1111/add.70469"
+    },
+    {
+      "label": "Publisher full article, abstract/Methods/Tables 3–4/Results",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/add.70469"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
