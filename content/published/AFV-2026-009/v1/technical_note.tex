@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-009}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-009/}
+\begin{document}
+\AFVTitle{A Parkinson's social-value row does not reproduce from its printed inputs}
+\AFVAbstract{A 2025 social return on investment evaluation prints \pounds18,146.44 for a Parkinson's patient outcome. Its Table 4 count, financial proxy, attribution and deadweight instead multiply to \pounds27,221.39, a \pounds9,074.95 difference. Substituting that product alone would raise the displayed service ratio from 1.29 to 1.87, but conflicting counts in the supplement and possible unreported model inputs prevent identifying a corrected study return. Both the reported and conditional ratios exceed one.}
+
+\AFVSection{Source and reported result}
+Crane and colleagues evaluate patient-reported outcome measures (PROMs) in three Welsh services using social return on investment (SROI) \cite{crane}. Parkinson's disease has a reported ratio of 1.29:1. Table 4, which measures 2022 stakeholder outcomes over one year, shows a row for patients who became more knowledgeable and confident in managing Parkinson's. The row prints 79 people experiencing the outcome, a \pounds1,573.40 financial proxy, 70\% attribution to other causes, 27\% deadweight, 0\% displacement, and net social value of \pounds18,146.44. The proxy already incorporates the article's ten-per-cent valuation adjustment, as its table footnote indicates. The article defines attribution as the share arising from activities other than PROMs.
+
+\AFVSection{Reconstructing the row}
+Under the displayed inputs, the share retained after attribution is 30\%, and after deadweight is 73\%. No displacement reduction applies. The row therefore gives
+\[
+ 79\times\pounds1{,}573.40\times(1-0.70)\times(1-0.27)
+ =\pounds27{,}221.3934.
+\]
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Parkinson's knowledge/confidence row & Net value\\
+\midrule
+Main Table 4 printed result & \pounds18,146.44\\
+Product of its displayed factors & \pounds27,221.39\\
+Difference & \pounds9,074.95\\
+\bottomrule
+\end{tabular}
+\end{center}
+The printed Parkinson's total of \pounds20,298.77 is the sum of this row and the other displayed \pounds2,152.33 row. Dividing by the stated \pounds15,725 investment reproduces 1.29086, or 1.29. If only the disputed row were replaced by its printed-factor product, the total would become \pounds29,373.72 and the ratio 1.86796, or 1.87. That is a conditional same-input calculation, not a corrected SROI estimate.
+
+\newpage
+\AFVSection{Alternative inputs and economic scope}
+A retained attribution share of 20\% instead of the printed 30\% yields \pounds18,147.60, close to the printed row. This suggests that 80\% attribution to other causes might have been used internally, but Table 4 and supplementary Table A3 both print 70\%. The supplement also conflicts on the number experiencing this outcome: Table A2 pairs ``46\%'' with 120 of 170 patients, whereas 46\% of 170 is about 78, close to the main table's 79. Its other Parkinson's outcome count is internally inconsistent too. These ambiguities mean neither the financial proxy, count nor implemented attribution can be authenticated from the published material alone.
+
+The finding is an inconsistency between the published row result and published factors. It does not show that the spreadsheet, survey outcome, causal attribution or aggregate social value should equal the conditional product. Both reported and conditional ratios exceed one; the size of the claimed return is sensitive, but no policy reversal or unique repaired ratio is established.
+
+\begin{thebibliography}{1}
+\bibitem{crane} Crane E, Noyes J, Bianchim MS, et al. A social return on investment analysis of patient-reported outcome measures in value-based healthcare. \emph{Journal of Patient-Reported Outcomes}. 2025;9:22. \href{https://doi.org/10.1186/s41687-025-00853-w}{doi:10.1186/s41687-025-00853-w}. Main Table 4; online supplement Tables A2--A4 and A10.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-009",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A Parkinson's social-value row does not reproduce from its printed inputs",
+  "work": "Crane et al. (2025), social return on investment analysis of patient-reported outcome measures in Welsh healthcare.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 4 values a Parkinson's patient outcome using 79 people, a £1,573.40 proxy, 70% attribution to other causes and 27% deadweight.",
+  "reported_result": "The row prints £18,146.44 net social value and the service ratio is 1.29:1.",
+  "reconstruction": "The displayed factors yield 79 × £1,573.40 × 0.30 × 0.73 = £27,221.39, £9,074.95 above the printed row. Replacing only this row in the displayed service total, with other inputs fixed, gives a conditional ratio about 1.87:1.",
+  "scope": "The Parkinson's row does not reproduce from the printed Table 4 factors. The published 1.29 ratio reproduces from the printed £18,146.44, but the supplement has conflicting counts, so the intended model value is unresolved.",
+  "implications": "The conditional row substitution is material for the small service analysis, but both ratios exceed one. It does not establish an adjusted causal return or a decision reversal.",
+  "limitations": "The supplement's count conflict and possible unreported model inputs prevent a unique correction. This arithmetic check does not validate the underlying social-value proxy or intervention effects. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Crane et al. 2025, Table 4 and supplementary tables",
+      "url": "https://doi.org/10.1186/s41687-025-00853-w"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

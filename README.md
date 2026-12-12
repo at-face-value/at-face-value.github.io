@@ -14,6 +14,7 @@ Python 3.12+; Poppler (pdftotext and pdfinfo) when releasing PDFs.
     python -m unittest discover -s tests -v
     python build.py check
     python build.py build
+    python verify_live.py
     python -m http.server 8000 --directory dist
 
 File-relative links also work from dist/index.html. site.json controls identity. GitHub Actions validates the site and deploys successful builds from main to Pages; pull requests test only.

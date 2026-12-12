@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-006",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A denominator switch in a needle and syringe programme return",
+  "work": "Kwon et al. (2026), Return on Investment 3 evaluation of Australian needle and syringe programmes.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Appendix 1 calculates that about 11% of injection-related injury or disease episodes involve hospitalisation from 0.031 hospitalisations and 0.29 episodes per person-year, then values its median episode assuming 3.1% are hospitalised.",
+  "reported_result": "The appendix reports A$912 per episode. Its public workbook gives a supplementary benefit-cost ratio of 2.33 with injection-related injury and disease included; the HIV/HCV-only base ratio is 2.02.",
+  "reconstruction": "The stated rate quotient is 0.031/0.29 = 10.69%, not 3.1%. With the report's A$14,361 hospital and A$482 non-hospital costs, the 3.1% weighting gives about A$912 while the 10.69% weighting gives A$1,965.62. Holding the workbook's other supplementary inputs fixed gives a conditional ratio about 2.68.",
+  "scope": "The same paragraph switches from a person-year hospitalisation rate to an episode share when pricing IRID. The alternative unit cost and supplementary ratio depend on matching episode definitions and fixed workbook inputs; they are not uniquely corrected model results.",
+  "implications": "The supplementary IRID valuation is sensitive to the denominator. The report's HIV/HCV-only base return of 2.02 is unaffected by this check, and no policy reversal is established.",
+  "limitations": "The published rates may have different episode definitions or populations; those inputs and the full model are needed to settle the intended IRID share. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Kwon et al. 2026 ROI3 report, Appendix 1",
+      "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf"
+    },
+    {
+      "label": "Public NSP ROI model repository",
+      "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
