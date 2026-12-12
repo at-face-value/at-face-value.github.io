@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-040}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-040/}
+\begin{document}
+\AFVTitle{Connect to Work's high return does not equal its stated components}
+\AFVAbstract{The Department for Work and Pensions' 2026 Connect to Work business-case summary labels total return as annually managed expenditure savings plus social impact. Its higher-estimate column reports \pounds1,034 million and \pounds3,447 million for these components, but \pounds4,091 million for their total: a \pounds390 million gap. The lower and central columns add correctly. A related \pounds5 million central mismatch appears between Tables 6 and 7. These are inconsistencies in the published benefit summary; the source does not identify a unique corrected return, a revised net present value or a changed programme decision.}
+
+\AFVSection{The appraisal and its stated accounting rule}
+The Department for Work and Pensions (DWP) published the \emph{Connect to Work: Programme Business Case 2 Summary} on 30 July 2026 \cite{dwp}. It appraises a supported-employment programme in England and Wales using DWP's Social Cost Benefits Analysis model. The principal scenario assumes seven percentage points of employment additionality, with optimistic and pessimistic employment scenarios of ten and three points. Earnings sensitivities are separate (\S2.2.1). The summary reports undiscounted programme benefits in Tables 6--7 and a separate discounted net present value in \S2.5.
+
+The total-return rows in Tables 1, 2, 6 and 7 are explicitly labelled ``Total ROI = AME + Social'', where AME denotes annually managed expenditure savings. Section 2.2.3 explains why the fiscal-return row is not added again. Table 7 describes the lower, central and higher amounts as benefits forgone under the do-nothing option.
+
+\AFVSection{Reconstruction of the published return}
+The three Table 7 columns use the same units and labels. Summing the two specified components yields:
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Table 7, \pounds m & AME & Social & Their sum & Printed ROI\\
+\midrule
+Lower estimate & 310 & 917 & 1,227 & 1,227\\
+Central estimate & 724 & 2,140 & 2,864 & 2,864\\
+Higher estimate & 1,034 & 3,447 & \textbf{4,481} & \textbf{4,091}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The higher-estimate shortfall is \pounds390 million, or 9.5\% of the printed high ROI. Rounding values to the nearest \pounds1 million could alter a two-component total by approximately \pounds1.5 million, far below this gap. The source states no high-column exception to its accounting rule.
+
+\newpage
+\AFVSection{Related central-row conflict and possible explanations}
+Table 6's central \emph{total-programme} values are AME \pounds729 million, social impact \pounds2,140 million and ROI \pounds2,864 million. The first two sum to \pounds2,869 million. Table 7 instead gives central AME \pounds724 million, alongside the same social and ROI amounts, which add exactly. Table 6's five-year values, and Table 7's lower values, also add correctly. The \pounds5 million difference exceeds ordinary nearest-million rounding and appears to belong to the same summary-table issue family.
+
+The high ROI could reflect a coherent joint scenario while the two high components are marginal estimates from different scenarios. Alternatively, one high component or the total may be a transcription from another model version. The report says health effects were considered in a separate scenario (\S2.1.1), so a difference in benefit scope is another possibility. None of these explanations is stated for Table 7. In particular, its accounting label does not describe the high components as non-additive bounds. Holding the printed high ROI and AME fixed would imply a social component of \pounds3,057 million; holding the ROI and social component fixed would imply AME of \pounds644 million. These are algebraic reconciliations, \emph{not} recovered model outputs or proposed corrections.
+
+Table 4's optimistic employment benefit--cost ratios are 0.82 for AME and 2.43 for society, whose stated combination is 3.25. They support the broad positive-return direction but do not disclose the underlying unrounded benefits and costs needed to choose among the Table 7 values. The full model workbook is not supplied with the public summary.
+
+\AFVSection{Economic significance and limits}
+The \pounds390 million difference materially changes the stated decomposition of high benefits. It does not establish that DWP's model is wrong by that amount or that \pounds4,481 million is a corrected high return. The central ratio of 2.28 and the separate central discounted net present value of about \pounds1.3 billion are not recomputed by this check. Either high total remains positive; no funding or option reversal follows from the published arithmetic. A targeted search found no amended official summary as of this note's date.
+
+\begin{thebibliography}{1}
+\bibitem{dwp} Department for Work and Pensions. \emph{30 July 2026: Connect to Work---Programme Business Case 2 Summary}. GOV.UK, 30 July 2026. \href{https://www.gov.uk/government/publications/30-july-2026-connect-to-work-programme-business-case-2-summary/30-july-2026-connect-to-work-programme-business-case-2-summary}{Official policy paper}, \S\S2.1--2.5, Tables 1, 2, 4, 6 and 7.
+\end{thebibliography}
+\end{document}

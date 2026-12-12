@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-040",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Connect to Work's high return does not equal its stated components",
+  "work": "Department for Work and Pensions, Connect to Work Programme Business Case 2 Summary, published 30 July 2026, Tables 6–7.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 7 labels total ROI as AME savings plus social impact and prints high-estimate values of £1,034m, £3,447m and £4,091m respectively.",
+  "reported_result": "The same table's lower and central columns add exactly; Table 6 has a related £5m central total-programme gap.",
+  "reconstruction": "The printed high components sum to £4,481m, £390m above the printed £4,091m ROI. Table 6 central £729m AME plus £2,140m social equals £2,869m against £2,864m ROI; Table 7 central instead prints £724m AME and reconciles.",
+  "scope": "These are reporting incompatibilities in the public summary's undiscounted benefit decomposition. The high ROI could be a joint scenario while its components are marginal bounds, or one or more cells could have a different model version or scope; the summary does not say so.",
+  "implications": "The £390m high-column gap materially affects interpretation of the upside scenario. It does not uniquely correct the model return, central discounted NPV or BCR, and establishes no funding or policy reversal.",
+  "limitations": "The full business case model/workbook was not public in this check. No amended official table or substantive author response was located as of release. The official GOV.UK source is cited rather than redistributed.",
+  "sources": [
+    {
+      "label": "DWP Connect to Work Programme Business Case 2 Summary, Tables 6–7, published 30 July 2026",
+      "url": "https://www.gov.uk/government/publications/30-july-2026-connect-to-work-programme-business-case-2-summary/30-july-2026-connect-to-work-programme-business-case-2-summary"
+    },
+    {
+      "label": "DWP major-project business-case publications collection",
+      "url": "https://www.gov.uk/government/collections/department-for-work-and-pensions-major-projects-business-case-publications"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

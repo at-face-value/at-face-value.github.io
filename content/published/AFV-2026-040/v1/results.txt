@@ -1,0 +1,12 @@
+Table 1 SCBA, funded: AME 483 + social 1428 = 1911; printed ROI 1912; gap -1 (GBP million)
+Table 1 SCBA, total: AME 767 + social 2267 = 3034; printed ROI 3034; gap 0 (GBP million)
+Table 2 old model, funded: AME 386 + social 1061 = 1447; printed ROI 1447; gap 0 (GBP million)
+Table 2 old model, total: AME 600 + social 1649 = 2249; printed ROI 2249; gap 0 (GBP million)
+Table 6 central, funded: AME 428 + social 1266 = 1694; printed ROI 1694; gap 0 (GBP million)
+Table 6 central, total: AME 729 + social 2140 = 2869; printed ROI 2864; gap 5 (GBP million)
+Table 7 low: AME 310 + social 917 = 1227; printed ROI 1227; gap 0 (GBP million)
+Table 7 central: AME 724 + social 2140 = 2864; printed ROI 2864; gap 0 (GBP million)
+Table 7 high: AME 1034 + social 3447 = 4481; printed ROI 4091; gap 390 (GBP million)
+Table 7 high social implied if printed ROI and AME are retained: 4091 - 1034 = 3057 (GBP million)
+Table 7 high AME implied if printed ROI and social are retained: 4091 - 3447 = 644 (GBP million)
+High column gap / printed ROI: 9.53%; gap / component sum: 8.70%
