@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-028}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-028/}
+\begin{document}
+\AFVTitle{A classroom-management cost--benefit table combines two cost bases}
+\AFVAbstract{A 2025 economic evaluation reports \pounds8.928 million in whole-cohort cost, \pounds110.562 million net social benefit and a return on investment of 15.0. Its supplementary material distinguishes a \pounds11.52 direct intervention cost from a \pounds30.24 adjusted incremental cost per pupil. The table's cost and ROI use the first, while its net-benefit arithmetic uses the second. With the latter basis and the implied gross benefit held fixed, the return is 5.72. The discrepancy changes the reported magnitude, but does not establish a uniquely corrected policy case or reverse the positive conditional net benefit.}
+
+\AFVSection{Source and two legitimate inputs}
+Bates and colleagues use the LifeSim model to estimate long-run effects of Incredible Years Teacher Classroom Management \cite{bates}. Table 2 (p.~332) applies results to a typical English year group of 775,000 pupils. Its all-pupils column reports total adjusted cost of \pounds8,928,000, total net social benefit of \pounds110,561,500 and return on investment (ROI) of 15.0. Table 1 gives approximately \pounds173 of per-pupil wellbeing benefit.
+
+The article's supplement, Table S1, distinguishes the intervention's direct cost of \pounds11.52 per pupil from the trial's adjusted intervention-minus-control cost difference of \pounds30.24 per pupil \cite{supp}. Its cost-effectiveness-plane caption also identifies these as separate scenario inputs. Both cost concepts are disclosed; the issue is how they are combined in the whole-cohort presentation.
+
+\AFVSection{Reconstructing the full-population rows}
+The printed all-pupils cost is exactly \(775{,}000\times\pounds11.52=\pounds8{,}928{,}000\). The five deprivation-quintile columns cover 775,001 pupils in total, reflecting rounding of subgroup counts, and their costs sum to \pounds23,435,999, approximately \pounds30.24 per pupil. The \pounds14,507,999 gap between those costs is economically material.
+
+Adding the quintile cost to the printed all-pupils net benefit gives
+\[
+\pounds110{,}561{,}500+\pounds23{,}435{,}999
+=\pounds133{,}997{,}499
+\simeq 775{,}000\times\pounds172.90.
+\]
+This gross benefit matches Table 1's rounded \pounds173 per pupil. Hence the net-benefit row uses the \pounds30.24 adjusted cost basis. The printed ROI instead reproduces as \(\pounds173/\pounds11.52=15.02\), rounded to 15.0, on the direct-cost basis.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Consistent same-benefit presentation & Direct cost & Adjusted cost\\
+\midrule
+Cost for the year group & \pounds8.928m & \pounds23.436m\\
+Net benefit from \pounds133.997m gross & \pounds125.069m & \pounds110.562m\\
+Gross benefit divided by cost & 15.01 & 5.72\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first-column net and second-column ratio are conditional alignments of printed inputs, not replacement model results. Minor differences between 15.01 and the printed 15.0 arise from the rounded per-pupil benefit.
+
+\newpage
+\AFVSection{Interpretation and economic significance}
+The strongest reconciliation is that the authors intended to communicate both direct intervention spending and adjusted incremental cost. This is a useful distinction. Yet the Table 2 all-pupils population column places the \pounds11.52-based cost next to a net benefit based on \pounds30.24 and retains the \pounds11.52-based ROI, without marking the mixture. The Results prose likewise gives full-cohort cost near \pounds23.46 million and net benefit near \pounds110 million, but describes ROI as 15.
+
+On the cost basis implicit in the net-benefit row, gross benefit divided by cost is approximately 5.72, about 2.6 times lower than 15. Both conditional ratios exceed one, and either same-benefit net-benefit calculation is positive. The article reports substantial uncertainty around the intervention's small modelled effects. This calculation does not independently verify the trial cost differences, simulated wellbeing gain, decision uncertainty or the appropriate policy perspective. It does not identify which of the two cost concepts should govern a decision, and no policy reversal follows.
+
+\begin{thebibliography}{2}
+\bibitem{bates} Bates S, Saidi Y, Cookson R, et al. Estimating the lifetime costs and benefits of the Incredible Years Teacher Classroom Management intervention using data from 30 months follow-up of the Supporting Teachers and childRen in Schools trial. \emph{Value in Health}. 2025;28(3):326--335. \href{https://doi.org/10.1016/j.jval.2024.05.002}{doi:10.1016/j.jval.2024.05.002}. Tables 1--2 and Results.
+\bibitem{supp} Bates S, et al. \href{https://ars.els-cdn.com/content/image/1-s2.0-S1098301524023623-mmc1.docx}{Supplementary material} to the above article. Table S1 and cost-effectiveness-plane caption.
+\end{thebibliography}
+\end{document}

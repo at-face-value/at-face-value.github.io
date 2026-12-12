@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-028",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A classroom-management cost-benefit table combines two cost bases",
+  "work": "Bates et al. (2025), lifetime costs and benefits of Incredible Years Teacher Classroom Management in an English school cohort.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 2's all-pupils column combines £8.928 million total adjusted cost, £110.562 million net social benefit and ROI 15.0 for a cohort of 775,000.",
+  "reported_result": "The all-pupils cost and ROI use £11.52 direct intervention cost per pupil, while the net benefit uses about £30.24 adjusted incremental cost.",
+  "reconstruction": "The five deprivation-quintile adjusted costs sum to £23,435,999. Adding this to the printed net benefit implies £133,997,499 gross benefit. Dividing by £23,435,999 gives a conditional adjusted-cost ROI of 5.72; dividing by £8,928,000 gives 15.01, compatible with printed 15.0.",
+  "scope": "Both £11.52 direct and £30.24 adjusted costs are disclosed in the supplement. The finding is that one full-population presentation mixes their bases without labelling the combination, not that either input is fabricated.",
+  "implications": "The choice of denominator changes the same-benefit gross return from about 15 to 5.72, while either same-benefit net calculation remains positive. The appropriate policy cost perspective and a decision reversal are not established.",
+  "limitations": "The calculation does not validate the trial cost difference, modelled lifetime wellbeing benefit or uncertainty. The alternative 5.72 ratio and £125.07 million direct-cost net benefit are conditional alignments, not uniquely corrected model outputs. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Bates et al. 2025, Tables 1–2 and Results",
+      "url": "https://doi.org/10.1016/j.jval.2024.05.002"
+    },
+    {
+      "label": "Publisher supplementary material, Table S1",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S1098301524023623-mmc1.docx"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

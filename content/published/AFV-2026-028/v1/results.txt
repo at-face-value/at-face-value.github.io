@@ -1,0 +1,12 @@
+reported all-pupil cost: 8928000
+population times direct intervention cost: 8928000.00
+five-quintile population sum: 775001
+five-quintile cost sum: 23435999
+quintile cost per pupil: 30.23995969037459306504120640
+population times adjusted cost: 23436000.00
+cost-basis gap: 14507999
+gross benefit implied by net and adjusted cost: 133997499
+implied gross per pupil: 172.8999987096774193548387097
+printed ROI from rounded per-pupil Table 1 gross/direct cost: 15.01736111111111111111111111
+conditional ROI from implied gross/adjusted cost: 5.717592793889434796442856991
+conditional net with same gross/direct cost: 125069499
