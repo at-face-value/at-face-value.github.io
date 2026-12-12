@@ -1,0 +1,6 @@
+Base case: rounded cost/QALY = 13448.3; published ICER = 13340
+50% lower non-persistence: prose cost/QALY = -375.0; Figure 2A = -3700
+QALY implied by figure and prose cost = 0.004865
+Figure/prose ratio magnitude = 9.867
+Full adherence: prose cost/QALY = -13278.7; Figure 2A = -13425
+50% scenario rounded-operand quotient magnitude bound: 360.8 to 389.5

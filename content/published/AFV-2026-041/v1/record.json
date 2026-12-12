@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-041",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "An osteoporosis screening sensitivity reports incompatible QALY and cost-per-QALY scales",
+  "work": "Reginster et al., Aging Clinical and Experimental Research 37:149 (2025), Results and Figure 2A.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The German study's 50% lower medication non-persistence sensitivity is described as €18 cost saving and 0.048 extra QALY per patient, while Figure 2A plots about −€3,700/QALY.",
+  "reported_result": "The prose values imply −€375/QALY; the separate full-adherence prose cost and QALY reproduce its plotted ICER within rounding.",
+  "reconstruction": "Pairing the €18 saving with the plotted −€3,700/QALY implies approximately 0.00486 QALY, about a tenth of the stated 0.048. Rounding €18 to the euro and 0.048 to 0.001 confines the prose quotient to about −€361 to −€389/QALY.",
+  "scope": "This is an internal scale conflict for one sensitivity scenario, not a unique correction of its QALY output or the underlying model. An undisclosed simulation-ratio convention or a decimal-place transcription could reconcile the presentation.",
+  "implications": "The magnitude of health gain attributed to improved persistence is uncertain by about tenfold across prose and figure. Both accounts show lower cost and higher QALYs; base-case and adoption direction are not reversed.",
+  "limitations": "The publisher-linked supplement contains inputs but no scenario-output table for this sensitivity. No applicable correction or substantive author response was located as of release. Source PDF and supplement are linked or described, not redistributed.",
+  "sources": [
+    {
+      "label": "Reginster et al., German osteoporosis screening CEA, Results and Figure 2A",
+      "url": "https://doi.org/10.1007/s40520-025-03048-x"
+    },
+    {
+      "label": "Publisher version of record",
+      "url": "https://link.springer.com/article/10.1007/s40520-025-03048-x"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-041}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-041/}
+\begin{document}
+\AFVTitle{An osteoporosis screening sensitivity reports incompatible QALY and cost-per-QALY scales}
+\AFVAbstract{In a German model of opportunistic osteoporosis screening, the reported 50\% reduction in medication non-persistence saves \texteuro18 and gains 0.048 quality-adjusted life-years (QALYs) per patient. These values imply a signed cost-per-QALY quotient of about -\texteuro375, whereas Figure 2A labels the same scenario about -\texteuro3,700 per QALY. The figure and stated cost instead imply approximately 0.0049 QALY. This is a tenfold-scale incompatibility in one sensitivity result; the underlying model is unavailable, so neither QALY value is established as the correction. Both accounts preserve lower cost and higher QALYs.}
+
+\AFVSection{Economic evaluation and reported sensitivity}
+Reginster and colleagues modelled opportunistic screening of German women aged 50 years and older using deep-learning analysis of existing chest radiographs, followed by confirmatory testing and treatment when indicated, against no screening or treatment \cite{reginster}. The lifetime cost-utility analysis reports 2024 euros per QALY. Its Table 2 base case gives \texteuro39 higher cost and 0.0029 additional QALY per woman, with an incremental cost-effectiveness ratio (ICER) of \texteuro13,340 per QALY. Dividing the rounded entries yields \texteuro13,448; the small difference is compatible with undisplayed precision and is not the finding here.
+
+In the Results sensitivity paragraph (PDF p.~6), reducing medication non-persistence by 50\% is said to produce \texteuro18 lower total cost and 0.048 additional QALY per patient. Figure 2A on the same page labels ``Medication non-persistence 50\% lower'' at approximately -\texteuro3,700 per QALY. The figure presents a signed ICER despite this scenario's dominance; here the quotient is used solely to test whether the reported cost and QALY scales agree.
+
+\AFVSection{Independent reconstruction}
+Using the prose operands gives
+\begin{equation*}
+\frac{-\text{\texteuro}18}{0.048\,\text{QALY}}=-\text{\texteuro}375/\text{QALY},
+\qquad
+\frac{-\text{\texteuro}18}{-\text{\texteuro}3{,}700/\text{QALY}}
+\approx 0.00486\,\text{QALY}.
+\end{equation*}
+The two implied QALY gains differ by a factor of 9.9. Even treating \texteuro18 as rounded to the nearest euro and 0.048 as rounded to the nearest 0.001 QALY confines the quotient magnitude to approximately \texteuro361--389 per QALY, far from the plotted \texteuro3,700.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Scenario & Saving & Prose QALY & Prose quotient & Figure 2A\\
+\midrule
+50\% less non-persistence & \texteuro18 & 0.048 & -\texteuro375 & -\texteuro3,700\\
+Full adherence & \texteuro81 & 0.0061 & -\texteuro13,279 & -\texteuro13,425\\
+\bottomrule
+\end{tabular}
+\end{center}
+For full adherence, the prose's rounded operands and Figure 2A agree closely. This internal comparator supports a scale problem in the 50\% scenario, although it does not identify the correct model output.
+
+\newpage
+\AFVSection{Interpretation and economic significance}
+A misplaced decimal in the 0.048 QALY prose is one plausible explanation. Another is that Figure 2A uses an undisclosed estimator or set of simulation outputs distinct from the cost and QALY summary in the paragraph. A ratio of simulated means can differ from a mean of simulated ratios, particularly with small or variable QALY denominators; the article does not state that such a switch explains this figure. The publisher-linked supplement lists input distributions and reporting checklists but no table of these sensitivity outputs. Therefore, 0.00486 is an \emph{implied value under the figure/prose cost pairing}, not a recovered or uniquely corrected QALY estimate.
+
+The magnitude matters for interpreting the health gain attributed to improved persistence. The direction does not change: the text and figure both describe a cost-saving, health-gaining strategy. The base-case ICER, full-adherence sensitivity and study's adoption conclusion are not overturned by this one reporting conflict. A targeted DOI/title search found no applicable published correction as of this note's date.
+
+\begin{thebibliography}{1}
+\bibitem{reginster} Reginster J-Y, Schmidmaier R, Alokail M, et al. \href{https://link.springer.com/article/10.1007/s40520-025-03048-x}{Cost-effectiveness of opportunistic osteoporosis screening using chest radiographs with deep learning in Germany}. \emph{Aging Clinical and Experimental Research}. 2025;37:149. DOI: \href{https://doi.org/10.1007/s40520-025-03048-x}{10.1007/s40520-025-03048-x}. Results, Table 2 and Figure 2A (PDF p.~6).
+\end{thebibliography}
+\end{document}
