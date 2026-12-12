@@ -1,0 +1,6 @@
+CBA BCR endpoints: 2.836324479540559942569992821 3.916008614501076812634601579
+Conclusions BCR endpoints using CBA cost: 2.325915290739411342426417803 3.086862885857860732232591529
+CBA less Conclusions benefits, GBP m: 71.1 115.5
+Direct plus indirect wellbeing, GBP m: 217.175 367.411
+Conditional earnings + indirect wellbeing + environment, GBP m: 324.555 430.225
+Upper scheme sum less CBA combined upper, GBP m: 0.1

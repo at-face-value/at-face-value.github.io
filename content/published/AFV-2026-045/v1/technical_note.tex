@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-045}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-045/}
+\begin{document}
+\AFVTitle{A broadband-voucher evaluation reports incompatible benefit ranges across its chapters}
+\AFVAbstract{The October 2026 final evaluation of Building Digital UK's legacy voucher schemes gives combined monetised benefits of \pounds395.1--545.5 million and a benefit--cost ratio of 2.8--3.9 in its detailed cost--benefit analysis. Its Conclusions instead give \pounds324--430 million and 2.3--3.1 for the same schemes at approximately the same \pounds139 million public cost. Both ratio ranges reproduce from their respective benefit totals. The lower Conclusions range is close to the detailed analysis with direct voucher-household wellbeing omitted, but the report does not identify that exclusion or fully reconcile the scheme-specific ratios. The reporting boundary remains unresolved; every published ratio is above one.}
+
+\AFVSection{The published economic claims}
+Building Digital UK (BDUK) evaluated the Gigabit Broadband Voucher Scheme (GBVS) and Rural Gigabit Connectivity (RGC) voucher scheme in a multipart final report published on 1 October 2026 \cite{cba,summary}. The cost--benefit analysis (CBA) compares monetised economic, social and environmental impacts realised by 2024 with public programme costs. Its \S6 table gives GBVS benefits of \pounds261.7--317.9 million and RGC benefits of \pounds133.4--227.7 million. It reports combined benefits of \pounds395.1--545.5 million, costs of \pounds139.3 million, and a combined benefit--cost ratio (BCR) of 2.8--3.9 \cite{cba}. The Executive Summary, \S6.1, repeats approximately \pounds395--546 million of benefits, \pounds139 million of costs and a BCR of 2.8--3.9 \cite{summary}.
+
+The report's Conclusions, \S7, describes the same legacy schemes and approximately \pounds139 million programme cost, but gives \pounds324--430 million of monetised benefits and a combined BCR of 2.3--3.1 \cite{conclusions}. It also gives GBVS a BCR of 2.2--2.6 and RGC a BCR of 2.7--4.3, compared with 2.6--3.2 and 3.5--5.9 in the CBA. The Conclusions does not label its figures as a different perspective, population, horizon or version of the analysis.
+
+\begin{center}\small
+\begin{tabular}{p{0.43\linewidth}rr}
+\toprule
+Combined schemes & CBA/summary & Conclusions\\
+\midrule
+Monetised benefits (\pounds m) & 395.1--545.5 & 324--430\\
+Public costs (\pounds m) & 139.3 & approximately 139\\
+BCR & 2.8--3.9 & 2.3--3.1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Reconstruction and possible benefit boundary}
+The detailed lower total adds exactly: $261.7+133.4=395.1$ million. Its displayed scheme-level upper amounts add to \pounds545.6 million, only \pounds0.1 million above the reported total, consistent with rounding. Dividing the reported combined benefits by the stated cost gives
+\[
+\frac{395.1}{139.3}=2.836, \qquad \frac{545.5}{139.3}=3.916,
+\]
+which reproduce the CBA's 2.8--3.9 BCR. The Conclusions' own figures similarly imply $324/139.3=2.326$ and $430/139.3=3.087$, consistent with its 2.3--3.1 BCR. The incompatibility is the benefit magnitude, not division within either chapter: the Conclusions' bounds are \pounds71.1 million and \pounds115.5 million below the CBA's.
+
+The Social Impacts chapter, \S7.4, separates direct wellbeing for voucher households of \pounds70.720--115.686 million from indirect wellbeing for premises passed of \pounds146.455--251.725 million \cite{social}. Their sum, \pounds217.175--367.411 million, corresponds to the CBA's rounded \pounds217--367 million wellbeing component. A narrower calculation retaining the report's approximately \pounds176 million earnings and \pounds2.1--2.5 million environmental benefits, but only \emph{indirect} wellbeing, would give
+\[
+176+(146.455\text{--}251.725)+(2.1\text{--}2.5)
+=324.555\text{--}430.225\ \text{million pounds}.
+\]
+This is close to the Conclusions' range. It is a reconciliation hypothesis, not an identified corrected total: the lower value would ordinarily round to \pounds325 million, the scheme-specific BCRs do not all follow this simple subtraction, and the Conclusions does not say it excludes direct beneficiaries. Another model run or an unreconciled earlier draft could also explain the difference.
+
+\AFVSection{Economic significance and limits}
+The \pounds71--116 million shift materially changes the scale of benefits a reader would infer and moves the reported BCR range. Both published ranges remain above one, so the discrepancy does not establish a reversal of the report's positive value-for-money classification. The available chapters do not identify which range is intended as the final comprehensive estimate, nor do they show an error in the underlying impact estimates. An applicable public correction was not found as of 13 December 2026.
+
+\begin{thebibliography}{4}
+\bibitem{cba} Department for Science, Innovation and Technology and Building Digital UK. \emph{Final evaluation of BDUK legacy vouchers schemes: Cost Benefit Analysis}. 1 October 2026, \S6 and detailed CBA table. \href{https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/cost-benefit-analysis}{GOV.UK chapter}.
+\bibitem{summary} Same report, \emph{Executive Summary}, \S6.1 and CBA table. \href{https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/executive-summary}{GOV.UK chapter}.
+\bibitem{conclusions} Same report, \emph{Conclusions}, \S7. \href{https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/conclusions}{GOV.UK chapter}.
+\bibitem{social} Same report, \emph{Social Impacts}, \S7.4 wellbeing tables. \href{https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/social-impacts}{GOV.UK chapter}.
+\end{thebibliography}
+\end{document}

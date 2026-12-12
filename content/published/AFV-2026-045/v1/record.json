@@ -1,0 +1,33 @@
+{
+  "id": "AFV-2026-045",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A broadband-voucher evaluation reports incompatible benefit ranges across its chapters",
+  "work": "DSIT and Building Digital UK, final evaluation of legacy voucher schemes, October 2026, Cost Benefit Analysis §6, Executive Summary §6.1, Conclusions §7 and Social Impacts §7.4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "For the same combined voucher schemes and about £139 million public cost, the detailed CBA and Executive Summary report £395.1–545.5 million benefits and 2.8–3.9 BCR, whereas Conclusions reports £324–430 million and 2.3–3.1 BCR without identifying a different scope.",
+  "reported_result": "The Conclusions benefit endpoints are £71.1 million and £115.5 million below the detailed CBA endpoints. Scheme-specific BCR ranges also differ across chapters.",
+  "reconstruction": "Both combined BCR ranges reproduce from each chapter's own benefit totals and approximately £139.3 million cost: 2.836–3.916 versus 2.326–3.087. Omitting direct voucher-household wellbeing from CBA components gives a conditional £324.555–430.225 million, close to but not exactly the Conclusions range.",
+  "scope": "This is a cross-chapter benefit-scope/reporting incompatibility, not an established error in the underlying impact model. Omission of direct wellbeing is an unverified reconciliation hypothesis; no chapter labels that exclusion.",
+  "implications": "The conflicting ranges materially alter the reported scale of programme returns. All reported BCRs exceed one, so no positive-value-for-money classification or funding decision reversal is established.",
+  "limitations": "The underlying evaluation workbook was not public. The lower conditional endpoint would ordinarily round to £325 million and does not explain all scheme-specific BCRs. No unique corrected estimate, correction or substantive author response was found as of release. Official source chapters are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "BDUK final evaluation: Cost Benefit Analysis §6",
+      "url": "https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/cost-benefit-analysis"
+    },
+    {
+      "label": "BDUK final evaluation: Executive Summary §6.1",
+      "url": "https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/executive-summary"
+    },
+    {
+      "label": "BDUK final evaluation: Conclusions §7",
+      "url": "https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/conclusions"
+    },
+    {
+      "label": "BDUK final evaluation: Social Impacts §7.4",
+      "url": "https://www.gov.uk/government/publications/final-evaluation-of-bduk-legacy-vouchers-schemes/social-impacts"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
