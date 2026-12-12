@@ -1,0 +1,47 @@
+\documentclass[10pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-026}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-026/}
+\begin{document}
+\AFVTitle{A mindfulness SROI table embeds two undisclosed five-per-cent reductions}
+\AFVAbstract{A 2026 social return on investment (SROI) evaluation describes a 27\% deadweight deduction from a wellbeing-value change, reporting \pounds73,711.98 after adjustment. The published baseline and follow-up imply \pounds81,675.32 with that deduction alone. The printed result, in every health-board row and overall, instead equals the change multiplied by 0.73 and two further factors of 0.95. Holding all other published inputs fixed yields a conditional SROI of 4.71 rather than 4.27. The roles of the extra reductions and a uniquely corrected model are not established.}
+\AFVSection{Published method and outcome}
+Friend and colleagues evaluate \emph{Coming to Our Senses}, a mindfulness intervention for 39 NHS healthcare workers with follow-up \cite{friend}. Their Table 6 values baseline and follow-up short Warwick--Edinburgh mental wellbeing scores (SWEMWBS) at \pounds811,636 and \pounds923,520 overall, and reports an adjusted change of \pounds73,711.98. The table footnote and Section 3.2.5 describe a 27\% deadweight deduction. The cited HACT valuation guide instructs subtraction of baseline from follow-up, then deduction of 27\% for improvement expected anyway \cite{hact}.
+\AFVSection{Eight-row reconstruction}
+The gross overall change is \pounds111,884. With the stated deadweight alone, it becomes \pounds111,884\(\times0.73=\pounds81,675.32\). The printed value instead satisfies
+\[
+\pounds111,884\times0.73\times0.95^2
+=\pounds73,711.9763\longrightarrow\pounds73,711.98.
+\]
+This pattern also reproduces all eight health-board adjusted values to pennies:
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Board & Gross change & Printed adjusted & \(0.73\times0.95^2\)\\
+\midrule
+1.1 & \pounds9,901 & \pounds6,523.03 & \pounds6,523.03\\
+1.2 & \pounds3,891 & \pounds2,563.49 & \pounds2,563.49\\
+2 & \pounds47,915 & \pounds31,567.60 & \pounds31,567.60\\
+3 & \pounds2,258 & \pounds1,487.63 & \pounds1,487.63\\
+4.1 & \pounds9,550 & \pounds6,291.78 & \pounds6,291.78\\
+4.2 & \pounds3,176 & \pounds2,092.43 & \pounds2,092.43\\
+5 & \pounds23,437 & \pounds15,440.88 & \pounds15,440.88\\
+6 & \pounds11,756 & \pounds7,745.15 & \pounds7,745.15\\
+\bottomrule
+\end{tabular}
+\end{center}
+The overall difference from the stated 27\%-only calculation is \pounds7,963.34. Rounding or division by 39 respondents cannot explain the eight exact matches.
+\newpage
+\AFVSection{Effect on reported returns}
+Table 8's published SROI reproduces as
+\[
+\frac{\pounds73,711.98/39+\pounds9.41+\pounds79.10}{\pounds463.63}
+=4.2675\longrightarrow4.27.
+\]
+Replacing only the wellbeing value by the 27\%-only amount gives \(4.7080\longrightarrow4.71\). That is a conditional same-input comparison, not a corrected causal return. The corresponding overhead/venue sensitivity would be 2.58--2.68 rather than the printed 2.35--2.44, again with other inputs fixed. All checked ratios exceed one.
+\AFVSection{Possible explanations and economic limits}
+The article separately applies 27\% deadweight, 25\% attribution and 5\% displacement in a Social Value Bank calculation; its Table 7 value reproduces with those disclosed factors. One of the two inferred 5\% factors in Table 6 might reflect a carried-over displacement assumption, but the SWEMWBS method and Table 6 do not say so, and the second factor remains unexplained. The paper states that no temporal discounting applies to its short horizon. Its online supplement could not be accessed for this check. The evidence establishes a mismatch between the stated SWEMWBS adjustment and published values, without identifying the extra factors' purpose, an implementation fault, a unique corrected SROI or a policy reversal. The uncontrolled follow-up also limits causal interpretation.
+\begin{thebibliography}{2}
+\bibitem{friend} Friend AT, Anthony B, Granger R, et al. Social return on investment of \emph{Coming to Our Senses}: a mindfulness-based intervention for improving mental health and wellbeing of NHS healthcare workers in Wales. \emph{Behavioral Sciences}. 2026;16(2):194. \href{https://doi.org/10.3390/bs16020194}{doi:10.3390/bs16020194}. Tables 6--8; Sections 2.5.4 and 3.2.4--3.2.7.
+\bibitem{hact} Trotter L, Rallings Adams MK. \emph{Valuing improvements in mental health}. HACT, 2017, p.~5. \href{https://socialvalueuk.org/wp-content/uploads/2017/10/HACT-WEMWBS-Report-8pp_PRINT.pdf}{Method guide}.
+\end{thebibliography}
+\end{document}

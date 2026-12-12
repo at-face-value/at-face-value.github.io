@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-011",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A NSW benchbook assigns a cross-sector Maranguka impact to criminal justice",
+  "work": "Judicial Commission of NSW, Equality before the Law Bench Book, section 2.2.8, summarising KPMG's 2018 Maranguka impact assessment.",
+  "outcome": "source_discrepancy",
+  "claim": "The benchbook says KPMG estimated A$3.1 million in savings to the criminal justice system.",
+  "reported_result": "A$3.1 million is presented as criminal-justice savings.",
+  "reconstruction": "KPMG identifies A$3.1 million as one-year gross impact across justice and other regional systems, with approximately two thirds in justice. This implies about A$2.07 million justice-system gross impact and A$1.03 million other impact.",
+  "scope": "The discrepancy concerns the benchbook's sector label and savings terminology, not KPMG's model or a precise fiscal estimate.",
+  "implications": "The summary can overstate the estimated justice-sector component by roughly A$1 million and imply cashable savings that the source does not establish. No policy reversal is inferred.",
+  "limitations": "The source allocation is approximate and the impact is not statistically isolated to Maranguka. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Judicial Commission of NSW, Equality before the Law Bench Book, section 2.2.8",
+      "url": "https://www.judcom.nsw.gov.au/publications/benchbks/equality/section02.html"
+    },
+    {
+      "label": "KPMG 2018 impact assessment, pp. 6 and 24",
+      "url": "https://www.aic.gov.au/sites/default/files/ijc_migrated/maranguka-justice-reinvestment-project-kpmg-impact-assessment-final-report.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

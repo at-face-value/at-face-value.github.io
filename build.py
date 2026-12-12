@@ -12,6 +12,7 @@ OUTCOMES={
     "numerical_discrepancy":"Numerical discrepancy",
     "accounting_discrepancy":"Accounting discrepancy",
     "source_discrepancy":"Source discrepancy",
+    "method_discrepancy":"Method discrepancy",
     "conditional_incompatibility":"Conditional incompatibility",
     "methodological_sensitivity":"Methodological sensitivity",
     "insufficient_information":"Insufficient information",

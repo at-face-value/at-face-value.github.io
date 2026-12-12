@@ -1,0 +1,27 @@
+\documentclass[10pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-025}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-025/}
+\begin{document}
+\AFVTitle{An outlier-inclusive transport BCR mean is assigned the wrong value}
+\AFVAbstract{A 2026 UK Department for Transport meta-evaluation states that mean post-opening benefit--cost ratio (BCR) is 6.3 excluding one outlier, compared with 8.0 including it. Its ten displayed post-opening ratios average 31.5 including the outlier and 6.3 excluding it. The 8.0 instead matches the forecast mean after excluding that outlier. The prose conflates at least one column or outlier label; the published figures do not determine a unique intended rewrite. No scheme BCR or decision changes.}
+\AFVSection{Source and reported comparison}
+The Department for Transport/Arup \emph{Local Authority Major Schemes: Meta-evaluation report 2025}, released in 2026, compares forecast and post-opening BCRs for ten schemes \cite{dft}. Table 14-1 (p.~102) displays both columns. Its following discussion (p.~103) identifies Portsmouth Northern Road Bridge as the outlier, with forecast BCR 113.6 and post-opening BCR 257.9. The prose gives a post-opening mean of 6.3 excluding Portsmouth, compared with 8.0 including it.
+\AFVSection{Reconstruction from the displayed ratios}
+The ten forecast BCRs sum to 185.4 and the ten post-opening BCRs to 315.0. The four direct unweighted averages are:
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Column & All ten & Excluding Portsmouth\\
+\midrule
+Forecast & 18.54 (18.5) & 7.9778 (8.0)\\
+Post-opening & 31.50 (31.5) & 6.3444 (6.3)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Parentheses show one-decimal rounding. Thus 6.3 correctly describes post-opening BCRs without Portsmouth, whereas the stated 8.0 is a forecast statistic without Portsmouth. Using the printed post-opening numbers, an outlier-inclusive mean is 31.5, not 8.0. Replacing one subsequently updated Heysham input, 3.5, by its earlier 3.2 changes that all-ten average only to 31.47; ordinary rounding likewise cannot account for 8.0.
+\AFVSection{Interpretation and limits}
+Two editorial reconciliations remain possible. If the intended contrast was post-opening with versus without Portsmouth, its values would be 31.5 versus 6.3. If it was forecast versus post-opening with Portsmouth excluded from both, it would be 8.0 versus 6.3. The source does not uniquely choose between them. The report itself cautions that unweighted means are not portfolio BCRs and that scheme methods differ. Its individual ratios, 6.3 outlier-excluded mean, medians and value-for-money assessment are unaffected. This discrepancy concerns a descriptive comparison, not a scheme appraisal, aggregate welfare calculation or policy reversal.
+\begin{thebibliography}{1}
+\bibitem{dft} Department for Transport and Arup. \emph{Local Authority Major Schemes: Meta-evaluation report 2025}. Published 26 March 2026. Table 14-1 and Section 14.2, pp.~102--103. \href{https://www.gov.uk/government/publications/evaluating-local-authority-major-schemes}{Government publication page}.
+\end{thebibliography}
+\end{document}

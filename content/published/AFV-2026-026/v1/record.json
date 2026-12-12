@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-026",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A mindfulness SROI table embeds two undisclosed five-per-cent reductions",
+  "work": "Friend et al. (2026), social return on investment of Coming to Our Senses for NHS healthcare workers.",
+  "outcome": "method_discrepancy",
+  "claim": "Table 6 and the method describe a 27% deadweight deduction from the change in SWEMWBS social value.",
+  "reported_result": "The overall adjusted value is £73,711.98, and the printed SWEMWBS-based SROI is 4.27:1.",
+  "reconstruction": "The gross change is £111,884. A 27%-only deduction yields £81,675.32, whereas every printed Table 6 row matches gross change × 0.73 × 0.95². Holding other Table 8 inputs fixed gives a conditional SROI of 4.71:1.",
+  "scope": "The published SWEMWBS results include two additional inferred 5% factors beyond the stated deadweight adjustment. Their purposes and a unique corrected model are not established.",
+  "implications": "The conditional adjustment changes the value by £7,963.34 and the SROI from 4.27 to 4.71; both exceed one. No decision reversal or causal effect is established.",
+  "limitations": "One factor might reflect a separately disclosed displacement assumption for another outcome, but the SWEMWBS method does not assign it and a second factor remains unexplained. The online supplement was inaccessible for this check. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Friend et al. 2026, Tables 6–8",
+      "url": "https://doi.org/10.3390/bs16020194"
+    },
+    {
+      "label": "HACT mental-health valuation guide",
+      "url": "https://socialvalueuk.org/wp-content/uploads/2017/10/HACT-WEMWBS-Report-8pp_PRINT.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

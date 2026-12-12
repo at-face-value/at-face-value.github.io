@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-013",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A naloxone return ratio is assigned to the wrong mortality scenario",
+  "work": "Rioux et al. (2023), cost-benefit analysis of the National Overdose Response Service.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The conclusion pairs 10% counterfactual mortality with a benefit-cost ratio of 1.53.",
+  "reported_result": "Table 6 reports 1.53 at 8% mortality, 1.91 at 10% and 8.59 at 45% with full operational cost.",
+  "reconstruction": "Using Table 5's 23 overdoses, C$1,320,304.68 per statistical life and C$1,590,101.18 total cost gives ratios 1.5278, 1.9098 and 8.5939 for 8%, 10% and 45% mortality, respectively.",
+  "scope": "The conclusion assigns the 8% ratio to its 10% scenario. The central 45% result reproduces; the finding is confined to the low-mortality sensitivity label.",
+  "implications": "The 10% conditional ratio is 1.91 on the printed inputs, still above one. No conclusion about the true counterfactual mortality risk or a policy reversal follows.",
+  "limitations": "This check does not establish causal effectiveness or validate the underlying risk assumptions. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Rioux et al. 2023, Tables 5–6 and conclusion",
+      "url": "https://doi.org/10.1186/s13011-023-00565-8"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

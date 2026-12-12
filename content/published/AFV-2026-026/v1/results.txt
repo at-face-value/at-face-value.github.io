@@ -1,0 +1,14 @@
+1.1 gross 9901 reported 6523.03 27pct_only 7227.73 0.73x0.95x0.95 6523.03 factor_matches True
+1.2 gross 3891 reported 2563.49 27pct_only 2840.43 0.73x0.95x0.95 2563.49 factor_matches True
+2 gross 47915 reported 31567.60 27pct_only 34977.95 0.73x0.95x0.95 31567.60 factor_matches True
+3 gross 2258 reported 1487.63 27pct_only 1648.34 0.73x0.95x0.95 1487.63 factor_matches True
+4.1 gross 9550 reported 6291.78 27pct_only 6971.50 0.73x0.95x0.95 6291.78 factor_matches True
+4.2 gross 3176 reported 2092.43 27pct_only 2318.48 0.73x0.95x0.95 2092.43 factor_matches True
+5 gross 23437 reported 15440.88 27pct_only 17109.01 0.73x0.95x0.95 15440.88 factor_matches True
+6 gross 11756 reported 7745.15 27pct_only 8581.88 0.73x0.95x0.95 7745.15 factor_matches True
+overall_gross 111884 reported 73711.98 27pct_only 81675.32 difference 7963.34 effective_retained_factor 0.6588250330699653212255550391
+reported_base_SROI 4.267542586180292972346980931
+conditional_27pct_only_base_SROI 4.707954563680034421789700783
+sensitivity_productivity 140.40 reported_value_SROI 2.347500741389917982357133056 27pct_only_SROI 2.582483427537803508802990936
+sensitivity_productivity 223.90 reported_value_SROI 2.443593727177362599423707658 27pct_only_SROI 2.678576413325248125869565538
+SVB_Table_7 225263.016750

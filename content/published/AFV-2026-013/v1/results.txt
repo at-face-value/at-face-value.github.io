@@ -1,0 +1,4 @@
+mortality=8%; BCR=1.527802533; rounded=1.53
+mortality=10%; BCR=1.909753167; rounded=1.91
+mortality=45%; BCR=8.593889250; rounded=8.59
+break_even=5.236279%

@@ -19,9 +19,15 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="https://at-face-value.github.io/")
     parser.add_argument("--timeout", type=float, default=20)
+    parser.add_argument("--ids", nargs="*", help="Only verify these public record IDs")
     args = parser.parse_args()
     base = args.base_url.rstrip("/")
     records = build.read_releases(build.ROOT / "content" / "published")
+    if args.ids:
+        unknown = set(args.ids) - set(records)
+        if unknown:
+            parser.error(f"Unknown public record IDs: {', '.join(sorted(unknown))}")
+        records = {cid: records[cid] for cid in args.ids}
     for cid, versions in records.items():
         current = versions[-1]
         page_url = f"{base}/records/{cid}/"

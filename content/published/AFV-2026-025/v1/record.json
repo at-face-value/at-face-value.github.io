@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-025",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "An outlier-inclusive transport BCR mean is assigned the wrong value",
+  "work": "UK Department for Transport and Arup (2026), Local Authority Major Schemes: Meta-evaluation report 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The discussion of Table 14-1 compares a 6.3 post-opening mean BCR excluding Portsmouth with 8.0 purportedly including the outlier.",
+  "reported_result": "The prose reports 8.0 as the outlier-inclusive post-opening mean.",
+  "reconstruction": "The ten printed post-opening BCRs sum to 315.0 and average 31.5 including Portsmouth; excluding its 257.9 gives 6.3444, or 6.3. The printed forecast BCRs average 7.9778, or 8.0, when Portsmouth is excluded.",
+  "scope": "The prose conflates at least one column or outlier label. Either a post-opening with/without comparison (31.5 versus 6.3) or a forecast/post-opening comparison excluding Portsmouth (8.0 versus 6.3) is possible; the intended edit is unresolved.",
+  "implications": "The discrepancy materially changes the stated descriptive mean, but no individual scheme result, portfolio welfare estimate or policy decision is shown to change.",
+  "limitations": "Unweighted means are sensitive to the extreme outlier and are not portfolio BCRs. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Department for Transport publication page and report, Table 14-1",
+      "url": "https://www.gov.uk/government/publications/evaluating-local-authority-major-schemes"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

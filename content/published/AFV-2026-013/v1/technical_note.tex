@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-013}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-013/}
+\begin{document}
+\AFVTitle{A naloxone return ratio is assigned to the wrong mortality scenario}
+\AFVAbstract{The conclusion of a Canadian naloxone overdose response evaluation pairs a 10\% mortality assumption with a benefit--cost ratio of 1.53. Its Table 6 and independently reconstructed inputs instead assign 1.53 to 8\% mortality and 1.91 to 10\%. The central 45\% scenario still reproduces its reported 8.59. The discrepancy changes the label and magnitude of one low-mortality sensitivity, not the main result or the direction of the 10\% conditional return.}
+\AFVSection{The claim and Table 6}
+Rioux and colleagues evaluate the National Overdose Response Service (NORS), a telephone-based overdose response intervention \cite{rioux}. The conclusion says a mortality risk of 10\% yields a benefit--cost ratio (BCR) of 1.53, and 45\% yields 8.59. At 100\% operational cost, Table 6 instead places 1.53 under 8\% mortality, 1.91 under 10\%, and 8.59 under 45\%. These are conditional ratios under assumed counterfactual mortality probabilities.
+\AFVSection{Independent reconstruction}
+Table 5 states 23 unique overdoses, C\$1,320,304.68 per statistical life, C\$1,368,375 operating cost and C\$221,726.18 medical cost. For the Table 6 full-cost baseline, the displayed expression is
+\[
+\operatorname{BCR}(p)=
+\frac{23p(\text{C\$1,320,304.68})}
+{\text{C\$1,368,375}+\text{C\$221,726.18}}.
+\]
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Assumed mortality & Conclusion & Table 6 & Reconstructed\\
+\midrule
+8\% & --- & 1.53 & 1.53\\
+10\% & 1.53 & 1.91 & 1.91\\
+45\% & 8.59 & 8.59 & 8.59\\
+\bottomrule
+\end{tabular}
+\end{center}
+The unrounded values are 1.5278, 1.9098 and 8.5939, respectively. Thus the conclusion appears to attach the lower endpoint's result to 10\%. Its reference to a 10\% mortality estimate from earlier work could explain the intended scenario, but cannot reconcile the stated 1.53 with Table 6's full-cost inputs.
+\AFVSection{Decision implications and limits}
+The low-risk ratio under 10\% mortality is 1.91 on the authors' displayed assumptions; both 1.53 and 1.91 exceed one. The central 45\% ratio remains 8.59, and the full-cost break-even probability from those inputs is approximately 5.23\%, consistent with the article's broader description of above 5\%. This local scenario-label discrepancy does not validate the underlying counterfactual risk, prove that every assisted overdose would otherwise be unwitnessed, or establish a revised causal benefit estimate. The article discusses those modelling limitations.
+\begin{thebibliography}{1}
+\bibitem{rioux} Rioux W and colleagues. A cost benefit analysis of a virtual overdose monitoring service/mobile overdose response service: the national overdose response service. \emph{Substance Abuse Treatment, Prevention and Policy}. 2023;18:57. \href{https://doi.org/10.1186/s13011-023-00565-8}{doi:10.1186/s13011-023-00565-8}. Tables 5--6 and conclusion.
+\end{thebibliography}
+\end{document}

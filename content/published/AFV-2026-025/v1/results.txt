@@ -1,0 +1,2 @@
+forecast sum 185.4 all 18.54 without_Portsmouth 7.977777777777777777777777778
+outturn sum 315.0 all 31.5 without_Portsmouth 6.344444444444444444444444444
