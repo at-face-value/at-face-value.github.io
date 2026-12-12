@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-052}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-052/}
+\begin{document}
+\AFVTitle{A prevention report gives incompatible values for the same POPP investment}
+\AFVAbstract{A 2024 Local Government Association prevention report presents the Partnerships for Older People Projects (POPP) at an estimated national cost of \pounds393 million and value of \pounds471 million, a return of \pounds1.20 per \pounds1. Its POPP case instead gives \pounds392.5 million cost and \pounds863.4 million value, implying \pounds2.20 per \pounds1. The latter value minus cost is \pounds470.9 million, which rounds to the table's \pounds471 million. The report does not explain this apparent switch between savings and a larger gross value, while adjacent prose says all ten interventions save more than twice their cost, contrary to its POPP table row. The original POPP evaluation estimated \pounds1.20 in emergency-bed-day savings per additional \pounds1 spent, with a \pounds0.80--\pounds1.60 range. The inconsistency concerns the LGA's presentation of a projected programme value; it does not establish an error in its aggregate model or an intervention decision.}
+
+\AFVSection{Two reported POPP values}
+The Local Government Association (LGA) and partner organisations estimate the value of extending ten adult-social-care prevention interventions across English councils \cite{lga}. Table one, in the section ``Evidencing a return on investment,'' lists POPP as follows. A POPP case in the annex reports a more precise cost but a different value for the same national scaling exercise.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+LGA location & Estimated cost, \pounds m & Stated value, \pounds m & Value/cost\\
+\midrule
+Table one, POPP row & 393 & 471 & 1.20\\
+Annex, POPP case & 392.5 & 863.4 & 2.20 (implied)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table's arithmetic reproduces: $471/393=1.1985$, rounded to 1.20. The annex implies $863.4/392.5=2.1997$. Its value satisfies the exact identity
+\begin{equation*}
+\pounds863.4\text{m}-\pounds392.5\text{m}=\pounds470.9\text{m}\approx\pounds471\text{m}.
+\end{equation*}
+Thus the annex value exceeds the table-consistent value by approximately the investment itself. The report does not define a switch from savings to savings-plus-investment. Other annex cases use direct value/cost ratios matching their table entries. The identity identifies a plausible accounting explanation; it does not establish how the annex number was constructed internally.
+
+The paragraph beside Table one asserts that \emph{all} ten interventions generate savings greater than twice the cost. POPP is among the ten, but its printed return is 1.20. Even taking the highest ratio allowed by rounding both displayed \pounds m amounts to the nearest million gives $471.5/392.5=1.2013$, still far below two. The other nine displayed ratios exceed two.
+
+\AFVSection{Scope of the original estimate}
+The LGA attributes the POPP return to Windle and colleagues' evaluation of the historical pilot programme \cite{windle}. Its executive summary describes approximately \pounds1.20 in \emph{emergency-bed-day savings} per additional \pounds1 spent on POPP services, with an estimated range of \pounds0.80--\pounds1.60. Its detailed summary describes a reduction in required emergency-bed spending, including an assumption about management cost. The spent pound is therefore not identified there as an additional pound of hospital saving. The estimate addresses a specific hospital-use outcome in pilot sites; the LGA's national figures are extrapolations, not realised nationwide savings.
+
+\newpage
+\AFVSection{Interpretation and limits}
+A gross-value presentation that adds expenditure to the estimated external savings could make the two reported POPP amounts algebraically consistent. It would need an explicit definition and would not make the adjacent assertion of more than twofold \emph{savings} true for the POPP table row. The annex itself describes the \pounds1.20 from the pilot as additional benefit, yet does not identify a separate quantified benefit that would justify adding the original investment as another saving.
+
+At displayed precision, the LGA's overall ten-intervention estimate of \pounds11.1 billion value and \pounds3.5 billion cost gives a return of 3.17 and a \pounds7.6 billion difference. This note does not replace the table's POPP figure with the annex figure or recalculate the aggregate. Both POPP ratios exceed one at their point estimates; no intervention ranking or policy reversal is demonstrated. The original \pounds0.80--\pounds1.60 range also limits any claim of assured savings from a new implementation.
+
+The original PSSRU PDF is web-indexed at its cited address, but direct retrieval of that address currently redirects to the University of Kent research-centre home page. Its indexed executive and detailed passages were checked against a contemporary Department of Health account and a later Health Foundation account \cite{dh,health}. The direct-delivery limitation remains relevant to source preservation. A targeted search found no applicable correction to the LGA page as of 13 December 2026.
+
+\begin{thebibliography}{4}
+\bibitem{lga} Local Government Association and partners. \href{https://www.local.gov.uk/publications/earlier-action-and-support-case-prevention-adult-social-care-and-beyond}{Earlier action and support: The case for prevention in adult social care and beyond}. 28 November 2024. ``Evidencing a return on investment,'' Table one and adjacent paragraph; annex ``Partnerships for Older People Projects.''
+\bibitem{windle} Windle K, et al. \href{https://www.pssru.ac.uk/pdf/dp2700.pdf}{National Evaluation of Partnerships for Older People Projects: Final Report}. Personal Social Services Research Unit, December 2009. Executive summary pp.~vii, xi. The direct PDF URL currently redirects; cited passages were available through web indexing.
+\bibitem{dh} Department of Health. \href{https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/238441/7854.pdf}{Contemporary POPP account}, p.~96. Government publication corroborating emergency-bed savings per extra pound spent.
+\bibitem{health} Health Foundation. \href{https://reader.health.org.uk/emergency-admissions/key-points}{Emergency hospital admissions in England: key points}. Account of the POPP evaluation and its emergency-admission saving estimate.
+\end{thebibliography}
+\end{document}

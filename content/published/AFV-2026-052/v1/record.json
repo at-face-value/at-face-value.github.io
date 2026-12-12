@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-052",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A prevention report gives incompatible values for the same POPP investment",
+  "work": "Local Government Association and partners, Earlier action and support: The case for prevention in adult social care and beyond, 28 November 2024, Table one and POPP annex case.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The LGA Table one gives POPP cost £393m, value £471m and return 1.20 per £1; its annex case gives £392.5m cost and £863.4m value. Adjacent prose says all ten interventions save more than twice cost.",
+  "reported_result": "The original Windle et al. POPP evaluation estimates £1.20 in emergency-bed-day savings per extra £1 spent, with £0.80–£1.60 range; it does not identify the invested pound as an additional saving.",
+  "reconstruction": "£471m/£393m=1.1985, whereas £863.4m/£392.5m=2.1997; £863.4m−£392.5m=£470.9m, which rounds to Table one's value. Even maximal nearest-million rounding gives POPP only 1.2013 per £1, below the adjacent more-than-twofold claim. Displayed £11.1bn/£3.5bn aggregate return 3.17 reproduces.",
+  "scope": "The report uses incompatible value descriptions for one projected programme and overstates a universal twofold-savings statement. A gross-value convention could explain the annex identity, but no switch is defined. The identity does not establish the authors' production mechanism or an error in the original study.",
+  "implications": "The annex's reported POPP value exceeds the table-consistent amount by about £392m. The national ten-intervention aggregate has not been recalculated; both POPP point ratios exceed one, with no established intervention or policy reversal.",
+  "limitations": "The LGA figures extrapolate historical pilot evidence and are not realised national savings. The original PSSRU PDF is web indexed but its direct URL currently redirects; indexed passages are corroborated by other sources. The original £0.80–£1.60 range and emergency-bed-only outcome limit interpretation. No applicable correction or substantive author response was verified by 13 December 2026.",
+  "sources": [
+    {
+      "label": "LGA 2024 prevention report, Table one and POPP annex",
+      "url": "https://www.local.gov.uk/publications/earlier-action-and-support-case-prevention-adult-social-care-and-beyond"
+    },
+    {
+      "label": "Windle et al. 2009 POPP final evaluation, executive summary",
+      "url": "https://www.pssru.ac.uk/pdf/dp2700.pdf#page=7"
+    },
+    {
+      "label": "Health Foundation POPP evaluation account",
+      "url": "https://reader.health.org.uk/emergency-admissions/key-points"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

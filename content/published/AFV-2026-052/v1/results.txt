@@ -1,0 +1,9 @@
+Table one value/cost: 1.198473
+Table one surplus (GBP million): 78
+Largest ratio under nearest-million rounding: 1.201274
+Gap to twofold value at printed Table one cost (GBP million): 315
+Annex total value/cost: 2.199745
+Annex value less cost (GBP million): 470.9
+Annex value minus Table one value (GBP million): 392.4
+Aggregate displayed value/cost: 3.171429
+Aggregate displayed surplus (GBP million): 7600
