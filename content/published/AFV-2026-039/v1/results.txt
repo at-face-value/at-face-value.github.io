@@ -1,0 +1,7 @@
+national: screening 0.5817, no screening 0.5856, reconstructed increment -0.0039, printed increment -0.0039
+Kure: screening 1.1842, no screening 1.1922, reconstructed increment -0.0080, printed increment -0.0080
+lower incidence: screening 0.4314, no screening 0.4285, reconstructed increment 0.0029, printed increment -0.0029
+lower-incidence rounding interval for arm difference: (0.00280, 0.00300)
+fracture events per 1000 implied by displayed arms: 2.9000
+ICER from rounded cost and QALY increments: 1081429 JPY/QALY
+QALY increment implied by printed ICER: 0.00215241
