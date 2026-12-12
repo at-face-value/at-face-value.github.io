@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-044",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "On-demand transit completions per kilometre fall, contrary to the reported efficiency interpretation",
+  "work": "Liyanage, Dia and Duncan, Smart Cities 2026, 9(1):4, Section 5.4 and Tables 11, 15–16.",
+  "outcome": "method_discrepancy",
+  "claim": "Section 5.4 defines transport completion ratio as passenger completions per kilometre, then calls a fall in that ratio an improvement and says the hybrid scenario serves more passengers per kilometre.",
+  "reported_result": "Table 11 prints AM completions 40,373 to 44,945 and distance 3,427 to 4,428 km; PM completions 50,598 to 51,430 and distance 4,171 to 4,373 km. It reports lower completions-per-kilometre ratios in both periods.",
+  "reconstruction": "AM completions/km fall from 11.7809 to 10.1502 (−13.84%); PM from 12.1309 to 11.7608 (−3.05%). Table 11's rounded ratios reproduce. Table 16's separately reported hybrid BCR of 1.95 reproduces from its displayed totals.",
+  "scope": "The discrepancy is the interpretation of a defined operating-productivity measure, not the underlying Table 11 arithmetic. More absolute trips or wider service coverage can still be valuable.",
+  "implications": "The claimed per-kilometre productivity improvement is unsupported in both peak periods. The separate cost-benefit model, BCR and policy ranking are not shown to change.",
+  "limitations": "The result uses a single simulated Melbourne case and published aggregates; underlying smartcard data and model outputs were not public. Other utilisation measures may improve. No applicable correction or substantive author response was identified as of release; the publisher PDF is cited but not redistributed.",
+  "sources": [
+    {
+      "label": "Liyanage et al., publisher article, Sections 5.4 and 5.8; Tables 11, 15–16",
+      "url": "https://www.mdpi.com/2624-6511/9/1/4"
+    },
+    {
+      "label": "Publisher final PDF",
+      "url": "https://www.mdpi.com/2624-6511/9/1/4/pdf"
+    },
+    {
+      "label": "DOI 10.3390/smartcities9010004",
+      "url": "https://doi.org/10.3390/smartcities9010004"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,16 @@
+AM
+  baseline: 40373/3427 = 11.780858 completions/km; change +0.000%
+  scenario 1: 42503/3905 = 10.884251 completions/km; change -7.611%
+  scenario 2: 44945/4428 = 10.150181 completions/km; change -13.842%
+  scenario 2 passenger change: +11.324%
+  scenario 2 km change: +29.209%
+PM
+  baseline: 50598/4171 = 12.130904 completions/km; change +0.000%
+  scenario 1: 51702/4311 = 11.993041 completions/km; change -1.136%
+  scenario 2: 51430/4373 = 11.760805 completions/km; change -3.051%
+  scenario 2 passenger change: +1.644%
+  scenario 2 km change: +4.843%
+Table 15 combined distance values equal Table 11 AM+PM sums.
+Table 16 displayed baseline BCR: 0.809211
+Table 16 displayed scenario 1 BCR: 1.630137
+Table 16 displayed scenario 2 BCR: 1.951049

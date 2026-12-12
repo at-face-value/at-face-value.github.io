@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-044}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-044/}
+\begin{document}
+\AFVTitle{On-demand transit passenger completions per kilometre fall, rather than improve}
+\AFVAbstract{A simulation study of on-demand public transport in Melbourne describes a fall in its ``transport completion ratio'' as improved operating efficiency. The study defines that ratio as passenger completions per kilometre travelled. Its Table 11 shows that the hybrid scenario has 13.84\% fewer completions per kilometre than the fixed-route baseline in the morning peak and 3.05\% fewer in the afternoon peak. The table's ratios reproduce; the interpretation of their direction in Section 5.4 does not. This finding is confined to operating productivity as measured there. The hybrid scenario's separately reported benefit--cost ratio of 1.95 reproduces from Table 16 and is not shown to be wrong.}
+
+\AFVSection{Claim and source}
+Liyanage, Dia and Duncan compare fixed-route buses with two on-demand service scenarios using a Melbourne simulation \cite{article}. Their fully hybrid Scenario 2 combines on-demand and fixed-route operations. Section 5.4 identifies ``transport completion ratio'' as one of three system-efficiency metrics and defines it as \emph{passenger completions per kilometre travelled}. It reports an increase in morning passenger completions from 40,373 to 44,945, alongside vehicle distance rising from 3,427 to 4,428 km. The text states that completions rose proportionally more than kilometres, calls the ratio's fall from 11.8 to 10.2 a net improvement, and interprets a lower ratio as more passengers served per kilometre. Table 11 supplies the underlying counts and distances for both peak periods.
+
+\AFVSection{Independent calculation}
+For each scenario and period, let $P$ denote passenger completions and $K$ the completed transport distance in kilometres. Under the article's definition, the operating-productivity measure is $R=P/K$. The following calculation uses Table 11's published integers, without any model assumptions.
+
+\begin{center}\small
+\begin{tabular}{llrrr}
+\toprule
+Peak & Scenario & Completions $P$ & Distance $K$ (km) & $P/K$ \\
+\midrule
+AM & Baseline & 40,373 & 3,427 & 11.7809 \\
+   & Scenario 1 & 42,503 & 3,905 & 10.8843 \\
+   & Scenario 2 & 44,945 & 4,428 & 10.1502 \\
+\addlinespace
+PM & Baseline & 50,598 & 4,171 & 12.1309 \\
+   & Scenario 1 & 51,702 & 4,311 & 11.9930 \\
+   & Scenario 2 & 51,430 & 4,373 & 11.7608 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each calculated ratio rounds to Table 11's one-decimal value. From baseline to Scenario 2, AM completions rise by 11.32\% while distance rises by 29.21\%. Therefore $R$ falls by $1-\frac{44{,}945/4{,}428}{40{,}373/3{,}427}=13.84\%$. PM completions rise by 1.64\% and distance by 4.84\%, so $R$ falls by 3.05\%. The same direction holds for Scenario 1 in both periods. The reported inputs and rounded ratios are coherent; the statement that completed trips increased proportionally more than kilometres is inconsistent with those inputs.
+
+\newpage
+\AFVSection{Economic meaning and limits}
+A higher number of completed trips can be desirable even if it requires proportionally more vehicle distance. Expanded geographic coverage, shorter waits or greater accessibility might justify that trade-off. Those aims cannot make a lower value of a measure defined as \emph{completions per kilometre} represent more completions per kilometre. An alternative definition of kilometres per completion would reverse the desirable direction, but Table 11's figures are calculated as $P/K$, not $K/P$. Other measures of vehicle utilisation can also improve while this particular per-kilometre measure falls.
+
+The economic evaluation in Section 5.8 uses several transport indicators and assumptions. Its Table 15 combines AM and PM vehicle distances from Table 11: baseline $3{,}427+4{,}171=7{,}598$ km and Scenario 2 $4{,}428+4{,}373=8{,}801$ km. Table 16 reports benefit--cost ratios of 0.81, 1.63 and 1.95 for baseline, Scenario 1 and Scenario 2; these reproduce from its displayed benefit and cost totals. The paper does not publish sufficient cost-model detail to infer that correcting the Section 5.4 interpretation would alter those totals. Likewise, the reported lower cost per trip, higher vehicle occupancy and lower emissions per trip are distinct results. The precise implication is that the article's \emph{passenger-completions-per-kilometre} claim supports lower, not higher, productivity in the hybrid scenario. No policy ranking or overall economic conclusion is re-estimated here.
+
+The comparison uses simulated peak-period results for one Melbourne case study. Underlying smartcard data and model outputs are available on request according to the article; no public model was used here. No correction to this claim was identified on the publisher page or in targeted DOI/title searches as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{article} Liyanage S, Dia H, Duncan G. AI-Powered Evaluation of On-Demand Public Transport: A Hybrid Simulation Approach. \emph{Smart Cities}. 2026;9(1):4. \href{https://doi.org/10.3390/smartcities9010004}{doi:10.3390/smartcities9010004}. Sections 5.4 and 5.8; Tables 11, 15 and 16.
+\end{thebibliography}
+\end{document}
