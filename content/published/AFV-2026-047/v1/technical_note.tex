@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-047}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-047/}
+\begin{document}
+\AFVTitle{A QALY-labelled net benefit matches life-years}
+\AFVAbstract{A 2025 cost-utility analysis of first-line treatments for advanced colorectal cancer reports 2.52 quality-adjusted life-years (QALYs) of incremental net health benefit for pembrolizumab versus chemotherapy at a US\$100,000-per-QALY threshold. Its Table 2 costs and QALYs instead yield 2.96 QALYs. The printed 2.52 reproduces when the table's life-years replace QALYs in that one calculation; two neighbouring net-health-benefit results reproduce on the QALY scale. This is a reporting-scale inconsistency in one comparison. Pembrolizumab remains less costly and more effective than chemotherapy on the reported QALYs, and the study's model or preferred-treatment ranking is not shown to change.}
+
+\AFVSection{Economic claim and source}
+Yang and colleagues model first-line nivolumab plus ipilimumab, pembrolizumab and chemotherapy for microsatellite-instability-high or mismatch-repair-deficient advanced colorectal cancer from a US healthcare-system perspective \cite{article}. Their 30-year model discounts costs and health outcomes at 3\% annually and reports direct medical costs, life-years (LYs), QALYs and incremental net health benefit (INHB) at a willingness-to-pay threshold of US\$100,000 per QALY.
+
+Table 2, headed ``Cost-effectiveness results,'' labels its net-benefit row ``INHB, QALY.'' Its footnote specifies that the pembrolizumab value is relative to chemotherapy. The table reports an INHB of \textbf{2.52 QALYs} for that comparison. The relevant displayed arm results are:
+
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Treatment & Cost (US\$) & LYs & QALYs \\
+\midrule
+Chemotherapy & 374,728 & 10.07 & 7.70 \\
+Pembrolizumab & 336,617 & 12.21 & 10.28 \\
+Nivolumab plus ipilimumab & 482,416 & 18.72 & 15.58 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Independent reconstruction}
+For a treatment compared with another, QALY-based INHB is the incremental QALYs less incremental cost divided by the cost-effectiveness threshold: $\mathrm{INHB}=\Delta Q-\Delta C/\lambda$. For pembrolizumab versus chemotherapy, $\Delta Q=10.28-7.70=2.58$, $\Delta C=336{,}617-374{,}728=-38{,}111$ dollars, and $\lambda=100{,}000$ dollars per QALY. Hence
+\[
+\mathrm{INHB}_{Q}=2.58-\frac{-38{,}111}{100{,}000}=\mathbf{2.96111\ QALYs}\approx\mathbf{2.96\ QALYs}.
+\]
+Replacing QALYs with the table's LY difference, $12.21-10.07=2.14$, produces $2.14-(-38{,}111/100{,}000)=2.52111$, which rounds to the printed \textbf{2.52}. This numerical match identifies a plausible origin for the published cell, without establishing how the original model was run.
+
+\newpage
+\AFVSection{Neighbouring cells and rounding}
+The other two INHB cells in Table 2 use the stated QALY scale. Nivolumab plus ipilimumab versus chemotherapy gives $(15.58-7.70)-(482{,}416-374{,}728)/100{,}000=6.80312$, reported as 6.80. Against pembrolizumab it gives $(15.58-10.28)-(482{,}416-336{,}617)/100{,}000=3.84201$, reported as 3.84. A table-wide life-year convention therefore does not reconcile all three values.
+
+The arm QALYs are printed to two decimal places and costs to whole dollars. Allowing each arm QALY a half-unit of its display precision and each cost a half-dollar gives a pembrolizumab QALY-based INHB of approximately 2.9511--2.97112. This interval does not include 2.52. The difference from the printed value is about 0.44 QALY, or about US\$44,000 of net monetary benefit at the stated threshold.
+
+\AFVSection{Economic significance and limits}
+Both the printed 2.52 and reconstructed 2.96 are positive. The table also reports lower cost and higher QALYs for pembrolizumab than chemotherapy, so that comparison's qualitative dominance is unchanged. The study identifies nivolumab plus ipilimumab as its preferred treatment at US\$100,000 per QALY; this check does not re-estimate its model, uncertainty analysis, ICERs or ranking. The source does not print an explicit INHB equation or provide an executable public model; a cell-specific unpublished convention cannot be excluded, but the QALY row label, stated QALY threshold, and two neighbouring cells support the scale-mix interpretation. No applicable correction was located in targeted DOI/title searches as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{article} Yang P, Pei Z, Zhou Y, Pei H. The cost-effectiveness analysis of immune checkpoint inhibitors for microsatellite instability-high/mismatch repair deficient advanced colorectal cancer. \emph{Scientific Reports}. 2025;15:44590. \href{https://doi.org/10.1038/s41598-025-28263-4}{doi:10.1038/s41598-025-28263-4}. Table 2 and Methods; \href{https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12738571/fullTextXML}{full-text XML, PMC12738571.1}.
+\end{thebibliography}
+\end{document}

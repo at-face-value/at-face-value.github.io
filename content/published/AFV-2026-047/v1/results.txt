@@ -1,0 +1,5 @@
+pembrolizumab vs chemotherapy: reported 2.52; delta cost -38111; delta QALY 2.58; QALY INHB 2.96111; LY INHB 2.52111
+  QALY-INHB display-rounding bounds: 2.95110 to 2.97112
+  Difference from reported: 0.44111 QALY, $44111.00000
+nivolumab + ipilimumab vs chemotherapy: reported 6.80; delta cost 107688; delta QALY 7.88; QALY INHB 6.80312; LY INHB 7.57312
+nivolumab + ipilimumab vs pembrolizumab: reported 3.84; delta cost 145799; delta QALY 5.30; QALY INHB 3.84201; LY INHB 5.05201

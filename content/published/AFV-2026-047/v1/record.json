@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-047",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A QALY-labelled net benefit matches life-years in a colorectal-cancer evaluation",
+  "work": "Yang et al., Scientific Reports 2025;15:44590, Table 2, DOI 10.1038/s41598-025-28263-4.",
+  "outcome": "method_discrepancy",
+  "claim": "Table 2 reports pembrolizumab versus chemotherapy incremental net health benefit of 2.52 QALYs at US$100,000 per QALY.",
+  "reported_result": "Displayed arm results are US$336,617 and 10.28 QALYs for pembrolizumab versus US$374,728 and 7.70 QALYs for chemotherapy; life-years are 12.21 versus 10.07.",
+  "reconstruction": "QALY INHB = (10.28−7.70)−(336,617−374,728)/100,000 = 2.96111, or 2.96 QALYs. Substituting the LY difference 12.21−10.07 gives 2.52111, matching printed 2.52. Neighboring Table 2 INHBs 6.80 and 3.84 reproduce using QALYs.",
+  "scope": "The one QALY-labelled INHB cell has a likely effect-scale mix. Display rounding cannot bridge 2.52 and the QALY-based interval 2.95110–2.97112. The source does not print an explicit INHB equation, so the exact model-stage cause is not established.",
+  "implications": "The cell understates QALY-based net health benefit by about 0.44 QALY, equivalent to about US$44,111 at the stated threshold. Both values are positive; pembrolizumab remains less costly and more effective than chemotherapy on the displayed values. No preferred-treatment ranking reversal follows.",
+  "limitations": "The underlying executable model was not public; the independent result reconstructs only published deterministic aggregates. Direct publisher PDF retrieval was blocked, while the final article's Europe PMC full-text XML and indexed PDF text support the Table 2 values. No applicable correction or substantive author response was found as of release.",
+  "sources": [
+    {
+      "label": "Yang et al. 2025 publisher article, Table 2",
+      "url": "https://www.nature.com/articles/s41598-025-28263-4"
+    },
+    {
+      "label": "Europe PMC full-text XML, PMC12738571.1",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12738571/fullTextXML"
+    },
+    {
+      "label": "DOI 10.1038/s41598-025-28263-4",
+      "url": "https://doi.org/10.1038/s41598-025-28263-4"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
