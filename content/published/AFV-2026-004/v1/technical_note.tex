@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{#1}}}
+\AFVMeta{AFV-2026-004}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-004/}
+\begin{document}
+\AFVTitle{VICT broadband sensitivity exceeds its disclosed five-year cost schedule}
+\AFVAbstract{Engel et al.\ report a return of \(0.47\) when home broadband is included in their volunteer-led internet and computer training (VICT) model. The reported savings and net cost imply an intervention cost of A\$10.082 million. The disclosed establishment and broadband schedule yields at most A\$5.630 million if each home participant pays for one subscription per year over five years and the other disclosed costs stay fixed. The difference warrants clarification of the model's charges and affected cohort.}
+
+\AFVSection{Reconstructing Table 3}
+
+Table 2 allocates the 4,791 VICT participants among residential one-to-one visits (2,008), residential group visits (1,338) and home one-to-one visits (1,445). Section 2.2 sets a five-year horizon with annual cycles. Section 2.3 specifies 3\% annual discounting of costs. Appendix 5 gives base establishment costs of A\$2,221,929.84. With Table 3 savings of A\$4,747,013, the base return is \(2.14\).
+
+SA1 in Table 3 retains the same savings and 1,072 incremental QALYs. Its net cost of A\$5,335,374 implies
+\[
+ C_{\rm SA1}=5{,}335{,}374+4{,}747{,}013=\text{A\$}10{,}082{,}387 .
+\]
+The table's \(0.47\) follows from these outputs. The rounded A\$10 million entry is consistent with the implied cost.
+
+\AFVSection{Bound from the stated schedule}
+
+Appendix 5's SA1 establishment costs are A\$812,882.48 and A\$134,030.96 for the residential groups and A\$1,842,988.10 for home visits, including the higher equipment cost. These sum to A\$2,789,901.54. The A\$582.32 figure is the average across all 4,791 participants. The home-specific establishment figure is A\$1,275.42. Table 3's footnote and Appendix 7 specify A\$393.06 per year for the home one-to-one cohort, with residential internet already available. Five full fees for all 1,445 home participants, with no deaths or discounting, give an upper bound for these items:
+\[
+ \begin{aligned}
+ C_{\max}&=2{,}789{,}901.54+1{,}445(393.06)(5)\\
+         &=\text{A\$}5{,}629{,}760.04 .
+ \end{aligned}
+\]
+The reported output exceeds this bound by A\$4,452,626.96. Its cost above establishment corresponds to 12.84 undiscounted annual fees per home participant.
+
+\newpage
+\AFVSection{Timing and implications}
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Cost reconstruction & Cost (A\$m) & Savings/cost \\
+\midrule
+Base case & 2.222 & 2.136 \\
+SA1, implied by Table 3 & 10.082 & 0.471 \\
+SA1, one full home broadband fee & 3.358 & 1.414 \\
+SA1, five full home fees without discount & 5.630 & 0.843 \\
+SA1, five home fees discounted from years 0--4 & 5.469 & 0.868 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Positive discounting and mortality can only reduce recurring charges for a closed cohort with fixed fees and one subscription per survivor. Using the rounded monthly fee of A\$32.76 changes the five-year total by about A\$434. Even six full fees, as a check on boundary timing, yield only A\$6.198 million. Replacement purchases, other recurring payments or service for a wider cohort would require a different schedule.
+
+With fixed savings and the five-fee bound, \(0.843\) is a conditional lower limit on the ratio. The disclosed costs allow results on either side of one. At fixed savings, about 3.45 undiscounted annual fees per home participant exhaust the savings above establishment.
+
+\AFVSection{Model questions}
+
+The executable TreeAge model or an export of its cost flows would allow the SA1 establishment charges, subscription count, timing and any other cost changes to be checked. The public article and appendices leave the implemented payment schedule and scenario return unresolved.
+
+A separate input question concerns the depression transition. Section 2.2.3 reports a relative risk of 5.5 and a 21.7\% baseline for VICT. Using those figures literally as a risk multiplier and a probability gives \(1.1935\). The model would be needed to check whether it used a different comparator risk, imposed a cap or transformed the input. The SA1 arithmetic above uses the published savings and does not depend on that question.
+
+\AFVSection{Reference}
+Engel L, Lee YY, Le LK-D, Lal A, Mihalopoulos C. Reducing loneliness to prevent depression in older adults in Australia: a modelled cost-effectiveness analysis. \textit{Mental Health \& Prevention}. 2021;24:200212. Table 2, Table 3 and Appendices 5--7. \doi{10.1016/j.mhp.2021.200212}.
+\end{document}

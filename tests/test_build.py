@@ -29,6 +29,10 @@ class SiteTests(unittest.TestCase):
         self.assertIn("Updated synthetic example",(out/"records/AFV-2026-999/index.html").read_text(encoding="utf-8"))
         self.assertIn("Synthetic example",(out/"records/AFV-2026-999/v1.html").read_text(encoding="utf-8"))
         self.assertTrue((out/"records/AFV-2026-999/v2.html").is_file())
+        listing=(out/"records.html").read_text(encoding="utf-8")
+        self.assertIn('id="record-search"',listing)
+        self.assertIn('data-outcome="corrected"',listing)
+        self.assertTrue((out/"static/filter.js").is_file())
     def test_tamper(self):
         p=self.release();p.write_bytes(p.read_bytes()+b" ")
         with self.assertRaises(ValueError):build.read_releases(self.channel)

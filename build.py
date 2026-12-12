@@ -55,7 +55,7 @@ def validate_artifact(p):
             output=subprocess.check_output(cmd, encoding="utf-8", errors="replace")
             if UNSAFE.search(output):
                 raise ValueError("Private-looking PDF content")
-    elif p.suffix.lower() in {".py",".r",".lean",".txt",".md",".tex",".csv",".json"}:
+    elif p.suffix.lower() in {".py",".r",".lean",".txt",".md",".tex",".sty",".csv",".json"}:
         if UNSAFE.search(p.read_text(encoding="utf-8-sig")):
             raise ValueError("Private-looking artifact content")
     else:
@@ -125,6 +125,7 @@ def build(out,config,records,css):
     (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
+    shutil.copy2(ROOT/"static"/"filter.js",out/"static"/"filter.js")
     def write(path,title,body,base=""):
         p=out/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(page(config,title,body,base),encoding="utf-8")
     home=f'<div class="eyebrow">Independent research initiative</div><h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p><p>Economic evaluations inform public spending, healthcare, infrastructure and social programmes. We independently check precisely identified calculations, model assumptions and source inputs, and document both successful reproductions and discrepancies.</p><p><a class="action" href="records.html">Explore verification records</a></p><h2>Our approach</h2><p>Each record states the original claim, the evidence, the result of an independent check and its limits. A reproduced number does not establish causal validity or certify an entire evaluation.</p>'
@@ -133,7 +134,7 @@ def build(out,config,records,css):
     rows=[]
     for cid,versions in records.items():
         r=versions[-1]
-        rows.append(f'<article class="record"><div class="eyebrow">{esc(cid)} · v{r["version"]}</div><h2><a href="records/{esc(cid)}/index.html">{esc(r["title"])}</a></h2>{paragraph(r["work"])}<p class="outcome">{esc(OUTCOMES[r["outcome"]])}</p>{paragraph(r["scope"])}</article>')
+        rows.append(f'<article class="record" data-outcome="{esc(r["outcome"])}"><div class="eyebrow">{esc(cid)} · v{r["version"]}</div><h2><a href="records/{esc(cid)}/index.html">{esc(r["title"])}</a></h2>{paragraph(r["work"])}<p class="outcome">{esc(OUTCOMES[r["outcome"]])}</p>{paragraph(r["scope"])}</article>')
         for v in versions:
             write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions),"../../")
             if v.get("_artifact_paths"):
@@ -142,7 +143,11 @@ def build(out,config,records,css):
                 for f in v["_artifact_paths"]:
                     shutil.copy2(f,artifact_dir/f.name)
         write(f"records/{cid}/index.html",r["title"],record_body(r,versions),"../../")
-    write("records.html","Records","<h1>Verification records</h1><p>Each finding is limited to its stated source version and checked claim.</p>"+("".join(rows) or "<p>No released records yet.</p>"))
+    controls=("<div class=\"record-filters\"><label>Search records <input id=\"record-search\" type=\"search\" autocomplete=\"off\" placeholder=\"Title, work or finding\"></label>"
+              "<label>Outcome <select id=\"record-outcome\"><option value=\"\">All outcomes</option>"+
+              "".join(f'<option value="{esc(k)}">{esc(v)}</option>' for k,v in OUTCOMES.items())+
+              "</select></label></div><p id=\"filter-status\" role=\"status\" aria-live=\"polite\"></p>") if rows else ""
+    write("records.html","Records","<h1>Verification records</h1><p>Each finding is limited to its stated source version and checked claim.</p>"+controls+("".join(rows) or "<p>No released records yet.</p>")+("<script src=\"static/filter.js\" defer></script>" if rows else ""))
     write("methodology.html","Methodology","<h1>Methodology</h1><h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections.</p><h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. Distinguish a changed estimate from a changed decision, using the appropriate economic criterion. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p><h2>Scientific and formal checking</h2><p>Use independent scientific review for consequential claims. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p><h2>Corrections</h2><p>Retain original versions and publish explicit revisions where warranted. Author replies are evaluated on their merits; silence does not imply agreement. Targeted discovery cannot estimate error prevalence.</p>")
     write("about.html","About","<h1>About</h1><p>An independent research initiative covering cost-benefit, cost-effectiveness, cost-utility, cost-consequence and budget impact analyses, returns on investment, and related economic claims. It is a sister project to <a href=\"https://as-stated.github.io/\">As Stated</a>, with a separate scope, audience and record collection.</p><p>Our checks are not government advice, institutional endorsements or certifications of entire studies. For questions, corrections or collaboration, contact the project founder via <a href=\"https://www.alexeev.pw/\">alexeev.pw</a>.</p>")
 def main():

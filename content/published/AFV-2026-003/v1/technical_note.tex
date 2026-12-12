@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{#1}}}
+\AFVMeta{AFV-2026-003}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-003/}
+\begin{document}
+\AFVTitle{Bangladesh screening benefits include cases outside the target ages}
+\AFVAbstract{Azim et al.\ report a benefit--cost ratio of \(1.55\) for organized screening. The programme targets adults aged 30--59, but its benefit calculation uses case totals that extend beyond those ages. Applying the paper's eligible-age case shares to benefits at the published cost gives a ratio of \(0.94\). The ratio for a consistently age-restricted programme also depends on referral volumes and other costs.}
+
+\AFVSection{Reconstruction of the published result}
+
+The programme targets women aged 30--59 for oral, breast and cervical screening and men aged 30--59 for oral screening [1, p.~274]. The supplement (\S1.5, p.~5) defines benefit populations aged 15--80 for oral and breast and 15--85 for cervical cancer. The national case totals in Appendix 1, \(16{,}083\), \(12{,}989\) and \(9{,}640\), each multiplied by the common rural population share \(0.6834\), give \(10{,}991.12\), \(8{,}876.68\) and \(6{,}587.98\). These reproduce all three rural incidence counts in Table 2. Dividing the counts by the wider denominators in Appendix 1 also reproduces the displayed age- and sex-labelled rates of 13.84, 21.79 and 16.04 per 100,000. No age-eligibility adjustment is needed to reproduce the published case totals.
+
+For each cancer, the benefit chain multiplies rural incident cases by willingness to participate, the estimated proportion presenting at an advanced stage, and the savings per advanced case shifted to early diagnosis. For oral cancer, for instance,
+\[
+ 16{,}083(0.6834)(0.9417)(0.443)(\$12{,}066)
+ \;\simeq\;\$55.33\text{ million}.
+\]
+Rebuilding all three terms gives US\$106.77 million using the displayed inputs, close to the Table 2 total of US\$106.775 million. Table 1 costs sum to US\$69.017 million, giving a ratio of \(1.54708\) from the reported totals.
+
+Table 2 prints 72\% as the late-stage breast cancer share. Its projection of 2,293 cases uses 27.7\% of about 8,278 screen-detected cases, consistent with Appendices 1 and 3. The cited study reports 67 of 242 cases in stages III--IV [2, Table 2]. The published breast benefit already reflects the smaller share. Correcting the displayed percentage leaves the headline computation unchanged.
+
+\newpage
+\AFVSection{A conditional calculation for ages 30--59}
+
+Appendix 1 reports the proportions of surveyed cases aged 30--59. Use those as proxies for the eligible shares of rural incident cases. Retain the original stage, participation and savings parameters within each cancer.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Cancer & Eligible share & Published (US\$m) & Scaled (US\$m) \\
+\midrule
+Oral & 53.03\% & 55.325 & 29.339 \\
+Breast & 71.86\% & 20.435 & 14.685 \\
+Cervical & 67.26\% & 31.015 & 20.861 \\
+\midrule
+Total & & 106.775 & 64.884 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At US\$69.017 million of costs the scaled ratio is \(64.884/69.017=0.94012\). Break-even would require a cost reduction of US\$4.133 million, about 6.0\% of the total. If all other costs and the unit cost per test stayed fixed, the entire reduction would have to come from advanced diagnostic testing. Table 1 and supplement Table S12 imply 827,280 tests annually from \(4{,}596\) unions, 15 referrals per union per month, and 12 months. At BDT~1,200 per test and BDT~106.31 per US dollar, testing costs US\$9.338 million. About 44.3\% fewer tests would be needed for break-even in this scenario.
+
+\AFVSection{What would resolve the difference}
+
+The facility case shares may differ from the rural incident-case shares. Participation, stage and per-case savings may vary with age. The screening network has fixed inputs and volume-sensitive expenditures. Suspected-case referrals depend on people screened and test performance, so their volume cannot be inferred from the share of confirmed cancer cases in the eligible ages. If screening outside the target group contributes to the benefit estimate, its uptake and referral costs would need to be identified. A common age-specific population for incidence, screening, referral and stage shift would allow both sides of the ratio to be recomputed. The published evidence does not determine the resulting position relative to unity.
+
+\AFVSection{References}
+\begin{enumerate}
+\item Azim MR, Sakib QN, Rahman MM, Islam MS, Talukder MH, Hamid SA. Cost--benefit analysis of an organized community-based multi-cancer screening program in Bangladesh. \textit{J Med Screen}. 2026;33(4):272--288, and online supplement.\newline \doi{10.1177/09691413261458098}.
+\item Ferdause J, et al. Understanding diagnostic delays among newly diagnosed breast cancer patients at a tertiary cancer care center in a low-middle-income country like Bangladesh. \textit{Medicine}. 2025;104(10):e41775. \doi{10.1097/MD.0000000000041775}.
+\end{enumerate}
+\end{document}

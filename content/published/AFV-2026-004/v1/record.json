@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-004",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "VICT broadband sensitivity exceeds its disclosed five-year cost schedule",
+  "work": "Engel et al. (2021), modelled economic evaluation of loneliness prevention in older adults in Australia.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The home-broadband sensitivity scenario SA1 reports a return of 0.47 for the volunteer-led internet and computer training intervention.",
+  "reported_result": "Table 3 savings of A$4,747,013 and net cost of A$5,335,374 imply total intervention cost A$10,082,387. The central return 2.14 reproduces.",
+  "reconstruction": "Appendix 5 establishment items sum to A$2,789,901.54. Five full undiscounted A$393.06 annual broadband fees for each of 1,445 home recipients add A$2,839,858.50, for at most A$5,629,760.04 under the disclosed schedule. A$4,452,626.96 of reported SA1 cost is unexplained by that schedule.",
+  "scope": "The incompatibility is conditional on the stated cohort and disclosed establishment and broadband charges. Holding reported savings fixed gives a ratio at least 0.843 under the five-fee bound. This is not a unique corrected SA1 result.",
+  "implications": "The reported sensitivity is materially more costly than the disclosed schedule produces. The available evidence does not establish whether the intended scenario return exceeds one or whether a policy decision changes.",
+  "limitations": "The executable TreeAge model and scenario cost flows are unavailable. Additional recurring charges, replacement resources or a broader paying cohort would require a different documented schedule. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Engel et al. 2021, Table 3 and Appendices 5–7",
+      "url": "https://doi.org/10.1016/j.mhp.2021.200212"
+    },
+    {
+      "label": "Published article and appendices",
+      "url": "https://documents.parliament.qld.gov.au/com/CSSC-0A12/IQ-DD31/cor-9Nov21.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

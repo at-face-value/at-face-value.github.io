@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{#1}}}
+\AFVMeta{AFV-2026-002}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-002/}
+\begin{document}
+\AFVTitle{Restorative justice return: workbook settings and effect-scale limits}
+\AFVAbstract{\textit{Technical query.} The public workbook reproduces the reported return of \pounds14.37 per pound spent. The journal article and the workbook use different settings. More importantly, the back-transformation used in both recovers an odds-scale contrast whose interpretation as a multiplier on expected offence counts needs further evidence.}
+
+\AFVSection{Effect scale and upstream evidence}
+
+Grimsey Jones et al.\ [1, \S2.7.1.1 and Table 3] use \(q=\exp(d\pi/\sqrt{3})\) with \(d=-0.185\), giving \(q=0.715\). Their supplement (Data Sheet 1, Equation 1) acknowledges the odds-ratio formula and describes the result as a rate ratio because the underlying outcome is analysed as a rate. The Cochrane formula connects a standardized mean difference to an odds ratio under a logistic latent-variable model [2, \S12.6.3]. The scale of the original outcome alone does not establish that the resulting odds ratio equals a mean-count ratio.
+
+Strang et al.\ [3, \S4.3] describe converting trial odds ratios to standardized differences using the logit method. Reversing the transformation is therefore reasonable on that odds scale. Figure 3 gives \(-0.185\) across the supplement and substitute strata and \(-0.193\) in the supplement stratum. Figure 1's unstratified all-trial summary gives \(-0.155\), so the published \(-0.185\) has a traceable alternative pooling provenance.
+
+Shapland et al.\ [4, Figure 2.6] also report \(0.715\) for frequency of reconviction. The trials overlap and the two quantities track on the odds scale. For example, in the Northumbria court assault trial, Strang et al.'s \(d=-0.333\) gives \(q=0.547\), close to Shapland et al.'s plotted \(0.545\). The reported annualized means for the same trial are 0.82 and 2.08 offences per year at risk, giving \(0.394\), consistent with the 61\% reduction in frequency described by Strang et al.\ (p.~45). Figure 2.2 in Shapland et al.\ separately reports an odds ratio of \(0.866\) for any reconviction. A simple binary interpretation also lacks the frequency among people who reoffend.
+
+One possible reconciliation would be trial odds constructed from event counts and appropriately normalized exposure. The cited sources do not document that construction, and Strang et al.\ (\S\S4.2.3 and 4.5.3) explicitly report that the London data were unavailable on a common time-at-risk basis. A genuine two-year rate effect would still require a rationale for applying it to national first-year counts by offence group.
+
+\newpage
+\AFVSection{Reproducing the public workbook}
+
+The workbook linked by Why me? [5] uses \(d=-0.193\) and \(q=0.704644\) (cells C473--C475 on the Reoffending\_inputs sheet), and zero annual discount (Economics, B3). The expected number of offences avoided in each offence category is its baseline count multiplied by \(1-q\) and by the direct-intervention probability \(0.41(0.66)(0.31)=0.083886\). Multiplying by corresponding unit valuations and summing gives \pounds4,092.42 per referral. Rebuilding pathway staff and assessment costs gives \pounds284.73 per referral. Both agree with the outputs in \texttt{Cost-benefit!D4}, \texttt{G4} and \texttt{I4}.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Workbook calculation with selected inputs & Multiplier \(q\) & Benefit/cost \\
+\midrule
+Public workbook settings & 0.7046 & 14.37 \\
+Article's Table 3 effect only & 0.7149 & 13.87 \\
+3.5\% discount only, assuming benefits at year-end & 0.7046 & 13.89 \\
+Table 3 effect and 3.5\% year-end discount & 0.7149 & 13.40 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These scenarios preserve the workbook's count conversion and immediate pathway costs. A year-end benefit is a timing convention. The launch version of the journal model is not established by the current download. The result of 13.40 measures sensitivity to the two stated inputs under these assumptions. It does not establish the return implied by a validated causal count effect.
+
+\AFVSection{Report checks and clarification}
+
+Table 8's five displayed avoided-offence rows sum to 67.77 per 100 referrals, while the total shows 74.25. The reconstructed workbook total is 67.79. Ordinary rounding cannot bring the rows to 74.25. In Table 9, changing pathway costs alone by \(-50\%\) and \(+50\%\) gives 28.75 and 9.58, respectively. The Table 9 columns can be read as sorting outputs. The prose in Section 3.3 explicitly reverses the association between each result and its cost change.
+
+We would welcome the original trial effect calculation and model version, particularly the count and exposure denominators behind the frequency contrast and its application to first-year reoffences. The adjusted count multiplier and any resulting causal economic return remain open.
+
+\AFVSection{References}
+{\small
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+\item Grimsey Jones F, Jaff\'e L, Harris L, Franklin J, Allam L, Shapland J. An economic evaluation of restorative justice post-sentence in England and Wales. \textit{Front Psychol}. 2023;14:1162286. \doi{10.3389/fpsyg.2023.1162286}.
+\item Higgins JPT, Green S, eds. \textit{Cochrane Handbook for Systematic Reviews of Interventions}. Version 5.1.0. 2011.
+\item Strang H, Sherman LW, Mayo-Wilson E, Woods D, Ariel B. Restorative justice conferencing using face-to-face meetings of offenders and victims. \textit{Campbell Syst Rev}. 2013;9(1). \doi{10.4073/csr.2013.12}.
+\item Shapland J, et al. \textit{Does restorative justice affect reconviction?} Ministry of Justice Research Series 10/08. 2008.
+\item Grimsey Jones F, Harris L. \textit{Economic Evaluation of Restorative Justice}. Technical report (2022), Table 30, and \href{https://why-me.org/our-work/our-projects/economic-evaluation-of-restorative-justice/}{public workbook}, accessed 9 December 2026.
+\end{enumerate}}
+\end{document}

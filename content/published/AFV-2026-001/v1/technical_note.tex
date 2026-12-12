@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{#1}}}
+\AFVMeta{AFV-2026-001}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-001/}
+\begin{document}
+\AFVTitle{MATES rate-ratio uncertainty reaches unity under a Poisson count model}
+\AFVAbstract{The Queensland data reproduce Doran et al.'s rate ratio of \(0.904\). The published confidence limits of \(0.909\) and \(0.900\) can be reproduced by dividing the same-side limits of the two rates. Under independent Poisson counts, an exact interval for the ratio is \(0.7443\) to \(1.0973\). This wider interval changes the effect-only economic sensitivity in both evaluations while retaining the central benefit--cost ratios.}
+
+\AFVSection{Reconstructing the published limits}
+
+Doran et al.\ [1, Table 2, p.~124] give 207 deaths over 708,950 workforce-years in Queensland in 2003--2007 and 222 over 841,425 workforce-years in 2008--2012. The rates are 29.20 and 26.38 per 100,000 workforce-years. Their post-to-pre ratio is
+\[
+ \widehat r=(222/841425)/(207/708950)=0.903614 .
+\]
+For count \(y\) and exposure \(T\), \((y\pm1.96\sqrt y)/T\) reproduces the individual rate limits to two decimals. Dividing lower by lower gives \(0.908513\), and dividing upper by upper gives \(0.899890\). At three decimals these match both reported endpoints in the reported order. This numerical match does not identify the original code, which the paper describes as a Poisson regression.
+
+For independent Poisson counts \(Y_j\) with means \(T_j\lambda_j\) and fixed exposures, conditioning on \(Y_0+Y_1=429\) makes \(Y_1\) binomial with probability \(p=T_1r/(T_0+T_1r)\). Invert equal-tailed exact binomial tests at \(Y_1=222\), then transform each endpoint by \(r=(T_0/T_1)p/(1-p)\). This yields \([0.744335,1.097349]\). A log-Wald interval with standard error \(\sqrt{1/222+1/207}\) gives \([0.747721,1.092008]\). Both include a rate ratio of one. Dividing corresponding marginal limits does not propagate the two counts' independent sampling variation.
+
+\AFVSection{Effect-only economic sensitivity}
+
+Kinchin and Doran [2, \S2.3] carry the limits forward as a 9.1--10.0\% reduction. Their Table 8 gives a benefit--cost ratio of 1.41--1.55 over this input range. Their abstract's 1.11--3.07 range reflects other one-way variations as well. The NSW analysis [1, Table 6] varies incapacity, attribution and discounting while holding the rate reduction fixed.
+
+\newpage
+
+Hold baseline cases, attribution, valuation and programme cost fixed. Avoided losses in the published projections scale with the reduction \(1-r\). If \(B_0\) is the central annual saving and \(C\) is annual programme cost, then
+\[
+ \frac{B(r)}{C}=\frac{B_0}{C}\frac{1-r}{1-\widehat r}.
+\]
+The table applies the exact counting-model endpoints to the published baseline numbers.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Projection & Central ratio & Signed endpoint range & Break-even reduction \\
+\midrule
+NSW construction & 4.57 & \(-4.62\) to \(12.13\) & 2.11\% \\
+Australian workforce & 1.50 & \(-1.51\) to \(3.97\) & 6.45\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The NSW baseline divides A\$3,657,846 of benefits by A\$800,000 in costs [1, Tables 5--6]. The national baseline divides A\$61,259,276 by A\$40,973,427 [2, Tables 7--8]. The negative values extend the linear model to a rate increase and express the result as a signed saving. A convention that truncates projected savings at zero gives a lower endpoint of zero. Both treatments put unity inside the effect-only range.
+
+\AFVSection{Interpretation}
+
+The before--after comparison may reflect secular changes, composition of the workforce and other concurrent prevention efforts. The count interval treats the workforce totals as fixed exposures and omits overdispersion, time trends and uncertainty in transferring the Queensland association to another jurisdiction or industry. The uptake-based attribution assumption does not identify the causal programme effect. These calculations support revisiting how input uncertainty is reported. They provide no evidence that the programme caused harm or was ineffective.
+
+\AFVSection{References}
+\begin{enumerate}
+\item Doran CM, Ling R, Gullestrup J, Swannell S, Milner A. The impact of a suicide prevention strategy on reducing the economic cost of suicide in the New South Wales construction industry. \textit{Crisis}. 2016;37(2):121--129. \doi{10.1027/0227-5910/a000362}.
+\item Kinchin I, Doran CM. The economic cost of suicide and non-fatal suicide behavior in the Australian workforce and the potential impact of a workplace suicide prevention strategy. \textit{Int J Environ Res Public Health}. 2017;14(4):347. \doi{10.3390/ijerph14040347}.
+\end{enumerate}
+\end{document}

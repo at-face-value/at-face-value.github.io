@@ -1,0 +1,9 @@
+Base establishment=2,221,929.84, combined SA1 establishment=2,789,901.54
+SA1 establishment per participant=582.321340; per home=1275.424291
+Base BCR=2.13643695; inferred SA1 cost=10,082,387.00; reported BCR=0.47082234
+Annual home broadband=567,971.70; 5-fee ceiling=5,629,760.04; excess=4,452,626.96
+Conditional lower BCR=0.84319988; zero-death discounted t=0..4 cost=5,469,079.94
+One-fee scenario BCR=1.41369631; six-fee stress BCR=0.76592747
+Undiscounted implied home fee-years per person=12.839523
+Undiscounted break-even home fee-years per person=3.445790
+Literal VICT depression-probability product=1.1935

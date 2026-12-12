@@ -1,0 +1,11 @@
+Workbook SHA-256: 2ce283285e95c438bafe001dbb40b3d480fccff9b4eac436361be87c84f99962
+Workbook d=-0.193, multiplier=0.704643500, direct share per referral=0.083886
+Per referral: cost=284.73002252, benefits=4092.42301818, BCR=14.37299440
+Table 3 effect only: 13.87180242
+3.5% year-end discount only: 13.88695111
+Both published inputs, year-end convention: 13.40270765
+Table 8 row sum=67.77; workbook count per 100=67.78642737; printed=74.25
+Table 9 cost -50% gives 28.74599; +50% gives 9.58200
+Shapland Figure 2.6 fixed effect from seven displayed trials: 0.714736
+Strang Figures 1, 2, 3 back-transforms: [0.754923, 0.744048, 0.714943]
+Northumbria court assault: reverse converted 0.546623; Shapland Figure 2.6 0.545; Table 2.3 ratio 0.394231

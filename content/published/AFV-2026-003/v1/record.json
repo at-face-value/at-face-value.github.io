@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-003",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "Bangladesh screening benefits include cases outside the target ages",
+  "work": "Azim et al. (2026), cost-benefit analysis of rural cancer screening in Bangladesh.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The proposed programme targets adults aged 30–59 while the reported benefits are presented for the programme population.",
+  "reported_result": "Published benefits are US$106.775 million and costs US$69.017 million, yielding a benefit-cost ratio of 1.54708, reported as 1.55.",
+  "reconstruction": "The Appendix 1 national case totals multiplied by 68.34% reproduce all three rural Table 2 case counts without applying the eligible-age shares. The supplement defines wider benefit-population ages. Scaling the published benefit terms by the paper's age shares while holding costs fixed yields US$64.884 million / US$69.017 million = 0.94012.",
+  "scope": "The reproduced benefit numerator covers broader ages than the stated 30–59 screening target. The 0.94 result is a fixed-cost, age-share sensitivity scenario, not a corrected programme ratio. Table 2 also displays 72% late-stage breast cancer where the source and calculation use 27.7%; the central breast calculation is unaffected by that display error.",
+  "implications": "Age alignment is material to the reported return. The screening decision cannot be revised from the 0.94 scenario alone because costs, referrals and stage shifts may change with eligibility.",
+  "limitations": "The survey age shares need not equal rural age-specific incidence. Eligible-age uptake, stage shifts and referral-test volumes are not identified by the published inputs. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Azim et al. 2026, page 274, Table 2 and Appendix 1",
+      "url": "https://doi.org/10.1177/09691413261458098"
+    },
+    {
+      "label": "Published article and supplementary material",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782445/"
+    },
+    {
+      "label": "Ferdause et al. breast-stage source",
+      "url": "https://doi.org/10.1097/MD.0000000000041775"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

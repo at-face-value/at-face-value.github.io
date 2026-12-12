@@ -1,0 +1,13 @@
+Rural cases: [10991.1222, 8876.6826, 6587.976]
+Rates per 100,000: [13.841385, 21.787942, 16.041837]
+Oral: detected=10350.340; late=4585.201; rounded-input benefits=55,325,029.48; reported=55,325,007; share-scaled=29,338,851.21
+Breast: detected=8278.394; late=2293.115; rounded-input benefits=20,433,949.47; reported=20,435,002; share-scaled=14,684,592.44
+Cervical: detected=5864.616; late=2598.025; rounded-input benefits=31,015,222.36; reported=31,014,898; share-scaled=20,860,620.39
+Base: benefits=106,774,907, costs=69,016,889, BCR=1.547083744
+Fixed-cost scenario: benefits=64,884,064.04, BCR=0.940118643
+Rebuilt benefit at printed input precision: 106,774,201.31
+Shortfall to break even: 4,132,824.96; 5.9881% of total costs
+Referral-only break-even reduction: 44.2576%
+If referral-test cost alone vanished: BCR=1.087222
+Table 2 breast if 72% used: 5963.2 advanced cases
+Table 1 / S12 referral reconstruction: 827,280 annual tests, BDT 992,736,000, USD 9,338,124.35
