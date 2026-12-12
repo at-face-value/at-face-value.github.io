@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-048",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A positive SROI ratio is printed for a negative-benefit Barcelona displacement scenario",
+  "work": "Papon et al., Frontiers in Public Health 2026;14:1774155, Methods §§2.4–2.6, Results §3.6 and Tables 7–8.",
+  "outcome": "method_discrepancy",
+  "claim": "Table 8 and Results report a positive 0.83:1 SROI for the 5% displacement scenario; the abstract presents the sensitivity range as positive.",
+  "reported_result": "The same Table 8 gives Friends in Nature minus usual-care social value −€154 per participant and incremental cost +€186.",
+  "reconstruction": "Under the paper's stated incremental ratio, −154/186 = −0.82796, or −0.83:1, with incremental net social value −€340. The base 276/186=1.48 and other sensitivity ratios reproduce. A gross benefit/cost interpretation does not yield 0.83.",
+  "scope": "This is a sign presentation discrepancy for one scenario. The printed +0.83 is the absolute magnitude of the signed incremental ratio, but the Methods do not identify an absolute-value convention.",
+  "implications": "The scenario's negative incremental value and added cost are clearer with the signed result. The article's prose already acknowledges lower FiN social value at 5% displacement and a 3.2% indifference point; no base-case error or policy reversal is established.",
+  "limitations": "The reported social values depend on financial proxies, three-month trial outcomes and the assumed displacement rate. The underlying trial or valuation model was not independently rerun. No applicable correction or substantive author response was found as of release; the source article is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Papon et al. 2026 final publisher article, Methods and Tables 7–8",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1774155/full"
+    },
+    {
+      "label": "DOI 10.3389/fpubh.2026.1774155",
+      "url": "https://doi.org/10.3389/fpubh.2026.1774155"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-048}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-048/}
+\begin{document}
+\AFVTitle{A positive SROI ratio is printed for a negative-benefit displacement scenario}
+\AFVAbstract{A randomized Barcelona evaluation reports a social return on investment (SROI) of 0.83:1 for a 5\% displacement scenario. Its Table 8 gives EUR\,$-154$ incremental social value and EUR\,186 incremental cost per participant, implying a signed incremental ratio of $-0.83$:1 under the article's definition. The printed 0.83 is the absolute magnitude. The article correctly notes that the intervention produces less social value than usual care in this scenario and identifies the displacement indifference point. This is a scenario ratio-sign presentation discrepancy; neither the 1.48:1 base case nor a policy decision is shown to change.}
+
+\AFVSection{The claim and its stated rule}
+Papon and colleagues evaluate Friends in Nature (FiN), a nature-based social-prescribing intervention for loneliness, against usual care (UC) in a Barcelona randomized trial \cite{papon}. The social-value analysis covers the three-month intervention, uses 2024 euros and does not discount within that short horizon. The Methods define the SROI ratio as the difference in social value per participant between FiN and UC divided by the difference in their costs. Thus the sign of both incremental quantities matters.
+
+The base-case Table 7 reports EUR\,276 greater social value and EUR\,186 greater cost per FiN participant; $276/186=1.484$, consistent with the printed 1.48:1. Table 8 tests alternative outcome valuations, costs and displacement. Its 5\% displacement scenario is the subject of this note.
+
+\AFVSection{Reconstruction of the displacement scenario}
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Table 8 quantity, EUR per participant & FiN & UC & FiN minus UC\\
+\midrule
+Social value, 5\% displacement & 8,575 & 8,729 & $-154$\\
+Total cost & 419 & 233 & $+186$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Consequently the signed ratio and net social value at the displayed inputs are
+\begin{equation*}
+\mathrm{SROI}_{5\%}=\frac{-154}{186}=-0.82796\approx-0.83:1,
+\qquad
+\Delta\mathrm{NPV}=-154-186=-\mathrm{EUR}\,340.
+\end{equation*}
+Table 8 instead reports $+0.83$:1; the Results prose repeats it, and the abstract describes the sensitivity range using positive ratios. The sign difference is much larger than any possible one-euro rounding of the printed cells. FiN is both more costly and lower in measured social value than UC in this scenario.
+
+The other printed incremental ratios follow the stated signed-difference rule: the base case is $276/186=1.48$; the capability-outcome sensitivity is $2{,}452/186=13.18$; excluding specified costs is $276/161=1.71$; and the material-change scenario is $955/186=5.13$. Their agreement helps isolate the displacement row.
+
+\newpage
+\AFVSection{Alternative reading and significance}
+The printed $+0.83$ is exactly the absolute magnitude of $-154/186$ after rounding. The article does not state that negative incremental benefits should be converted to positive SROI magnitudes. A gross ratio does not reconcile the entry: FiN social value divided by its own cost is $8{,}575/419=20.47$, while UC's is $8{,}729/233=37.46$. A favorable sign cannot follow from the reported FiN-minus-UC convention.
+
+The authors' narrative expressly says FiN generated less social value than UC under 5\% displacement and reports a 3.2\% displacement point of indifference. It therefore recognizes the scenario's adverse direction even though the ratio is displayed as positive. This finding clarifies the economic meaning of the sensitivity result; it does not invalidate the randomized trial, the base-case SROI, or establish a reversal of a decision. The social values depend on the paper's financial proxies and scenario assumptions. A targeted DOI/title search found no applicable published correction as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{papon} Papon V, Puntscher S, Mas\'o-Aguado M, et al. \href{https://doi.org/10.3389/fpubh.2026.1774155}{Evaluating the social return on investment of nature-based social prescribing to alleviate loneliness: a randomized controlled trial in Barcelona}. \emph{Frontiers in Public Health}. 2026;14:1774155. DOI: 10.3389/fpubh.2026.1774155. Methods \S\S2.4--2.6; Results \S\S3.5--3.6; Tables 7--8; Abstract. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC13244874/}{Open full text}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,6 @@
+base SROI from published difference cells 1.4838709677419355
+displacement SROI from published difference cells -0.8279569892473119
+displacement FiN NPV 8156
+displacement UC NPV 8496
+incremental NPV from published differences -340
+gross FiN/UC benefit-cost ratios 20.465393794749403 37.46351931330472
