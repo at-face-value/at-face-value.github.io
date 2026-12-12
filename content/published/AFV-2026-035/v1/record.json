@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-035",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "PLANE cohort benefits sum to more than the reported aggregate benefit",
+  "work": "Moussa and Kim (2026), FHI 360 cost-benefit and cost-effectiveness report for Nigeria's PLANE education programme.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 1 presents four cohort discounted lifetime benefits and an aggregate benefit for 607,701 PLANE pupils; the aggregate is used for the headline 146.5 BCR.",
+  "reported_result": "Four cohort benefit cells total £2,181.4 million, while the same table's aggregate cell and prose give £2,006.0 million, a £175.4 million gap.",
+  "reconstruction": "The four cohort populations sum to the stated 607,701 and their benefit cells approximately reproduce from cohort N times adjusted benefit per pupil. The printed aggregate follows 607,701 × £3,301 = £2,006.021 million, and £2,006.0 million / £13,693,183 gives BCR 146.496. If the cohort cells are authoritative, their sum with the same cost gives 159.306 conditionally.",
+  "scope": "The additive presentation does not reconcile its cohort sum with its aggregate. A separately estimated pooled benefit may explain the difference, but the report does not define that estimand distinction. Neither benefit total is established as the uniquely correct underlying model result.",
+  "implications": "The discrepancy is 8.74% of the published aggregate benefit and affects reported benefit and BCR magnitude. Both the published 146.5 and conditional 159.3 BCR exceed one; no policy reversal is established.",
+  "limitations": "The impact evaluation, earnings transformation and underlying benefit ledger were not independently reconstructed. The conditional 159.3 is not a corrected BCR. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "FHI 360 PLANE cost-benefit report, pp. 5–10 and Tables 1–3",
+      "url": "https://www.fhi360.org/wp-content/uploads/2026/01/PLANE-cost-benefit-2022-2024-report.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

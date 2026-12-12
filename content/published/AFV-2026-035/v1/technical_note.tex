@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-035}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-035/}
+\begin{document}
+\AFVTitle{PLANE cohort benefits sum to more than the reported aggregate benefit}
+\AFVAbstract{FHI 360's 2026 cost--benefit report for Nigeria's PLANE education programme lists four cohort-level discounted lifetime benefits summing to \pounds2,181.4 million, but gives \pounds2,006.0 million in the same table's aggregate column. The reported 146.5 benefit--cost ratio (BCR) reproduces from the latter total and stated cost; using the cohort sum with that cost would yield 159.3 conditionally. The report may use a separately estimated pooled benefit, but does not define such a distinction in the additive presentation. Neither total is established here as the uniquely correct model output, and the difference does not reverse a BCR above one.}
+
+\AFVSection{Source and original claim}
+Moussa and Kim evaluate Window 1 of the Partnership for Learning for All in Nigerian Education (PLANE), covering foundational literacy and numeracy activities during 2022--2024 \cite{plane}. They express lifetime earnings benefits in constant 2022 pounds and discount them at 3\%. Printed p.~5 defines total programme benefits by adding participant-level discounted benefits, which can be shown per pupil or across cohorts. Printed p.~6 says 607,701 participating students generate \pounds2.006 billion in discounted benefits after an external-validity adjustment. Table 1 on that page presents four cohorts and an ``Aggregate'' column.
+
+\AFVSection{Reconstructing the benefit totals}
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Table 1 measure & Cohort 1 & Cohort 2 & Cohort 3 & Cohort 4 & Aggregate\\
+\midrule
+Pupils & 153,354 & 139,252 & 157,615 & 157,480 & 607,701\\
+Adjusted benefit/pupil (\pounds) & 3,872 & 3,128 & 4,589 & 2,723 & 3,301\\
+Aggregate benefit (\pounds m) & 593.8 & 435.6 & 723.2 & 428.8 & 2,006.0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The cohort populations add exactly to the reported 607,701. The four cohort benefit amounts approximately reproduce as population times each displayed per-pupil benefit, allowing for their separate rounding. Yet their printed amounts add to
+\[
+\pounds(593.8+435.6+723.2+428.8)\,\mathrm{m}
+=\pounds2{,}181.4\,\mathrm{m},
+\]
+\pounds175.4 million (8.74\% of the reported total) above the aggregate cell. Even generous rounding of every displayed million-pound cell leaves a gap of at least \pounds175.15 million. The cohort amounts imply about \pounds3,590 per pupil, whereas \(607{,}701\times\pounds3{,}301=\pounds2{,}006.021\) million, reproducing the aggregate cell. These are two different ways of aggregating the table's stated cohort population.
+
+\AFVSection{The reported BCR and a conditional alternative}
+Table 2 (printed p.~8) gives total programme cost of \pounds13,693,183. The report defines BCR as discounted benefits divided by cost and reports 146.5 (printed pp.~9--10) \cite{plane}. Its aggregate benefit reproduces that result:
+\[
+\frac{\pounds2{,}006.0\,\mathrm{m}}{\pounds13{,}693{,}183}=146.496.
+\]
+If, instead, the four cohort benefit cells are exhaustive and authoritative, holding the same cost fixed gives \(\pounds2{,}181.4\,\mathrm{m}/\pounds13{,}693{,}183=159.306\). This 159.3 is a \emph{conditional comparison}, not a corrected model result.
+
+\newpage
+\AFVSection{Interpretation and limits}
+The table's aggregate learning effect of 0.414 standard deviations is compatible with a population-weighted average of its cohort effects. Its \pounds3,301 overall benefit per pupil is not a population-weighted average of the cohort benefit figures. A pooled benefit computed separately from the overall effect, possibly with a nonlinear earnings transformation, could explain why the two calculations differ. The report does not specify that estimator or distinguish it from the sum of the four cohort benefits within its ``Aggregate benefits'' row. Cohort overlap is also possible in principle, but the four populations sum exactly to the reported total and no overlap adjustment is described.
+
+The numerical discrepancy affects how readers interpret the programme's reported lifetime earnings benefit and the magnitude of its BCR. It does not show that the underlying impact evaluation, earnings model, or cost estimate is wrong. Both 146.5 and the conditional 159.3 are well above one, so this comparison does not reverse the modelled value-for-money classification or establish a change in programme policy. Resolving the intended aggregate requires the underlying benefit calculation or an explicit definition of the pooled and cohort estimands.
+
+\begin{thebibliography}{1}
+\bibitem{plane} Moussa W, Kim C. \emph{Cost-Benefit and Cost-Effectiveness Analysis of the PLANE Education Programme in Nigeria}. FHI 360; 2026. \href{https://www.fhi360.org/wp-content/uploads/2026/01/PLANE-cost-benefit-2022-2024-report.pdf}{Publisher report}. Printed pp.~5--6, Table 1; p.~8, Table 2; pp.~9--10, BCR definition and Table 3.
+\end{thebibliography}
+\end{document}

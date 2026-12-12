@@ -1,0 +1,11 @@
+Cohort 1: N=153,354; N x displayed benefit=GBP 593.786688m; printed cohort benefit=GBP 593.8m
+Cohort 2: N=139,252; N x displayed benefit=GBP 435.580256m; printed cohort benefit=GBP 435.6m
+Cohort 3: N=157,615; N x displayed benefit=GBP 723.295235m; printed cohort benefit=GBP 723.2m
+Cohort 4: N=157,480; N x displayed benefit=GBP 428.818040m; printed cohort benefit=GBP 428.8m
+Cohort benefit sum=GBP 2,181.4m; reported aggregate=GBP 2,006.0m; gap=GBP 175.4m
+Gap / reported aggregate=8.7438%
+Cohort-weighted per-pupil benefit=GBP 3,589.73; reported aggregate mean=GBP 3,301
+Reported N x reported mean=GBP 2,006.021001m
+BCR from reported aggregate=146.496253
+Conditional BCR from cohort row sum=159.305546
+The conditional BCR does not establish a corrected model result.
