@@ -11,9 +11,9 @@ class SiteTests(unittest.TestCase):
         self.css=self.root/"style.css";self.css.write_text("body { color: black; }")
     def tearDown(self):self.temp.cleanup()
     def release(self,version=1,**changes):
-        r={"id":"CBA-999","version":version,"title":"Synthetic example","work":"Illustrative work","release_date":"2026-12-12","outcome":"reproduced","claim":"A stated calculation","reported_result":"Illustrative result","reconstruction":"A matching illustrative calculation","scope":"Only the arithmetic","implications":"No policy conclusion","limitations":"No causal claim","sources":[{"label":"Example source","url":"https://example.org/source"}]}
+        r={"id":"AFV-2026-999","version":version,"title":"Synthetic example","work":"Illustrative work","release_date":"2026-12-12","outcome":"reproduced","claim":"A stated calculation","reported_result":"Illustrative result","reconstruction":"A matching illustrative calculation","scope":"Only the arithmetic","implications":"No policy conclusion","limitations":"No causal claim","sources":[{"label":"Example source","url":"https://example.org/source"}]}
         r.update(changes)
-        d=self.channel/"CBA-999"/f"v{version}";d.mkdir(parents=True)
+        d=self.channel/"AFV-2026-999"/f"v{version}";d.mkdir(parents=True)
         p=d/"record.json";p.write_text(json.dumps(r),encoding="utf-8")
         (d/"manifest.json").write_text(json.dumps({"record_sha256":hashlib.sha256(p.read_bytes()).hexdigest()}),encoding="utf-8")
         return p
@@ -26,11 +26,28 @@ class SiteTests(unittest.TestCase):
         self.release(); self.release(2,title="Updated synthetic example",outcome="corrected")
         records=build.read_releases(self.channel);out=self.root/"dist"
         build.build(out,self.config,records,self.css)
-        self.assertIn("Updated synthetic example",(out/"records/CBA-999/index.html").read_text(encoding="utf-8"))
-        self.assertIn("Synthetic example",(out/"records/CBA-999/v1.html").read_text(encoding="utf-8"))
-        self.assertTrue((out/"records/CBA-999/v2.html").is_file())
+        self.assertIn("Updated synthetic example",(out/"records/AFV-2026-999/index.html").read_text(encoding="utf-8"))
+        self.assertIn("Synthetic example",(out/"records/AFV-2026-999/v1.html").read_text(encoding="utf-8"))
+        self.assertTrue((out/"records/AFV-2026-999/v2.html").is_file())
     def test_tamper(self):
         p=self.release();p.write_bytes(p.read_bytes()+b" ")
+        with self.assertRaises(ValueError):build.read_releases(self.channel)
+    def test_artifact(self):
+        p=self.release()
+        f=p.parent/"reproduce.py"; f.write_text("print(1 + 1)\\n",encoding="utf-8")
+        m=p.parent/"manifest.json"
+        manifest=json.loads(m.read_text(encoding="utf-8"))
+        manifest["artifacts"]={f.name:hashlib.sha256(f.read_bytes()).hexdigest()}
+        m.write_text(json.dumps(manifest),encoding="utf-8")
+        out=self.root/"dist"
+        build.build(out,self.config,build.read_releases(self.channel),self.css)
+        self.assertEqual((out/"records/AFV-2026-999/v1/reproduce.py").read_bytes(),f.read_bytes())
+        self.assertIn('href="v1/reproduce.py"',(out/"records/AFV-2026-999/index.html").read_text(encoding="utf-8"))
+        f.write_text("modified",encoding="utf-8")
+        with self.assertRaises(ValueError):build.read_releases(self.channel)
+    def test_extra_file(self):
+        p=self.release()
+        (p.parent/"private.txt").write_text("not declared")
         with self.assertRaises(ValueError):build.read_releases(self.channel)
     def test_gap(self):
         self.release(2)

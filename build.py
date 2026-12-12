@@ -42,21 +42,54 @@ def validate_record(r,cid,version):
     for key in {"author_response","formal_check"}&set(r):validate_text(r[key])
     validate_links(r["sources"],required=True)
     validate_links(r.get("evidence",[]))
+def validate_artifact(p):
+    if p.is_symlink() or not p.is_file():
+        raise ValueError("Invalid release artifact")
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", p.name):
+        raise ValueError("Invalid artifact filename")
+    if p.suffix.lower() == ".pdf":
+        if not p.read_bytes().startswith(b"%PDF-"):
+            raise ValueError("Not a PDF")
+        # Supplement the mandatory visual/public-safe review with automated text and metadata checks.
+        for cmd in (["pdftotext", "-layout", str(p), "-"], ["pdfinfo", "-meta", str(p)], ["pdfinfo", str(p)]):
+            output=subprocess.check_output(cmd, encoding="utf-8", errors="replace")
+            if UNSAFE.search(output):
+                raise ValueError("Private-looking PDF content")
+    elif p.suffix.lower() in {".py",".r",".lean",".txt",".md",".tex",".csv",".json"}:
+        if UNSAFE.search(p.read_text(encoding="utf-8-sig")):
+            raise ValueError("Private-looking artifact content")
+    else:
+        raise ValueError("Unsupported release artifact type")
+
 def read_releases(channel):
     result={}
     for case in sorted(channel.iterdir()):
         if case.name==".gitkeep" and case.is_file():continue
-        if not case.is_dir() or case.is_symlink() or not re.fullmatch(r"CBA-\d{3,}",case.name):
+        if not case.is_dir() or case.is_symlink() or not re.fullmatch(r"AFV-\d{4}-\d{3,}",case.name):
             raise ValueError(f"Unexpected published path: {case.name}")
         versions=[]
         for d in case.iterdir():
             if not d.is_dir() or d.is_symlink() or not re.fullmatch(r"v[1-9]\d*",d.name):raise ValueError("Invalid version directory")
             version=int(d.name[1:])
-            if {p.name for p in d.iterdir()}!={"record.json","manifest.json"}:raise ValueError("Unexpected release contents")
             if any(not p.is_file() or p.is_symlink() for p in d.iterdir()):raise ValueError("Invalid release file")
             record=d/"record.json"; manifest=read_json(d/"manifest.json")
-            if manifest!={"record_sha256":sha(record)}:raise ValueError("Release manifest mismatch")
-            r=read_json(record);validate_record(r,case.name,version);versions.append(r)
+            if not isinstance(manifest,dict) or set(manifest)-{"record_sha256","artifacts"} or manifest.get("record_sha256")!=sha(record):
+                raise ValueError("Release manifest mismatch")
+            artifacts=manifest.get("artifacts",{})
+            if not isinstance(artifacts,dict) or set(artifacts)&{"record.json","manifest.json"}:
+                raise ValueError("Invalid artifact manifest")
+            if {p.name for p in d.iterdir()}!={"record.json","manifest.json"}|set(artifacts):
+                raise ValueError("Unexpected release contents")
+            artifact_paths=[]
+            for name,digest in sorted(artifacts.items()):
+                f=d/name
+                if f.parent!=d or not f.is_file() or sha(f)!=digest:
+                    raise ValueError("Artifact manifest mismatch")
+                validate_artifact(f)
+                artifact_paths.append(f)
+            r=read_json(record);validate_record(r,case.name,version)
+            r["_artifact_paths"]=artifact_paths
+            versions.append(r)
         versions.sort(key=lambda r:r["version"])
         if not versions or [r["version"] for r in versions]!=list(range(1,len(versions)+1)):
             raise ValueError("Missing release versions")
@@ -79,31 +112,39 @@ def record_body(r,versions):
         if key in r:parts.extend([f"<h2>{label}</h2>",paragraph(r[key])])
     parts.extend(["<h2>Sources</h2>",links(r["sources"])])
     if r.get("evidence"):parts.extend(["<h2>Supporting evidence</h2>",links(r["evidence"])])
+    if r.get("_artifact_paths"):
+        parts.append("<h2>Download verification materials</h2><ul>"+"".join(f'<li><a href="v{r["version"]}/{esc(f.name)}">{esc(f.name)}</a></li>' for f in r["_artifact_paths"])+"</ul>")
     parts.append("<h2>Version history</h2><ul>"+"".join(f'<li><a href="v{x["version"]}.html">v{x["version"]}</a> · {esc(x["release_date"])}</li>' for x in versions)+"</ul>")
     return "".join(parts)
 def build(out,config,records,css):
     # Never overwrite an arbitrary directory; builds are generated in a dedicated output tree.
     if out.exists():
-        if not (out/".generated-bcr").is_file():raise ValueError("Refusing to replace non-generated output")
+        if not ((out/".generated-afv").is_file() or (out/".generated-bcr").is_file()):raise ValueError("Refusing to replace non-generated output")
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    (out/".generated-bcr").write_text("generated output\n",encoding="utf-8")
+    (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
     def write(path,title,body,base=""):
         p=out/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(page(config,title,body,base),encoding="utf-8")
-    home=f'<div class="eyebrow">Independent research initiative</div><h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p><p>Economic evaluations guide public spending, healthcare and social programmes. We independently check precisely identified calculations, model assumptions and source inputs, and document both successful reproductions and discrepancies.</p><p><a class="action" href="records.html">Explore verification records</a></p><h2>Our approach</h2><p>Each record states the original claim, the evidence, the result of an independent check and its limits. A reproduced number does not establish causal validity or certify an entire evaluation.</p>'
+    home=f'<div class="eyebrow">Independent research initiative</div><h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p><p>Economic evaluations inform public spending, healthcare, infrastructure and social programmes. We independently check precisely identified calculations, model assumptions and source inputs, and document both successful reproductions and discrepancies.</p><p><a class="action" href="records.html">Explore verification records</a></p><h2>Our approach</h2><p>Each record states the original claim, the evidence, the result of an independent check and its limits. A reproduced number does not establish causal validity or certify an entire evaluation.</p>'
     if not records:home+="<h2>Project in development</h2><p>No public verification records have been released.</p>"
     write("index.html","Home",home)
     rows=[]
     for cid,versions in records.items():
         r=versions[-1]
         rows.append(f'<article class="record"><div class="eyebrow">{esc(cid)} · v{r["version"]}</div><h2><a href="records/{esc(cid)}/index.html">{esc(r["title"])}</a></h2>{paragraph(r["work"])}<p class="outcome">{esc(OUTCOMES[r["outcome"]])}</p>{paragraph(r["scope"])}</article>')
-        for v in versions:write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions),"../../")
+        for v in versions:
+            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions),"../../")
+            if v.get("_artifact_paths"):
+                artifact_dir=out/"records"/cid/f'v{v["version"]}'
+                artifact_dir.mkdir(parents=True,exist_ok=True)
+                for f in v["_artifact_paths"]:
+                    shutil.copy2(f,artifact_dir/f.name)
         write(f"records/{cid}/index.html",r["title"],record_body(r,versions),"../../")
     write("records.html","Records","<h1>Verification records</h1><p>Each finding is limited to its stated source version and checked claim.</p>"+("".join(rows) or "<p>No released records yet.</p>"))
-    write("methodology.html","Methodology","<h1>Methodology</h1><h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections.</p><h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. Distinguish a changed estimate from a changed investment decision.</p><h2>Scientific and formal checking</h2><p>Use independent scientific review for consequential claims. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p><h2>Corrections</h2><p>Retain original versions and publish explicit revisions where warranted. Author replies are evaluated on their merits; silence does not imply agreement. Targeted discovery cannot estimate error prevalence.</p>")
-    write("about.html","About","<h1>About</h1><p>An independent research initiative focused on economic evaluations, including benefit-cost analyses and related monetised policy claims. It is a sister project to <a href=\"https://as-stated.github.io/\">As Stated</a>, with a separate scope, audience and record collection.</p><p>The project is in development. Its checks are not government advice, institutional endorsements or certifications of entire studies.</p>")
+    write("methodology.html","Methodology","<h1>Methodology</h1><h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections.</p><h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. Distinguish a changed estimate from a changed decision, using the appropriate economic criterion. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p><h2>Scientific and formal checking</h2><p>Use independent scientific review for consequential claims. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p><h2>Corrections</h2><p>Retain original versions and publish explicit revisions where warranted. Author replies are evaluated on their merits; silence does not imply agreement. Targeted discovery cannot estimate error prevalence.</p>")
+    write("about.html","About","<h1>About</h1><p>An independent research initiative covering cost-benefit, cost-effectiveness, cost-utility, cost-consequence and budget impact analyses, returns on investment, and related economic claims. It is a sister project to <a href=\"https://as-stated.github.io/\">As Stated</a>, with a separate scope, audience and record collection.</p><p>Our checks are not government advice, institutional endorsements or certifications of entire studies. For questions, corrections or collaboration, contact the project founder via <a href=\"https://www.alexeev.pw/\">alexeev.pw</a>.</p>")
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("command",choices=["check","build","check-history"])

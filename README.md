@@ -1,33 +1,33 @@
-# Benefit-Cost Review
+# At Face Value (AFV)
 
-Provisional name. A separate sister initiative to As Stated, focused on independent verification of published economic evaluations.
+Independent verification of economic evaluations.
+*What was reported. What was checked. What follows.*
 
-This repository is the website source, not the research archive. It intentionally contains no unpublished case dossiers, personal correspondence, original third-party papers, discovery reports, private registry, or credentials. The site builds only immutable, explicitly released records under content/published. There are no released cases yet.
+Website: https://at-face-value.github.io/
 
-## Local use
+Sister initiative to As Stated, focused on cost-benefit, cost-effectiveness, cost-utility, cost-consequence and budget impact analyses, ROI/SROI and related economic claims. This repository contains public-safe website source and explicitly released records only, not the private research archive.
 
-Requires Python 3.12+; no third-party Python dependencies.
+## Build
+
+Python 3.12+; Poppler (pdftotext and pdfinfo) when releasing PDFs.
 
     python -m unittest discover -s tests -v
     python build.py check
     python build.py build
     python -m http.server 8000 --directory dist
 
-Open http://localhost:8000/ for a preview. File-relative links also work directly from dist/index.html. site.json controls the provisional project identity. The static site includes the case index, method, and about page.
+File-relative links also work from dist/index.html. site.json controls identity. GitHub Actions validates the site and deploys successful builds from main to Pages; pull requests test only.
 
 ## Release structure
 
-Use content/published/CBA-NNN/v1/record.json and manifest.json for an expressly approved record. Later revisions use v2, v3, etc. The manifest contains {"record_sha256": "<sha256 of exact UTF-8 record bytes>"}. The builder rejects a missing or mismatched manifest, invalid path, unrecognized fields, unsafe text and unsupported URLs. Published versions are append-only; CI rejects changes/deletions of existing releases.
+A reviewed, explicitly released record lives at content/published/AFV-YYYY-NNN/v1/record.json. Later corrections use v2, v3, etc. manifest.json records the exact record SHA-256:
 
-The schema in build.py requires identity, source citation, reported claim, reconstruction, checked scope, implications, limitations, outcome, source links, and release date. Optional publicly cleared evidence links, author-response summary, and formal-check scope are supported. Publish only an authorized public-safe projection of an investigated claim. A successful arithmetic check, a proof acceptance, or absence of an author response is not certification of a model. If a claim has materially changed, release a new version, retaining the prior one.
+    {"record_sha256": "<sha256 of record.json bytes>"}
 
-The builder currently supports text records and links to public evidence; support for packaging reviewed PDFs/code can be added at the first real release. Do not import the private archive to populate the website.
+For optional approved technical-note PDFs, reproduction code, results and other supported text artifacts, place each file in the version directory and add an "artifacts" object mapping exact filenames to SHA-256 hashes. The builder verifies all declared files, rejects extra files, validates the record and exposes version-specific download links. The required record fields and outcome vocabulary are defined in build.py. Public versions are append-only; CI checks previous published history.
+
+All notes and artifacts require source-grounded scientific review and a separate public-safety review, including visual PDF inspection and rights/privacy checks. Automated scanning is supplementary and does not guarantee no sensitive material (e.g. raster text). Never copy the entire private archive, unpublished leads or correspondence into this repository.
 
 ## Deployment
 
-This is a private staging repository. GitHub Actions runs tests and builds the static site. No Pages deployment is enabled, and no named cases are released. After the owner selects the final name and launch policy, configure Pages and explicitly authorize the first publication. Rename or transfer this repo as appropriate then; no final brand or domain is assumed.
-
-## Design
-
-Small Python static builder, published-content channel, central configuration, versioned records and integrity checks: the same core architecture as As Stated, without its historical administrative machinery.
-
+Build and test, commit the approved public changes, then push to main. GitHub Actions verifies history, runs tests, builds and deploys through Pages. Verify the deployment run and live URL, and keep a private deployment receipt. Site launch does not authorize publication of any named case. The initial public website intentionally contains zero released records.

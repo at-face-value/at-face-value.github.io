@@ -1,4 +1,4 @@
-name: Validate website
+name: Build and deploy At Face Value
 on:
   push:
     branches: [main]
@@ -7,8 +7,11 @@ on:
 permissions:
   contents: read
 jobs:
-  check:
+  build:
     runs-on: ubuntu-24.04
+    concurrency:
+      group: checks-${{ github.event_name }}-${{ github.ref }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -31,7 +34,43 @@ jobs:
             git merge-base --is-ancestor "$BASE" HEAD
             python build.py check-history --base "$BASE"
           fi
+      - name: PDF tools for released notes
+        shell: bash
+        run: |
+          if find content/published -type f -iname '*.pdf' | grep -q .; then
+            if ! command -v pdftotext || ! command -v pdfinfo; then
+              sudo apt-get update
+              sudo apt-get install -y poppler-utils
+            fi
+          fi
       - run: python -m unittest discover -s tests -v
       - run: python build.py check
-      - run: python build.py build
-
+      - run: python build.py build --out _site
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: _site
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: pages-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Confirm deployment commit is current remote main
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | awk '{print $1}')"
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

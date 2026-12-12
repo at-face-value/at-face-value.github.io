@@ -1,7 +1,9 @@
 {
-  "name": "Benefit-Cost Review",
-  "name_status": "provisional",
-  "descriptor": "Independent verification of published economic evaluations.",
-  "tagline": "What was reported. What can be checked. What follows.",
-  "channel": "published"
+  "name": "At Face Value",
+  "abbreviation": "AFV",
+  "descriptor": "Independent verification of economic evaluations.",
+  "tagline": "What was reported. What was checked. What follows.",
+  "channel": "published",
+  "base_url": "https://at-face-value.github.io/",
+  "repository_url": "https://github.com/at-face-value/at-face-value.github.io"
 }
