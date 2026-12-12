@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-024",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A £180,000 gap in the discounted-cost summary for asylum move-on initiatives",
+  "work": "National Centre for Social Research for the UK Home Office (2026), evaluation of initiatives to enhance the move-on process.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Appendix H Table 42 presents two annual real, discounted cost amounts and their total for 2024/25–2025/26.",
+  "reported_result": "Table 42 prints £5.315 million and £1.891 million, but gives £7.026 million as their total. Table 47 uses the £7.026 million total and reports a 1.55 benefit-cost ratio.",
+  "reconstruction": "The two annual cells sum to £7.206 million, £180,000 above the printed total and far beyond £1,000 display rounding. The official ratio reproduces: £10.890 million benefits / £7.026 million costs = 1.54996.",
+  "scope": "The established result is an internal Table 42 row-total discrepancy. If both annual cells are intended, holding benefits fixed would give a conditional 1.511 ratio. If the total is intended, a first-year value of £5.135 million would reconcile the row. Neither possibility is authenticated as a correction.",
+  "implications": "The £180,000 gap is about 2.6% of the printed cost total, but the published headline calculation is internally consistent with that total. No unique revised benefit-cost ratio or decision reversal is established.",
+  "limitations": "No underlying annual real-cost workbook was available to identify which cell is wrong. The evaluation separately cautions that benefit attribution lacks a causal counterfactual. The publication page mentions unspecified minor updates, but no pertinent corrected table or substantive author response was verified for this release.",
+  "sources": [
+    {
+      "label": "Home Office evaluation, Appendix H Tables 41–42 and 47–48",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-initiatives-to-enhance-the-move-on-process/evaluation-of-the-initiatives-to-enhance-the-move-on-process"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

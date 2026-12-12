@@ -30,4 +30,4 @@ All notes and artifacts require source-grounded scientific review and a separate
 
 ## Deployment
 
-Build and test, commit the approved public changes, then push to main. GitHub Actions verifies history, runs tests, builds and deploys through Pages. Verify the deployment run and live URL, and keep a private deployment receipt. Site launch does not authorize publication of any named case. The initial public website intentionally contains zero released records.
+Build and test, commit reviewed public changes, then push to main. GitHub Actions verifies history, runs tests, builds and deploys through Pages. Verify the deployment run and live URL, and keep a private deployment receipt. The project has standing authorization for independently validated, scientifically defensible, public-safe findings; individual records still require their scientific and public-safety checks.

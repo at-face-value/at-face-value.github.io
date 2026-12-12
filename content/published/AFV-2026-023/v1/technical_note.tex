@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-023}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-023/}
+\begin{document}
+\AFVTitle{A 10\%-price cost row does not reconcile with the other atezolizumab scenarios}
+\AFVAbstract{A US cost-effectiveness evaluation reports an incremental cost of \(-\$39{,}882.51\) when atezolizumab costs 10\% of its current price. Its full, 70\%, 50\% and 30\% price rows follow a constant cost change per price step and imply \(-\$12{,}326.66\) at 10\%, a \$27,555.85 difference. Both amounts imply lower cost and higher modelled benefit than chemotherapy. Without the executable model, the table inconsistency does not identify which value or mechanism is correct.}
+
+\AFVSection{Source and reported model outputs}
+Li, Rong and Lin compare first-line atezolizumab monotherapy with single-agent chemotherapy for advanced non-small cell lung cancer ineligible for a platinum-containing regimen \cite{li}. Their US-payer model has a 15-year horizon, discounts costs and health outcomes at 3\% annually, and uses \$150,000 per QALY as a stated decision threshold. Table 3 (published PDF p.~5) varies atezolizumab price as a percentage of its current level, with the same displayed 0.309 incremental QALY in each row. The base-case incremental cost is \$66,472.22 and the base-case ICER is \$215,068.57 per QALY.
+
+\AFVSection{Price-series reconstruction}
+The 70\% to 50\% and 50\% to 30\% rows each reduce incremental cost by exactly \$17,510.86. The full-price row fits the same linear series within one cent. Carrying that 20-percentage-point step from 30\% to 10\% gives
+\[
+ \Delta C_{10\%,\,\mathrm{series}}
+ = \$5{,}184.20-\$17{,}510.86=-\$12{,}326.66.
+\]
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Fraction of current price & Reported incremental cost & Price-series value\\
+\midrule
+100\% & \$66,472.22 & \$66,472.21\\
+70\% & \$40,205.92 & \$40,205.92\\
+50\% & \$22,695.06 & \$22,695.06\\
+30\% & \$5,184.20 & \$5,184.20\\
+10\% & \(-\$39{,}882.51\) & \(-\$12{,}326.66\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The printed 10\% row is \$27,555.85 below the value implied by the preceding price-only pattern. Cent rounding cannot account for the difference. The table labels both the printed 10\% row and the 30\% row as having the same incremental life-years and QALYs as the base case, so a changed effect does not explain the cost discontinuity on the face of the table.
+
+\newpage
+\AFVSection{Economic interpretation and limits}
+The series-implied value is an internal consistency benchmark, not a verified replacement for a TreeAge model output. The 10\% row might contain a transcription error, an undocumented concurrent cost change, or another price definition. The available supplement describes the model and sensitivity analysis but provides no executable price-scenario model that distinguishes these explanations. The result establishes a mismatch in the published table under its stated price-only interpretation; it does not establish a particular coding error or an actual negotiated drug price.
+
+Both the reported and series-implied 10\% incremental costs are negative, while the table reports positive incremental QALYs. Thus atezolizumab remains dominant at that scenario under either figure. The baseline remains above the stated \$150,000/QALY threshold. Conditional interpolation of the reported deterministic price series would put equality near 77\% of current price, but probabilistic cost-effectiveness may use a different criterion and the model was not rerun. That interpolation does not establish a reimbursement threshold or a second defect.
+
+\begin{thebibliography}{1}
+\bibitem{li} Li B, Rong D, Lin H. Atezolizumab monotherapy as first-line treatment for non-small cell lung cancer ineligible for treatment with a platinum-containing regimen (IPSOS): a cost-effectiveness analysis in the USA. \emph{BMJ Open}. 2024;14:e083716. \href{https://doi.org/10.1136/bmjopen-2023-083716}{doi:10.1136/bmjopen-2023-083716}. See Table 3 and \href{https://bmjopen.bmj.com/content/bmjopen/14/11/e083716/DC1/embed/inline-supplementary-material-1.pdf?download=true}{online supplement}.
+\end{thebibliography}
+\end{document}

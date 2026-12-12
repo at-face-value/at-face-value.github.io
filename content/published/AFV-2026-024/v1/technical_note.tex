@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-024}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-024/}
+\begin{document}
+\AFVTitle{A \pounds180,000 gap in the discounted-cost summary for asylum move-on initiatives}
+\AFVAbstract{A UK Home Office evaluation reports real, discounted move-on costs of \pounds5.315 million and \pounds1.891 million in two financial years, but a total of \pounds7.026 million. The year figures sum to \pounds7.206 million, leaving a \pounds180,000 discrepancy that cannot arise from rounding to the nearest \pounds1,000. The published benefit--cost ratio of 1.55 correctly uses the printed total; available evidence cannot establish whether an annual figure or the total should change.}
+
+\AFVSection{Evaluation and reported result}
+The National Centre for Social Research's evaluation for the Home Office covers initiatives to ease newly recognised refugees' transition from asylum support during 2024/25--2025/26 \cite{homeoffice}. Appendix H conducts an indicative cost--benefit analysis of Home Office cash costs and monetised savings to the Home Office, local authorities and wider society. Benefits mainly reflect estimated avoided asylum accommodation days; the report explicitly cautions that attribution and a causal counterfactual are limited. Table 41 gives nominal costs of \pounds5.314 million and \pounds2.080 million, totalling \pounds7.394 million. Table 42 presents nominal and ``real, discounted costs'' by year and in total.
+
+\AFVSection{The row-total discrepancy}
+The real, discounted row in Table 42 prints the following amounts (rounded to \pounds1,000):
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Cost measure & 2024/25 & 2025/26 & Total\\
+\midrule
+Table 42, real discounted & \pounds5.315m & \pounds1.891m & \pounds7.026m\\
+Sum of displayed years & & & \pounds7.206m\\
+Difference & & & \pounds0.180m\\
+\bottomrule
+\end{tabular}
+\end{center}
+Even allowing \pounds500 rounding error in each annual amount, their sum is approximately \pounds7.205--7.207 million; a total printed as \pounds7.026 million lies near \pounds7.0255--7.0265 million. The intervals do not overlap. Table 41's nominal component and annual totals add correctly, so this finding is limited to the real, discounted row.
+
+\newpage
+\AFVSection{Headline arithmetic and two possible reconciliations}
+Table 47 carries the \pounds7.026 million cost total into its value-for-money summary. With \pounds10.890 million reported benefits, its net present value and benefit--cost ratio reproduce:
+\[
+ \pounds10.890\mathrm{m}-\pounds7.026\mathrm{m}=\pounds3.864\mathrm{m},
+ \qquad 10.890/7.026=1.54996\simeq1.55.
+\]
+If \emph{both} annual real, discounted amounts are the intended values, the cost total would be \pounds7.206 million; holding benefits fixed would give a conditional net present value of \pounds3.684 million and ratio 1.51124. If instead the printed total and 2025/26 amount are correct, the first-year amount would algebraically be \pounds5.135 million. The published material does not identify either alternative as the actual model output. A first-year digit transposition is possible but unverified. Table 48's sensitivity arithmetic also uses the printed \pounds7.026 million total, so it cannot resolve the intended annual schedule.
+
+\AFVSection{Interpretation}
+The established result is the \pounds180,000 inconsistency within Table 42, about 2.56\% of its printed cost total. No unique corrected official ratio or change in the report's value-for-money conclusion follows. Both illustrated reconciliations retain a ratio above one with published benefits held fixed. The report's broader limitations on attributing avoided accommodation costs remain separate from this arithmetic check. No underlying year-by-year real-cost worksheet was available to determine which displayed amount should be revised.
+
+\begin{thebibliography}{1}
+\bibitem{homeoffice} National Centre for Social Research. \emph{Evaluation of the Initiatives to Enhance the Move On Process}. Report for the UK Home Office; published 10 June 2026. Appendix H, Tables 41--42 and 47--48. \href{https://www.gov.uk/government/publications/evaluation-of-the-initiatives-to-enhance-the-move-on-process/evaluation-of-the-initiatives-to-enhance-the-move-on-process}{GOV.UK report}.
+\end{thebibliography}
+\end{document}

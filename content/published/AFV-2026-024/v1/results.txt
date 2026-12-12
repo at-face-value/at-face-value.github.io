@@ -1,0 +1,6 @@
+Table_42_year_sum 7206000
+Table_42_printed_total 7026000
+year_sum_minus_total 180000
+Table_47_printed_total_NPV_BCR 3864000 1.549957301451750640478223740
+conditional_if_annual_costs_correct_NPV_BCR 3684000 1.511240632805995004163197336
+conditional_if_total_and_second_year_correct_first_year 5135000

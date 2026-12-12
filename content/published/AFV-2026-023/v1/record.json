@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-023",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A 10%-price cost row does not reconcile with the other atezolizumab scenarios",
+  "work": "Li, Rong and Lin (2024), US payer cost-effectiveness analysis of atezolizumab versus chemotherapy for advanced non-small cell lung cancer.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 3 varies atezolizumab price as a fraction of current price, holding displayed incremental QALYs at 0.309 across scenarios.",
+  "reported_result": "Incremental costs are US$66,472.22 at full price, US$40,205.92 at 70%, US$22,695.06 at 50%, US$5,184.20 at 30%, and −US$39,882.51 at 10%.",
+  "reconstruction": "Each 20-percentage-point step from 70% to 50% to 30% lowers incremental cost by US$17,510.86; the full-price row fits to a cent. Extending that same price-only series to 10% yields −US$12,326.66, US$27,555.85 above the printed 10% value.",
+  "scope": "The 10%-price row fails to reconcile with the other four displayed price scenarios. Both the printed and series-implied costs are negative, so the stated dominance label remains unchanged. The cause of the different row is unidentified without the executable model.",
+  "implications": "The magnitude of cost saving at 10% price changes materially under the table-implied series, but the direction of the economic comparison does not. A deterministic threshold near a 22.97% price reduction follows conditionally by interpolating the reported rows; it is not a second established model defect or a probabilistic decision result.",
+  "limitations": "An undocumented scenario change, transcription problem or different price definition could explain the row. The TreeAge model and a unique corrected output are unavailable. The article's wording about a reduction over 30% may refer to another decision criterion. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Li et al. 2024, Table 3 and price sensitivity discussion",
+      "url": "https://doi.org/10.1136/bmjopen-2023-083716"
+    },
+    {
+      "label": "Open full text",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11574426/"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

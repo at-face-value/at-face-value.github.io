@@ -1,0 +1,5 @@
+20_point_step_USD 17510.86
+full_price_reported_vs_series 66472.22 66472.210
+10_percent_reported_vs_series -39882.51 -12326.66
+10_percent_reported_minus_series -27555.85
+both_10_percent_costs_negative True
