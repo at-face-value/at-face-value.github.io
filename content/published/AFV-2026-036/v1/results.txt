@@ -1,0 +1,9 @@
+Completers: 31753 (11374 male; 20379 female)
+QALYs per completer: 0.104914
+QALYs across completers: 3331.3192
+NHS cost across completers: GBP 4,203,740.00 = GBP 4.20374m
+Social-care cost across completers: GBP 5,245,727.60 = GBP 5.24573m
+Discussion QALY ratio: 10.104x
+Discussion NHS cost ratio: 55.665x
+Discussion social-care cost ratio: 53.567x
+Literal Discussion costs / Discussion QALYs, before intervention cost: GBP 15,300.89/QALY
