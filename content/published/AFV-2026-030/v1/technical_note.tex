@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-030}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-030/}
+\begin{document}
+\AFVTitle{Positive incremental costs contradict a vaccine evaluation's cost-saving classification}
+\AFVAbstract{A 2026 US model of an adapted COVID-19 vaccine describes vaccination as socially cost-saving and, for adults aged 65 years or older, dominant. In its national base-case Table 3, however, vaccination adds \$1.711 billion in net societal cost for the combined eligible group and \$568 million for adults aged 65 years or older, while increasing quality-adjusted life-years (QALYs). The table's positive incremental cost-effectiveness ratios support a description of cost-increasing but highly cost-effective vaccination under the study's threshold. The inconsistency concerns the stated economic classification; it does not establish an error in model inputs or reverse the study's cost-effectiveness conclusion.}
+
+\AFVSection{Claim and source}
+Yehoshua and colleagues modelled receipt of the LP.8.1-adapted Pfizer--BioNTech COVID-19 vaccine against no vaccination in the prior year \cite{yehoshua}. The base-case cost-effectiveness analysis uses a societal perspective and covers adults aged 18--64 years at high risk of severe COVID-19 and all adults aged 65 years or older. A separate scenario covers all adults aged 18 years or older. The article defines the comparison over a hypothetical one-year period, with lifetime losses from premature death discounted into that year.
+
+The abstract calls vaccination a ``cost-saving measure from the societal perspective.'' In the Results, the article calls vaccination ``dominant'' among adults aged 65 years or older, citing Table 3; its conclusion again describes societal cost savings in the eligible group \cite{yehoshua}. In a cost-effectiveness comparison, dominance here would require both additional QALYs and lower incremental net cost.
+
+\AFVSection{Reconstruction from the national base case}
+Table 3 reports the following incremental outcomes, vaccination minus no vaccination. Its indirect-cost entries are negative savings, but the combined net cost is positive in every displayed group.
+
+\begin{center}
+\small
+\begin{tabular}{p{0.27\linewidth}rrr}
+\toprule
+Population & Net societal cost & QALYs gained & Societal ICER\\
+\midrule
+Eligible 18--64 and 65+ & +\$1,711.292m & 251,630 & \$6,807/QALY\\
+Eligible 18--64 & +\$1,143.416m & 70,493 & \$16,238/QALY\\
+All 65+ & +\$567.876m & 181,137 & \$3,137/QALY\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the 65+ group, Table 3's direct-cost increase of \$1,459,722,636 and indirect-cost saving of \$891,846,703 sum exactly to \$567,875,933 in additional net societal cost. For the combined group, \$3,858,077,769 minus \$2,146,785,914 is approximately \$1,711,291,854; the one-dollar difference is immaterial rounding in printed components. The displayed 65+ cost and QALYs yield \$3,135 per QALY, close to the reported \$3,137, consistent with unreported input precision. These positive ratios corroborate the positive-cost interpretation.
+
+\newpage
+\AFVSection{Alternate scopes and economic meaning}
+The broader all-adult scenario in Table 4 also has positive net societal incremental cost (\$2.214 billion) and a positive \$8,008/QALY ratio. Changing from the societal to payer perspective raises the base-case incremental cost and likewise does not produce dominance. Table 5's separate budget-impact analysis for a hypothetical one-million-member plan shows a small negative societal net cost (\$5,754) for its 65+ subgroup. That different plan-scale result cannot reconcile the national Table 3 statement, which expressly cites Table 3. Avoided treatment and productivity costs are real modelled savings, but do not exceed vaccination-related costs in the national base case.
+
+The appropriate reading of Table 3 is cost-increasing and health-improving vaccination. Its reported societal ratios, \$3,137--\$16,238 per QALY across the displayed groups, are far below the article's stated \$50,000/QALY reference threshold. The cost-saving and dominance labels overstate the modelled net economic outcome, while the article's narrower ``highly cost-effective'' conclusion remains supported by its reported ratios. This check uses published aggregate outputs; it does not independently validate vaccine effectiveness, costs, model structure, uncertainty or actual population outcomes.
+
+\begin{thebibliography}{1}
+\bibitem{yehoshua} Yehoshua A, Di Fusco M, Rudolph AE, et al. Cost-effectiveness, public health impact, and budget impact of receipt of Pfizer--BioNTech COVID-19 vaccine, LP.8.1-adapted, 2025/2026 formula among adults aged 18 years and older at high risk for severe outcomes from COVID-19 in the United States. \emph{Journal of Medical Economics}. 2026;29(1):1027--1045. \href{https://doi.org/10.1080/13696998.2026.2644761}{doi:10.1080/13696998.2026.2644761}. Abstract, Methods, Tables 3--5 and Conclusion.
+\end{thebibliography}
+\end{document}
+

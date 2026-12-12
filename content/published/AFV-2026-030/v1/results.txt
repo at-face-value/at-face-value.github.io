@@ -1,0 +1,5 @@
+FDA combined: direct=+3,858,077,769; indirect=-2,146,785,914; total=+1,711,291,854; QALYs=+251,630; printed societal ICER=$6,807/QALY; displayed-cell ratio=$6,800.83/QALY
+FDA 18-64 high risk: direct=+2,398,355,132; indirect=-1,254,939,211; total=+1,143,415,922; QALYs=+70,493; printed societal ICER=$16,238/QALY; displayed-cell ratio=$16,220.28/QALY
+FDA 65+: direct=+1,459,722,636; indirect=-891,846,703; total=+567,875,933; QALYs=+181,137; printed societal ICER=$3,137/QALY; displayed-cell ratio=$3,135.06/QALY
+Table 4 ACIP all adults 18+: societal cost=+2,214,075,137; printed ICER=$8,008/QALY
+Table 5 hypothetical 1-million-member plan, 65+: societal net cost=-5,754 (separate BIA)
