@@ -1,0 +1,20 @@
+"""Independent arithmetic on Oregon IBR BCA packet Tables 4-1 and 5-9."""
+from decimal import Decimal as D
+
+detail_time = sum(map(D, ("13943.6", "1720.1", "695.2")))
+summary_time = D("17712.4")
+other_undiscounted = list(map(D, ("518.1", "-194.0", "1530.6", "115.6", "246.4", "418.8", "110.0", "4218.8", "1068.7")))
+printed_total = D("24392.0")
+pv_components = list(map(D, ("2513.5", "79.9", "74.1", "239.7", "37.1", "53.1", "76.7", "20.4", "863.4", "66.7")))
+print('detailed travel time', detail_time)
+print('summary travel time less detailed', summary_time-detail_time)
+print('summary component sum', summary_time+sum(other_undiscounted))
+print('summary component sum less total', summary_time+sum(other_undiscounted)-printed_total)
+print('component sum with detailed time', detail_time+sum(other_undiscounted))
+print('PV component sum', sum(pv_components))
+print('PV NPV', D('4024.4')-D('2846.2'))
+print('PV BCR', D('4024.4')/D('2846.2'))
+assert detail_time == D('16358.9')
+assert summary_time+sum(other_undiscounted)-printed_total == D('1353.4')
+assert abs(detail_time+sum(other_undiscounted)-printed_total) == D('0.1')
+assert (D('4024.4')/D('2846.2')).quantize(D('0.01')) == D('1.41')

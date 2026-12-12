@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-049}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-049/}
+\begin{document}
+\AFVTitle{An interstate-bridge benefit summary overstates its undiscounted travel-time row by \$1.35 billion}
+\AFVAbstract{The Interstate Bridge Replacement Program's August 2025 benefit--cost report lists \$17,712.4 million of undiscounted travel-time savings in its summary, but \$16,358.9 million in its detailed travel-time table. The summary's printed benefit components exceed its stated total by almost exactly the same amount. Substituting the detailed figure reconciles that total within displayed rounding. The discrepancy concerns a reported component row; the discounted benefit--cost ratio of 1.41 reproduces, and no change to the investment conclusion is established.}
+
+\AFVSection{Published claim and source}
+The Interstate Bridge Replacement Program's \emph{Benefit-Cost Analysis STIP Report}, attached to an October 2025 Oregon Transportation Commission packet, evaluates the Build case against No Build over the 2033--2062 operating period in constant 2021 US dollars \cite{bca}. Its Table 4-1 (report p.~12) reports \$24,392.0 million in undiscounted total benefits. Within that total, it lists \$17,712.4 million in undiscounted travel-time savings. The corresponding present-value (PV) figures are \$4,024.4 million total benefits and \$2,513.5 million travel-time savings. Table 4-1 reports PV costs of \$2,846.2 million, net present value of \$1,178.2 million and a benefit--cost ratio (BCR) of 1.41.
+
+Section 5.3.2 identifies Table 5-9 (report p.~25) as the account of generalized travel-time savings. That table separates auto, truck and bus/light-rail transit savings. It reports \$16,358.9 million in undiscounted savings and the same \$2,513.5 million PV savings as Table 4-1 \cite{bca}.
+
+\AFVSection{Reconstruction}
+The three undiscounted categories in Table 5-9 add exactly to its stated total:
+\[
+13{,}943.6+1{,}720.1+695.2=16{,}358.9\quad\text{(million 2021 dollars).}
+\]
+This is \$1,353.5 million below the Table 4-1 travel-time row. Adding all ten printed undiscounted benefit rows in Table 4-1 gives \$25,745.4 million, or \$1,353.4 million more than its stated \$24,392.0 million total. The \$0.1 million difference between those gaps is consistent with rounding of displayed components.
+
+\begin{center}\small
+\begin{tabular}{p{0.67\linewidth}r}
+\toprule
+Undiscounted quantity & \$ million\\
+\midrule
+Table 4-1 travel-time row & 17,712.4\\
+Table 5-9 auto + truck + transit & 16,358.9\\
+Difference between travel-time entries & 1,353.5\\
+Sum of Table 4-1 benefit rows as printed & 25,745.4\\
+Table 4-1 reported total benefits & 24,392.0\\
+Sum using Table 5-9 travel-time figure & 24,391.9\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The detailed travel-time value therefore reconciles the summary's component arithmetic to within \$0.1 million. The PV component rows sum to \$4,024.6 million, within \$0.2 million of the stated PV total, compatible with one-decimal display rounding across ten rows. The authors' PV result reproduces from their totals: $4{,}024.4-2{,}846.2=1{,}178.2$ million and $4{,}024.4/2{,}846.2=1.414$, displayed as a BCR of 1.41.
+
+\AFVSection{Economic interpretation and limits}
+The \$1,353.5 million difference is 8.3\% of detailed undiscounted travel-time savings and 5.5\% of stated total undiscounted benefits. It materially changes the reported composition of benefits. A broader, unlabeled summary category or a different model run could in principle explain the row, but neither is identified in the report. The identical PV travel-time entries and close reconciliation of the total with Table 5-9 favor a summary-row reporting discrepancy. The available tables do not identify the model-stage cause or justify changing the underlying annual cash flows.
+
+The discounted BCR, which the report uses to judge economic value, is reproduced. This check does not establish a reversal of the report's positive BCR, a changed project ranking, or a different funding decision. Table 4-1 also shows negative undiscounted but positive PV operations-and-maintenance/repair savings. Section 5.3.1 and Table 5-7 explain that early No-Build bridge rehabilitation costs can produce this sign change; it is not a separate discrepancy. No applicable public correction to the cited packet was found by 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{bca} Interstate Bridge Replacement Program. \emph{Benefit-Cost Analysis STIP Report}. August 2025, Tables 4-1 and 5-9, and \S\S5.3.1--5.3.2. Attachment 01 to Oregon Transportation Commission, October 2025 STIP amendment packet. \href{https://www.oregon.gov/odot/Get-Involved/OTCSupportMaterials/Agenda_C_IBR_STIP_Amendment_PACKET.pdf}{Official packet PDF}.
+\end{thebibliography}
+\end{document}

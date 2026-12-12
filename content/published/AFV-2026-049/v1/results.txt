@@ -1,0 +1,8 @@
+detailed travel time 16358.9
+summary travel time less detailed 1353.5
+summary component sum 25745.4
+summary component sum less total 1353.4
+component sum with detailed time 24391.9
+PV component sum 4024.6
+PV NPV 1178.2
+PV BCR 1.413955449371091279600871337

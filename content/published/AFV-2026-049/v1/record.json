@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-049",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "An interstate-bridge benefit summary overstates its undiscounted travel-time row by $1.35 billion",
+  "work": "Interstate Bridge Replacement Program, August 2025 Benefit-Cost Analysis STIP Report in Oregon Transportation Commission October 2025 packet, Tables 4-1 and 5-9.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 4-1 reports $17,712.4 million undiscounted travel-time savings within $24,392.0 million undiscounted total benefits, in constant 2021 dollars.",
+  "reported_result": "Table 5-9's auto, truck and transit travel-time components sum to $16,358.9 million undiscounted; both tables give the same $2,513.5 million discounted travel-time result.",
+  "reconstruction": "The summary travel-time row exceeds the detailed total by $1,353.5 million. All Table 4-1 undiscounted benefit rows sum to $25,745.4 million, $1,353.4 million above its total. Substituting the detailed time figure gives $24,391.9 million, within $0.1 million of the total. The discounted BCR $4,024.4m/$2,846.2m=1.41396 reproduces 1.41.",
+  "scope": "The evidence supports an undiscounted summary-row reporting discrepancy. A broader unlabelled category or separate run remains conceivable, but neither is identified and the detailed value reconciles the total. No change to underlying annual cashflows is inferred.",
+  "implications": "The discrepancy materially changes the composition of reported undiscounted benefits. The present-value benefit total, NPV and decision BCR reproduce; no project ranking or funding decision reversal is established.",
+  "limitations": "The source is the August 2025 report attached to the October 2025 packet, not a later cost estimate. No calculation workbook or applicable correction was found in bounded public searches. The O&M undiscounted/PV sign difference is explained by timing and is not part of this finding. No substantive author response was verified; the official PDF is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Oregon Transportation Commission packet, attached IBR BCA, Table 4-1 p.12 and Table 5-9 p.25",
+      "url": "https://www.oregon.gov/odot/Get-Involved/OTCSupportMaterials/Agenda_C_IBR_STIP_Amendment_PACKET.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
