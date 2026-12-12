@@ -1,0 +1,16 @@
+Malaysia / MYR
+  Table reference minus biosimilar = 215,993,088
+  Annual-impact sum minus Table total = +0
+  Figure 2 stated base case = 198,014,840
+  Discussion/Conclusions approximate = 198,000,000
+  Table minus Figure 2 = 17,978,248 (8.32% of Table)
+  Table minus approximate narrative = 17,993,088 (8.33% of Table)
+  Figure 2 minus approximate narrative = 14,840
+Thailand / THB
+  Table reference minus biosimilar = 44,879,102,759
+  Annual-impact sum minus Table total = -1
+  Figure 2 stated base case = 36,914,953,460
+  Discussion/Conclusions approximate = 35,500,000,000
+  Table minus Figure 2 = 7,964,149,299 (17.75% of Table)
+  Table minus approximate narrative = 9,379,102,759 (20.90% of Table)
+  Figure 2 minus approximate narrative = 1,414,953,460
