@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-032",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "Scenario net benefits exceed the bounds implied by unchanged costs and QALYs",
+  "work": "Liu et al. (2025), first-line recurrent or metastatic head-and-neck cancer cost-effectiveness analysis in China.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 4 scenario 2 changes pembrolizumab duration but reports +$402,123.92 INMB for finotonlimab plus chemotherapy against cetuximab plus chemotherapy, although both arms retain their base-case costs and QALYs.",
+  "reported_result": "The +$402,123.92 scenario-2 INMB, repeated in the Results, contrasts with the base-case +$4,746.03 for the unchanged pair. Two pembrolizumab comparisons also receive positive INMBs.",
+  "reconstruction": "At the stated $12,296.70–$36,890.10/QALY range, allowing both-arm cost and QALY rounding, unchanged finotonlimab versus cetuximab costs and QALYs imply only +$4,974.26 to +$15,795.37. The two pembrolizumab comparisons imply negative pairwise INMBs throughout the range.",
+  "scope": "The Table 4 scenario net benefits conflict with its reported outcomes and threshold. Scenario 4 also uses base-case cetuximab NMB as a subtraction reference despite a within-scenario column label. One scenario-table issue family is counted.",
+  "implications": "Two pairwise scenario-2 comparisons change sign under the displayed outcomes, but finotonlimab remains favorable over cetuximab and no reversal of the preferred treatment is established.",
+  "limitations": "The underlying model, clinical inputs, uncertainty and cause of the reporting conflict were not independently reconstructed. Scenario-4 within-table subtraction is not a uniquely corrected model INMB. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Liu et al. 2025, Methods §2.5, Results §3.5, Tables 3–4",
+      "url": "https://doi.org/10.3389/fphar.2025.1644426"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

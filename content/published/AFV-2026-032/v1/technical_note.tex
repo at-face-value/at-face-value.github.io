@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-032}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-032/}
+\begin{document}
+\AFVTitle{Scenario net benefits exceed the bounds implied by unchanged costs and QALYs}
+\AFVAbstract{A Chinese cost-effectiveness analysis of treatments for recurrent or metastatic head and neck cancer reports an incremental net monetary benefit (INMB) of \$402,123.92 for finotonlimab plus chemotherapy versus cetuximab plus chemotherapy in a scenario that changes only pembrolizumab duration. The two relevant arms retain their base-case costs and quality-adjusted life-years (QALYs). Across the article's entire stated willingness-to-pay range, and allowing for displayed-value rounding, those outcomes imply an INMB between \$4,974 and \$15,795. Two other scenario comparisons report positive INMBs where their outcomes imply negative values. Finotonlimab's favorable pairwise sign remains; a revised model result is not established.}
+
+\AFVSection{Economic claim and source}
+Liu and colleagues compared first-line regimens for recurrent or metastatic head and neck cancer from a Chinese healthcare perspective over twenty years \cite{liu}. Their Tables 3 and 4 present per-person costs, QALYs, incremental cost-effectiveness ratios (ICERs), net monetary benefits and INMBs against cetuximab plus chemotherapy. The Methods value a QALY at one to three times China's 2023 GDP per capita, \$12,296.70--\$36,890.10. Section 2.5 defines scenario 2 as extending \emph{pembrolizumab} treatment by three months.
+
+Despite that change, Tables 3 and 4 display exactly the same costs, QALYs and ICER for finotonlimab plus chemotherapy and cetuximab plus chemotherapy: \$30,588.90 and 1.42 QALYs versus \$30,521.52 and 1.00 QALYs. Scenario 2 nevertheless changes their reported pairwise INMB from +\$4,746.03 to +\$402,123.92. Section 3.5 repeats the latter number in prose. The scenario 2 net monetary benefit cells subtract to +\$402,123.92, so the conflict extends beyond one isolated INMB cell.
+
+\AFVSection{Independent reconstruction}
+For intervention $i$ against cetuximab plus chemotherapy $c$, the article's framework gives
+\[\operatorname{INMB}_{i:c}(\lambda)=\lambda(Q_i-Q_c)-(C_i-C_c),\]
+where $\lambda$ is willingness to pay per QALY. For the unchanged pair, the displayed differences are $\Delta C=\$67.38$ and $\Delta Q=0.42$. At the range endpoints these give about \$5,097 and \$15,426. Allowing both arm costs nearest-cent rounding and both QALYs nearest-hundredth rounding expands the attainable interval to \$4,974.26--\$15,795.37. The reported \$402,123.92 would require about \$957,598 per QALY at the displayed differences, outside the stated range.
+
+\newpage
+\begin{center}\footnotesize
+\begin{tabular}{p{0.40\linewidth}rrr}
+\toprule
+Scenario 2 arm versus cetuximab & Reported INMB & Bound from outcomes & Pairwise sign\\
+\midrule
+Finotonlimab plus chemotherapy & +\$402,123.92 & +\$4,974 to +\$15,795 & positive\\
+Pembrolizumab & +\$199,318.96 & -\$19,004 to -\$12,609 & negative\\
+Pembrolizumab plus chemotherapy & +\$115,768.18 & -\$34,057 to -\$29,384 & negative\\
+\bottomrule
+\end{tabular}\end{center}
+
+The bounds include every threshold in the stated interval and independent rounding of both arms. The pembrolizumab ICERs printed in Table 4, \$93,722 and \$215,139 per QALY, also exceed every stated threshold. Thus the two positive INMB signs do not follow from the displayed scenario outcomes. This is a pairwise comparison result, not evidence that the preferred regimen changes.
+
+\AFVSection{Related table convention and limits}
+In scenario 4, Table 4's last column is headed ``INMB vs cetuximab-chemo,'' but its entries use the \emph{base-case} cetuximab net monetary benefit of -\$18,488.13 as the subtraction reference. For example, the displayed finotonlimab NMB -\$19,361.82 minus that base-case reference yields the printed -\$873.69. Subtracting the \emph{scenario 4} cetuximab NMB -\$20,746.20 instead yields +\$1,384.38. This identifies a different comparator convention, not a uniquely corrected scenario INMB: the scenario 4 NMBs also require reconciliation with their displayed costs, QALYs and threshold. It is part of the same scenario-table issue family.
+
+The scenario 2 conflict remains under either comparator convention because both relevant non-pembrolizumab arms are unchanged, and their scenario NMB difference is the reported \$402,123.92. At the article's thresholds the printed costs and QALYs still favor finotonlimab over cetuximab on pairwise net benefit. Neither the underlying model outputs, clinical inputs, uncertainty nor the cause of the table conflict was independently reconstructed. No reversal of the article's preferred-treatment conclusion follows.
+
+\begin{thebibliography}{1}
+\bibitem{liu} Liu Y, et al. Cost-effectiveness analysis of first-line treatments for recurrent or metastatic head and neck cancer in China: an economic evaluation based on network meta-analysis. \emph{Frontiers in Pharmacology}. 2025;16:1644426. \href{https://doi.org/10.3389/fphar.2025.1644426}{doi:10.3389/fphar.2025.1644426}. Methods \S2.5, Results \S3.5, Tables 3--4.
+\end{thebibliography}
+\end{document}

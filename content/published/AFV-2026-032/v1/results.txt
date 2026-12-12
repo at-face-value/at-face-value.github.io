@@ -1,0 +1,6 @@
+finotonlimab plus chemotherapy: delta_cost=67.38, displayed_delta_qaly=0.42, INMB_bounds=[4974.26, 15795.37], reported=402123.92
+finotonlimab implied_WTP_at_displayed_QALY=957598.33
+pembrolizumab: delta_cost=21831.88, displayed_delta_qaly=0.24, INMB_bounds=[-19003.65, -12609.34], reported=199318.96
+pembrolizumab plus chemotherapy: delta_cost=36023.96, displayed_delta_qaly=0.17, INMB_bounds=[-34056.50, -29383.73], reported=115768.18
+scenario_4_within_scenario_INMB= 1384.38
+scenario_4_printed_INMB_from_base_comparator= -873.69
