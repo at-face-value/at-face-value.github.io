@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-043}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-043/}
+\begin{document}
+\AFVTitle{An 18-year rural-housing social-value ratio uses an unlabelled sensitivity cost}
+\AFVAbstract{A July 2025 evaluation of England's Rural Housing Enabler Programme reports an 18-year net present social value ratio of \pounds17.08 per \pounds1 spent on Rural Housing Enablers. That ratio reproduces using the report's Table 11 investment of \pounds1,803,479. The value is identical to Table 14's explicitly labelled higher-dwelling-cost sensitivity, while the baseline investment in Table 8 is \pounds1,423,617.45. Table 11 does not identify its 18-year column as a sensitivity. Substituting the baseline investment into the stated formula would give \pounds27.78 per \pounds1, but this is a conditional comparison, not an identified corrected model output. Both remain positive; no programme-funding decision is reassessed here.}
+
+\AFVSection{Evaluation and reported ratios}
+Jones and colleagues evaluated the Defra-funded Rural Housing Enabler (RHE) Programme for Action with Communities in Rural England (ACRE) using case studies and social return on investment (SROI) modelling \cite{report}. The model values social outcomes and investments for a ten-dwelling rural housing scheme across 3-, 5-, 18- and 28-year horizons. The report describes the 18-year model as including design, planning, construction and ten years of occupation. Benefits and costs are discounted at 3.5\% in its baseline analysis. It cautions that later benefits are not all directly attributable to RHE work and that planned maintenance and borrowing costs are outside the SROI model.
+
+Table 8 (printed p.~56) presents the baseline benefit--investment ratio (BIR). For 18 years, it reports present-value benefits of \pounds2,409,849, investment of \pounds1,423,617.45 and a BIR of 1.69. The ratio reproduces from the more precise benefit value in Table 14: $2{,}409{,}848.68/1{,}423{,}617.45=1.69276$.
+
+The next section defines net present social value (NPSV) as benefits less costs, divided by the cost of RHE input. Its Table 11 (pp.~61--62) reports an 18-year scheme-level NPSV ratio of \pounds17.08 per \pounds1 of RHE cost. It displays \pounds2,409,848 benefits, \pounds1,803,479 investment and \pounds35,500 RHE cost. The prose presents this as the 18-year model result, with no cost-sensitivity label.
+
+\newpage
+\AFVSection{Independent reconstruction and scenario trail}
+Table 14 (p.~65) explicitly tests \pounds50,000 \emph{more per dwelling unit} for ten dwellings. In its 18-year, 3.5\% column, benefits remain \pounds2,409,848.68 and investment is \pounds1,803,479.00, yielding a BIR of $2{,}409{,}848.68/1{,}803{,}479=1.33622$, reported as 1.34. The higher investment differs from Table 8's baseline by \pounds379,861.55 after discounting. The same investment appears in Table 11, without a scenario label.
+
+\begin{center}\small
+\begin{tabular}{p{0.39\linewidth}rrr}
+\toprule
+18-year calculation & Table 8 baseline & Table 11 NPSV & Table 14 cost sensitivity\\
+\midrule
+PV benefits, \pounds & 2,409,849 & 2,409,848 & 2,409,848.68\\
+PV investment, \pounds & 1,423,617.45 & \textbf{1,803,479} & \textbf{1,803,479.00}\\
+BIR & 1.69 & --- & 1.34\\
+NPSV/RHE cost & --- & \pounds17.08:\pounds1 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Table 11's figure is internally arithmetical: $(2{,}409{,}848-1{,}803{,}479)/35{,}500=17.0808$. Holding its definition, benefits and RHE denominator fixed but inserting Table 8's baseline investment gives $(2{,}409{,}848.68-1{,}423{,}617.45)/35{,}500=27.7812$. That \pounds27.78 comparison is conditional; the unpublished SROI workbook may distinguish model definitions not disclosed in these tables.
+
+\AFVSection{Interpretation and limits}
+Table 11's 3- and 5-year investments match the baseline Table 8 values, and its 18-year prose does not describe a higher construction-cost scenario. An intentionally conservative 18-year presentation or an omitted scenario label could explain the choice, but readers cannot identify it from Table 11. The exact match to Table 14's labelled sensitivity investment supports a reporting incompatibility. It does not establish that either BIR, the underlying model, or programme decisions are wrong. The difference changes the reported scheme-level NPSV ratio by 10.70 units under the conditional baseline comparison; both ratios remain positive. No public workbook or applicable correction was found as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{report} Jones D, Kubinakova K, Powell J, Clarke K, Hobson J, Tyson P. \emph{Evaluation of the Defra-funded Rural Housing Enabler Programme}. Final report, July 2025. Countryside and Community Research Institute and EAP Research Consultancy for ACRE. \href{https://acre.org.uk/wp-content/uploads/CCRI-EAP-ACRE-RHE-final-report-revised-version-July-2025.pdf}{Official report PDF}, Tables 8, 11 and 14, pp.~56, 61--62, 65.
+\end{thebibliography}
+\end{document}
