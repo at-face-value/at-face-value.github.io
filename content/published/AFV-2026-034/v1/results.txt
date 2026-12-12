@@ -1,0 +1,7 @@
+Table 5 ICER-implied incremental QALY: 0.21272765
+Reconstructed INMB at stated WTP: $58.29
+Reconstructed INHB at stated WTP: 0.001532 QALY
+Table 5 printed INMB / INHB: $58.29 / 0.002 QALY
+Abstract printed INMB / INHB: $1852.49 / 0.05 QALY
+Incremental QALY needed for abstract INMB with Table 5 cost: 0.259891
+Abstract INMB divided by Table 5 INMB: 31.78

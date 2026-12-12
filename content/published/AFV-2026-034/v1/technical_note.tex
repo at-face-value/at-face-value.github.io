@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-034}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-034/}
+\begin{document}
+\enlargethispage{3\baselineskip}
+\AFVTitle{Abstract net benefits conflict with the gastric cancer base case}
+\AFVAbstract{For a China gastric cancer base case, Lang and colleagues report incremental net monetary and health benefits of \$1,852.49 and 0.05 QALYs in the abstract, versus \$58.29 and 0.002 QALYs in Table 5. The published cost, ICER and threshold reproduce the table values. The central cost-effectiveness classification remains positive but marginal; the reason for the abstract's different values is unknown.}
+
+\AFVSection{Economic claim and source}
+Lang and colleagues compared tislelizumab plus chemotherapy with placebo plus chemotherapy as first-line treatment for advanced gastric or gastroesophageal junction adenocarcinoma from Chinese and US healthcare perspectives \cite{lang}. For the China overall base case, the abstract reports an incremental cost-effectiveness ratio (ICER) of \$37,768.48 per quality-adjusted life-year (QALY) at a \$38,042.49 willingness-to-pay threshold, with incremental net health benefit (INHB) of 0.05 QALYs and incremental net monetary benefit (INMB) of \$1,852.49.
+
+Table 5 and Section 3.1 retain that ICER and threshold but report INHB of 0.002 QALYs and INMB of \$58.29. The table gives incremental cost \$8,034.40 and QALYs rounded to 0.21. The Methods define $\operatorname{INMB}(\lambda)=\lambda\Delta Q-\Delta C$ and $\operatorname{INHB}(\lambda)=\Delta Q-\Delta C/\lambda$.
+
+\AFVSection{Independent reconstruction}
+Cost and ICER recover the unrounded effect: $\Delta Q=\$8{,}034.40/(\$37{,}768.48/\mathrm{QALY})=0.21272765$ QALYs. At $\lambda=\$38{,}042.49/\mathrm{QALY}$,
+\[
+\operatorname{INMB}=\lambda\Delta Q-\Delta C=\$58.29,
+\qquad \operatorname{INHB}=\operatorname{INMB}/\lambda=0.001532\ \mathrm{QALYs}.
+\]
+This reproduces Table 5 and Section 3.1. The abstract's \$1,852.49 INMB would require about 0.259891 QALYs with the table's cost and threshold, beyond rounding of 0.21 and incompatible with the ICER.
+
+\begin{center}\footnotesize
+\begin{tabular}{p{0.39\linewidth}rrr}
+\toprule
+China overall base case & Abstract & Table 5 and Results & Reconstructed\\
+\midrule
+ICER (\$/QALY) & 37,768.48 & 37,768.48 & 37,768.48\\
+INHB (QALYs) & 0.05 & 0.002 & 0.001532\\
+INMB (\$) & 1,852.49 & 58.29 & 58.29\\
+\bottomrule
+\end{tabular}\end{center}
+
+\AFVSection{Economic interpretation and limits}
+The abstract's two values are mutually coherent: \$1,852.49 divided by \$38,042.49 is about 0.049 QALYs. They conflict with Table 5's cost, ICER and net benefits. An earlier calculation or transcription might explain the discrepancy, but the article documents neither. No relevant correction was found as of 12 December 2026.
+
+The reconstructed INMB is positive, preserving the central threshold classification, but the margin is \$58.29 rather than \$1,852.49. The clinical inputs, full model and uncertainty analysis were not reproduced. This is a reporting discrepancy, not a demonstrated model error.
+
+\begingroup\footnotesize
+\begin{thebibliography}{1}
+\bibitem{lang} Lang W, Ai Q, Zhang W, Jiang Q, He Y, Ouyang M. Cost-effectiveness analysis of tislelizumab plus chemotherapy versus placebo plus chemotherapy as first-line treatment for advanced gastric or gastroesophageal junction adenocarcinoma: perspectives from the United States and China. \emph{Front Pharmacol}. 2024;15:1461571. \href{https://doi.org/10.3389/fphar.2024.1461571}{doi:10.3389/fphar.2024.1461571}.
+\end{thebibliography}
+\endgroup
+\end{document}

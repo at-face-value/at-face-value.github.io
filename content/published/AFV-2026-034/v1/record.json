@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-034",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Abstract net benefits conflict with the gastric cancer base case",
+  "work": "Lang et al. (2024), first-line tislelizumab plus chemotherapy cost-effectiveness analysis for advanced gastric or gastroesophageal junction cancer.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The China overall base-case abstract reports INMB $1,852.49 and INHB 0.05 QALY at $38,042.49/QALY, with ICER $37,768.48/QALY.",
+  "reported_result": "For the same China base case, Table 5 and Results report INMB $58.29 and INHB 0.002 QALY, retaining the abstract's ICER and threshold.",
+  "reconstruction": "Table 5 incremental cost $8,034.40 divided by ICER $37,768.48 implies 0.21272765 QALY. At the stated threshold INMB is $58.29 and INHB is 0.001532 QALY, reproducing Table 5. The abstract INMB requires about 0.259891 QALY at the same cost and threshold.",
+  "scope": "The abstract net-benefit pair is internally consistent but incompatible with the published base-case cost, ICER and table values. It overstates the reported positive monetary margin by about 31.8 times.",
+  "implications": "The central threshold classification remains positive, though the reported margin is much narrower. No preferred-treatment or policy reversal follows.",
+  "limitations": "Clinical inputs, full model and uncertainty were not reconstructed; the cause of the abstract discrepancy is unknown. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Lang et al. 2024, abstract, Methods, Results §3.1 and Table 5",
+      "url": "https://doi.org/10.3389/fphar.2024.1461571"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
