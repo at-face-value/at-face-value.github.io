@@ -1,0 +1,9 @@
+Non-strongly-dominated: ['Current pre-entry CXR', 'AI-assisted CXR', 'IGRA 6H', 'IGRA 4R', 'IGRA 3HP DOT']
+Displayed lower convex frontier: ['Current pre-entry CXR', 'IGRA 4R', 'IGRA 3HP DOT']
+CXR to 4R ICER, $/QALY: 858.1560283687943262411347518
+6H minus CXR-to-4R line, $: 0.6872340425531914893617021
+6H above CXR-to-4R line under display rounding, $: 0.5014184397163120567375886 0.8730496453900709219858156
+4R to 3HP DOT ICER, $/QALY: 28833.33333333333333333333333
+CXR to 4R interval under display rounding, $/QALY: 851.5901060070671378091872792 864.7686832740213523131672598
+Results prose CXR to 4R ICER, $/QALY: 537
+3HP DOT preferred at $50,000/QALY:  True

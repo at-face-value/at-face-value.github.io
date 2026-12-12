@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-054",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Four-month rifampicin lies on the screening frontier",
+  "work": "Kowada, BMJ Open 2026;16:e112006, DOI 10.1136/bmjopen-2025-112006, Results/Figure 2 p.4 and Table 1 p.5.",
+  "outcome": "method_discrepancy",
+  "claim": "Table 1 labels IGRA with 4R extendedly dominated by 6H and reports a local $371/QALY ratio; Results call 4R next-best but give $537/QALY versus current pre-entry CXR.",
+  "reported_result": "The paper favors IGRA with 3HP under direct observation at a $50,000/QALY threshold and compares it incrementally with 4R in Results and Figure 2.",
+  "reconstruction": "A lower-convex-hull calculation over all eleven printed cost/QALY pairs gives current CXR→IGRA 4R→IGRA 3HP DOT. At 6H's QALYs, the CXR-to-4R line costs $146.913, $0.687 below 6H; even worst displayed rounding leaves 6H at least $0.501 above. Printed CXR-to-4R costs/QALYs imply $858.16/QALY, with $851.59–$864.77 rounding interval excluding Results $537.",
+  "scope": "The 4R Table 1 dominance label conflicts with the displayed efficiency frontier and with the article's own prose/Figure 2. The $537 prose ICER is incompatible with the displayed base-case pair. The $371 value is an adjacent-row ratio, not a frontier ICER; model internals were not recalculated.",
+  "implications": "Table 1 alone could lead a reader to discard an efficient intermediate strategy. The deterministic $50,000/QALY preference for 3HP DOT remains, and no funding or policy reversal follows from the checked cells.",
+  "limitations": "Undisplayed model precision could reconcile the separately reported 4R-to-3HP DOT ratio, which is not challenged. Full Markov or probabilistic model results were not audited. No applicable correction or substantive author response was verified by 13 December 2026; source PDF is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Kowada 2026 final BMJ Open article",
+      "url": "https://doi.org/10.1136/bmjopen-2025-112006"
+    },
+    {
+      "label": "Publisher PDF, Results p.4 and Table 1 p.5",
+      "url": "https://bmjopen.bmj.com/content/bmjopen/16/5/e112006.full.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
