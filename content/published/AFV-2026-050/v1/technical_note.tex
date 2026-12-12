@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-050}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-050/}
+\begin{document}
+\AFVTitle{Two per-patient cost bases are unbridged in a Chilean prehabilitation appraisal}
+\AFVAbstract{A five-year hospital budget-impact analysis reports CLP\,435,500 as the cost per patient of its prehabilitation programme in Table 2, but uses CLP\,243,158 per patient and CLP\,92.4 million annually for 380 patients in Table 3 and the abstract. Each table is internally coherent; the article does not state which services or accounting items explain the CLP\,192,342 per-patient difference. The published CLP\,16.66 million annual net benefit follows from Table 3. Applying the full Table 2 bundle to all 380 patients would instead produce a negative cash flow, but that is a conditional comparison, not a corrected model result. The hospital's financial conclusion cannot be resolved from the reported cost bases alone.}
+
+\AFVSection{Reported programme costs}
+Berr\'ios-Arvey and colleagues project the financial viability of a trimodal prehabilitation programme for elective oncologic surgery at a Chilean public hospital \cite{berrios}. Their hospital-perspective analysis assumes 380 participants annually for five years, reports 2025 Chilean pesos (CLP), and discounts at 10\%. Table 2 is headed ``Resource utilization and cost per patient in the trimodal prehabilitation program.'' Its unit costs are described as derived from institutional salary scales and allocated overhead.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Table 2 service & Sessions per patient & CLP per session & CLP per patient\\
+\midrule
+Exercise training & 15 & 18,500 & 277,500\\
+Nutrition & 6 & 16,000 & 96,000\\
+Psychological support & 3 & 14,000 & 42,000\\
+Initial multidisciplinary assessment & 1 & 20,000 & 20,000\\
+\midrule
+Full reported bundle & & & \textbf{435,500}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The four products sum exactly to the Table 2 total. Table 3, labelled the annual budget impact of the programme, instead reports CLP\,243,158 cost per patient and CLP\,92,400,000 total annual programme cost. The latter divided by 380 is CLP\,243,157.895, which explains its rounded unit cost. The abstract and Methods likewise use CLP\,92.4 million annual operating cost. The two labelled per-patient programme costs differ by CLP\,192,342, or 44.2\% of the Table 2 bundle.
+
+\AFVSection{Published cash flow and conditional comparison}
+Table 3 estimates CLP\,287,000 savings per patient. Its annual financial result reproduces:
+\begin{equation*}
+380(287{,}000)-92{,}400{,}000
+=109{,}060{,}000-92{,}400{,}000
+=\mathrm{CLP}\,16{,}660{,}000.
+\end{equation*}
+Table 4's displayed discounted cash flows sum to its reported five-year NPV of CLP\,38,382,700. Thus the positive financial result is arithmetically consistent with the lower Table 3 cost basis.
+
+\newpage
+If all 380 annual participants instead incur the Table 2 bundle at its printed cost, with published savings held fixed, the resulting amounts are
+\begin{equation*}
+\begin{aligned}
+\text{annual cost}&=380(435{,}500)=\mathrm{CLP}\,165{,}490{,}000,\\
+\text{annual net}&=109{,}060{,}000-165{,}490{,}000=-\mathrm{CLP}\,56{,}430{,}000.
+\end{aligned}
+\end{equation*}
+Using the stated CLP\,24,773,549 initial investment and five end-of-year flows at 10\% gives a \emph{conditional} NPV of approximately $-\mathrm{CLP}\,238.69$ million. This tests the importance of the cost-basis choice. It does not establish that the published model should use Table 2 without other adjustments.
+
+\AFVSection{Accounting alternatives and implication}
+A narrower incremental operating budget could exclude existing staff capacity, deliver fewer sessions, or allocate overhead differently from a gross service bundle. Such a distinction might reconcile the two figures. The article does not specify that distinction or provide a cost bridge: the Methods describe annual programme cost as including personnel, operations and allocated overhead, while Table 2's footnote also invokes salary and overhead. Both tables label their entries as programme cost per patient, and the 380 in Table 3 is the number treated, not a pre-uptake eligible population. The initial capital outlay is separately included in the cash flow and does not explain the annual CLP\,73.09 million difference between applying the two unit costs to 380 patients.
+
+The earlier feasibility document linked by the article uses a different revenue, uptake and cash-flow structure \cite{zenodo}. It cannot identify which final-article cost basis governs the hospital projection. The evidence therefore establishes a material reporting incompatibility in the unit-cost basis, while leaving the actual incremental hospital cost and the financial-viability conclusion unresolved. A cost bridge or underlying model would be needed to adjudicate them. The analysis is a projection rather than observed hospital savings; the conditional calculation holds its estimated savings constant. A targeted DOI/title and correction search found no applicable notice as of 13 December 2026.
+
+\begin{thebibliography}{2}
+\bibitem{berrios} Berr\'ios-Arvey H, Landaeta S\'anchez D, D\'iaz Canales F, et al. \href{https://doi.org/10.1186/s12962-026-00745-w}{Institutional budget impact and financial viability of a trimodal prehabilitation program in oncologic surgery: a five-year analysis in a public hospital}. \emph{Cost Effectiveness and Resource Allocation}. 2026;24:57. DOI: 10.1186/s12962-026-00745-w. Abstract, Methods, Tables 2--4. \href{https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML}{Final full text}.
+\bibitem{zenodo} Berr\'ios-Arvey H, et al. \href{https://doi.org/10.5281/zenodo.18650218}{Factibilidad de la implementaci\'on de un programa de prehabilitaci\'on trimodal en usuarios oncol\'ogicos adultos en el Hospital Regional de Talca}. Zenodo, underlying feasibility document. DOI: 10.5281/zenodo.18650218.
+\end{thebibliography}
+\end{document}
