@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-029}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-029/}
+\begin{document}
+\AFVTitle{A bus-fare wellbeing threshold counts more people than its stated transition implies}
+\AFVAbstract{A UK evaluation asks how many people would need to move from being unable to able to afford an unexpected \pounds850 expense for wellbeing benefits to lift a bus-fare-cap benefit--cost ratio (BCR) to one. Its Table 10 values a full ten-month transition at about \pounds14,862 per person, implying roughly 1,413--4,037 such transitions for the displayed benefit shortfall. Table 11 instead prints 179,981--532,230 people. Its paired BCR thresholds imply a common, unexplained factor near 0.784\% of the full transition value. The preliminary BCR of 0.71--0.90 is unaffected; actual wellbeing impact and a corrected model result are not established.}
+
+\AFVSection{The published what-if calculation}
+The Department for Transport's evaluation of the first ten months of the \pounds2 bus fare cap reports \pounds150m--\pounds189m of established monetised benefits and \pounds210m of operator reimbursement costs \cite{dft}. Its preliminary BCR is therefore approximately 0.71--0.90. The report then considers whether additional, unmeasured wellbeing benefits could bring that ratio to one or 1.5.
+
+Table 10 (p.~97) reports a 1.3-point average life-satisfaction difference between people unable and able to afford an unexpected \pounds850 expense, valuing the annual difference at \pounds17,835. The adjoining text characterises the Table 11 counts as people whose fare savings enable them to move from a No to a Yes on that financial-status question. Footnote 45 scales the life-satisfaction change to the ten-month evaluation period. Table 11 prints 179,981--532,230 people for BCR one and 1,081,142--1,433,392 for BCR 1.5.
+
+\AFVSection{Reconstructing a full transition}
+At the report's \pounds13,719 per wellbeing-adjusted life year (WELLBY), one complete 1.3-point change over ten months is
+\[
+1.3\times\pounds13{,}719\times\frac{10}{12}
+=\pounds14{,}862.25\ \text{per person}.
+\]
+Using rounded Table 9 values, the extra benefit needed for BCR one is \pounds210m minus \pounds189m--\pounds150m, or \pounds21m--\pounds60m. Dividing by \pounds14,862.25 gives the direct full-transition comparison:
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+What-if threshold & Full \pounds850-status transitions & Table 11 people\\
+\midrule
+BCR 1.0 & 1,413--4,037 & 179,981--532,230\\
+BCR 1.5 & 8,478--11,102 & 1,081,142--1,433,392\\
+\bottomrule
+\end{tabular}
+\end{center}
+The BCR 1.5 bound uses \pounds315m minus the same established benefits. These are conditional counts based on published rounded totals, not measured effects of the fare cap.
+
+\newpage
+\AFVSection{What the printed counts imply}
+The Table 11 counts for its other financial-status changes scale inversely with Table 10's distinct 1.2- and 1.4-point differences. For the BCR-one lower-count endpoint, \(179{,}981\times1.3\), \(194{,}979\times1.2\) and \(167{,}125\times1.4\) each give approximately 233,975. The authors' table thus appears to use the separate outcome differences, but with another common reduction.
+
+For a given status row, subtracting the BCR-one person count from the BCR-1.5 count cancels the established benefits. With \pounds210m displayed cost, that count difference must supply an additional \(0.5\times\pounds210m\). In the \pounds850 row this implies about \pounds116.52 per counted person, or \textbf{0.784\%} of the \pounds14,862.25 full ten-month transition. The other Table 11 rows yield the same approximate fraction. Small changes to unrounded cost inputs could alter the precise fraction, but cannot reconcile the roughly 128-fold scale gap.
+
+\AFVSection{Meaning and limits}
+An undisclosed prevalence or attenuation factor might explain the counts if they represent people exposed to a chance of moving financial-status category, or an expected fraction of the full life-satisfaction difference. In that case the table's people-required counts would have a different meaning from the adjoining description of people actually shifting from No to Yes. Neither footnote 45 nor the CBA technical annex identifies such a factor. The report also compares its counts as a share of regular bus users with survey responses reporting any positive financial effect; those responses do not measure full changes in \pounds850 affordability status.
+
+This finding is a mismatch between the published transition description and the scale implicit in the printed what-if counts. It does not assign an arithmetic cause, determine a corrected internal model, show that actual wellbeing gains suffice or fail to lift BCR above one, or overturn the preliminary BCR of 0.71--0.90.
+
+\begin{thebibliography}{1}
+\bibitem{dft} Department for Transport; Frontier Economics; SYSTRA. \emph{Evaluation of the first 10 months of the \pounds2 bus fare cap}. Final report, 2025. Tables 9--12, pp.~93--98; Annex E.5. \href{https://www.gov.uk/government/publications/evaluation-of-the-2-bus-fare-cap}{Government publication page}; \href{https://assets.publishing.service.gov.uk/media/681b355b9ef97b58cce3e4e0/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf}{current report PDF}.
+\end{thebibliography}
+\end{document}

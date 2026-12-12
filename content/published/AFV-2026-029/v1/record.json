@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-029",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A bus-fare wellbeing threshold counts more people than its stated transition implies",
+  "work": "UK Department for Transport, Frontier Economics and SYSTRA (2025), evaluation of the first ten months of the £2 bus fare cap.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The report describes Table 11 as the number of people whose fare savings enable a full No-to-Yes change in ability to afford an unexpected £850 expense, required to lift its preliminary benefit-cost ratio to one.",
+  "reported_result": "Table 11 prints 179,981–532,230 people for BCR one and 1,081,142–1,433,392 for BCR 1.5. The preliminary BCR is 0.71–0.90.",
+  "reconstruction": "Table 10 values the full 1.3-point transition at £17,835 per person-year, or £14,862.25 over ten months. The rounded £21m–£60m benefit gap to BCR one implies 1,413–4,037 full transitions. Paired BCR-one and BCR-1.5 counts imply about £116.52 per counted person, 0.784% of the full transition value.",
+  "scope": "The numerical counts embed a common unexplained attenuation or prevalence factor relative to the full transitions described in the prose and labels. An unpublished model convention could clarify intent; no uniquely corrected internal count is established.",
+  "implications": "The mismatch affects interpretation of a what-if plausibility argument about unmeasured wellbeing benefits. It does not show that actual gains do or do not lift the preliminary BCR above one, and no policy reversal is established.",
+  "limitations": "The calculations use rounded published benefit and cost totals and do not measure causal wellbeing effects. Survey responses to any positive financial effect are not the same as full affordability-status transitions. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "UK Department for Transport release page",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-2-bus-fare-cap"
+    },
+    {
+      "label": "Current 2025 report, Tables 9–12 and Annex E.5",
+      "url": "https://assets.publishing.service.gov.uk/media/681b355b9ef97b58cce3e4e0/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
