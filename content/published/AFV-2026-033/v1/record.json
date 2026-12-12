@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-033",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "A national CVRM-Box budget analysis gives incompatible five-year population totals",
+  "work": "Heijdra Suasnabar et al. (2026), Dutch CVRM-Box cost-effectiveness and budget-impact analysis.",
+  "outcome": "source_discrepancy",
+  "claim": "Methods describe 2,177,350 people as eligible nationally over five years, including 1,917,812 in year one, while Appendix 2 defines successive new eligible entrant cohorts.",
+  "reported_result": "The appendix's five national entry cohorts total 2,360,620 modeled entrants, 183,270 or 8.42% above the Methods' five-year eligible count.",
+  "reconstruction": "1,917,812 + 113,493 + 125,002 + 90,140 + 114,173 = 2,360,620. Appendix 2 calls years 2–5 new eligible and describes their subsequent cost cycles; the Results' 1,917,812 equals the first-year cohort.",
+  "scope": "The inconsistency is between published five-year population descriptions. The Results count can be first-year rollout shorthand and is not a separate defect. The current linked code is corroborative, not a historically verified implementation snapshot.",
+  "implications": "The five-year rollout scale and interpretation of the €662.2 million national budget impact are ambiguous. The 8.42% is a modeled-entrant count difference, not a budget-impact correction.",
+  "limitations": "The source of the 2,177,350 figure and historical implementation are unresolved. Cohorts have different exposure durations and risks; no corrected budget result, cost-effectiveness outcome or policy reversal is established. No substantive author response or pertinent correction was verified.",
+  "sources": [
+    {
+      "label": "Heijdra Suasnabar et al. 2026, Methods BIA and Results Budget Impact",
+      "url": "https://doi.org/10.2196/79512"
+    },
+    {
+      "label": "Publisher Multimedia Appendix 2, Budget impact analyses",
+      "url": "https://jmir.org/api/download?alt_name=mhealth_v14i1e79512_app2.docx&filename=6880ad71-bb4f-11f1-b458-dbf9a9b11424.docx"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,7 @@
+National cohorts by entry year: 1,917,812, 113,493, 125,002, 90,140, 114,173
+Appendix national modeled entrants: 2,360,620
+Methods national five-year eligible: 2,177,350
+Excess appendix entrants: 183,270 (8.4171% of Methods count)
+Later-year new entrants: 442,808
+Regional appendix entrants: 10,257; Methods: 10,256; difference: +1
+Reported national five-year budget impact: EUR 662.2 million; no recalculation inferred.
