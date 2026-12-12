@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-027}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-027/}
+\begin{document}
+\AFVTitle{Published net health benefits conflict with the cost and QALY inputs}
+\AFVAbstract{A 2026 lung-cancer cost-effectiveness analysis reports incremental net health benefits (INHBs) for eight immunotherapy comparisons with chemotherapy. None reproduces from the article's displayed costs, QALYs and national willingness-to-pay thresholds. For nivolumab plus ipilimumab, the implied point-estimate sign is negative rather than positive in the USA, and positive rather than negative in China. These are inconsistencies within the published economic table; the underlying model, uncertainty and treatment recommendations are not independently corrected.}
+
+\AFVSection{Economic claim and calculation}
+Liu and colleagues compare first-line immune checkpoint inhibitor strategies with chemotherapy in metastatic non-small-cell lung cancer with PD-L1 below 1\% \cite{liu}. Their lifetime payer-perspective model reports costs, quality-adjusted life-years (QALYs), incremental cost-effectiveness ratios and INHBs in Table 3. The stated willingness-to-pay thresholds are US\$150,000/QALY for the USA and US\$36,942/QALY for China. The first comparison for each treatment is against chemotherapy; subsequent lines include other pairwise comparisons.
+
+For arm \(a\) against chemotherapy \(c\), the stated incremental net health benefit has the standard form
+\[
+\mathrm{INHB}_{a,c}=(Q_a-Q_c)-\frac{C_a-C_c}{\lambda},
+\]
+where \(Q\) is QALYs, \(C\) is cost and \(\lambda\) is the country-specific threshold. Positive values indicate higher net health benefit at that threshold.
+
+\AFVSection{Reconstruction of Table 3 point estimates}
+Chemotherapy's displayed totals are US\$71,316.90 and 1.48 QALYs in the USA, and US\$9,213.12 and 1.47 QALYs in China. Substituting each treatment's displayed totals yields:
+\begin{center}
+\begin{tabular}{llrr}
+\toprule
+Country & Arm versus chemotherapy & Printed INHB & Reconstructed\\
+\midrule
+USA & pooled immunotherapy & \(-1.00\) & \(-0.6662\)\\
+USA & nivolumab + chemotherapy & \(-2.94\) & \(-0.7888\)\\
+USA & pembrolizumab + chemotherapy & \(-2.26\) & \(-1.1143\)\\
+USA & nivolumab + ipilimumab & \(+0.09\) & \(-0.2452\)\\
+\midrule
+China & pooled immunotherapy & \(+0.89\) & \(+0.0413\)\\
+China & nivolumab + chemotherapy & \(-1.38\) & \(-0.1655\)\\
+China & pembrolizumab + chemotherapy & \(+0.17\) & \(+0.1061\)\\
+China & nivolumab + ipilimumab & \(-0.05\) & \(+0.0337\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+All values are in QALYs. For example, the USA nivolumab--ipilimumab arm has 2.61 QALYs and US\$277,593.12 in cost. Against chemotherapy its INHB is
+\[
+(2.61-1.48)-\frac{277{,}593.12-71{,}316.90}{150{,}000}
+=-0.2452,
+\]
+whereas Table 3 prints \(+0.09\). For China the same arm has 2.38 QALYs and US\$41,584.25, giving \(0.91-32{,}371.13/36{,}942=+0.0337\), whereas the table prints \(-0.05\).
+
+\newpage
+\AFVSection{Why the mismatch is substantive}
+Two-decimal display of each QALY total permits at most about 0.01 QALY uncertainty in an incremental difference; cent rounding of costs contributes negligibly. Every printed INHB lies outside its corresponding display-rounding interval. China's pooled arm illustrates a direct bound: its gross incremental gain is 0.68 QALY and cost increment is positive US\$23,595.79. At positive willingness to pay, its INHB must be \emph{below} 0.68 QALY, yet the table prints \(+0.89\). The USA nivolumab--ipilimumab ICER is itself printed as US\$182,545/QALY, above the US\$150,000 threshold, which also conflicts with a positive INHB for that comparison. China's printed ICER for that arm is below its threshold, but its INHB is negative.
+
+Two China ICERs in the same first-comparison rows are also incompatible with displayed inputs: pooled immunotherapy is printed as US\$32,783.93/QALY versus US\$34,699.69 from the displayed increments, and pembrolizumab--chemotherapy as US\$26,018.02 versus US\$28,944.51. Other first-comparison ICERs reproduce or are compatible with input rounding. These local ICER checks reinforce the table inconsistency but are part of the same paper-level finding.
+
+\AFVSection{Interpretation and decision limits}
+An undisclosed model run or alternative comparator could produce different values, but would not reconcile the published INHBs with the article's described metric and printed inputs. The online supplement provides diagrams, fitted survival and uncertainty figures, but no unrounded Table 3 ledger or executable model. The calculations here are reconstructions of \emph{displayed point estimates}, not replacement model outputs. They do not audit the underlying survival, cost or uncertainty models or identify why the table differs.
+
+At the stated thresholds, the displayed totals give the highest deterministic net monetary benefit to chemotherapy among the listed USA options and to pembrolizumab plus chemotherapy among the listed China options. Those broad rankings are compatible with the article's qualitative conclusions. Although two individual versus-chemotherapy INHB signs change, no recommended-regimen or policy reversal is established.
+
+\begin{thebibliography}{1}
+\bibitem{liu} Liu K, Zhu Y, Zhu H, Zeng M. Pooled survival and cost-effectiveness analysis of immune checkpoint inhibitors-based for metastatic non-small-cell lung cancer with PD-L1 lower than 1\%. \emph{Health Economics Review}. 2026;16:90. \href{https://doi.org/10.1186/s13561-026-00797-x}{doi:10.1186/s13561-026-00797-x}. Methods and Table 3; version of record, 31 July 2026.
+\end{thebibliography}
+\end{document}
+

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-027",
+  "version": 1,
+  "release_date": "2026-12-12",
+  "title": "Published net health benefits conflict with the cost and QALY inputs",
+  "work": "Liu et al. (2026), pooled survival and cost-effectiveness analysis of immune checkpoint inhibitors for metastatic non-small-cell lung cancer.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 3 presents incremental net health benefits (INHBs) for eight first comparisons with chemotherapy at stated USA and China willingness-to-pay thresholds.",
+  "reported_result": "None of the eight printed INHBs matches the displayed total costs and QALYs; two individual versus-chemotherapy comparisons have opposite signs.",
+  "reconstruction": "Using INHB = incremental QALY − incremental cost / threshold, the USA nivolumab plus ipilimumab comparison is −0.2452 rather than +0.09 QALY, and the China comparison is +0.0337 rather than −0.05 QALY. All eight discrepancies exceed displayed-value rounding bounds.",
+  "scope": "This is an internal inconsistency of reported point estimates, not a correction of the underlying economic model. Two China ICERs also conflict with displayed increments and are supporting checks within the same issue family.",
+  "implications": "Individual point-comparison signs change under the printed inputs, while broad national preferred-option rankings remain compatible with the paper. No treatment recommendation or policy reversal is established.",
+  "limitations": "The unrounded model ledger and executable model are unavailable. Survival, cost uncertainty and clinical effects have not been independently validated. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Liu et al. 2026, Methods and Table 3",
+      "url": "https://doi.org/10.1186/s13561-026-00797-x"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

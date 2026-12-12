@@ -1,0 +1,10 @@
+USA WTP 150000
+pooled ICI delta_c 222931.70 delta_q 0.82 printed -1.00 reconstructed -0.666211 rounding_compatible False sign_same True
+nivolumab + chemo delta_c 169318.51 delta_q 0.34 printed -2.94 reconstructed -0.788790 rounding_compatible False sign_same True
+pembrolizumab + chemo delta_c 257140.19 delta_q 0.60 printed -2.26 reconstructed -1.114268 rounding_compatible False sign_same True
+nivolumab + ipilimumab delta_c 206276.22 delta_q 1.13 printed 0.09 reconstructed -0.245175 rounding_compatible False sign_same False
+China WTP 36942
+pooled ICI delta_c 23595.79 delta_q 0.68 printed 0.89 reconstructed 0.041275 rounding_compatible False sign_same True
+nivolumab + chemo delta_c 15720.00 delta_q 0.26 printed -1.38 reconstructed -0.165532 rounding_compatible False sign_same True
+pembrolizumab + chemo delta_c 14182.81 delta_q 0.49 printed 0.17 reconstructed 0.106079 rounding_compatible False sign_same True
+nivolumab + ipilimumab delta_c 32371.13 delta_q 0.91 printed -0.05 reconstructed 0.033731 rounding_compatible False sign_same False
