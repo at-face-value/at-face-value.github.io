@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-037}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-037/}
+\begin{document}
+\AFVTitle{Forward compounding inflates a Bangladesh education appraisal}
+\AFVAbstract{An officially posted Bangladeshi feasibility study reports a 6\% benefit--cost ratio (BCR) of 6.59 and economic net present value (ENPV) of US\$84.76 million for the NextGen Primary Education Program. Its 25-year table discounts costs by dividing by \(1.06^t\), but labels benefits multiplied by \(1.06^t\) as present values. Applying the same 6\% discount to both undiscounted streams gives benefit PV US\$20.37 million, cost PV US\$15.16 million, BCR 1.344 and ENPV US\$5.21 million. The study's 10.25\% internal rate of return reproduces from those streams. The 6\% net value remains positive; a negative 12\% result is conditional on holding the printed annual streams fixed.}
+
+\AFVSection{Source and reported appraisal}
+The Ministry of Primary and Mass Education posted the 154-page \emph{Feasibility Study for NextGen Primary Education Program} under a notice dated 21 April 2026 \cite{notice,report}. Its cover is dated April 2025 and the PDF's embedded document title retains ``FINAL DRAFT 26.4.2025.'' Official posting establishes the report's public status, not approval of a final investment decision. The study values an education programme over 2025--2049 in US dollars. Section 6.2 Table 11 (printed pp.~110--111), repeated in Annex 7 (pp.~146--148), identifies annual \emph{undiscounted} economic costs and benefits and their purported present values. The assumptions specify a 6\% discount rate, constant currency and no inflation adjustment (printed p.~112).
+
+Annex 8 (printed p.~150) reports benefit PV US\$99,927,986, cost PV US\$15,164,424, ENPV US\$84,763,562, BCR 6.59 and economic internal rate of return (EIRR) 10.25\% \cite{report}. The reported ENPV and BCR follow arithmetically from the two reported PV totals. Their validity therefore depends on the annual PV transformation.
+
+\AFVSection{Opposite discount directions in Table 11}
+For 2025, dividing the reported US\$5,200,286 cost by 1.06 reproduces its US\$4,905,930 PV. Multiplying the US\$883,885 benefit by 1.06 reproduces its US\$936,918 purported PV. The same pattern appears in 2026 and 2049, with the exponent increasing from two to 25. With \(t=1\) for 2025, Table 11 applies
+\[
+  \mathrm{PV}^{\mathrm{table}}(C_t)\simeq\frac{C_t}{1.06^t},
+  \qquad
+  \mathrm{PV}^{\mathrm{table}}(B_t)\simeq B_t(1.06)^t.
+\]
+The second expression compounds future benefits rather than discounts them. A nominal benefit-growth explanation would conflict with the paired ``undiscounted''/``PV'' headings and the report's explicit constant-currency assumption.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Year & Cost & Cost PV & Benefit & Reported benefit PV\\
+\midrule
+2025 & \$5,200,286 & \$4,905,930 & \$883,885 & \$936,918\\
+2026 & \$5,200,286 & \$4,628,236 & \$1,171,950 & \$1,316,802\\
+2049 & \$268,577 & \$62,578 & \$1,573,418 & \$6,752,908\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Reconstruction and economic significance}
+Applying \(\sum_{t=1}^{25} X_t/(1.06)^t\) to each of the 25 annual \emph{undiscounted} streams in Table 11 gives:
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Measure at 6\% & Reported & From annual streams\\
+\midrule
+PV of benefits & \$99,927,986 & \$20,374,260\\
+PV of costs & \$15,164,424 & \$15,164,425\\
+ENPV & \$84,763,562 & \$5,209,835\\
+BCR & 6.59 & 1.344\\
+\bottomrule
+\end{tabular}
+\end{center}
+The few-dollar differences in totals reflect rounding of printed annual entries. Moving every cash flow from \(t=1\) to \(t=0\) multiplies both present values by 1.06 and leaves the BCR at 1.344; a common timing convention cannot explain 6.59. The undiscounted annual net-flow stream yields an EIRR of 10.2478\%, reproducing the study's 10.25\%. This cross-check supports the extracted streams and a positive 6\% ENPV, while the benefit PV and resulting magnitude of value for money differ substantially from the report.
+
+The sensitivity table (printed pp.~151--152) reports BCR 13.17 and ENPV US\$159.49 million at a 12\% discount rate and its SD=0.1 setting. If only the discount rate changes while the printed annual cost and benefit streams remain fixed, consistent 12\% discounting gives cost PV US\$13.105 million, benefit PV US\$11.796 million, ENPV \emph{negative} US\$1.309 million and BCR 0.900. This is a conditional fixed-stream result, not a uniquely corrected sensitivity-model output: the underlying workbook is unavailable, and the table also changes its reported EIRR when the discount-rate label changes, without explaining any altered annual cash flows.
+
+\AFVSection{Interpretation and limits}
+This finding concerns the discounted-benefit arithmetic and reported appraisal ratios of the publicly posted feasibility study. It does not assess the causal education benefits, actual expenditure or a government funding decision. On the report's annual inputs the 6\% ENPV remains positive. The 12\% comparison shows why correct discount direction matters for a stress test, but does not establish that an actual policy decision would change. A revised ministry model or an explicitly different benefit stream could clarify the sensitivity results; no newer official appraisal or correction was identified in a targeted search as of this version.
+
+\begin{thebibliography}{2}
+\bibitem{report} Ministry of Primary and Mass Education, Government of Bangladesh. \emph{Feasibility Study for NextGen Primary Education Program}. April 2025. \href{https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf}{Official PDF}. Section 6.2, Table 11, printed pp.~110--112; Annexes 7--8, printed pp.~146--152.
+\bibitem{notice} Ministry of Primary and Mass Education. \href{https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6}{Feasibility Study for NextGen Primary Education Program (NPEP)}. Official notice, 21 April 2026.
+\end{thebibliography}
+\end{document}

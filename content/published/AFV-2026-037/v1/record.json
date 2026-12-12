@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-037",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Forward compounding inflates a Bangladesh education appraisal",
+  "work": "Government of Bangladesh Ministry of Primary and Mass Education, NextGen Primary Education Program feasibility study, April 2025 cover, officially posted April 2026.",
+  "outcome": "method_discrepancy",
+  "claim": "The ministry-posted 25-year feasibility table applies a 6% discount rate, reporting benefit PV US$99,927,986, cost PV US$15,164,424, ENPV US$84,763,562 and BCR 6.59.",
+  "reported_result": "The report's annual benefit PV cells are the stated undiscounted benefits multiplied by 1.06^t, while cost PV cells divide by 1.06^t. Its 10.25% internal rate of return is based on the annual net cashflows.",
+  "reconstruction": "Discounting both printed annual streams at 6% gives benefit PV US$20,374,259.74, cost PV US$15,164,424.97, ENPV US$5,209,834.77 and BCR 1.34356. The annual net flows yield IRR 10.2478%, corroborating extraction. At 12%, the same fixed annual streams imply ENPV −US$1.309m and BCR 0.900, conditionally.",
+  "scope": "The current publicly posted feasibility file is titled FINAL DRAFT internally; official posting does not establish an approved investment decision. The discrepancy is benefit present-value arithmetic for its printed annual stream, not a claim about causal education impact or actual spending.",
+  "implications": "The central 6% BCR and ENPV are materially overstated, although the reconstructed 6% ENPV remains positive. A 12% fixed-stream sensitivity changes sign relative to the printed sensitivity, but its unknown underlying scenario prevents a unique corrected published sensitivity result or policy-reversal claim.",
+  "limitations": "The underlying workbook and any undisclosed sensitivity transformations were unavailable. No newer official appraisal, substantive author response or pertinent correction was identified for this release. The ministry PDF is linked but not redistributed.",
+  "sources": [
+    {
+      "label": "Ministry of Primary and Mass Education feasibility study, Table 11 and Annexes 7–8",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf"
+    },
+    {
+      "label": "Ministry notice linking the study, 21 April 2026",
+      "url": "https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
