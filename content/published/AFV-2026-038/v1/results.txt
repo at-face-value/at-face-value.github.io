@@ -1,0 +1,13 @@
+F3: Table 5.2 rows=1252, printed total=1640, gap=388 NZ$m
+    Table 5.1 core=1335; service=305; core+service=1640 NZ$m
+    lower response/property rows by 27+361=388 NZ$m
+    BCR from printed total=0.7817; conditional listed-row BCR=0.5968
+F4: Table 5.2 rows=1144, printed total=1532, gap=388 NZ$m
+    Table 5.1 core=1351; service=181; core+service=1532 NZ$m
+    lower response/property rows by 27+360=387 NZ$m
+    BCR from printed total=0.9405; conditional listed-row BCR=0.7023
+F5: Table 5.2 rows=1270, printed total=1657, gap=387 NZ$m
+    Table 5.1 core=1336; service=322; core+service=1658 NZ$m
+    lower response/property rows by 27+361=388 NZ$m
+    BCR from printed total=0.6769; conditional listed-row BCR=0.5188
+Conditional listed-row BCRs are not corrected model estimates.

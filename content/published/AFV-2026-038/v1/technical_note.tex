@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-038}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-038/}
+\begin{document}
+\AFVTitle{South Dunedin benefit totals do not reconcile}
+\AFVAbstract{The June 2026 South Dunedin Future shortlist evaluation reports supplementary present-value benefits of NZ\$1,640 million, NZ\$1,532 million and NZ\$1,657 million for three adaptation futures. The top-level components displayed in its Table 5.2 sum to NZ\$1,252 million, NZ\$1,144 million and NZ\$1,270 million, leaving gaps of NZ\$388 million, NZ\$388 million and NZ\$387 million. Table 8.2's benefit--cost ratios use the reported totals, which instead match the separately reported core benefits plus a level-of-service proxy. This is an internal reporting incompatibility. The underlying workbook is unavailable, so the correct component presentation and any revised ratios cannot be identified from the report alone.}
+
+\AFVSection{Appraisal and reported claims}
+The official \emph{South Dunedin Future: Shortlist Economic Evaluation}, cover revision 4.2 (June 2026), compares three proposed adaptation futures with the status quo over a 100-year horizon \cite{report}. Interior footers retain ``V3/March 2026''; this note refers to the current Council-hosted revision 4.2 PDF. At the report's headline 6\% discount rate, Table 5.1 (printed p.~34) presents core benefits. Table 5.2 (p.~35) adds a supplementary level-of-service proxy and reports total benefits. Table 8.2 (p.~45) uses those supplementary totals to calculate benefit--cost ratios (BCRs).
+
+The Council attached the evaluation to its 25 June 2026 agenda for community engagement. Future land-use, infrastructure and project-implementation decisions were reserved for later consideration \cite{agenda}. The reported ratios are therefore evidence for a shortlist discussion, not an approved investment decision.
+
+\AFVSection{Displayed components and totals}
+Table 5.2's seven \emph{top-level} rows comprise avoided injury/fatality, response/recovery, displaced income, trauma, environmental costs, property/building/infrastructure damage, and the supplementary level-of-service amount (placed under ``Hedonic Analysis''). Nested subrows are already included in their parent rows and must not be counted twice. Summing the top-level entries gives:
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Table 5.2, NZ\$m & Future 3 & Future 4 & Future 5\\
+\midrule
+Sum of displayed top-level components & 1,252 & 1,144 & 1,270\\
+Reported total benefits & 1,640 & 1,532 & 1,657\\
+Unexplained difference & \textbf{388} & \textbf{388} & \textbf{387}\\
+\bottomrule
+\end{tabular}
+\end{center}
+All entries are to the nearest NZ\$ million. Seven rounded components and a rounded total could account for at most about NZ\$4 million of summation difference, not NZ\$387--388 million. Table 5.2 identifies no separate benefit or adjustment of that size.
+
+\newpage
+\AFVSection{Why the published BCRs cannot be traced to Table 5.2}
+The reported totals instead track the \emph{core} totals in Table 5.1 plus the Table 5.2 service proxy: (1,335+305=1,640), (1,351+181=1,532), and (1,336+322=1,658) million. The final NZ\$1 million difference is consistent with independent rounding. Appendix B, Table B-4, repeats the core components. Compared with Table 5.1, Table 5.2 lowers response/recovery by NZ\$27 million for each future and property-related damage avoided by NZ\$361 million, NZ\$360 million and NZ\$361 million. These reductions approximately account for the unexplained gaps.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Future & Cost, NZ\$m & Printed BCR & Total/cost & Listed rows/cost\\
+\midrule
+3 --- Protect & 2,098 & 0.78 & 0.782 & 0.597\\
+4 --- Restore & 1,629 & 0.94 & 0.940 & 0.702\\
+5 --- Reshape & 2,448 & 0.68 & 0.677 & 0.519\\
+\bottomrule
+\end{tabular}
+\end{center}
+The published Table 8.2 ratios reproduce from its \emph{reported totals}; the last column shows only what division by the \emph{listed components} would yield. It is not a corrected model result. An omitted benefit, overlap adjustment, or mixture of model versions could explain the component presentation, but the report gives no accounting bridge. The workbook cited below Table 5.1, \texttt{20260331-CoreBCR+Coastal.xlsx}, was not publicly located.
+
+\AFVSection{Economic interpretation and limits}
+The discrepancy concerns the supplementary scenario's audit trail. Future 4 remains first-ranked under either simple division, but its published supplementary BCR of 0.94 differs materially from the conditional component ratio of 0.70. Its printed \(\pm15\%\) BCR range of 0.80--1.11 cannot be recomputed from the components without the underlying model. The core 6\% BCRs (0.64, 0.83 and 0.55) and low-rate sensitivity results are separate and are not challenged. The report alone does not establish which component rows should be revised, whether the BCR model is wrong, or that any policy decision changes. A targeted search found no later official correction as of this note's date.
+
+\begin{thebibliography}{2}
+\bibitem{report} Kia R\={o}pine. \emph{South Dunedin Future: Shortlist Economic Evaluation}. Revision 4.2, June 2026. \href{https://www.dunedin.govt.nz/__data/assets/pdf_file/0008/1302002/4-sdf-proposed-adaptation-futures-economic-evaluation-report.pdf}{Dunedin City Council PDF}, \S\S5.1, 5.4 and 8.1; Tables 5.1, 5.2, 8.2 and B-4.
+\bibitem{agenda} Dunedin City Council. \href{https://infocouncil.dunedin.govt.nz/Open/2026/06/CNL_20260625_AGN_3378_AT_SUP.htm}{Supplementary Agenda of Council}, 25 June 2026, South Dunedin Future: three proposed adaptation futures.
+\end{thebibliography}
+\end{document}

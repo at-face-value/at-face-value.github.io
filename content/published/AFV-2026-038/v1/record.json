@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-038",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "South Dunedin benefit totals do not reconcile",
+  "work": "Kia Rōpine, South Dunedin Future: Shortlist Economic Evaluation, Dunedin City Council revision 4.2, June 2026.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 5.2 reports supplementary present-value benefits of NZ$1,640m, NZ$1,532m and NZ$1,657m for Futures 3–5; Table 8.2 uses those totals in its BCRs.",
+  "reported_result": "The seven displayed top-level Table 5.2 components sum to NZ$1,252m, NZ$1,144m and NZ$1,270m, leaving NZ$388m, NZ$388m and NZ$387m unexplained.",
+  "reconstruction": "The printed totals approximately equal Table 5.1 core benefits plus the level-of-service proxy. Reported BCRs reproduce from printed totals: 0.782, 0.940 and 0.677. Division by displayed components would instead give 0.597, 0.702 and 0.519, conditionally; these are not corrected model estimates.",
+  "scope": "This is an internal reporting incompatibility in the supplementary benefit table and its BCR audit trail. The core BCRs and low-rate sensitivity are separate. The Council released the shortlist appraisal for engagement; implementation decisions were reserved.",
+  "implications": "The mismatch is material to interpreting the reported supplementary BCRs, especially Future 4's 0.94 versus a conditional component ratio of 0.70. Future 4 remains first ranked under simple division; no policy reversal is established.",
+  "limitations": "The underlying workbook was not publicly located. An omitted benefit, adjustment or mixed model version could explain the presentation; the report does not identify an accounting bridge. No unique corrected total or BCR is established. No later official correction or substantive author response was located as of release. The Council PDF is linked but not redistributed.",
+  "sources": [
+    {
+      "label": "South Dunedin Future shortlist economic evaluation, revision 4.2, Tables 5.1, 5.2 and 8.2",
+      "url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0008/1302002/4-sdf-proposed-adaptation-futures-economic-evaluation-report.pdf"
+    },
+    {
+      "label": "Dunedin City Council supplementary agenda, 25 June 2026",
+      "url": "https://infocouncil.dunedin.govt.nz/Open/2026/06/CNL_20260625_AGN_3378_AT_SUP.htm"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
