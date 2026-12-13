@@ -1,0 +1,25 @@
+{
+  "title": "A housing appraisal reports €561 million in construction costs but allocates €121 million across its cost schedule",
+  "work": "Della Spina, Galati Casmiro and Giorno, Sustainability 2026;18(2):1115, Tables 4, 6–8 and Appendix Figure A2, DOI 10.3390/su18021115.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Tables 4/6 and Appendix Figure A2 report €561,178,981.36 total construction cost for scenario 2.",
+  "reported_result": "Figure A2's five annual total-cost cells sum to €120,592,406. Its tertiary-commercial gross row is €445,032,777.64, while the row's annual cells sum to €4,450,328. Tables 4/6 state 3,592 m² tertiary area.",
+  "reconstruction": "The gross-to-annual cost gap is €440,586,575.36; the tertiary-row gap is €440,582,449.64. Table 8 NPV/BCR pairs imply approximate discounted costs €110.74m and €111.79m in phases 1 and 2, aligned in scale with annual allocations.",
+  "scope": "One published gross cost total conflicts with its own annual schedule and tertiary area. The intended model input cannot be uniquely recovered.",
+  "implications": "The investment magnitude is materially uncertain. Scenario 2 remains NPV-negative in both reported phases; no revised BCR, ranking or policy conclusion is established.",
+  "limitations": "The €120.59m annual sum is not a definitive corrected construction cost. No public executable workbook or applicable correction was found; publisher version notes were inaccessible. No substantive author response verified by 13 December 2026.",
+  "sources": [
+    {
+      "label": "Final publisher article",
+      "url": "https://www.mdpi.com/2071-1050/18/2/1115"
+    },
+    {
+      "label": "Official Appendix Figure A2",
+      "url": "https://mdpi-res.com/sustainability/sustainability-18-01115/article_deploy/html/images/sustainability-18-01115-g0A2.png"
+    }
+  ],
+  "id": "AFV-2026-064",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "author_response": "No substantive author response verified for this release."
+}

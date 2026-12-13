@@ -1,0 +1,9 @@
+Printed gross total: 561178981.36
+Five annual total costs: 120592406
+Gross less annual costs: 440586575.36
+Tertiary gross row: 445032777.64
+Tertiary annual sum: 4450328
+Tertiary gross less annual: 440582449.64
+Stated tertiary area times unit: 7577611.36
+Phase 1 approximate PV cost: 110741139.7058823529411764706
+Phase 2 approximate PV cost: 111791201.7931034482758620690

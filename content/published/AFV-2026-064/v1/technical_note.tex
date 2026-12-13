@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-064}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-064/}
+\begin{document}
+\AFVTitle{A public-housing appraisal reports \texteuro{}561 million in construction costs but allocates \texteuro{}121 million across its cost schedule}
+\AFVAbstract{A 2026 appraisal of public-housing redevelopment reports \texteuro{}561.18 million as the construction cost of its second scenario. Its own Appendix Figure A2 allocates only \texteuro{}120.59 million across five annual total-cost columns. A tertiary-commercial cost cell explains nearly the entire \texteuro{}440.59 million gap: it is printed as \texteuro{}445.03 million, while its annual cells sum to \texteuro{}4.45 million. The same article reports a third tertiary-area measure that implies \texteuro{}7.58 million at its stated unit cost. Its published net present values and benefit--cost ratios are consistent in scale with the annual cost schedule. The intended input cannot be uniquely recovered, and this discrepancy does not establish a change in the article's scenario ranking.}
+
+\AFVSection{Published claim and source}
+Della Spina, Galati Casmiro and Giorno assess two redevelopment scenarios for public residential assets \cite{article}. Their scenario~2 has 384 dwellings, 51,634\,m\textsuperscript{2} of residential gross floor area and 3,592\,m\textsuperscript{2} of tertiary gross floor area (Tables~4 and 6). Both tables give its total construction cost as \texteuro{}561,178,981.36. Appendix Figure~A2 presents a cost schedule for the same scenario, with this amount in its total-cost column and five annual cost columns. The appraisal's Tables~7 and 8 report phase-1 net present value (NPV) of -\texteuro{}75,303,975 and benefit--cost ratio (BCR) 0.32, and phase-2 NPV of -\texteuro{}64,838,897.04 and BCR 0.42.
+
+\AFVSection{Reconstruction}
+Figure~A2's annual total-cost cells are \texteuro{}19,389,874, \texteuro{}33,036,243, \texteuro{}34,663,543, \texteuro{}32,395,446 and \texteuro{}1,107,300. Their sum is \texteuro{}120,592,406. The figure's gross total exceeds that sum by \texteuro{}440,586,575.36. The tertiary-commercial row gives quantity 210,958 and unit cost \texteuro{}2,109.58, producing its printed \texteuro{}445,032,777.64. Yet the annual cells on that row are \texteuro{}712,052 in Year~I and \texteuro{}1,246,092 in each of Years~II--IV, totalling \texteuro{}4,450,328. This row alone differs by \texteuro{}440,582,449.64, nearly the entire total gap. Separately, Tables~4 and 6 specify only 3,592\,m\textsuperscript{2} of tertiary floor area; at \texteuro{}2,109.58/m\textsuperscript{2}, that implies \texteuro{}7,577,611.36.
+
+\begin{center}\small
+\begin{tabular}{p{0.52\linewidth}r}
+\toprule
+Scenario-2 cost measure in the publication & Euros \\
+\midrule
+Tables 4/6 and Figure A2 gross construction-cost total & 561,178,981.36 \\
+Figure A2: sum of five annual total-cost cells & 120,592,406.00 \\
+Figure A2: tertiary gross row, 210,958 $\times$ \texteuro{}2,109.58 & 445,032,777.64 \\
+Figure A2: sum of annual tertiary cost cells & 4,450,328.00 \\
+Tables 4/6: 3,592\,m\textsuperscript{2} $\times$ \texteuro{}2,109.58/m\textsuperscript{2} & 7,577,611.36 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+As a scale check, if BCR denotes discounted benefits divided by discounted costs and NPV is their difference, implied discounted costs are $75{,}303{,}975/(1-0.32)=\texteuro{}110.74$ million in phase~1 and $64{,}838{,}897.04/(1-0.42)=\texteuro{}111.79$ million in phase~2. The reported BCRs are rounded, so these are approximate. Both have the scale expected from \texteuro{}120.59 million in undiscounted annual costs, not \texteuro{}561.18 million spent over the stated construction period. This check does not reconstruct the complete model.
+
+\AFVSection{Economic interpretation and limits}
+The figure's gross total and annual allocations are incompatible within the same cost schedule. A different tertiary extent might explain a different gross amount, but the printed 210,958 quantity conflicts with the 3,592\,m\textsuperscript{2} tertiary area in Tables~4 and 6, while the annual tertiary allocation matches neither area-derived total. A gross-versus-net interpretation would require an unreported offset of about \texteuro{}441 million in the same figure. Its year-30 residual value is a benefit of \texteuro{}48.38 million and cannot bridge this cost gap. The source provides no public workbook that identifies which tertiary input is intended. Thus \texteuro{}120.59 million is the sum of the printed annual columns, not a proposed unique corrected construction cost.
+
+The reported investment amount is economically consequential, but the direction and size of any model correction cannot be determined from the article alone. Scenario~2 remains NPV-negative in both published phases; this analysis establishes no reversal of the preferred scenario or policy conclusion. A bounded search through 13 December 2026 found no public correction notice; the publisher's version-notes page was inaccessible during this check.
+
+\begin{thebibliography}{1}
+\bibitem{article} Della Spina L, Galati Casmiro R, Giorno C. Regenerating Public Residential Assets: An Integrated Economic Evaluation of Urban Transformation Scenarios. \emph{Sustainability}. 2026;18(2):1115. doi:10.3390/su18021115. \href{https://www.mdpi.com/2071-1050/18/2/1115}{Final article}, Tables~4, 6--8 and \href{https://mdpi-res.com/sustainability/sustainability-18-01115/article_deploy/html/images/sustainability-18-01115-g0A2.png}{Appendix Figure~A2}.
+\end{thebibliography}
+\end{document}
