@@ -1,0 +1,21 @@
+{
+  "title": "A rural-water appraisal ranks its high carbon-price result below its low carbon-price result",
+  "work": "World Bank, Tanzania Sustainable Rural Water Supply and Sanitation Program ICR00634 (2026), Annex 6 Tables 6.1, 6.2 and 6.4, paragraphs 14–18.",
+  "outcome": "conditional_incompatibility",
+  "claim": "Completion Table 6.2 reports NPV US$1,397,370,903, EIRR 17.9% and BCR 3.66 with high shadow price of carbon, below low-price US$1,478,901,982, 18.7% and 3.76.",
+  "reported_result": "The same annex values avoided emissions at US$379,954,468 high versus US$189,977,234 low and calls climate co-benefits additive. Appraisal-stage high-price economics exceed low-price economics.",
+  "reconstruction": "Completion low-price NPV exceeds high-price NPV by US$81,531,079. Relative to US$1,318,274,436 baseline, high adds US$79,096,467 and low adds US$160,627,546, opposite the printed mitigation-value ordering.",
+  "scope": "The labelled high/low completion results are incompatible with a common model in which the higher positive value of avoided emissions is the sole scenario change.",
+  "implications": "This affects interpretation of the carbon-price sensitivity. All three completion NPVs remain positive; no project-viability reversal is established.",
+  "limitations": "An undisclosed price-dependent cost, emissions quantity or accounting change could alter the comparison. The annual model streams are unavailable; neither a column swap nor direct benefit addition is a proven numerical correction. No applicable correction or substantive author response verified by 13 December 2026.",
+  "sources": [
+    {
+      "label": "Official World Bank completion report",
+      "url": "https://documents1.worldbank.org/curated/en/099020926093016668/pdf/BOSIB-842bfb69-7a05-4961-911d-a29fc33b53a2.pdf"
+    }
+  ],
+  "id": "AFV-2026-066",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "author_response": "No substantive author response verified for this release."
+}
