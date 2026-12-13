@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\newcommand{\euro}{\ifmmode\text{\texteuro}\else\texteuro\fi}
+\AFVMeta{AFV-2026-065}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-065/}
+\begin{document}
+\AFVTitle{Percentage savings use the optimized-cost denominator in a Dutch SGLT2 budget analysis}
+\AFVAbstract{A Dutch budget-impact analysis projects that increasing SGLT2 inhibitor uptake from 16\% to 85\% saves \euro1.551 billion over five years. Its Table 3 reports a 9.04\% reduction, described in adjacent prose as relative to current-practice costs. The printed costs instead yield 8.29\% of current-practice spending; 9.04\% is the saving divided by optimized-strategy spending. All four table percentages follow the optimized denominator. The absolute savings reproduce exactly. This discrepancy concerns the stated percentage reference, with no change to the modeled cost-saving direction.}
+
+\AFVSection{Reported comparison}
+Slob and colleagues evaluate wider use of sodium-glucose cotransporter-2 (SGLT2) inhibitors among Dutch adults with very-high-risk type 2 diabetes, heart failure (HF), or chronic kidney disease (CKD) \cite{article}. They account for overlapping conditions in five mutually exclusive modeling cohorts and compare 16\% current uptake with 85\% optimized uptake. Their health-system budget model includes medication, clinical-event and subsequent care costs across five years. The target population is approximately 1.52 million people; the calculation here concerns the published budget totals, not individual treatment eligibility or event probabilities.
+
+Results \S3.1.2 says that, ``Relative to current-practice costs,'' the proportional reduction is 17.19\% for HF, 7.80\% for CKD and 1.56\% for the diabetes-only group. Table 3 labels these values \emph{Change (\%)} and gives 9.04\% for the total. It also gives the actual current and optimized costs for every group.
+
+\AFVSection{Independent reconstruction}
+For any row, the absolute saving is current spending minus optimized spending. Table~\ref{tab:denom} compares the two possible percentage references. Every printed percentage equals the saving divided by optimized spending after rounding to two decimals. None equals the saving divided by the stated current-practice reference, except approximately in the smallest row.
+
+\begin{table}[h]
+\centering\small
+\caption{Five-year saving as a percentage of each cost basis (Table 3)}
+\label{tab:denom}
+\begin{tabular}{lrrr}
+\toprule
+Population & Printed & Current cost basis & Optimized cost basis\\
+\midrule
+Diabetes, excluding HF/CKD & 1.56\% & 1.53\% & 1.56\%\\
+HF & 17.19\% & 14.67\% & 17.19\%\\
+CKD & 7.80\% & 7.24\% & 7.80\%\\
+Total & 9.04\% & 8.29\% & 9.04\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+\AFVSection{Scale of the difference}
+For the total, Table 3 prints current cost \euro18,711,204,315 and optimized cost \euro17,160,285,491. Their difference is exactly \euro1,550,918,824, so
+\[
+\frac{1{,}550{,}918{,}824}{18{,}711{,}204{,}315}=8.29\%,\qquad
+\frac{1{,}550{,}918{,}824}{17{,}160{,}285{,}491}=9.04\%.
+\]
+The three subgroup savings sum exactly to the reported total. The denominator distinction is largest for HF: 17.19\% printed versus 14.67\% when expressed relative to current-practice costs.
+
+\AFVSection{Interpretation and limits}
+The optimized-strategy denominator could be intentional if \emph{Change (\%)} was meant to express savings as a share of the new budget. The article does not identify that denominator in Table 3, however, and the nearby sentence expressly identifies current-practice costs as the reference. The published percentages and prose therefore describe different ratios. The source does not establish whether the intended edit is to the prose, the label, or the four percentages.
+
+The absolute five-year saving of \euro1.551 billion, cohort ranking by absolute saving, and conclusion that optimized uptake lowers modeled costs are unaffected. This note does not test the underlying event model, establish realized savings, or infer an adoption decision. An exact DOI/title and correction search on 13 December 2026 found no applicable public notice.
+
+\begin{thebibliography}{1}
+\bibitem{article} Slob BPH, Postma MJ, Lepelaars LRA, et al. \href{https://doi.org/10.1007/s40258-026-01091-x}{Health and Economic Impact of Optimizing SGLT2 Inhibitor Uptake Across Cardio-renal-metabolic Conditions}. \emph{Applied Health Economics and Health Policy}. Published 28 November 2026. Results \S3.1.2 and Table 3.
+\end{thebibliography}
+\end{document}

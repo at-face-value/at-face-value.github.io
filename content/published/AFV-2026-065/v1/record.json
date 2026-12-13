@@ -1,0 +1,21 @@
+{
+  "title": "Percentage savings use the optimized-cost denominator in a Dutch SGLT2 budget analysis",
+  "work": "Slob et al., Applied Health Economics and Health Policy 2026, Results §3.1.2 and Table 3, DOI 10.1007/s40258-026-01091-x.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Results describes Table 3's percentage savings as relative to current-practice costs; the total is printed as 9.04% and heart-failure savings as 17.19%.",
+  "reported_result": "Table 3 reports €18,711,204,315 current-practice spending, €17,160,285,491 optimized spending, and €1,550,918,824 saving.",
+  "reconstruction": "The saving is 8.29% of current-practice costs or 9.04% of optimized costs. For heart failure, the analogous figures are 14.67% and 17.19%. All four printed percentages use optimized costs.",
+  "scope": "The prose names a current-practice denominator, while table percentages follow an optimized-cost denominator. Either prose or percentage reference could be intended.",
+  "implications": "Absolute savings and the modelled cost-saving direction remain as reported; no revised event-model or adoption decision is established.",
+  "limitations": "The underlying model code was not publicly available for full rebuild. No applicable correction or substantive author response was verified by 13 December 2026.",
+  "sources": [
+    {
+      "label": "Final publisher article",
+      "url": "https://link.springer.com/article/10.1007/s40258-026-01091-x"
+    }
+  ],
+  "id": "AFV-2026-065",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "author_response": "No substantive author response verified for this release."
+}
