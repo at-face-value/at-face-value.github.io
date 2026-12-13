@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-058",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A housing SROI ratio does not follow from its stated social value and investment",
+  "work": "Te Paetawhiti Ltd & Associates, Evaluation of Whai Kāinga, Whai Oranga Iwi-led Prototypes, final report v3, June 2025; executive summary, Table 1 and Appendix E pp.48–49 and 58.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The final report states NZ$1.403 billion forecast social value created for whānau, NZ$231.4 million scoped investment, and a 7.06:1 social return on investment. Appendix E defines the ratio as total present value of discounted outcomes divided by total investment.",
+  "reported_result": "The executive summary, main economic discussion and SROI appendix communicate NZ$7.06 social value per NZ$1 invested. The cost input is explicitly the NZ$156.7 million house build plus NZ$74.7 million infrastructure funding.",
+  "reconstruction": "NZ$1,403m / NZ$231.4m = 6.0631:1, or 6.06:1 at two decimals. The printed 7.06:1 instead approximately equals 1 + 1,403/231.4, consistent with interpreting NZ$1.403bn as net value and adding investment back, but no NZ$1.634bn gross outcome total is identified.",
+  "scope": "The published ratio, displayed value and investment, and stated gross-benefit-over-cost definition do not reconcile. The underlying model is unavailable, so 6.06:1 is a conditional displayed-value reconstruction, not a uniquely corrected model estimate.",
+  "implications": "The communicated social value per scoped dollar differs by about one ratio unit under the report's own stated definition. Both 6.06:1 and 7.06:1 exceed one; no programme or funding decision reversal is established.",
+  "limitations": "The SROI is a forecast of whānau outcomes, with fewer than 100 of 568 homes occupied when scoped. Financial proxies, discounts and the underlying model were not independently recalculated. No applicable public correction or substantive author response was verified by 13 December 2026. The Ministry source PDF is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Ministry evaluation release page",
+      "url": "https://www.hud.govt.nz/documents/whai-kainga-whai-oranga-evaluation-report"
+    },
+    {
+      "label": "Official final evaluation report and SROI appendix",
+      "url": "https://www.hud.govt.nz/assets/Uploads/Documents/WKWO/WKWO-report-30-06-25-with-SROI-appendix.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

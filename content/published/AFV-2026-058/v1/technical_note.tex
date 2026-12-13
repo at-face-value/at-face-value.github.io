@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-058}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-058/}
+\begin{document}
+\AFVTitle{A housing SROI ratio does not follow from its stated social value and investment}
+\AFVAbstract{A final evaluation of New Zealand's Whai Kāinga Whai Oranga iwi-led housing prototypes reports NZ\$1.403 billion of forecast social value from NZ\$231.4 million of investment and a 7.06:1 social return on investment (SROI). Its methods define SROI as the present value of outcomes divided by investment. The stated figures give 6.06:1 under that definition. Adding one to this quotient gives 7.06:1, which could be reconciled if NZ\$1.403 billion were a net rather than gross value, although the public report describes it as social value created. The model output is unavailable, so the check establishes a discrepancy in the published explanation, not a uniquely corrected model result. Both ratios exceed one; no policy reversal follows.}
+
+\AFVSection{The published claim and cost boundary}
+The Ministry of Housing and Urban Development published a June 2025 final evaluation of four Whai Kāinga Whai Oranga iwi-led housing prototypes \cite{report}. Its executive summary, main economic discussion and Appendix E report NZ\$1.403 billion of forecast social value for whānau, NZ\$231.4 million invested in 568 homes, and an SROI of 7.06:1. Appendix E, p.~48, describes SROI as a benefit-to-cost ratio: an investment of one dollar delivering two dollars of social value corresponds to 2:1. Page 58 defines the numerator as the sum of discounted outcome values, or total present value, divided by total investment.
+
+The cost boundary is explicit. Table 1 reports NZ\$156.7 million of house-build funding and NZ\$74.7 million of infrastructure funding, summing to NZ\$231.4 million. Appendix E, p.~49, states that these two categories form the SROI investment input. Capability and other funding bring total programme funding to NZ\$247.9 million but are outside the chosen SROI calculation. They are not an omitted input in the ratio check below.
+
+\begin{center}\small
+\begin{tabular}{lr}
+\toprule
+Published quantity & NZ\$ million or ratio \\
+\midrule
+Forecast social value created for whānau & 1,403 \\
+Investment within SROI scope & 231.4 \\
+Reported SROI & 7.06:1 \\
+Social value divided by investment & 6.06:1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Reconstruction and strongest reconciliation}
+Using the report's definition and displayed quantities gives
+\[
+\frac{\text{NZ\$}1{,}403\text{m}}{\text{NZ\$}231.4\text{m}}
+=6.0631\mathbin{:}1,
+\]
+approximately one unit below the published 7.06:1. Conversely, the reported ratio implies gross social value of \(7.06\times231.4=\text{NZ\$}1{,}633.684\) million. The public report does not identify that gross value. Even allowing NZ\$1.403 billion and NZ\$231.4 million to vary by half their displayed units, the ratio lies only between 6.06 and 6.07. The reported ratio is particularly close to
+\[
+1+\frac{1{,}403}{231.4}=7.0631.
+\]
+Thus 7.06:1 would make sense if NZ\$1.403 billion represented \emph{net} social value, with investment subsequently added back. That interpretation conflicts with the report's repeated description of the amount as forecast social value \emph{created} and with its explicit total-present-value-over-investment formula. An unpublished workbook or an alternative numerator convention may explain the printed ratio; the report does not establish which number or label, if any, originated in the model.
+
+\AFVSection{Economic significance and limits}
+The discrepancy changes the communicated value per scoped dollar by about NZ\$1 of social value, or 14\% of the reported ratio. A reader applying the published benefit/cost definition to the two published amounts obtains 6.06:1. This is a conditional reconstruction, not a revised SROI estimate: the underlying outcome aggregation, financial proxies, discount adjustments and model workbook were not reproduced. Both 6.06:1 and 7.06:1 indicate forecast benefits above the stated scoped investment. The analysis concerns whānau outcomes only and is forecast, with fewer than 100 homes occupied when the SROI scope was set. No programme ranking or policy reversal is demonstrated. The official release page continued to link the June 2025 final PDF, and a targeted title/ratio/correction search found no applicable public correction as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{report} Te Paetawhiti Ltd \& Associates. \emph{Evaluation of Whai Kāinga, Whai Oranga Iwi-led Prototypes: Evaluation report (including an SROI analysis of the social value created for whānau).} Final evaluation report v3, 30 June 2025. Executive summary p.~4; Table 1 pp.~12--13; economic discussion pp.~36--37; Appendix E pp.~48--49 and 58--59. \href{https://www.hud.govt.nz/assets/Uploads/Documents/WKWO/WKWO-report-30-06-25-with-SROI-appendix.pdf}{Official final PDF}.
+\end{thebibliography}
+\end{document}

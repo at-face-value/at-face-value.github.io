@@ -1,0 +1,9 @@
+Scoped build plus infrastructure cost: NZ$231.4m
+Whole programme funding, outside SROI scope: NZ$247.9m
+Displayed social value / scoped cost: 6.063094:1
+Printed SROI: 7.06:1
+If 1,403m is net value, (value+cost)/cost: 7.063094:1
+Gross value implied by printed SROI: NZ$1633.684m
+Difference from displayed social value: NZ$230.684m
+Ratio difference, printed minus displayed quotient: 0.996906
+Nearest displayed-unit rounding envelope: 6.059624--6.066566:1
