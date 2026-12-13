@@ -1,0 +1,29 @@
+{
+  "title": "A North Carolina bridge appraisal describes vehicle operating cost savings as emissions benefits",
+  "work": "NCDOT FY2026 I-95/US 301 Bridge Replacements BCA Technical Memorandum pp. 6–8 and official BIP BCA workbook, Results, Defaults and 500056 sheets.",
+  "outcome": "source_discrepancy",
+  "claim": "The technical memorandum attributes US$274.5 million to reduced volatile organic compound (VOC) emissions and counts it toward US$276.9 million emissions benefits.",
+  "reported_result": "The official calculation workbook calls the US$274,474,509.12 line VOC but defines VOC as vehicle operating costs. It separately records US$2,400,234.31 non-CO2 emissions and US$2,510,168.49 other environmental benefits.",
+  "reconstruction": "The misdescribed vehicle operating cost category is 48.34% of US$567,803,749.48 total discounted benefits. Workbook BCR 6.738 and NPV US$483,534,909.20 reproduce.",
+  "scope": "A material benefit is classified as pollutant-emissions benefit in the memo although it is road-user operating cost savings in the paired official workbook.",
+  "implications": "The environmental interpretation changes; no aggregate benefit, BCR, NPV, project ranking or funding-decision correction is established.",
+  "limitations": "The underlying detour, bridge-failure and operating-cost inputs were not independently rebuilt. No applicable correction or substantive author response was verified by 13 December 2026. Official sources are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Official BCA technical memorandum",
+      "url": "https://connect.ncdot.gov/resources/LBIP2026-I95US301/Documents/BCA%20Technical%20Memorandum.pdf"
+    },
+    {
+      "label": "Official BCA workbook",
+      "url": "https://connect.ncdot.gov/resources/LBIP2026-I95US301/Documents/BIP_BCA_Tool_NCDOT_D4Bridges_20250615.xlsb"
+    },
+    {
+      "label": "Current NCDOT project index",
+      "url": "https://connect.ncdot.gov/resources/LBIP2026-I95US301/Pages/default.aspx"
+    }
+  ],
+  "id": "AFV-2026-063",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "author_response": "No substantive author response verified for this release."
+}

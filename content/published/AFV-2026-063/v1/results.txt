@@ -1,0 +1,11 @@
+Official workbook cached values, 2023 USD present value
+Vehicle operating costs (VOC): 274474509.12410986
+Non-CO2 emissions: 2400234.3065456934
+Other environmental: 2510168.4879353736
+Workbook emissions + other environmental: 4910402.7944810670
+Memo's environmental-category total from all three rows: 279384911.9185909270
+VOC share of total benefits: 48.3397%
+Total benefits: 567803749.4776387
+Total costs: 84268840.28147012
+Reconstructed NPV: 483534909.19616858
+Reconstructed BCR: 6.738003603480147788530260822

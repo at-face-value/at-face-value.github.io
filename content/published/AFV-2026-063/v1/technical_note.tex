@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-063}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-063/}
+\begin{document}
+\AFVTitle{A North Carolina bridge appraisal describes vehicle operating cost savings as emissions benefits}
+\AFVAbstract{A North Carolina bridge replacement appraisal describes US\$274.5 million in avoided-detour benefits as reduced volatile organic compound emissions. Its public benefit--cost workbook uses the same amount in a category called \emph{VOC}, but defines that category as vehicle operating costs. The workbook has a separate US\$2.4 million non-CO\textsubscript{2} emissions line and a US\$2.5 million other-environmental line. This misdescription affects nearly half of the reported benefits and the interpretation of their source; the aggregate benefit--cost ratio and net present value reproduce.}
+
+\AFVSection{Published claim and source}
+The North Carolina Department of Transportation's public Bridge Investment Program application for seven I-95 and US~301 bridges in Johnston County includes a benefit--cost analysis (BCA) technical memorandum and a calculation workbook \cite{memo,model}. The memorandum evaluates replacement against a no-build case with possible bridge closures and detours. It uses 2023 US dollars, a 7\% discount rate, and benefits over 2030--2059. Under ``Sustainability, Resiliency, and the Environment'' (physical PDF p.~6), it attributes US\$274.5 million to reduced \emph{volatile organic compound (VOC) emissions} and US\$2.4 million to reduced non-CO\textsubscript{2} emissions, totalling US\$276.9 million of emissions-reduction benefits. The adjacent discussion adds US\$2.5 million of other environmental benefit from stormwater measures (p.~7). The current official project index pairs this memorandum with a public BCA workbook \cite{index}.
+
+\AFVSection{Independent source and arithmetic check}
+In the workbook's \texttt{Results} sheet, cell \texttt{L8} contains US\$274,474,509.12 under the row label \texttt{VOC}. The workbook defines that abbreviation: \texttt{Defaults!A56:A57} states ``Vehicle Operating Costs'' and names the vehicle-operating-cost parameter table. A bridge calculation sheet explains that its avoided-detour section computes travel-time and \emph{vehicle operating cost} savings (\texttt{500056!A277}); its discounted output column is \texttt{VOC} (\texttt{E665}). The workbook separately reports non-CO\textsubscript{2} emissions at \texttt{Results!L12} and other environmental benefits at \texttt{Results!L13}. The same US\$274.5 million quantity is thus a road-user operating-cost benefit in the model, not a monetised value of avoided volatile-organic-compound pollution.
+
+\begin{center}\small
+\begin{tabular}{p{0.40\linewidth}p{0.32\linewidth}r}
+\toprule
+Benefit described in memorandum & Workbook category & \shortstack[r]{Discounted\\US\$m} \\
+\midrule
+Volatile-organic-compound emissions & Vehicle operating costs (VOC) & 274.475 \\
+Non-CO\textsubscript{2} emissions & Non-CO\textsubscript{2} emissions & 2.400 \\
+Other environmental benefit & Other environmental & 2.510 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The two workbook categories actually labelled emissions and other environmental total US\$4.910 million. The US\$274.475 million operating-cost category accounts for \emph{48.34\%} of the workbook's US\$567.804 million total discounted benefits. It is the source of the memorandum's US\$276.9 million emissions claim and the wider US\$279.4 million environmental grouping, but it is economically a different type of benefit.
+
+The workbook's \texttt{Results} sheet also confirms the aggregate figures. Cells \texttt{L17:L20} give discounted benefits US\$567,803,749.48, costs US\$84,268,840.28, BCR $6.7380$ and net present value US\$483,534,909.20. Those round to Exhibit~5's BCR of 6.74 and net present value of US\$483,534,909. No benefit has been removed or repriced in this reconstruction.
+
+\AFVSection{Economic interpretation and limits}
+Vehicle operating costs can include fuel expenses, and longer detours can increase both fuel use and emissions. That relationship does not make the entire US\$274.5 million operating-cost line an emissions valuation: the workbook contains distinct emissions and environmental categories. The discrepancy is therefore in the \emph{description and categorisation} of a material benefit, not demonstrated overstatement of total benefits. It changes how a reader understands the project's environmental case. It does not establish a different BCR, NPV, project ranking, funding recommendation, or measured pollutant reduction.
+
+The memo and XLSB cited here are those linked by the current official project index. Earlier application versions and a search-indexed PDF with an amended filename were checked as version leads; the latter was not available through the current index. A bounded search found no applicable public correction by 13 December 2026. The workbook's underlying traffic, bridge-failure and operating-cost assumptions were not independently re-estimated.
+
+\begin{thebibliography}{3}
+\bibitem{memo} North Carolina Department of Transportation. \emph{I-95/US 301 Bridge Replacements Project: Benefit Cost Analysis Technical Memorandum}. FY2026 Bridge Investment Program application, pp.~6--8, especially Criterion 4 and Exhibit~5. \href{https://connect.ncdot.gov/resources/LBIP2026-I95US301/Documents/BCA%20Technical%20Memorandum.pdf}{Official memorandum PDF}.
+\bibitem{model} North Carolina Department of Transportation. \emph{BIP BCA Tool NCDOT D4Bridges 20250615}. Public calculation workbook, \texttt{Results}, \texttt{Defaults}, and \texttt{500056} worksheets. \href{https://connect.ncdot.gov/resources/LBIP2026-I95US301/Documents/BIP_BCA_Tool_NCDOT_D4Bridges_20250615.xlsb}{Official XLSB}.
+\bibitem{index} North Carolina Department of Transportation. \href{https://connect.ncdot.gov/resources/LBIP2026-I95US301/Pages/default.aspx}{FY2026 I-95/US 301 Bridge Replacements public application index}.
+\end{thebibliography}
+\end{document}
