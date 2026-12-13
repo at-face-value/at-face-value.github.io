@@ -1,0 +1,11 @@
+Table 8 displayed component sum: 3080
+Table 8 printed total: 3030
+Component sum minus total: 50
+Maximum whole-million rounding difference: 3.0
+Residual fifth value if other rows and total stand: 339
+Printed fifth share: 11.19 %
+Share from printed fifth value: 12.83828382838283828382838284 %
+Share from residual fifth value: 11.18811881188118811881188119 %
+Printed shares sum: 100.00 %
+Table 6 benefit less cost: 1557
+Table 6 benefit/cost: 2.057026476578411405295315682

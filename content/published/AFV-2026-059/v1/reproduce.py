@@ -1,0 +1,22 @@
+"""Displayed Table 6 and Table 8 checks, NZ$ millions, standard library only."""
+from decimal import Decimal as D
+
+values = tuple(map(D, ('76', '178', '32', '2405', '389')))
+shares = tuple(map(D, ('2.51', '5.86', '1.06', '79.38', '11.19')))
+total = D('3030')
+cost = D('1473')
+
+print('Table 8 displayed component sum:', sum(values))
+print('Table 8 printed total:', total)
+print('Component sum minus total:', sum(values) - total)
+print('Maximum whole-million rounding difference:', D('3.0'))
+print('Residual fifth value if other rows and total stand:', total - sum(values[:4]))
+print('Printed fifth share:', shares[4], '%')
+print('Share from printed fifth value:', values[4] / total * 100, '%')
+print('Share from residual fifth value:', (total-sum(values[:4])) / total * 100, '%')
+print('Printed shares sum:', sum(shares), '%')
+print('Table 6 benefit less cost:', total - cost)
+print('Table 6 benefit/cost:', total / cost)
+assert sum(values) - total == D('50')
+assert total - cost == D('1557')
+assert round(total / cost, 2) == D('2.06')

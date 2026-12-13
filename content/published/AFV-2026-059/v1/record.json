@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-059",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Legal-aid benefit components exceed their reported total by NZ$50 million",
+  "work": "Deloitte Access Economics, An economic evaluation and impact of the legal aid scheme, report for the New Zealand Law Society, August 2025, Tables 6 and 8, pp.24–25.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 8 reports five discounted legal-aid benefit components of NZ$76m, NZ$178m, NZ$32m, NZ$2,405m and NZ$389m, with NZ$3,030m total and an 11.19% share for the last component.",
+  "reported_result": "The last component is reduced government expenditure from decreased family violence. Table 6 reports NZ$3,030m aggregate benefits, NZ$1,473m costs, NZ$1,557m NPV and 2.06 benefit-cost ratio.",
+  "reconstruction": "The five Table 8 components sum to NZ$3,080m, NZ$50m above the reported total. Holding the first four and total fixed leaves NZ$339m for the final category; 339/3030=11.19%, whereas 389/3030=12.84%. Table 6's NPV and BCR reproduce from its own aggregates.",
+  "scope": "The published benefit disaggregation is internally inconsistent by NZ$50m. NZ$339m is a strong displayed-table reconciliation, not a uniquely established model output.",
+  "implications": "The discrepancy affects the attribution of estimated benefit to avoided government expenditure, by about 14.7% of the NZ$339m residual. It does not establish a wrong aggregate benefit, NPV, BCR or legal-aid policy conclusion.",
+  "limitations": "The underlying CBA model is unavailable and an undisclosed offset or alternate category boundary cannot be excluded. The official August 2025 final PDF was checked through the web-readable source; a direct local download was blocked. No applicable correction or substantive author response was verified by 13 December 2026. The third-party source is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "New Zealand Law Society hosted final report, Tables 6 and 8",
+      "url": "https://www.lawsociety.org.nz/assets/Law-Reform-Submissions/Final-Law-Society-Report-30-July.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}
