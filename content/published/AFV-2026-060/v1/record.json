@@ -1,0 +1,33 @@
+{
+  "id": "AFV-2026-060",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Project Lifeline ROI applies an adult model effect to all screened people",
+  "work": "Saha et al., Scientific Reports 2026;16:18134, DOI 10.1038/s41598-026-49437-8, Methods and Tables 1–2; cited HTAIn Project Lifeline outcome report, Methods and Tables 1, 3 and 6.",
+  "outcome": "source_discrepancy",
+  "claim": "The final article multiplies 2.9 life years gained per person by all 12,105 ECG screens to report 35,104.5 life years, US$78.799m monetized benefit and 3,906:1 ROI.",
+  "reported_result": "The same article says its cited cost-effectiveness analysis modeled only 1,836 high-risk or symptomatic adults; 10,241 pregnant women and 26 children were part of the total screening count. The original government HTA expressly excludes those groups from the life-year model.",
+  "reconstruction": "12,105×2.9=35,104.5 and printed benefits/costs yield ROI 3,905.95, so the published arithmetic reproduces. Applying 2.9 only to the 1,836 modeled adults would yield 5,324.4 life years and, holding the published cost and valuation fixed, an illustrative 589:1 ROI; this is not a corrected model estimate.",
+  "scope": "The secondary ROI analysis transfers a high-risk-adult modeled life-year effect to the entire screening population without a stated outcome model or population adjustment for the excluded groups. It does not establish that those groups have zero benefit.",
+  "implications": "The 12,105 versus 1,836 population bases differ 6.593-fold, materially affecting the communicated scale of monetized health benefit. No unique corrected programme ROI, original HTA model error or policy reversal is established.",
+  "limitations": "The original report's model and subgroup-specific health outcomes were not independently rerun; cohort-specific costs, uptake and valuation would be needed for a new ROI. Listed subgroup counts miss two of the 12,105 screens, immaterial to this finding. The final Version of Record was checked; no applicable correction or substantive author response was verified by 13 December 2026. Third-party sources are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Saha et al. 2026 final article",
+      "url": "https://doi.org/10.1038/s41598-026-49437-8"
+    },
+    {
+      "label": "Final full text at PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254100/"
+    },
+    {
+      "label": "HTAIn original Project Lifeline outcome report",
+      "url": "https://htain.dhr.gov.in/images/pdf/outcome_reports/16.IIPHG_Project_Lifeline_1.pdf"
+    },
+    {
+      "label": "HTAIn Project Lifeline policy brief",
+      "url": "https://htain.dhr.gov.in/images/pdf/Policy_Documents/15.HTA_of_Project_Lifeline_Portable_ECG_facility_at_PHCs_of_Ahmedabad.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

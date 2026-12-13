@@ -1,0 +1,10 @@
+All-screen count: 12105
+Modeled high-risk adult count: 1836
+Population ratio (all/adult): 6.593137
+Table 2 life-years, 12105 x 2.9: 35104.5
+Published ROI from printed benefit and cost: 3905.953840:1
+Conditional adult life-years, 1836 x 2.9: 5324.4
+Conditional adult benefit at stated GDP value: USD 11901897.54
+Conditional adult ROI holding printed cost: 589.108461:1
+All-screen life-years x stated GDP value: USD 78470844.08
+Printed benefit less displayed-input product: USD 328507.92
