@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-062",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "Two cost-saving magnitudes for one pasireotide real-world scenario",
+  "work": "dos Santos Nunes Nogueira et al., Frontiers in Endocrinology 2026;17:1771580, DOI 10.3389/fendo.2026.1771580, Results §4.4, Table 7 and Supplementary Material 4 scenario 1.",
+  "outcome": "accounting_discrepancy",
+  "claim": "For the real-world-evidence efficacy scenario 1, Results §4.4 reports PAS LAR incremental cost −R$1,588,165 versus PEG regimens and +0.1064 QALY, pointing to Table 7 as the detailed result.",
+  "reported_result": "Table 7 reports PAS LAR R$1,013,163 and PEG regimens R$1,952,050 in costs, hence −R$938,887 incremental cost, with the same +0.1064 QALY. Supplementary Material 4 repeats −R$1,588,165 and reports R$1,600,930 INMB.",
+  "reconstruction": "Table 7 cost and QALY differences reproduce exactly. The prose/supplement saving exceeds Table 7's by R$649,278, about 69% of the table saving. At R$120,000/QALY, supplemental inputs imply R$1,600,933 INMB, within R$3 of its printed INMB.",
+  "scope": "Two internally coherent published routes give incompatible saving magnitudes for the named RWE scenario. No executable model or unrounded output establishes which magnitude is intended.",
+  "implications": "Both routes retain lower PAS LAR cost and +0.1064 QALY in this sensitivity; dominance and base-case direction are not shown to change. No revised treatment-adoption or public-budget conclusion is established.",
+  "limitations": "A hidden PEG regimen mix or model run could explain one route but is not identified in the source. Base-case and societal-perspective sensitivities do not reconcile the figures. No applicable correction or substantive author response was verified by 13 December 2026. Article and supplement are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Final Frontiers article, Results §4.4 and Table 7",
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1771580/full"
+    },
+    {
+      "label": "Publisher supplementary material",
+      "url": "https://www.frontiersin.org/articles/10.3389/fendo.2026.1771580/full#supplementary-material"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

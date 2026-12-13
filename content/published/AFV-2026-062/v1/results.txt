@@ -1,0 +1,9 @@
+Table 7 PAS LAR minus PEG cost (R$): -938887
+Table 7 PAS LAR minus PEG QALYs: 0.1064
+Results 4.4 / Supplement 4 incremental cost (R$): -1588165
+Gap in cost-saving magnitude (R$): 649278
+Gap as percent of Table 7 saving: 69.15%
+Supplement 4 reported INMB (R$): 1600930
+INMB from rounded supplement inputs (R$): 1600933.0000
+Conditional INMB from Table 7 cost and QALY (R$): 951655.0000
+PEG cost needed for prose saving if PAS Table 7 cost held (R$): 2601328

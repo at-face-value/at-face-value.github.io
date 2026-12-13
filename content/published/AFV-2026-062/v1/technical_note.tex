@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-062}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-062/}
+\begin{document}
+\AFVTitle{Two cost-saving magnitudes for one pasireotide real-world scenario}
+\AFVAbstract{A 2026 cost-effectiveness analysis of pasireotide for acromegaly reports an incremental cost of \(-\mathrm{R\$}1{,}588{,}165\) and a gain of 0.1064 quality-adjusted life-years (QALYs) in its real-world-evidence efficacy scenario. The article's adjacent Table 7, expressly identified as the detailed result for that scenario, instead gives \(-\mathrm{R\$}938{,}887\) from its printed treatment costs, with the same 0.1064-QALY difference. Supplementary Material 4 repeats the larger saving and has a net monetary benefit consistent with it. The saving magnitudes differ by R\$649,278. The published evidence does not identify a unique intended model output; both routes retain pasireotide's lower cost and higher QALYs in this scenario.}
+
+\AFVSection{The published scenario}
+dos Santos Nunes Nogueira and colleagues compare pasireotide long-acting release (PAS LAR) with pegvisomant (PEG) monotherapy and combinations as second-line acromegaly treatments from the Brazilian Unified Health System payer perspective \cite{article}. Their hybrid decision-tree and Markov model uses a 40-year lifetime horizon, six-month cycles and 5\% annual discounting of costs and QALYs. The reported real-world-evidence (RWE) efficacy alternative is \emph{scenario 1}, distinct from the trial-based base case.
+
+Results \S4.4 states that in this scenario PAS LAR dominates PEG regimens, saving R\$1,588,165 (US\$296,669) and gaining 0.1064 QALY. The same sentence points to Table 7 as the detailed result. That table reports PAS LAR total cost R\$1,013,163 (US\$189,259) and PEG-regimen cost R\$1,952,050 (US\$364,643), with an incremental cost of \(-\mathrm{R\$}938{,}887\) (\(-\mathrm{US\$}175{,}384\)). It reports 7.5134 versus 7.4070 QALYs. The final publisher HTML and PDF agree on these numbers.
+
+\AFVSection{Two internally consistent routes}
+Table~\ref{tab:routes} shows the independent reconstruction. Table 7's cost difference is exact at displayed precision, and its QALY difference equals the prose value. The publisher-linked Supplementary Material 4 reports the larger cost saving and 0.1064 QALY for scenario 1 in its PEG columns \cite{supp}. It also reports incremental net monetary benefit (INMB) R\$1,600,930. The stated R\$120,000-per-QALY reference gives \(120{,}000\times0.1064+1{,}588{,}165=\mathrm{R\$}1{,}600{,}933\), within R\$3 of the supplemental INMB using rounded QALYs.
+
+\begin{table}[h]
+\centering\small
+\caption{Reported cost differences in the named RWE scenario 1}
+\label{tab:routes}
+\begin{tabular}{lrr}
+\toprule
+Source route & Cost difference (R\$) & QALY gain\\
+\midrule
+Results \S4.4 and Supplementary Material 4 & \(-1{,}588{,}165\) & 0.1064\\
+Table 7 total costs and incremental cell & \(-938{,}887\) & 0.1064\\
+Magnitude gap & \(649{,}278\) & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two cost differences are too far apart for rounding. The prose figure exceeds Table 7's saving by about 69\%. If PAS LAR's Table 7 cost were held fixed, the larger saving would require PEG cost R\$2,601,328, rather than the table's R\$1,952,050. The Brazilian-real and US-dollar versions each show the same conflict.
+
+\newpage
+\AFVSection{Interpretation and limits}
+A different PEG regimen mixture, cost basis or hidden model run could underlie Table 7. Yet the text explicitly connects that table to the same scenario and its QALY difference matches. Base-case Table 6 differences and the separately labeled societal-perspective sensitivity do not reproduce R\$1,588,165. The supplied material contains no executable model or unrounded output that determines which cost-saving magnitude was intended. The repeated supplemental value across PEG columns is not treated as an additional established defect.
+
+Both routes retain lower PAS LAR cost and higher QALYs within this scenario. This note establishes an economically material reporting incompatibility, without identifying a corrected model cost, changed dominance, revised adoption decision or public-budget effect. A bounded DOI/title and correction search on 13 December 2026 found no applicable notice or author resolution.
+
+\begin{thebibliography}{2}
+\bibitem{article} dos Santos Nunes Nogueira V, Binowski G, Bronikowska M, et al. \href{https://doi.org/10.3389/fendo.2026.1771580}{Cost-effectiveness of pasireotide as second-line therapy for adult acromegaly patients from the perspective of the Brazilian Unified Health System}. \emph{Frontiers in Endocrinology}. 2026;17:1771580. Methods \S2.1; Results \S4.4; Tables 1, 6 and 7.
+\bibitem{supp} dos Santos Nunes Nogueira V, et al. \href{https://www.frontiersin.org/articles/10.3389/fendo.2026.1771580/full\#supplementary-material}{Supplementary Material 4} to \cite{article}, scenario 1 RWE rows (incremental QALYs, incremental costs and INMB).
+\end{thebibliography}
+\end{document}
