@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-056}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-056/}
+\begin{document}
+\AFVTitle{Hearing-aid recipient counts differ tenfold from the reported budget}
+\AFVAbstract{A 2026 Indian economic evaluation projects INR\,1,230 crore over three years to provide hearing aids to older adults. Its Table 3 reports 70,030 people requiring aids, divided into 24,510 unilateral and 45,520 bilateral fittings. Applying the table's per-person costs gives INR\,123.03 crore, one tenth of the published funding amount. By contrast, its stated 4.7\% need rate applied to 1.49 crore people with hearing impairment gives 700,300 recipients; a 35\%/65\% split of that population reconstructs the printed INR\,303/927 crore components and INR\,1,230 crore total. The article therefore reports incompatible recipient and funding scales. This does not establish that the underlying budget model is wrong or alter the separate cost-effectiveness results.}
+
+\AFVSection{The published budget claim}
+Sahoo and colleagues evaluate hearing-aid provision among Indian adults aged 60 years or older \cite{sahoo}. Their budget-impact method applies projected population and hearing-impairment prevalence, then allocates need between unilateral and bilateral fittings. Table 3 reports 14.9 crore older adults, a 10\% prevalence of hearing impairment (1.49 crore people), and ``4.7\% (70,030)'' estimated to need hearing aids. It allocates 24,510 to unilateral and 45,520 to bilateral fitting. Table 1 and Table 3 give respective three-year per-person costs of INR\,12,368 and INR\,20,368. Table 3 prints INR\,303 and INR\,927 crore component costs, totaling INR\,1,230 crore; the abstract and Results repeat this national funding figure. One crore is ten million rupees.
+
+\AFVSection{Independent reconstruction}
+The stated need rate yields
+\begin{equation*}
+1.49\times10^7\text{ people}\times0.047=700{,}300\text{ people},
+\end{equation*}
+exactly ten times the printed 70,030. The latter is 0.47\% of 1.49 crore. The printed fitting counts sum to 70,030 and approximate the reported 35\%/65\% fitting split. Applying the published unit costs produces Table~\ref{tab:reconstruction}.
+
+\begin{table}[h]
+\centering\small
+\caption{Three-year costs implied by published populations and unit costs}
+\label{tab:reconstruction}
+\begin{tabular}{lrrr}
+\toprule
+Population basis & Unilateral & Bilateral & Total\\
+ & \multicolumn{3}{c}{INR crore}\\
+\midrule
+Printed recipient counts: 24,510; 45,520 & 30.314 & 92.715 & 123.029\\
+4.7\% need, with 35\%/65\% fitting split & 303.146 & 927.141 & 1,230.287\\
+Published Table 3 budget & 303 & 927 & 1,230\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For example, 24,510 unilateral fittings at INR\,12,368 cost INR\,30.313968 crore. Ten times the printed fitting counts also reconstructs the budget to rounding. The table's recipient cells and budget cells therefore cannot all describe the same number of funded people under its stated unit costs.
+
+\AFVSection{Economic meaning and limits}
+The gap changes the coverage associated with a national three-year funding requirement by a factor of ten. A possible interpretation is that 70,030 represents 10\% uptake among 700,300 people in need, but the budget method and Table 3 do not state that uptake adjustment, and 70,030 fittings would cost about INR\,123 crore at the article's own unit costs. Unreported cohort or cost assumptions may exist. The most direct numerical reconciliation is omitted zeros in the recipient counts; the available article cannot establish a unique author-intended correction or that the INR\,1,230 crore model output is erroneous.
+
+This check concerns Table 3's population and budget reporting. The same table's incremental cost-effectiveness ratios derive from a separate patient-level analysis and are not evaluated here. Neither an adoption decision nor a revised funding recommendation follows from the discrepancy alone. The linked supplement could not be independently retrieved through the available access route; the article refers to its Table S1 for sample characteristics, without specifying a different national budget denominator. A bounded DOI/title and correction search on 13 December 2026 found no applicable notice. Author confirmation has not been obtained.
+
+\begin{thebibliography}{1}
+\bibitem{sahoo} Sahoo RK, Sahoo KC, Pattanayak U, et al. \href{https://doi.org/10.3389/fmedt.2026.1800134}{Economic evaluation of hearing aid use and quality of life in older adults with hearing impairment in India}. \emph{Frontiers in Medical Technology}. 2026;8:1800134. DOI: 10.3389/fmedt.2026.1800134. Methods \S2.7; Results \S3.4; Tables 1 and 3; abstract.
+\end{thebibliography}
+\end{document}

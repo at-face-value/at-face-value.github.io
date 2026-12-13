@@ -1,0 +1,12 @@
+AFV-2026-056 v1 | Table 3 source-cell reconstruction
+4.7% of 1.49 crore people: 700300.000
+Printed recipients: 70030
+Printed recipients as % of 1.49 crore: 0.4700
+Printed fitting counts sum: 70030
+printed counts people: 24510 45520
+printed counts cost crore: 30.313968 92.715136 total: 123.029104
+10x printed counts people: 245100 455200
+10x printed counts cost crore: 303.13968 927.15136 total: 1230.29104
+4.7%-derived 35/65 split people: 245105.00000 455195.00000
+4.7%-derived 35/65 split cost crore: 303.145864 927.141176 total: 1230.287040
+Published component/total budgets, crore: 303 927 1230
