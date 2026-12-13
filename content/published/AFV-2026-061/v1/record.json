@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-061",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "An Ibadan flood appraisal's zero-discount cost conflicts with its own NPV and sensitivity analysis",
+  "work": "World Bank, Ibadan Urban Flood Management Project (P130840), 2014 Project Appraisal Document Annex 6 Tables 6.4/6.6 and 2025 Implementation Completion and Results Report Annex 4 Table 4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "For a historical zero-discount short-term sensitivity, the 2014 appraisal and 2025 completion report both show US$115.5m present costs, US$1,054.2m benefits, US$898.8m NPV and 6.8 BCR.",
+  "reported_result": "The appraisal explicitly defines NPV as benefits less costs and BCR as benefits divided by costs. Its adjacent 25%-higher-cost/25%-lower-benefit worst case shows US$194.3m costs and US$790.7m benefits.",
+  "reconstruction": "The printed 0% base inputs yield US$938.7m NPV and 9.13 BCR, excluding 898.8 and 6.8 even under one-decimal rounding. Benefits less reported NPV imply US$155.4m cost, while worst-case US$194.3m/1.25 implies US$155.44m; both support an approximately US$40m base-cost display gap.",
+  "scope": "This is one cost-cell inconsistency in the historical appraisal's 0% short-term sensitivity, repeated by the later completion report. The original model file is unavailable, so the exact unrounded author-intended cost cannot be proved.",
+  "implications": "The displayed US$39.9m cost gap is roughly 26% of the model-consistent approximate cost. It does not change the positive sensitivity result or establish an error in the 10% appraisal column or the separate ex-post central analysis.",
+  "limitations": "Other benefit-model assumptions and full cash flows were not independently reproduced. The 2025 report says the original appraisal spreadsheet was unavailable and a new replication was made. No applicable public correction or substantive author response was verified by 13 December 2026. World Bank PDFs are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "2014 World Bank Project Appraisal Document, Annex 6",
+      "url": "https://documents1.worldbank.org/curated/en/536881468144274402/pdf/PAD6780PAD0P13010Box385224B00OUO090.pdf"
+    },
+    {
+      "label": "2025 World Bank Implementation Completion and Results Report, Annex 4",
+      "url": "https://documents.worldbank.org/curated/en/099030425130068487/pdf/BOSIB-984d4d06-d3f7-4094-878a-20a2038a341f.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

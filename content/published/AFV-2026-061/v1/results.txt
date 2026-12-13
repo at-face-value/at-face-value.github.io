@@ -1,0 +1,14 @@
+Historical short-term appraisal: PAD Table 6.4 / ICR Annex 4 Table 4
+rate, displayed cost, benefit, NPV, BCR; reconstructed NPV and BCR
+0% 115.5 1054.2 898.8 6.8 NPV=938.7 BCR=9.127273
+5% 110.3 495.7 385.4 4.5 NPV=385.4 BCR=4.494107
+10% 90.3 280.5 190.2 3.1 NPV=190.2 BCR=3.106312
+15% 79.5 182.6 103.0 2.3 NPV=103.1 BCR=2.296855
+0% NPV range from rounded displayed inputs: 938.60 938.80
+0% BCR range from rounded displayed inputs: 9.122890523582864560796192125 9.131658726721524469467301862
+reported NPV and BCR rounding ranges: (Decimal('898.75'), Decimal('898.85')) (Decimal('6.75'), Decimal('6.85'))
+Cost implied by displayed benefit less NPV: 155.4
+Cost implied by 25%-higher worst-case cost: 155.44
+BCR from benefit and NPV-implied cost: 6.783784
+Worst-case 0% NPV, BCR: 596.4 4.069480
+ICR-stage central Table 6 ENPV, BCR: 123.86 1.915853

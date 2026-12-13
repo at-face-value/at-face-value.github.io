@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-061}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-061/}
+\begin{document}
+\AFVTitle{An Ibadan flood appraisal's zero-discount cost conflicts with its own NPV and sensitivity analysis}
+\AFVAbstract{The World Bank's Ibadan flood appraisal reports US\$115.5 million in costs, US\$1,054.2 million in benefits, a US\$898.8 million net present value (NPV), and a benefit--cost ratio (BCR) of 6.8 for one zero-discount sensitivity. The displayed cost and benefit instead imply an NPV of US\$938.7 million and BCR of 9.13, beyond any one-decimal rounding explanation. The reported NPV and a separate 25\%-higher-cost sensitivity both imply a base cost near US\$155.4 million. This historical appraisal row was repeated in the 2025 completion report; the completion-stage central analysis is separate and reproduces.}
+
+\AFVSection{Published claim and source}
+The World Bank's 2014 Project Appraisal Document (PAD) for the Ibadan Urban Flood Management Project, Nigeria, reports a short-term cost--benefit sensitivity analysis in Annex 6, Table 6.4 (printed p.~89) \cite{pad}. The PAD defines NPV as discounted benefits less discounted costs and BCR as discounted benefits divided by discounted costs. Its zero-discount column reports costs of US\$115.5 million, benefits of US\$1,054.2 million, NPV of US\$898.8 million, and BCR of 6.8. These same historical appraisal values appear in Annex 4, Table 4 (printed p.~33) of the project's 2025 Implementation Completion and Results Report (ICR) \cite{icr}. They are not the ICR's ex-post central results.
+
+\AFVSection{Independent reconstruction}
+The reported 0\% column fails both definitions:
+\[
+ \underbrace{1{,}054.2-115.5}_{\text{benefits less displayed costs}}
+ =938.7\ne 898.8,\qquad
+ \underbrace{1{,}054.2/115.5}_{\text{benefits divided by displayed costs}}
+ =9.127\ne 6.8.
+\]
+All values in this section are US\$ millions unless stated otherwise. Allowing each printed one-decimal input its full rounding interval puts benefits less costs in $[938.60,938.80)$ and the BCR in approximately $[9.1229,9.1317)$. Neither interval can produce the printed NPV or BCR. By contrast, the 5\% and 10\% short-term columns reproduce: at 10\%, $280.5-90.3=190.2$ and $280.5/90.3\approx3.1$. The 15\% NPV's US\$0.1 million displayed-input difference is compatible with rounding and is not part of this finding.
+
+\begin{center}\small
+\begin{tabular}{p{0.42\linewidth}rr}
+\toprule
+Zero-discount short-term quantity & Published & Reconstructed or implied \\
+\midrule
+Benefit (US\$m) & 1,054.2 & --- \\
+Cost (US\$m) & 115.5 & $\sim$155.4 from NPV / worst case \\
+NPV (US\$m) & 898.8 & 938.7 from displayed cost \\
+BCR & 6.8 & 9.13 from displayed cost \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The published NPV and benefit imply $1{,}054.2-898.8=155.4$ in base costs, for a BCR of $1{,}054.2/155.4\approx6.8$. The PAD's separate worst-case analysis (Annex 6, Table 6.6, printed p.~90) specifies a 25\% cost increase and 25\% benefit decrease; its 0\% column reports cost US\$194.3 million, benefit US\$790.7 million, NPV US\$596.4 million, and BCR 4.1. Dividing $194.3$ by $1.25$ independently implies base cost US\$155.44 million. The worst-case benefit is consistent with 75\% of US\$1,054.2 million, and its NPV and BCR reproduce. These cross-checks support a cost-display discrepancy near US\$40 million in Table 6.4 and its later repetition. The source does not disclose enough unrounded model detail to establish a unique exact replacement for US\$115.5 million.
+
+\AFVSection{Economic significance and limits}
+The incompatible amount is US\$39.9 million at displayed precision, roughly 26\% of the cost implied by the other appraisal outputs. This affects the interpretation of a historical 0\%-discount short-term sensitivity. It does not reverse its positive NPV or BCR, establish an error in the 10\%-discount column, or revise the project's ex-post economic case. In the ICR's separate central Table 6, US\$259.10 million in benefits less US\$135.24 million in costs gives the reported US\$123.86 million ENPV, while their ratio rounds to the reported BCR of 1.92 \cite{icr}.
+
+The ICR states that the original PAD spreadsheet was unavailable and that a new spreadsheet was developed to replicate its indicators (Annex 4, printed p.~32). Neither underlying workbook is publicly available with these reports. We therefore identify an incompatibility among published figures and a strongly supported approximate cost, not a verified model-cell correction. A bounded search found no applicable public correction as of 13 December 2026.
+
+\begin{thebibliography}{2}
+\bibitem{pad} World Bank. \emph{Project Appraisal Document: Ibadan Urban Flood Management Project (P130840)}. 2014, Annex 6, Tables 6.4 and 6.6 (printed pp.~89--90). \href{https://documents1.worldbank.org/curated/en/536881468144274402/pdf/PAD6780PAD0P13010Box385224B00OUO090.pdf}{Official PAD PDF}.
+\bibitem{icr} World Bank. \emph{Implementation Completion and Results Report: Ibadan Urban Flood Management Project (P130840)}. 2025, Annex 4, Table 4 (printed pp.~32--33) and Table 6. \href{https://documents.worldbank.org/curated/en/099030425130068487/pdf/BOSIB-984d4d06-d3f7-4094-878a-20a2038a341f.pdf}{Official ICR PDF}.
+\end{thebibliography}
+\end{document}
