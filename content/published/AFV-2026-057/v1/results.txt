@@ -1,0 +1,14 @@
+3.1% printed ($m): benefits 8353.2 costs 107.8 BCR 77.5 NPV 8353.2
+3.1% displayed-input NPV ($m): 8245.4 gap ($m): 107.8 BCR from displayed inputs: 77.48794063079777365491651206
+7% printed ($m): benefits 3576.7 costs 83.6 BCR 42.8 NPV 3576.7
+7% displayed-input NPV ($m): 3493.1 gap ($m): 83.6 BCR from displayed inputs: 42.78349282296650717703349282
+Results!J17 cached: 8353209559.2265244 formula: SUM(BCA_Results[[#This Row],[Sensitivity Analysis: Trucks]:[Sensitivity Analysis: Costs]])
+Results!J18 cached: 107834728.13741697 formula: SUM(BCA_Results[[#This Row],[Sensitivity Analysis: Trucks]:[Sensitivity Analysis: Costs]])
+Results!J19 cached: 77.463074312959577 formula: J17/J18
+Results!J20 cached: 8353209481.7634497 formula: J17-J19
+Results!D57 cached: 8353.209559226525 formula: _xlfn.XLOOKUP($A57,BCA_Results[Category],BCA_Results[Sensitivity Analysis Total])/10^6
+Results!D58 cached: 107.83472813741697 formula: _xlfn.XLOOKUP($A58,BCA_Results[Category],BCA_Results[Sensitivity Analysis Total])/10^6
+Results!D59 cached: 77.463074312959577 formula: _xlfn.XLOOKUP($A59,BCA_Results[Category],BCA_Results[Sensitivity Analysis Total])
+Results!D60 cached: 8353.2094817634497 formula: _xlfn.XLOOKUP($A60,BCA_Results[Category],BCA_Results[Sensitivity Analysis Total])/10^6
+Workbook correct NPV ($): 8245374831.08910743
+Workbook reported-minus-correct NPV ($): 107834650.67434227

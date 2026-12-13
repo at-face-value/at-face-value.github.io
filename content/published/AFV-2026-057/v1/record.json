@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-057",
+  "version": 1,
+  "release_date": "2026-12-13",
+  "title": "A bridge-appraisal sensitivity NPV subtracts its benefit-cost ratio instead of costs",
+  "work": "Oklahoma Department of Transportation, I-40 and SH-100 Bridge Replacement Bundle at Webbers Falls, FY2026 Bridge Investment Program benefit-cost analysis memorandum, Tables 9–10, and public BCA Calculations workbook, Results sheet.",
+  "outcome": "accounting_discrepancy",
+  "claim": "At 3.1%, the two-bridge no-replacement sensitivity reports US$8,353.2 million discounted benefits, US$107.8 million costs, BCR 77.5 and NPV US$8,353.2 million. A 7% table reports US$3,576.7 million benefits, US$83.6 million costs and the same US$3,576.7 million NPV.",
+  "reported_result": "The 3.1% public workbook Results!J20 formula is J17-J19, subtracting the dimensionless BCR in J19 from dollar benefits in J17. Its summary D60 takes that value. The 7% sensitivity table likewise prints NPV equal to benefits.",
+  "reconstruction": "Workbook J17-J18 gives US$8,245,374,831.09, approximately US$107.835 million below cached J20. The 7% printed inputs imply US$3,493.1 million NPV, US$83.6 million below the printed NPV.",
+  "scope": "The 3.1% workbook formula and published sensitivity NPV are inconsistent with the memo's benefits-minus-costs NPV definition. The 7% result is only a displayed-input reconstruction; its separate workbook formula has not been checked.",
+  "implications": "The published sensitivity NPV magnitude is overstated. The reconstructed NPVs remain positive, and the published BCRs reproduce; this check does not establish a different project or funding decision.",
+  "limitations": "Only the published sensitivity arithmetic and 3.1% formula were audited. Traffic forecasts, benefit valuations and the full model were not re-estimated. No applicable public correction or substantive author response was verified by 13 December 2026. Original source files are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Official FY2026 project document index",
+      "url": "https://www.oklahoma.gov/odot/progress-and-performance/federal-grant-awards/bridge-investment-program/bip-2026/i40-sh100arbridges.html"
+    },
+    {
+      "label": "Official BCA technical memorandum, Tables 9–10",
+      "url": "https://www.oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/i-40-and-sh-100-bridge-replacement-bundle-at-webbers-falls/budget/BCA%20Narrative.pdf"
+    },
+    {
+      "label": "Official BCA Calculations workbook",
+      "url": "https://www.oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/i-40-and-sh-100-bridge-replacement-bundle-at-webbers-falls/budget/BCA%20Calculations.xlsx"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

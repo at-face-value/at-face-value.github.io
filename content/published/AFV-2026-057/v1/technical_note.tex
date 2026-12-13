@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-057}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-057/}
+\begin{document}
+\AFVTitle{A bridge-appraisal sensitivity NPV subtracts its benefit--cost ratio instead of costs}
+\AFVAbstract{An Oklahoma bridge benefit--cost appraisal reports \$8,353.2 million as both total benefits and net present value (NPV) in a two-bridge sensitivity scenario, despite reporting \$107.8 million in discounted costs. The accompanying calculation workbook reveals the cause: its NPV formula subtracts the dimensionless benefit--cost ratio rather than costs. Using the workbook's cached benefits and costs gives an NPV of \$8,245.4 million. The 7\% table shows a corresponding displayed-input gap of \$83.6 million, although its separate workbook formula has not been checked. The sensitivity scenario remains strongly positive; the finding concerns the NPV magnitude, not the investment conclusion.}
+
+\AFVSection{Published claim and source}
+The Oklahoma Department of Transportation's fiscal-year 2026 Bridge Investment Program application for the I-40 and SH-100 bridge replacement bundle at Webbers Falls provides a benefit--cost analysis (BCA) technical memorandum and public calculation workbooks \cite{memo,workbook}. The memorandum defines NPV as discounted benefits minus discounted costs (\S2, printed p.~6). It evaluates two individual bridge scenarios and a sensitivity scenario in which neither bridge is rebuilt. Values are in constant 2022 US dollars. The primary table uses a 3.1\% real discount rate, except for carbon-dioxide benefits at 2\%; a second table applies 7\% to other components while retaining that carbon convention.
+
+In Table~9 (printed p.~14), the sensitivity column reports discounted benefits of \$8,353.2 million, costs of \$107.8 million, a benefit--cost ratio (BCR) of 77.5, and NPV of \$8,353.2 million. Table~10 (printed pp.~14--15) reports \$3,576.7 million of benefits, \$83.6 million of costs, BCR 42.8, and NPV \$3,576.7 million at the second discount setting. The two ordinary scenarios in each table have NPVs that agree with benefits less costs at the displayed precision.
+
+\AFVSection{Independent reconstruction}
+The displayed sensitivity inputs and the corresponding subtraction are:
+\begin{center}\small
+\begin{tabular}{p{0.30\linewidth}rrrr}
+\toprule
+Discount setting & Benefits & Costs & Reported NPV & Benefits $-$ costs \\
+ & \multicolumn{4}{c}{million 2022 US dollars} \\
+\midrule
+3.1\% (CO\textsubscript{2} at 2\%) & 8,353.2 & 107.8 & 8,353.2 & 8,245.4 \\
+7\% (CO\textsubscript{2} at 2\%) & 3,576.7 & 83.6 & 3,576.7 & 3,493.1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The BCRs reproduce: $8{,}353.2/107.8\approx77.5$ and $3{,}576.7/83.6\approx42.8$. Thus the benefits and costs shown in the sensitivity columns cannot also yield the published NPVs.
+
+The public 3.1\% workbook identifies a specific cell-reference error. In its \texttt{Results} sheet, \texttt{J17} holds \$8,353,209,559.23 in sensitivity benefits, \texttt{J18} holds \$107,834,728.14 in discounted costs, and \texttt{J19} calculates the BCR as \texttt{J17/J18}=77.463074. The NPV cell \texttt{J20} instead contains \texttt{J17-J19}, with a cached value of \$8,353,209,481.76. Subtracting the cost cell gives
+\[
+  \underbrace{\$8{,}353{,}209{,}559.23}_{\text{benefits}}
+  -\underbrace{\$107{,}834{,}728.14}_{\text{costs}}
+  =\boxed{\$8{,}245{,}374{,}831.09}.
+\]
+\newpage
+The reported workbook NPV is therefore approximately \$107.835 million too high. The workbook's final-summary \texttt{D60} looks up this \texttt{J20} result, so the erroneous value propagates to the memorandum after rounding to millions. The 7\% memorandum has the same arithmetic pattern, but its workbook formula was not verified; \$3,493.1 million is a reconstruction from that table's displayed inputs, not an exact re-estimate of its unrounded model.
+
+\AFVSection{Economic significance and limits}
+The 3.1\% sensitivity NPV overstatement is about 1.3\% of the reconstructed NPV. The analogous displayed 7\% gap is \$83.6 million. Both reconstructed NPVs remain positive, and neither published BCR is challenged by this check. The result is therefore a reporting and spreadsheet-formula discrepancy in one sensitivity scenario, not evidence that project selection or funding should reverse. The other scenario NPVs, the valuation of detours and crashes, the traffic forecasts, and the counterfactual assumptions have not been independently re-estimated.
+
+An alternative NPV convention cannot reconcile the source: the memorandum explicitly defines benefits minus costs, and its four ordinary-scenario cells follow that definition. The official project page lists September 2026 supplemental documents but no revised BCA. A bounded search found no applicable public correction by 13 December 2026; that does not establish whether the authors have independently identified or discussed the issue.
+
+\begin{thebibliography}{2}
+\bibitem{memo} Oklahoma Department of Transportation. \emph{I-40 and SH-100 Bridge Replacement Bundle at Webbers Falls: Benefit-Cost Analysis Technical Memorandum}. Fiscal-year 2026 Bridge Investment Program application, \S2 and Tables 9--10 (printed pp.~14--15). \href{https://www.oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/i-40-and-sh-100-bridge-replacement-bundle-at-webbers-falls/budget/BCA%20Narrative.pdf}{Official memorandum PDF}.
+\bibitem{workbook} Oklahoma Department of Transportation. \emph{BCA Calculations}, companion workbook to the Webbers Falls application, \texttt{Results} worksheet, cells \texttt{J17:J20} and \texttt{D57:D60}. \href{https://www.oklahoma.gov/content/dam/ok/en/odot/progress-and-performance/federal-grants/bridge-investment-program/2026/i-40-and-sh-100-bridge-replacement-bundle-at-webbers-falls/budget/BCA%20Calculations.xlsx}{Official calculation workbook}.
+\end{thebibliography}
+\end{document}
