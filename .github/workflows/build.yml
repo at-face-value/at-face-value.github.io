@@ -46,6 +46,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python build.py check
       - run: python build.py build --out _site
+      - run: python verify_site.py _site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:

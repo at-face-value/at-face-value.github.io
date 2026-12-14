@@ -1,0 +1,147 @@
+// Dependency-free Chromium smoke test of the built site. Uses one disposable browser profile.
+// Run after python build.py build --out _site.
+// node tests/browser_check.mjs [--screenshots DIRECTORY]
+import assert from "node:assert/strict";
+import {spawn} from "node:child_process";
+import {createServer} from "node:http";
+import {existsSync, readFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync, statSync} from "node:fs";
+import {tmpdir} from "node:os";
+import {resolve, join, extname, sep} from "node:path";
+import {once} from "node:events";
+import {fileURLToPath} from "node:url";
+const root=resolve(fileURLToPath(new URL("../_site/",import.meta.url)));
+const screenshotArg=process.argv.indexOf("--screenshots");
+const screenshots=screenshotArg>=0?resolve(process.argv[screenshotArg+1]):null;
+if(screenshots) mkdirSync(screenshots,{recursive:true});
+const candidates=[process.env.CHROME_PATH,
+  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "/usr/bin/google-chrome","/usr/bin/chromium","/usr/bin/chromium-browser"].filter(Boolean);
+const chrome=candidates.find(existsSync);
+assert(chrome,"No supported Chromium browser found");
+assert(existsSync(join(root,".generated-afv")),"Build _site first");
+const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"application/javascript",".svg":"image/svg+xml",".pdf":"application/pdf",".xml":"application/xml"};
+const server=createServer((req,res)=>{
+  try {
+    let file=resolve(root,"."+decodeURIComponent(new URL(req.url,"http://localhost").pathname));
+    if(file!==root&&!file.startsWith(root+sep)) {res.writeHead(403).end();return;}
+    if(statSync(file).isDirectory()) file=join(file,"index.html");
+    const bytes=readFileSync(file);
+    res.writeHead(200,{"Content-Type":mime[extname(file)]||"application/octet-stream","Content-Length":bytes.length});
+    res.end(bytes);
+  }catch{res.writeHead(404).end("Not found");}
+});
+server.listen(0,"127.0.0.1");
+await once(server,"listening");
+const base="http://127.0.0.1:"+server.address().port+"/";
+const profile=mkdtempSync(join(tmpdir(),"afv-browser-"));
+const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let socket, next=0;
+const pending=new Map();
+let checks=0;
+try {
+  const active=join(profile,"DevToolsActivePort");
+  for(let i=0;!existsSync(active)&&i<100;i++) await sleep(100);
+  assert(existsSync(active),"Browser debugging port not established");
+  const port=readFileSync(active,"utf8").split(/\r?\n/)[0];
+  const targets=await (await fetch("http://127.0.0.1:"+port+"/json/list")).json();
+  socket=new WebSocket(targets.find(t=>t.type==="page").webSocketDebuggerUrl);
+  await new Promise((ok,fail)=>{socket.addEventListener("open",ok,{once:true});socket.addEventListener("error",fail,{once:true});});
+  socket.addEventListener("message",event=>{
+    const m=JSON.parse(event.data);
+    if(m.id&&pending.has(m.id)){
+      const p=pending.get(m.id);pending.delete(m.id);clearTimeout(p.timer);
+      m.error?p.reject(Error(m.error.message)):p.resolve(m.result);
+    }
+  });
+  const cdp=(method,params={})=>new Promise((resolve,reject)=>{
+    const id=++next;
+    const timer=setTimeout(()=>{pending.delete(id);reject(Error("CDP timeout: "+method));},15000);
+    pending.set(id,{resolve,reject,timer});socket.send(JSON.stringify({id,method,params}));
+  });
+  const js=async expression=>{
+    const r=await cdp("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true});
+    if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));
+    return r.result.value;
+  };
+  await cdp("Page.enable");
+  const go=async url=>{
+    const reply=await cdp("Page.navigate",{url});
+    assert(!reply.errorText,reply.errorText);
+    for(let i=0;i<150;i++){
+      if(await js("location.href === "+JSON.stringify(url)+" && document.readyState === 'complete'"))return;
+      await sleep(100);
+    }
+    throw Error("Load timeout: "+url);
+  };
+  const viewport=async(width,height=920)=>cdp("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
+  const scheme=async value=>cdp("Emulation.setEmulatedMedia",{features:[{name:"prefers-color-scheme",value}]});
+  const snapshot=async name=>{
+    if(!screenshots)return;
+    const r=await cdp("Page.captureScreenshot",{format:"png",captureBeyondViewport:false});
+    writeFileSync(join(screenshots,name+".png"),Buffer.from(r.data,"base64"));
+  };
+  const choose=async value=>js("(()=>{const s=document.getElementById('theme-select');s.value="+JSON.stringify(value)+";s.dispatchEvent(new Event('change',{bubbles:true}));return s.value;})()");
+  const checkPage=async(width,mode,path)=>{
+    const result=await js("(()=>{const r=document.documentElement;const s=getComputedStyle(r);return {width:innerWidth,scrollWidth:r.scrollWidth,scheme:s.colorScheme,background:getComputedStyle(document.body).backgroundColor,icon:!!document.querySelector('link[rel=icon]'),main:!!document.querySelector('main#main'),h1:document.querySelectorAll('h1').length,theme:!document.getElementById('appearance-control').hidden}})()");
+    assert(result.width===width,JSON.stringify(result));
+    assert(result.scrollWidth<=width,path+" "+width+"px overflow "+JSON.stringify(result));
+    assert(result.scheme===mode,path+" scheme "+JSON.stringify(result));
+    assert(result.icon&&result.main&&result.h1===1&&result.theme,path+" invalid page structure "+JSON.stringify(result));
+    checks++;
+  };
+  const pages=["","records.html","technical-notes.html","methodology.html","about.html","records/AFV-2026-001/","records/AFV-2026-001/v1.html"];
+  await viewport(1280);
+  await go(base);
+  await js("localStorage.removeItem('afv-appearance')");
+  await choose("system");
+  for(const path of pages){
+    await go(base+path);
+    for(const mode of ["light","dark"]){
+      await scheme(mode);
+      for(const width of [320,390,768,1280]){
+        await viewport(width);
+        await checkPage(width,mode,path);
+        if(screenshots && width===1280 && path==="") await snapshot("home-"+mode);
+        if(screenshots && width===390 && mode==="dark" && path==="records.html") await snapshot("records-mobile-dark");
+        if(screenshots && width===1280 && mode==="light" && path==="records/AFV-2026-001/") await snapshot("record-desktop-light");
+      }
+    }
+    console.log("Responsive light/dark passed: "+(path||"home"));
+  }
+  await scheme("light");
+  await choose("dark");
+  assert.equal(await js("getComputedStyle(document.documentElement).colorScheme"),"dark");
+  await go(base+"records.html");
+  assert.equal(await js("getComputedStyle(document.documentElement).colorScheme"),"dark");
+  assert.equal(await js("document.getElementById('theme-select').value"),"dark");
+  await scheme("dark");
+  await choose("light");
+  assert.equal(await js("getComputedStyle(document.documentElement).colorScheme"),"light");
+  await choose("system");
+  assert.equal(await js("getComputedStyle(document.documentElement).colorScheme"),"dark");
+  const searchTest=await js("(()=>{const s=document.getElementById('record-search'),o=document.getElementById('record-outcome');const items=[...document.querySelectorAll('article.record')];const visible=()=>items.filter(x=>!x.hidden);const set=q=>{s.value=q;s.dispatchEvent(new Event('input',{bubbles:true}))};set('10.1027/0227-5910/a000362');const doi=visible().length===1&&visible()[0].textContent.includes('AFV-2026-001');set('MATES');const title=visible().some(x=>x.textContent.includes('AFV-2026-001'));set('zz-no-match-afv-xxxxxxxx');const empty=visible().length===0&&!document.getElementById('no-results').hidden;document.getElementById('clear-filters').click();const clear=visible().length===items.length&&s.value==='';o.value='methodological_sensitivity';o.dispatchEvent(new Event('change',{bubbles:true}));const outcome=visible().length>0&&visible().every(x=>x.dataset.outcome===o.value);document.getElementById('clear-filters').click();return {doi,title,empty,clear,outcome,count:items.length}})()");
+  assert(searchTest.doi&&searchTest.title&&searchTest.empty&&searchTest.clear&&searchTest.outcome,JSON.stringify(searchTest));
+  console.log("Search by DOI, text, empty state, clear and outcome filter passed: "+searchTest.count+" records");
+  await go(base+"records/AFV-2026-001/");
+  assert(await js("document.body.textContent.includes('Substantive author response received on 14 December 2026') && !document.querySelector('.history-notice')"));
+  await go(base+"records/AFV-2026-001/v1.html");
+  assert(await js("!!document.querySelector('.history-notice') && document.querySelector('.history-notice a').getAttribute('href')==='index.html'"));
+  for(const mode of ["light","dark"]){
+    await scheme(mode);
+    await choose("system");
+    const contrast=await js("(()=>{const s=getComputedStyle(document.documentElement),hex=v=>{let x=v.trim().replace('#','');if(x.length===3)x=x.split('').map(c=>c+c).join('');return [0,2,4].map(i=>parseInt(x.slice(i,i+2),16)/255)},lum=v=>hex(v).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0),ratio=(a,b)=>{const l=[lum(s.getPropertyValue(a)),lum(s.getPropertyValue(b))].sort((x,y)=>y-x);return (l[0]+.05)/(l[1]+.05)};return [['--ink','--paper'],['--muted','--paper'],['--muted','--surface'],['--accent','--paper'],['--accent','--wash'],['--action-ink','--accent'],['--action-ink','--accent-hover']].map(p=>[...p,ratio(...p)])})()");
+    assert(contrast.every(x=>x[2]>=4.5),mode+" contrast "+JSON.stringify(contrast));
+    console.log(mode+" text contrast minimum: "+Math.min(...contrast.map(x=>x[2])).toFixed(2)+":1");
+  }
+  console.log(checks+" viewport/theme/page combinations passed; theme persistence, filters and version history passed.");
+  // Capture the actual benchmark homepage in the same disposable browser, if requested.
+  if(screenshots){await viewport(1280);await scheme("light");await go("https://as-stated.github.io/");await snapshot("as-stated-benchmark-light");}
+  await cdp("Browser.close").catch(()=>{});
+}finally{
+  if(socket)socket.close();
+  if(browser.exitCode===null){browser.kill();await Promise.race([once(browser,"exit").catch(()=>{}),sleep(1500)]);}
+  server.close();
+  rmSync(profile,{recursive:true,force:true,maxRetries:3,retryDelay:300});
+}

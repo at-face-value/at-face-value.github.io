@@ -19,6 +19,19 @@ Python 3.12+; Poppler (pdftotext and pdfinfo) when releasing PDFs.
 
 File-relative links also work from dist/index.html. site.json controls identity. GitHub Actions validates the site and deploys successful builds from main to Pages; pull requests test only.
 
+## Website presentation and checks
+
+The site's green visual identity includes a local SVG favicon, system-aware light/dark appearance and a persistent manual override. The public index, technical-note catalogue and counts are generated from the latest released records. Historical versions retain their own content and link back to the latest record. Website presentation changes must never modify immutable scientific release files.
+
+After changing presentation or navigation, build and check the complete site:
+
+    python -m unittest discover -s tests -v
+    python build.py build --out _site
+    python verify_site.py _site
+    node tests/browser_check.mjs
+
+The last command is a local Chromium smoke test (Node.js with built-in WebSocket support, Chrome or Edge; set CHROME_PATH if needed). It tests desktop/tablet/mobile widths, system and manual themes, search and version history using the built public corpus. Optional --screenshots DIRECTORY saves visual inspection images. CI checks generated HTML, internal links, assets, anchors, metadata and sitemap consistency before deploying.
+
 ## Release structure
 
 A reviewed, explicitly released record lives at content/published/AFV-YYYY-NNN/v1/record.json. Later corrections use v2, v3, etc. manifest.json records the exact record SHA-256:
