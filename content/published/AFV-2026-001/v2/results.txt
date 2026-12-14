@@ -1,0 +1,33 @@
+$RR
+[1] 0.9036137367
+
+$pre_marginal_per_100000
+[1] 25.22054148 33.17567828
+
+$post_marginal_per_100000
+[1] 22.91317638 29.85444997
+
+$post_pre_marginal_limits
+[1] 0.9085124678 0.8998896636
+
+$exact_95
+[1] 0.7443349327 1.0973494394
+attr(,"conf.level")
+[1] 0.95
+
+$log_Wald_95
+[1] 0.7477212791 1.0920082229
+
+$central_BCR
+        NSW    National 
+4.572307500 1.495097689 
+
+$signed_effect_only_BCR
+                 [,1]         [,2]
+NSW      -4.617998006 12.128069547
+National -1.510038016  3.965754435
+
+$break_even_reduction
+          NSW      National 
+0.02108044205 0.06446820434 
+
