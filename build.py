@@ -148,12 +148,21 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
 
 ARTIFACT_LABELS={
     "technical_note.pdf":"Technical note (PDF)",
-    "technical_note.tex":"Technical note (LaTeX source)",
-    "afv-note.sty":"LaTeX style",
     "reproduce.py":"Verification code (Python)",
     "reproduce.R":"Verification code (R)",
     "results.txt":"Executed results",
 }
+
+# Typesetting artifacts are preserved in immutable releases and remain
+# available in the repository, but are not reader-facing verification material.
+PRODUCTION_SUFFIXES={".tex",".sty",".cls",".bib"}
+
+
+def reader_artifacts(r):
+    return sorted(
+        (f for f in r.get("_artifact_paths",[]) if f.suffix.lower() not in PRODUCTION_SUFFIXES),
+        key=lambda f:(f.name!="technical_note.pdf",f.name not in {"reproduce.py","reproduce.R","results.txt"},f.name),
+    )
 
 
 def outcome_label(r):
@@ -187,10 +196,10 @@ def record_body(r,versions,*,version_page=False,report=None):
     parts.extend(['<section class="record-section"><h2 id="sources">Sources</h2>',links(r["sources"]),'</section>'])
     if r.get("evidence"):
         parts.extend(['<section class="record-section"><h2>Supporting evidence</h2>',links(r["evidence"]),'</section>'])
-    if r.get("_artifact_paths"):
-        files=sorted(r["_artifact_paths"],key=lambda f:(f.name!="technical_note.pdf",f.name not in {"reproduce.py","reproduce.R","results.txt"},f.name))
+    files=reader_artifacts(r)
+    if files:
         parts.append('<section class="record-section"><h2 id="materials">Download verification materials</h2><ul class="downloads">'+
-                     "".join(f'<li>{artifact_link(r,f)} <span class="file-name">{esc(f.name)} · {max(1,round(f.stat().st_size/1024))} KB</span></li>' for f in files)+'</ul></section>')
+                     "".join(f'<li>{artifact_link(r,f)}</li>' for f in files)+'</ul></section>')
     parts.append('<section class="record-section"><h2 id="versions">Version history</h2><ul class="versions">'+
                  "".join(f'<li><a href="v{x["version"]}.html">v{x["version"]}</a> · <time datetime="{esc(x["release_date"])}">{esc(x["release_date"])}</time>'+
                          (' <span class="version-note">Current release</span>' if x["version"]==latest["version"] else "")+

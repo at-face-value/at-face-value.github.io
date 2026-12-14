@@ -53,6 +53,21 @@ class SiteTests(unittest.TestCase):
         p=self.release()
         (p.parent/"private.txt").write_text("not declared")
         with self.assertRaises(ValueError):build.read_releases(self.channel)
+    def test_reader_downloads_exclude_typesetting_files(self):
+        p=self.release()
+        r=json.loads(p.read_text(encoding="utf-8"))
+        files=["technical_note.pdf","reproduce.R","results.txt","technical_note.tex","afv-note.sty","inputs.csv"]
+        r["_artifact_paths"]=[p.parent/name for name in files]
+        html=build.record_body(r,[r])
+        materials=html.split('<ul class="downloads">',1)[1].split("</ul>",1)[0]
+        self.assertEqual(materials,
+            '<li><a href="v1/technical_note.pdf">Technical note (PDF)</a></li>'
+            '<li><a href="v1/reproduce.R">Verification code (R)</a></li>'
+            '<li><a href="v1/results.txt">Executed results</a></li>'
+            '<li><a href="v1/inputs.csv">inputs.csv</a></li>')
+        self.assertNotIn("technical_note.tex",html)
+        self.assertNotIn("afv-note.sty",html)
+        self.assertEqual(len(r["_artifact_paths"]),len(files))
     def test_gap(self):
         self.release(2)
         with self.assertRaises(ValueError):build.read_releases(self.channel)

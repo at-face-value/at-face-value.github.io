@@ -81,6 +81,17 @@ def audit_reports(root,pages):
             assert scholarly.digest(p.parent/report["pdf_name"])==report["sha256"],(p,"released PDF bytes")
             assert ("noindex" in page.meta.get("robots",""))==(report!=current),(p,"report indexability")
         for version in records[cid]:
+            # Check both the immutable-version view and the current case view.
+            case_pages=[pages[root/"records"/cid/f'v{version["version"]}.html']]
+            if version is records[cid][-1]:
+                case_pages.append(pages[root/"records"/cid/"index.html"])
+            for case_page in case_pages:
+                for artifact in version.get("_artifact_paths",[]):
+                    href=f'v{version["version"]}/{artifact.name}'
+                    if artifact.suffix.lower() in {".tex",".sty",".cls",".bib"}:
+                        assert href not in case_page.links,(cid,"typesetting file exposed")
+                    else:
+                        assert href in case_page.links,(cid,"verification artifact missing")
             report=by_version.get((cid,version["version"]))
             if report:
                 case_page=pages[root/"records"/cid/f'v{version["version"]}.html']
