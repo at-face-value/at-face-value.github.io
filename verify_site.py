@@ -12,6 +12,9 @@ class Page(HTMLParser):
         self.ids=Counter()
         self.links=[]
         self.meta={}
+        self.meta_counts=Counter()
+        self.text_by_id={}
+        self.capture=None
         self.icons=[]
         self.canonicals=[]
         self.h1=0
@@ -28,12 +31,63 @@ class Page(HTMLParser):
                     self.links.append(a[attr])
         if tag=="meta" and a.get("name"):
             self.meta[a["name"]]=a.get("content","")
+            self.meta_counts[a["name"]]+=1
+        if a.get("id") in {"report-title","report-author","report-abstract","report-citation","report-references"}:
+            assert "hidden" not in a, a["id"]
+            self.capture=(tag,a["id"])
+            self.text_by_id[a["id"]]=""
         if tag=="link" and a.get("rel")=="icon":
             self.icons.append(a.get("href"))
         if tag=="link" and a.get("rel")=="canonical":
             self.canonicals.append(a.get("href"))
         if tag=="h1": self.h1+=1
         if tag=="main" and a.get("id")=="main": self.main+=1
+
+    def handle_data(self, data):
+        if self.capture:
+            self.text_by_id[self.capture[1]]+=data
+
+    def handle_endtag(self, tag):
+        if self.capture and self.capture[0]==tag:
+            self.capture=None
+
+
+def audit_reports(root,pages):
+    """Check actual generated report pages against the immutable public notes."""
+    import build
+    import scholarly
+    config=build.read_json(build.ROOT/"site.json")
+    records=build.read_releases(build.ROOT/"content"/"published")
+    reports,by_version=scholarly.collect_reports(records)
+    expected=set()
+    catalogue=pages[root/"technical-reports/index.html"]
+    for cid,family in reports.items():
+        current=family["current"]
+        assert "../"+current["path"]+"index.html" in catalogue.links, (cid,"not discoverable from catalogue")
+        for report in family["editions"]:
+            p=root/report["path"]/"index.html"
+            expected.add(p)
+            page=pages[p]
+            tags=scholarly.citation_tags(report,config)
+            assert {k:v for k,v in page.meta.items() if k.startswith("citation_")}==tags,(p,"citation tags")
+            assert all(page.meta_counts[k]==1 for k in tags),(p,"duplicate citation tags")
+            assert page.canonicals==[config["base_url"].rstrip("/")+"/"+report["path"]],(p,"report canonical")
+            assert page.text_by_id["report-title"]==report["title"],(p,"visible report title")
+            assert page.text_by_id["report-author"]==report["author"],(p,"visible report author")
+            assert page.text_by_id["report-abstract"]==report["abstract"],(p,"complete abstract")
+            assert all(ref in page.text_by_id["report-references"] for ref in report["references"]),(p,"references")
+            assert report["id"] in page.text_by_id["report-citation"],(p,"suggested citation")
+            assert report["pdf_name"] in page.links and "../index.html" in page.links,(p,"report access")
+            assert scholarly.digest(p.parent/report["pdf_name"])==report["sha256"],(p,"released PDF bytes")
+            assert ("noindex" in page.meta.get("robots",""))==(report!=current),(p,"report indexability")
+        for version in records[cid]:
+            report=by_version.get((cid,version["version"]))
+            if report:
+                case_page=pages[root/"records"/cid/f'v{version["version"]}.html']
+                assert f'v{report["case_version"]}/index.html' in case_page.links,(cid,"case-to-report link")
+    actual={p for p,page in pages.items() if any(k.startswith("citation_") for k in page.meta)}
+    assert actual==expected,"Missing or duplicate scholarly report landing pages"
+    print(f"Scholarly audit: {len(reports)} report families, {len(expected)} distinct report editions; metadata, full abstracts, references, PDF hashes and discoverability passed")
 
 def audit(root):
     root=Path(root).resolve()
@@ -69,6 +123,7 @@ def audit(root):
         canonical=[p.canonicals[0] for p in pages.values() if p.canonicals and "noindex" not in p.meta.get("robots","")]
         assert len(urls)==len(set(urls)) and set(urls)==set(canonical), "Sitemap/current page mismatch"
         assert (root/"robots.txt").is_file()
+    audit_reports(root,pages)
     print(f"Site audit: {len(pages)} HTML pages, {count} internal links/assets/anchors; all passed")
     return len(pages),count
 

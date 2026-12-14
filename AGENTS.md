@@ -1,3 +1,9 @@
 # Website working rules
 
 At Face Value is a public-only website repository. Keep private research materials, discovery leads, private registry and correspondence in the separate private archive. Publish only reviewed and authorized public records. Preserve immutable versions and verified manifests; issue corrections as new versions. Run tests and build before push. Check the actual GitHub Pages deployment and live site, not just the commit. No elaborate administrative review loops.
+
+## Scholarly report contract
+
+Follow the AFV private project's 00_Project/SCHOLARLY_PUBLISHING_POLICY.md when working from the canonical archive. In this public repository the executable contract is scholarly.py, build.py, verify_site.py and tests. Each manifest-bound technical_note.pdf and technical_note.tex generates its own source/PDF-verified scholarly landing page with complete visible abstract, actual report title and byline, first release date, report number, conventional references, suggested citation and six Highwire citation tags. The canonical landing is beside the original PDF, under records/AFV-YYYY-NNN/vN/. The technical-reports/ catalogue links to the current report. Do not reuse the audited paper's metadata as our own report attribution, change the existing collective byline, or assign the audited paper's DOI to our note.
+
+Byte-identical note carry-forward retains one report identity. A different PDF requires a higher printed note edition; keep previous bytes and historical URLs and link the current case. Never edit immutable releases for presentation. Keep canonical links, sitemap, permissive robots, mobile/light/dark accessibility and favicon. Run tests, build and verify_site.py before every deployment, and verify live outputs. Technical eligibility is not confirmed Google Scholar inclusion.

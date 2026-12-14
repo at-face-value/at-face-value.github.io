@@ -91,7 +91,7 @@ try {
     assert(result.icon&&result.main&&result.h1===1&&result.theme,path+" invalid page structure "+JSON.stringify(result));
     checks++;
   };
-  const pages=["","records.html","technical-notes.html","methodology.html","about.html","records/AFV-2026-001/","records/AFV-2026-001/v1.html"];
+  const pages=["","records.html","technical-notes.html","technical-reports/","methodology.html","about.html","records/AFV-2026-001/","records/AFV-2026-001/v1.html","records/AFV-2026-001/v1/"];
   await viewport(1280);
   await go(base);
   await js("localStorage.removeItem('afv-appearance')");
@@ -106,6 +106,8 @@ try {
         if(screenshots && width===1280 && path==="") await snapshot("home-"+mode);
         if(screenshots && width===390 && mode==="dark" && path==="records.html") await snapshot("records-mobile-dark");
         if(screenshots && width===1280 && mode==="light" && path==="records/AFV-2026-001/") await snapshot("record-desktop-light");
+        if(screenshots && width===1280 && mode==="light" && path==="records/AFV-2026-001/v1/") await snapshot("report-desktop-light");
+        if(screenshots && width===390 && mode==="dark" && path==="records/AFV-2026-001/v1/") await snapshot("report-mobile-dark");
       }
     }
     console.log("Responsive light/dark passed: "+(path||"home"));
@@ -143,5 +145,13 @@ try {
   if(socket)socket.close();
   if(browser.exitCode===null){browser.kill();await Promise.race([once(browser,"exit").catch(()=>{}),sleep(1500)]);}
   server.close();
-  rmSync(profile,{recursive:true,force:true,maxRetries:3,retryDelay:300});
+  try {
+    rmSync(profile,{recursive:true,force:true,maxRetries:6,retryDelay:400});
+  } catch(error) {
+    // Windows can retain an antivirus/Chromium handle after shutdown.
+    // Preserve assertion failures; distinguish a locked disposable profile
+    // from failure of a site test.
+    if(process.platform!=="win32" || !["EPERM","EBUSY"].includes(error.code)) throw error;
+    console.warn("Disposable browser profile cleanup deferred: "+profile);
+  }
 }

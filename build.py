@@ -3,6 +3,7 @@ from pathlib import Path
 from datetime import date
 import argparse, hashlib, html, json, re, shutil, subprocess
 from urllib.parse import urlparse
+import scholarly
 
 ROOT=Path(__file__).resolve().parent
 REQUIRED={"id","version","title","work","release_date","outcome","claim","reported_result","reconstruction","scope","implications","limitations","sources"}
@@ -100,15 +101,16 @@ def esc(s):return html.escape(str(s),quote=True)
 def paragraph(s):return "<p>"+esc(s)+"</p>"
 def links(items):
     return "<ul>"+"".join(f'<li><a href="{esc(x["url"])}">{esc(x["label"])}</a></li>' for x in items)+"</ul>"
-def page(config, title, body, base="", *, active="", canonical_path="", description="", historical=False, page_class=""):
+def page(config, title, body, base="", *, active="", canonical_path="", description="", historical=False, page_class="", citation=None):
     name=esc(config["name"])
     desc=esc(description or config["descriptor"])
     full_title=f'{config["name"]} | {config["descriptor"].rstrip(".")}' if active=="home" else f'{title} | {config["name"]}'
     nav="".join(f'<a href="{base}{url}"'+(' aria-current="page"' if active==key else "")+f'>{label}</a>'
-                for key,url,label in [("records","records.html","Records"),("notes","technical-notes.html","Technical notes"),("methodology","methodology.html","Methodology"),("about","about.html","About")])
+                for key,url,label in [("records","records.html","Records"),("notes","technical-reports/index.html","Technical reports"),("methodology","methodology.html","Methodology"),("about","about.html","About")])
     canonical=config.get("base_url","").rstrip("/")+"/"+canonical_path if config.get("base_url") else ""
     metadata=f'<link rel="canonical" href="{esc(canonical)}">\n<meta property="og:url" content="{esc(canonical)}">' if canonical else ""
     robots='<meta name="robots" content="noindex,follow">' if historical else ""
+    scholarly_meta="\n".join(f'<meta name="{esc(key)}" content="{esc(value)}">' for key,value in (citation or {}).items())
     repo=f' · <a href="{esc(config["repository_url"])}">Source</a>' if config.get("repository_url") else ""
     brand=f'<img class="brand-mark" src="{base}static/favicon.svg" width="28" height="28" alt="" aria-hidden="true"><span>{name}</span>'
     return f"""<!doctype html>
@@ -123,6 +125,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
 <meta property="og:description" content="{desc}">
 {metadata}
 {robots}
+{scholarly_meta}
 <link rel="icon" href="{base}static/favicon.svg" type="image/svg+xml">
 <script src="{base}static/theme.js"></script>
 <link rel="stylesheet" href="{base}static/style.css">
@@ -165,7 +168,7 @@ def artifact_link(r,f,prefix=""):
     return f'<a href="{prefix}v{r["version"]}/{esc(f.name)}">{esc(ARTIFACT_LABELS.get(f.name,f.name))}</a>'
 
 
-def record_body(r,versions,*,version_page=False):
+def record_body(r,versions,*,version_page=False,report=None):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
     if r["version"]!=latest["version"]:
@@ -175,6 +178,8 @@ def record_body(r,versions,*,version_page=False):
     pdf=pdf_artifact(r)
     if pdf:
         parts.append(f'<div class="record-actions"><a class="action" href="v{r["version"]}/{esc(pdf.name)}">Read technical note (PDF)</a><a class="quiet-link" href="#materials">Verification materials</a></div>')
+    if report:
+        parts.append(f'<p class="small"><a href="v{report["case_version"]}/index.html">Scholarly report, abstract and suggested citation</a></p>')
     parts.append('<div class="record-sections">')
     for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
         if key in r:
@@ -207,9 +212,43 @@ def record_summary(r,*,search=False):
             f'<h2><a href="records/{cid}/index.html">{esc(r["title"])}</a></h2><p class="work">{esc(r["work"])}</p>'
             +outcome_label(r)+paragraph(r["scope"])+download+'</article>')
 
+def report_body(report, family, current, config):
+    """A single article landing page, not another scientific case record."""
+    cid=report["id"]
+    edition=report["printed_version"]
+    absolute=config["base_url"].rstrip("/")+"/"+report["path"]
+    citation=f'{report["author"]} ({report["publication_date"][:4]}). {report["title"]}. Technical report {cid}, version {edition}. {absolute}'
+    old=report["sha256"]!=family["current"]["sha256"]
+    status=(f'<aside class="history-notice"><strong>Superseded report edition.</strong> '
+            f'<a href="../v{family["current"]["case_version"]}/index.html">Read the current technical report</a>.</aside>') if old else ""
+    history="".join(f'<li><a href="../v{other["case_version"]}/index.html">Report version {esc(other["printed_version"])}</a>'
+                    f' · {esc(other["publication_date"])}</li>' for other in family["editions"] if other!=report)
+    return (f'<p class="back-link"><a href="../../../technical-reports/index.html">All technical reports</a></p>{status}'
+            f'<div class="eyebrow">Technical report · {esc(cid)}</div>'
+            f'<h1 id="report-title">{esc(report["title"])}</h1>'
+            f'<p class="report-author" id="report-author">{esc(report["author"])}</p>'
+            f'<p class="small muted">Published <time datetime="{esc(report["publication_date"])}">{esc(report["publication_date"])}</time> · Report version {esc(edition)} · {report["pages"]} pages</p>'
+            '<section class="report-abstract"><h2>Abstract</h2>'
+            f'<p id="report-abstract">{esc(report["abstract"])}</p></section>'
+            f'<div class="record-actions"><a class="action" href="{esc(report["pdf_name"])}">Read the full-text PDF</a>'
+            f'<a class="quiet-link" href="../index.html">Current verification record</a></div>'
+            f'<p class="small muted">The note was issued on {esc(report["printed_date"])}. The scientific record is currently version {current["version"]}, dated {esc(current["release_date"])}. '
+            'Read the current record for any subsequent author responses, corrections or changes to scope.</p>'
+            f'<section class="record-section"><h2>Cite this technical report</h2><p id="report-citation">{esc(citation)}</p></section>'
+            '<section class="record-section"><h2>References</h2><ol id="report-references">'+
+            "".join(f'<li>{esc(ref)}</li>' for ref in report["references"])+'</ol></section>'
+            '<section class="record-section"><h2>Scope and disclosure</h2><p>Independent, AI-assisted research. This is a technical report, not a journal article. '
+            'The note records a scoped check, not certification of an entire evaluation. '
+            f'<a href="../v{report["case_version"]}.html">Case record accompanying this report</a> · '
+            f'<a href="../v{report["case_version"]}.html#materials">Verification materials</a>.</p></section>'+
+            ('<section class="record-section"><h2>Other report editions</h2><ul>'+history+'</ul></section>' if history else ""))
+
 
 
 def build(out,config,records,css):
+    reports,report_versions=scholarly.collect_reports(records)
+    if reports and not config.get("base_url"):
+        raise ValueError("Scholarly reports require a public base URL")
     # Only replace a dedicated generated output tree.
     if out.exists():
         if not ((out/".generated-afv").is_file() or (out/".generated-bcr").is_file()):
@@ -231,7 +270,7 @@ def build(out,config,records,css):
 
     latest=sorted((v[-1] for v in records.values()),key=lambda r:(r["release_date"],r["id"]),reverse=True)
     count=len(latest)
-    notes=[r for r in latest if pdf_artifact(r)]
+    notes=[r for r in latest if r["id"] in reports]
     tally="".join(f'<li><span>{esc(label)}</span><strong>{sum(r["outcome"]==key for r in latest)}</strong></li>'
                   for key,label in OUTCOMES.items() if any(r["outcome"]==key for r in latest))
     overview=(f'<aside class="hero-aside" aria-label="Published research"><p class="eyebrow">Published research</p>'
@@ -241,7 +280,7 @@ def build(out,config,records,css):
     home=('<section class="hero"><div class="hero-copy"><div class="eyebrow">Independent research initiative</div>'
           f'<h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p>'
           '<p>Economic evaluations inform public spending, healthcare, infrastructure and social programmes. We independently check precisely identified calculations, model assumptions and source inputs, and document both successful reproductions and discrepancies.</p>'
-          '<div class="hero-actions"><a class="action" href="records.html">Explore verification records</a><a class="outline-action" href="technical-notes.html">Technical notes</a></div>'
+          '<div class="hero-actions"><a class="action" href="records.html">Explore verification records</a><a class="outline-action" href="technical-reports/index.html">Technical reports</a></div>'
           '<p class="small muted"><a href="methodology.html">How we verify claims</a> · <a href="about.html#contact">Request a verification or submit a correction</a></p></div>'+overview+'</section>')
     if latest:
         home+=('<section class="home-section"><div class="section-heading"><h2>Recent verification records</h2>'
@@ -259,15 +298,22 @@ def build(out,config,records,css):
         r=versions[-1]
         canonical=f"records/{cid}/"
         for v in versions:
-            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True),"../../",
+            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get((cid,v["version"]))),"../../",
                   active="records",canonical_path=canonical,description=v["scope"],historical=True,page_class="record-page")
             if v.get("_artifact_paths"):
                 artifact_dir=out/"records"/cid/f'v{v["version"]}'
                 artifact_dir.mkdir(parents=True,exist_ok=True)
                 for f in v["_artifact_paths"]:
                     shutil.copy2(f,artifact_dir/f.name)
-        write(f"records/{cid}/index.html",r["title"],record_body(r,versions),"../../",
+        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get((cid,r["version"]))),"../../",
               active="records",canonical_path=canonical,description=r["scope"],page_class="record-page")
+        if cid in reports:
+            family=reports[cid]
+            for report in family["editions"]:
+                historical=report["sha256"]!=family["current"]["sha256"]
+                write(report["path"]+"index.html",report["title"],report_body(report,family,r,config),"../../../",
+                      active="notes",canonical_path=report["path"],description=report["abstract"],historical=historical,
+                      page_class="prose report-page",citation=scholarly.citation_tags(report,config))
 
     rows="".join(record_summary(r,search=True) for r in latest)
     controls=('<div id="record-filters" class="record-filters" hidden><label class="search-label">Search records <input id="record-search" type="search" autocomplete="off" placeholder="Title, DOI, work or finding"></label>'
@@ -282,13 +328,17 @@ def build(out,config,records,css):
     note_rows=[]
     for r in notes:
         cid=esc(r["id"])
-        note_rows.append(f'<article class="note-entry"><div class="eyebrow">{cid} · Record v{r["version"]} · {esc(r["release_date"])}</div>'
-                         f'<h2><a href="records/{cid}/index.html">{esc(r["title"])}</a></h2><p class="work">{esc(r["work"])}</p>'
-                         f'<p>{artifact_link(r,pdf_artifact(r),prefix=f"records/{cid}/")} <span class="file-name">· <a href="records/{cid}/index.html#materials">All verification materials</a></span></p></article>')
-    write("technical-notes.html","Technical notes",'<h1>Technical notes</h1><p class="lead">Downloadable reports and their accompanying reproducible calculations.</p>'
-          f'<p class="small muted">{len(notes)} current records with technical-note PDFs. Open the verification record for its source links, limitations and version history.</p>'+
-          (''.join(note_rows) or '<p>No technical notes have been released.</p>'),
-          active="notes",canonical_path="technical-notes.html",page_class="index-page")
+        report=reports[r["id"]]["current"]
+        path="../"+report["path"]
+        note_rows.append(f'<article class="note-entry"><div class="eyebrow">{cid} · Report v{esc(report["printed_version"])} · {esc(report["publication_date"])}</div>'
+                         f'<h2><a href="{esc(path)}index.html">{esc(report["title"])}</a></h2><p class="work">{esc(report["author"])}</p>'
+                         f'<p><a href="{esc(path+report["pdf_name"])}">Full-text PDF</a> <span class="file-name">· <a href="../records/{cid}/index.html">Current verification record</a></span></p></article>')
+    catalogue='<h1>Technical reports</h1><p class="lead">Citable research reports and reproducible economic checks.</p>'+f'<p class="small muted">{len(notes)} current report families. Each report has its own landing page, complete abstract, bibliographic metadata, references and full-text PDF. Open the verification record for the latest scientific status.</p>'+(''.join(note_rows) or '<p>No technical notes have been released.</p>')
+    write("technical-reports/index.html","Technical reports",catalogue,"../",
+          active="notes",canonical_path="technical-reports/",page_class="index-page")
+    # Preserve the old public URL as a navigable compatibility catalogue.
+    write("technical-notes.html","Technical reports",catalogue.replace('href="../','href="'),
+          active="notes",canonical_path="technical-reports/",historical=True,page_class="index-page")
     write("methodology.html","Methodology",'<h1>Methodology</h1><p class="lead">Independent, scoped verification of economic evaluations.</p>'
           '<h2>Scope and selection</h2><p>We examine specific claims in cost-benefit, cost-effectiveness, cost-utility, budget impact and related published economic evaluations. Targeted discovery prioritises consequential and checkable claims. It is not a representative sampling programme; the public record cannot establish an error rate.</p>'
           '<h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections. Distinguish incremental costs and effects, uncertainty, assumptions, and relevant decision criteria.</p>'
@@ -325,6 +375,8 @@ def main():
     c=read_json(ROOT/"site.json")
     if c["channel"]!="published":raise ValueError("Only the published channel may be built")
     records=read_releases(ROOT/"content"/"published")
+    if a.command=="check":
+        scholarly.collect_reports(records)
     if a.command=="build":
         out=(ROOT/a.out).resolve()
         if out not in {(ROOT/"dist").resolve(),(ROOT/"_site").resolve()}:raise ValueError("Use dedicated dist or _site output")
