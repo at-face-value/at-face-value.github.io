@@ -34,6 +34,18 @@ After changing presentation or navigation, build and check the complete site:
 
 The last command is a local Chromium smoke test (Node.js with built-in WebSocket support, Chrome or Edge; set CHROME_PATH if needed). It tests desktop/tablet/mobile widths, system and manual themes, search and version history using the built public corpus. Optional --screenshots DIRECTORY saves visual inspection images. CI checks generated HTML, internal links, assets, anchors, metadata and sitemap consistency before deploying.
 
+After deployment, run `node tests/browser_check.mjs --base-url https://at-face-value.github.io/` to exercise the same reader flows against the public site.
+
+## Discovery data
+
+When a taxonomy is published, the Records page combines text search and outcome with topic or sector, evaluation type, issue mechanism and analysis context. Selected values within one facet are alternatives. Results must match every selected facet. Unselected facets keep all records, including those missing classifications. Whole queries that match a controlled topic alias can also retrieve records assigned to that topic. Clear **Include topic matches** for literal search. Filter links use `q`, `outcome`, `literal=1` for literal-only search, and repeatable `topic`, `evaluation`, `mechanism` and `context` parameters.
+
+Public discovery metadata lives under `content/discovery/` outside the immutable release directories. Taxonomy assignments and source relationships use exact case-version keys such as `AFV-2026-001/v2`. A new release with no assignment is unclassified. When a version has a source inventory, it enumerates each distinct URL in its released source list once. Matched sources also carry public provenance. Shared work pages require checks in two or more distinct case families. Supporting and unresolved links cannot establish that relationship.
+
+The source dataset's `baseline_commit` is the full public Git commit from which that inventory was taken. Check it against the source inventory at release. Later site builds can include newly released verification versions before source metadata is added.
+
+The JSON includes schema and codebook versions, date and provenance where recorded, exact case URLs, current case URLs, matching report editions and release events. The Atom feed lists the public release events. Feed timestamps represent calendar dates at midnight UTC because the release records carry dates. [Discovery data](https://at-face-value.github.io/data/discovery.json), [JSON Schema](https://at-face-value.github.io/data/discovery.schema.json), [Source catalogue](https://at-face-value.github.io/works/).
+
 ## Release structure
 
 A reviewed, explicitly released record lives at content/published/AFV-YYYY-NNN/v1/record.json. Later corrections use v2, v3, etc. manifest.json records the exact record SHA-256:

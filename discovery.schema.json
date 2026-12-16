@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://at-face-value.github.io/data/discovery.schema.json",
+  "title": "At Face Value public discovery data",
+  "description": "Descriptive metadata keyed to public verification record versions.",
+  "type": "object",
+  "required": ["schema_version", "base_url", "description", "case_versions", "events"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "base_url": {"type": "string", "format": "uri"},
+    "description": {"$ref": "#/$defs/text"},
+    "case_versions": {"$ref": "#/$defs/caseVersionMap"},
+    "events": {"$ref": "#/$defs/eventMap"},
+    "taxonomy": {"$ref": "#/$defs/taxonomy"},
+    "sources": {"$ref": "#/$defs/sourceDataset"}
+  },
+  "$defs": {
+    "caseKey": {"type": "string", "pattern": "^AFV-[0-9]{4}-[0-9]{3,}/v[1-9][0-9]*$"},
+    "exactCasePath": {"type": "string", "pattern": "^records/AFV-[0-9]{4}-[0-9]{3,}/v[1-9][0-9]*\\.html$"},
+    "currentCasePath": {"type": "string", "pattern": "^records/AFV-[0-9]{4}-[0-9]{3,}/$"},
+    "reportPath": {"type": "string", "pattern": "^records/AFV-[0-9]{4}-[0-9]{3,}/v[1-9][0-9]*/$"},
+    "slug": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"},
+    "date": {"type": "string", "format": "date"},
+    "text": {"type": "string", "minLength": 1},
+    "https": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "caseVersionMap": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/caseKey"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "outcome", "release_date", "case_path", "current_case_path", "is_current"],
+        "additionalProperties": false,
+        "dependentRequired": {"report_path": ["report_edition"], "report_edition": ["report_path"]},
+        "properties": {
+          "title": {"$ref": "#/$defs/text"},
+          "outcome": {"type": "string"},
+          "release_date": {"$ref": "#/$defs/date"},
+          "case_path": {"$ref": "#/$defs/exactCasePath"},
+          "current_case_path": {"$ref": "#/$defs/currentCasePath"},
+          "is_current": {"type": "boolean"},
+          "report_path": {"$ref": "#/$defs/reportPath"},
+          "report_edition": {"type": "string"}
+        }
+      }
+    },
+    "eventMap": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/caseKey"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["kind", "summary", "date", "case_path", "title"],
+        "additionalProperties": false,
+        "dependentRequired": {"report_path": ["report_edition"], "report_edition": ["report_path"]},
+        "properties": {
+          "kind": {"enum": ["release", "case_revision", "report_revision", "source_correction", "author_response"]},
+          "summary": {"$ref": "#/$defs/text"},
+          "date": {"$ref": "#/$defs/date"},
+          "case_path": {"$ref": "#/$defs/exactCasePath"},
+          "title": {"$ref": "#/$defs/text"},
+          "report_path": {"$ref": "#/$defs/reportPath"},
+          "report_edition": {"type": "string"}
+        }
+      }
+    },
+    "termList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/slug"},
+          "label": {"$ref": "#/$defs/text"},
+          "synonyms": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true}
+        }
+      }
+    },
+    "termIDs": {
+      "type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/slug"},
+      "if": {"contains": {"const": "unknown"}}, "then": {"maxItems": 1}
+    },
+    "taxonomy": {
+      "type": "object",
+      "required": ["schema_version", "dataset_date", "codebook_version", "facets", "cases"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {"const": 1},
+        "dataset_date": {"$ref": "#/$defs/date"},
+        "codebook_version": {"$ref": "#/$defs/text"},
+        "facets": {
+          "type": "object",
+          "required": ["topic", "evaluation", "mechanism", "context"],
+          "properties": {
+            "topic": {"$ref": "#/$defs/termList"},
+            "evaluation": {"$ref": "#/$defs/termList"},
+            "mechanism": {"$ref": "#/$defs/termList"},
+            "context": {"$ref": "#/$defs/termList"}
+          },
+          "additionalProperties": false
+        },
+        "cases": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/caseKey"},
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "topic": {"$ref": "#/$defs/termIDs"},
+              "evaluation": {"$ref": "#/$defs/termIDs"},
+              "mechanism": {"$ref": "#/$defs/termIDs"},
+              "context": {"$ref": "#/$defs/termIDs"}
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "sourceDataset": {
+      "type": "object",
+      "required": ["schema_version", "baseline_commit", "checked_on", "cases", "works"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {"const": 1},
+        "baseline_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "checked_on": {"$ref": "#/$defs/date"},
+        "cases": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/caseKey"},
+          "additionalProperties": {"type": "array", "items": {"$ref": "#/$defs/caseSource"}}
+        },
+        "works": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/slug"},
+          "additionalProperties": {"$ref": "#/$defs/work"}
+        }
+      }
+    },
+    "caseSource": {
+      "type": "object",
+      "required": ["url", "label", "role", "format", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {"$ref": "#/$defs/https"},
+        "label": {"$ref": "#/$defs/text"},
+        "role": {"enum": ["audited", "alternate", "corroborating", "index", "supplement"]},
+        "format": {"$ref": "#/$defs/text"},
+        "status": {"enum": ["matched", "cited", "unresolved"]},
+        "work_key": {"$ref": "#/$defs/slug"},
+        "locator": {"$ref": "#/$defs/text"},
+        "edition": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"status": {"const": "matched"}}},
+      "then": {"required": ["work_key"]},
+      "else": {"not": {"required": ["work_key"]}}
+    },
+    "work": {
+      "type": "object",
+      "required": ["title", "url", "identifiers", "provenance"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {"$ref": "#/$defs/text"},
+        "url": {"$ref": "#/$defs/https"},
+        "identifiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "value"],
+            "additionalProperties": false,
+            "properties": {"type": {"$ref": "#/$defs/slug"}, "value": {"$ref": "#/$defs/text"}}
+          }
+        },
+        "organization": {"$ref": "#/$defs/text"},
+        "venue": {"$ref": "#/$defs/text"},
+        "year": {"anyOf": [{"type": "integer", "minimum": 1000, "maximum": 9999}, {"type": "string", "pattern": "^[0-9]{4}$"}]},
+        "provenance": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/provenance"}}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["provider", "url", "retrieved_on", "match"],
+      "additionalProperties": false,
+      "properties": {
+        "provider": {"$ref": "#/$defs/text"},
+        "url": {"$ref": "#/$defs/https"},
+        "retrieved_on": {"$ref": "#/$defs/date"},
+        "match": {"$ref": "#/$defs/text"},
+        "metadata_policy": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

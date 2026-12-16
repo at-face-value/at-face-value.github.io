@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "cases": {
+    "AFV-2026-001/v2": {
+      "kind": "author_response",
+      "summary": "The case records a substantive response received on 14 December 2026. The scientific assessment, report edition and verification materials were carried forward."
+    },
+    "AFV-2026-088/v2": {
+      "kind": "report_revision",
+      "summary": "The check was expanded from deterministic scenario CS5 to CS3 and CS5 in Table 3 of the same NICE supporting document. The revised report is a separate edition."
+    }
+  }
+}

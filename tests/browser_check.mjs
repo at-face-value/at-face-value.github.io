@@ -1,6 +1,6 @@
 // Dependency-free Chromium smoke test of the built site. Uses one disposable browser profile.
 // Run after python build.py build --out _site.
-// node tests/browser_check.mjs [--screenshots DIRECTORY]
+// node tests/browser_check.mjs [--screenshots DIRECTORY] [--base-url https://at-face-value.github.io/]
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {createServer} from "node:http";
@@ -12,6 +12,9 @@ import {fileURLToPath} from "node:url";
 const root=resolve(fileURLToPath(new URL("../_site/",import.meta.url)));
 const screenshotArg=process.argv.indexOf("--screenshots");
 const screenshots=screenshotArg>=0?resolve(process.argv[screenshotArg+1]):null;
+const baseArg=process.argv.indexOf("--base-url");
+const liveBase=baseArg>=0?process.argv[baseArg+1]:null;
+if(baseArg>=0) assert.equal(liveBase,"https://at-face-value.github.io/","Specify the exact public origin");
 if(screenshots) mkdirSync(screenshots,{recursive:true});
 const candidates=[process.env.CHROME_PATH,
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
@@ -19,8 +22,8 @@ const candidates=[process.env.CHROME_PATH,
   "/usr/bin/google-chrome","/usr/bin/chromium","/usr/bin/chromium-browser"].filter(Boolean);
 const chrome=candidates.find(existsSync);
 assert(chrome,"No supported Chromium browser found");
-assert(existsSync(join(root,".generated-afv")),"Build _site first");
-const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"application/javascript",".svg":"image/svg+xml",".pdf":"application/pdf",".xml":"application/xml"};
+if(!liveBase) assert(existsSync(join(root,".generated-afv")),"Build _site first");
+const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"application/javascript",".svg":"image/svg+xml",".pdf":"application/pdf",".xml":"application/xml",".json":"application/json"};
 const server=createServer((req,res)=>{
   try {
     let file=resolve(root,"."+decodeURIComponent(new URL(req.url,"http://localhost").pathname));
@@ -31,9 +34,11 @@ const server=createServer((req,res)=>{
     res.end(bytes);
   }catch{res.writeHead(404).end("Not found");}
 });
-server.listen(0,"127.0.0.1");
-await once(server,"listening");
-const base="http://127.0.0.1:"+server.address().port+"/";
+if(!liveBase){
+  server.listen(0,"127.0.0.1");
+  await once(server,"listening");
+}
+const base=liveBase || "http://127.0.0.1:"+server.address().port+"/";
 const profile=mkdtempSync(join(tmpdir(),"afv-browser-"));
 const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -159,6 +164,77 @@ try {
   assert.equal(await js("location.href"),base+"records.html#main");
   assert.equal((await visibleIds()).length,searchTest.count);
 
+  const hasFacets=await js("!!document.querySelector('fieldset[data-facet]')");
+  const hasWorks=await js("!!document.querySelector('a[href=\"works/index.html\"]')");
+  if(hasFacets){
+    for(const term of ["cancer","oncology"]){
+      await go(base+`records.html?q=${term}&literal=1`);
+      assert.equal(await js("document.getElementById('include-topic-matches').checked"),false);
+      const literal=await visibleIds();
+      assert(literal.length>0);
+      await go(base+`records.html?q=${term}`);
+      const expanded=await visibleIds();
+      assert(literal.every(id=>expanded.includes(id)) && expanded.length>literal.length);
+      assert(await js("document.getElementById('filter-status').textContent.includes('added by topic match')"));
+      await js("document.getElementById('include-topic-matches').click()");
+      assert.deepEqual(await visibleIds(),literal);
+      assert.equal(await js("new URLSearchParams(location.search).get('literal')"),"1");
+    }
+    await go(base+"records.html?topic=oncology&mechanism=uncertainty");
+    assert((await visibleIds()).includes("AFV-2026-109"));
+    assert(await js(`[...document.querySelectorAll("article.record:not([hidden])")].every(record=>
+      record.dataset.topic.split(" ").includes("oncology") && record.dataset.mechanism.split(" ").includes("uncertainty"))`));
+    await js("document.querySelector('fieldset[data-facet=topic] input[value=respiratory]').click()");
+    assert.deepEqual(await js("new URLSearchParams(location.search).getAll('topic')"),["oncology","respiratory"]);
+    assert(await js(`[...document.querySelectorAll("article.record:not([hidden])")].every(record=>
+      record.dataset.topic.split(" ").some(topic=>["oncology","respiratory"].includes(topic))
+      && record.dataset.mechanism.split(" ").includes("uncertainty"))`));
+    await go(base+"records.html?q=RR1036&evaluation=cba");
+    assert((await visibleIds()).includes("AFV-2026-121"));
+    await go(base+"records.html?evaluation=cba&mechanism=report");
+    const agencyCases=await visibleIds();
+    assert(agencyCases.includes("AFV-2026-169") && !agencyCases.includes("AFV-2026-118"));
+    await go(base+"records.html?q=QALY&mechanism=uncertainty");
+    assert((await visibleIds()).length>0);
+    await go(base+"records.html?evaluation=cua&context=probabilistic");
+    const probabilisticCases=await visibleIds();
+    assert(probabilisticCases.includes("AFV-2026-092") && probabilisticCases.includes("AFV-2026-109"));
+    assert(!probabilisticCases.includes("AFV-2026-079") && !probabilisticCases.includes("AFV-2026-161"));
+    await go(base+"records.html?topic=unsupported&context=unsupported");
+    assert.equal((await visibleIds()).length,searchTest.count);
+    await go(base+"records.html?q=zz-no-match-afv-xxxxxxxx&topic=oncology");
+    assert.equal((await visibleIds()).length,0);
+    assert(await js("!document.getElementById('no-results').hidden && document.querySelector('input[name=topic][value=oncology]').checked"));
+    await js("document.getElementById('clear-filters').click()");
+    assert.equal(await js("location.href"),base+"records.html");
+    assert.equal(await js("document.querySelectorAll('fieldset[data-facet] input:checked').length"),0);
+    assert.equal((await visibleIds()).length,searchTest.count);
+    await checkPage(390,"dark","records.html");
+  }
+  if(hasWorks){
+    await go(base+"works/?q=10.1186%2Fs12913-026-14551-w");
+    const workLink=await js("document.querySelector('article.record:not([hidden]) h2 a').href");
+    assert(workLink.startsWith(base+"works/"));
+    assert.equal(await js("document.querySelectorAll('article.record:not([hidden])').length"),1);
+    await go(workLink);
+    const relatives=await js("[...document.querySelectorAll('main section:first-of-type li > a')].map(link=>link.getAttribute('href'))");
+    for(const id of ["092","108","202"]) assert(relatives.includes("../../records/AFV-2026-"+id+"/v1.html"));
+    await checkPage(390,"dark","shared COPD work");
+  }
+  await go(base+"updates/");
+  assert(await js(`["records/AFV-2026-001/v2.html","records/AFV-2026-001/v1/index.html",
+    "records/AFV-2026-088/v2.html","records/AFV-2026-088/v2/index.html"].every(path=>
+    document.querySelector('main a[href="../'+path+'"]'))`));
+  const data=await js(`(async()=>{
+    const response=await fetch("/data/discovery.json");
+    if(!response.ok) throw Error("Discovery data returned HTTP "+response.status);
+    return await response.json();
+  })()`);
+  assert.equal(data.schema_version,1);
+  assert.equal(data.case_versions["AFV-2026-001/v2"].report_path,"records/AFV-2026-001/v1/");
+  assert.equal(data.case_versions["AFV-2026-088/v2"].report_path,"records/AFV-2026-088/v2/");
+  assert(!(data.taxonomy?.cases && "AFV-2026-088/v1" in data.taxonomy.cases));
+
   const reportPaths=["records/AFV-2026-001/v1/","records/AFV-2026-088/v1/","records/AFV-2026-088/v2/"];
   const reports=[];
   await cdp("Emulation.setFocusEmulationEnabled",{enabled:true});
@@ -216,10 +292,20 @@ try {
   await go(bookmarked);
   assert.equal((await visibleIds()).length,searchTest.count);
   assert(await js("document.getElementById('record-filters').hidden"));
+  if(hasFacets){
+    await go(base+"discovery/#topic-oncology");
+    assert(await js(`(() => {
+      const topic=document.getElementById("topic-oncology");
+      topic.querySelector("summary").click();
+      return topic.open && !!topic.querySelector('a[href="../records/AFV-2026-109/v1.html"]');
+    })()`));
+  }
   await go(historicLink);
   assert(await js("document.getElementById('report-citation').readOnly && document.getElementById('report-bibtex').readOnly && document.querySelector('[data-copy]').hidden"));
   await cdp("Emulation.setScriptExecutionDisabled",{value:false});
-  console.log("DOI forms, bookmarked filters, keyboard reset, edition citations, superseded title, reciprocal links and no-script access passed");
+  console.log("DOI forms, bookmarked filters, keyboard reset, edition citations, superseded title, reciprocal links, updates and no-script access passed");
+  if(hasFacets) console.log("Topic aliases, literal mode, facet combinations, agency CBA, QALY uncertainty and static classifications passed");
+  if(hasWorks) console.log("Audited-source search and exact-version work links passed");
   await go(base+"records/AFV-2026-001/");
   assert(await js("document.body.textContent.includes('Substantive author response received on 14 December 2026') && !document.querySelector('.history-notice')"));
   await go(base+"records/AFV-2026-001/v1.html");
@@ -238,7 +324,10 @@ try {
 }finally{
   if(socket)socket.close();
   if(browser.exitCode===null){browser.kill();await Promise.race([once(browser,"exit").catch(()=>{}),sleep(1500)]);}
-  server.close();
+  if(server.listening){
+    server.close();
+    server.closeAllConnections();
+  }
   try {
     rmSync(profile,{recursive:true,force:true,maxRetries:6,retryDelay:400});
   } catch(error) {

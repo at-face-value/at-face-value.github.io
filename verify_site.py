@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import argparse
+import json
 import xml.etree.ElementTree as ET
 
 class Page(HTMLParser):
@@ -17,12 +18,17 @@ class Page(HTMLParser):
         self.capture=None
         self.icons=[]
         self.canonicals=[]
+        self.cards={}
         self.h1=0
         self.main=0
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
+        if tag=="article" and "data-case-version" in a:
+            key=a["data-case-version"]
+            assert key not in self.cards,(key,"duplicate catalogue card")
+            self.cards[key]=a
         if a.get("id"):
             self.ids[a["id"]]+=1
         if tag in {"a","link","script","img"}:
@@ -104,6 +110,62 @@ def audit_reports(root,pages):
     actual={p for p,page in pages.items() if any(k.startswith("citation_") for k in page.meta)}
     assert actual==expected,"Missing or duplicate scholarly report landing pages"
     print(f"Scholarly audit: {len(reports)} report families, {len(expected)} distinct report editions; metadata, full abstracts, references, PDF hashes and discoverability passed")
+    audit_discovery(root,pages,records,by_version,config)
+
+
+def audit_discovery(root,pages,records,report_versions,config):
+    import build
+    import browse
+    import discovery
+
+    data=discovery.load(build.ROOT/"content/discovery",records,build.validate_text,build.validate_links)
+    released={discovery.case_key(record):record for family in records.values() for record in family}
+    current={discovery.case_key(family[-1]) for family in records.values()}
+    assignments=data["assignments"]
+    sources=data["work_data"] or {"cases": {}, "works": {}}
+    base=config["base_url"].rstrip("/")+"/"
+    export=json.loads((root/"data/discovery.json").read_text(encoding="utf-8"))
+    schema=json.loads((root/"data/discovery.schema.json").read_text(encoding="utf-8"))
+    assert schema["$id"]==base+"data/discovery.schema.json"
+    assert export["schema_version"]==1 and export["base_url"]==base and export["description"]==browse.DESCRIPTION
+    assert set(export["case_versions"])==released.keys()
+    assert export.get("taxonomy")==data["taxonomy"] and export.get("sources")==data["work_data"]
+    assert export["events"]==discovery.events(records,report_versions,data["updates"])
+    cards=pages[root/"records.html"].cards
+    assert set(cards)==current,"Catalogue must contain exactly current case versions"
+    for key,record in released.items():
+        projected=export["case_versions"][key]
+        exact=discovery.case_path(record)
+        current_path=f'records/{record["id"]}/'
+        assert (projected["case_path"],projected["current_case_path"],projected["is_current"])==(exact,current_path,key in current)
+        assert (projected["title"],projected["outcome"],projected["release_date"])==(record["title"],record["outcome"],record["release_date"])
+        report=report_versions.get((record["id"],record["version"]))
+        if report:
+            assert projected["report_path"]==report["path"] and projected["report_edition"]==report["printed_version"]
+        case_pages=[pages[root/exact]]
+        if key in current:
+            case_pages.append(pages[root/current_path/"index.html"])
+            for axis in discovery.FACETS:
+                assert cards[key].get(f"data-{axis}","").split()==assignments.get(key,{}).get(axis,[])
+        for page in case_pages:
+            assert bool(page.ids["classifications"])==any(assignments.get(key,{}).values())
+            assert bool(page.ids["source-identities"])==any(source["status"]=="matched" for source in sources["cases"].get(key,()))
+
+    groups=browse.work_groups(sources)
+    checked=browse.work_groups(sources,checked_only=True)
+    expected_works={slug:group for slug,group in checked.items() if len({key.split("/")[0] for key in group})>1}
+    actual_works={p.parent.name for p in pages if p.parent.parent==root/"works"}
+    assert set(expected_works)==actual_works,"Only shared sources have dedicated work pages"
+    for slug,group in expected_works.items():
+        page=pages[root/"works"/slug/"index.html"]
+        assert all("../../"+discovery.case_path(released[key]) in page.links for key in group)
+    feed=ET.parse(root/"updates/feed.xml")
+    atom={"a":"http://www.w3.org/2005/Atom"}
+    ids=[entry.findtext("a:id",namespaces=atom) for entry in feed.findall("a:entry",atom)]
+    events=browse.sorted_events(export["events"])
+    assert ids==[base+event["case_path"] for event in events]
+    print(f"Discovery audit: {len(assignments.keys() & current)}/{len(current)} current classifications, "
+          f"{len(groups)} verified works, {len(expected_works)} shared-work pages, {len(events)} release events and {len(ids)} Atom entries passed")
 
 def audit(root):
     root=Path(root).resolve()

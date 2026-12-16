@@ -3,6 +3,8 @@ from pathlib import Path
 from datetime import date
 import argparse, hashlib, html, json, re, shutil, subprocess
 from urllib.parse import urlparse
+import browse
+import discovery
 import scholarly
 
 ROOT=Path(__file__).resolve().parent
@@ -113,6 +115,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
     scholarly_meta="\n".join(f'<meta name="{esc(key)}" content="{esc(value)}">' for key,value in (citation or {}).items())
     repo=f' · <a href="{esc(config["repository_url"])}">Source</a>' if config.get("repository_url") else ""
     brand=f'<img class="brand-mark" src="{base}static/favicon.svg" width="28" height="28" alt="" aria-hidden="true"><span>{name}</span>'
+    feed='\n<link rel="alternate" type="application/atom+xml" title="At Face Value updates" href="feed.xml">' if active=="updates" else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -125,7 +128,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
 <meta property="og:description" content="{desc}">
 {metadata}
 {robots}
-{scholarly_meta}
+{scholarly_meta}{feed}
 <link rel="icon" href="{base}static/favicon.svg" type="image/svg+xml">
 <script src="{base}static/theme.js"></script>
 <link rel="stylesheet" href="{base}static/style.css">
@@ -202,7 +205,7 @@ def related_cases(records, source_groups):
     return related
 
 
-def record_body(r,versions,*,version_page=False,report=None,related=()):
+def record_body(r,versions,*,version_page=False,report=None,related=(),classification="",work_sources="",timeline=None):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
     if r["version"]!=latest["version"]:
@@ -219,6 +222,7 @@ def record_body(r,versions,*,version_page=False,report=None,related=()):
         if key in r:
             parts.extend([f'<section class="record-section"><h2 id="{key.replace("_","-")}">{label}</h2>',paragraph(r[key]),'</section>'])
     parts.extend(['<section class="record-section"><h2 id="sources">Sources</h2>',links(r["sources"]),'</section>'])
+    parts.append(work_sources)
     if related:
         parts.append('<section class="record-section"><h2 id="related-records">Other checks of the same source</h2>')
         for source, siblings in related:
@@ -230,22 +234,42 @@ def record_body(r,versions,*,version_page=False,report=None,related=()):
     if files:
         parts.append('<section class="record-section"><h2 id="materials">Download verification materials</h2><ul class="downloads">'+
                      "".join(f'<li>{artifact_link(r,f)}</li>' for f in files)+'</ul></section>')
-    parts.append('<section class="record-section"><h2 id="versions">Version history</h2><ul class="versions">'+
-                 "".join(f'<li><a href="v{x["version"]}.html">v{x["version"]}</a> · <time datetime="{esc(x["release_date"])}">{esc(x["release_date"])}</time>'+
-                         (' <span class="version-note">Current release</span>' if x["version"]==latest["version"] else "")+
-                         (' <span class="version-note">Viewing</span>' if version_page and x["version"]==r["version"] else "")+'</li>' for x in reversed(versions))+'</ul></section></div>')
+    parts.append(classification)
+    parts.append('<section class="record-section"><h2 id="versions">Version history</h2><ul class="versions">')
+    for release in reversed(versions):
+        number=release["version"]
+        date=esc(release["release_date"])
+        parts.append(f'<li><a href="v{number}.html">v{number}</a> · <time datetime="{date}">{date}</time>')
+        if number==latest["version"]:
+            parts.append(' <span class="version-note">Current release</span>')
+        if version_page and number==r["version"]:
+            parts.append(' <span class="version-note">Viewing</span>')
+        event=(timeline or {}).get(discovery.case_key(release))
+        if event and number>1:
+            parts.append(f'<p class="small">{esc(event["summary"])}')
+            if "report_path" in event:
+                report_href=event["report_path"].split("/")[-2]+"/index.html"
+                parts.append(f' · <a href="{report_href}">Technical report edition {esc(event["report_edition"])}</a>')
+            parts.append('</p>')
+        parts.append('</li>')
+    parts.append('</ul></section></div>')
     return "".join(parts)
 
 
-def record_summary(r,*,search=False,related=()):
+def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
     cid=esc(r["id"])
     attrs=f' data-outcome="{esc(r["outcome"])}"'
     if search:
+        attrs+=f' data-case-version="{esc(discovery.case_key(r))}"'
         fields=[str(r[k]) for k in sorted(REQUIRED) if k!="sources"]
         fields.extend(item["label"]+" "+item["url"] for item in r["sources"])
         fields.extend(source["label"] for source, _ in related)
+        fields.extend(identifier["value"] for work in works for identifier in work["identifiers"])
         fields.extend([r.get("author_response",""),r.get("formal_check",""),OUTCOMES[r["outcome"]]])
         attrs+=f' data-search="{esc(" ".join(fields))}"'
+        for axis, values in (taxonomy or {}).items():
+            if values:
+                attrs+=f' data-{axis}="{esc(" ".join(values))}"'
     pdf=pdf_artifact(r)
     download=f'<a class="quiet-link" href="records/{cid}/v{r["version"]}/{esc(pdf.name)}">Technical note (PDF)</a>' if pdf else ""
     return (f'<article class="record"{attrs}><div class="eyebrow">{cid} · v{r["version"]} · <time datetime="{esc(r["release_date"])}">{esc(r["release_date"])}</time></div>'
@@ -295,9 +319,19 @@ def report_body(report, family, current, config):
 
 
 
-def build(out,config,records,css,source_groups=()):
+def build(out,config,records,css,source_groups=(),discovery_data=None):
     reports,report_versions=scholarly.collect_reports(records)
     shared=related_cases(records,source_groups)
+    data=discovery_data or {"facets": {}, "assignments": {}, "taxonomy": None, "work_data": None, "updates": {}}
+    facets,assignments=data["facets"],data["assignments"]
+    work_data=data["work_data"] or {"cases": {}, "works": {}}
+    source_cases,works=work_data["cases"],work_data["works"]
+    memberships=browse.work_groups(work_data)
+    checked_works=browse.work_groups(work_data,checked_only=True)
+    work_pages={slug for slug,group in checked_works.items() if len({key.split("/")[0] for key in group})>1}
+    timeline=discovery.events(records,report_versions,data["updates"]) if discovery_data else {}
+    versions_by_key={discovery.case_key(r): dict(r,is_current=r is family[-1]) for family in records.values() for r in family}
+    show_updates=bool(timeline and config.get("base_url"))
     if reports and not config.get("base_url"):
         raise ValueError("Scholarly reports require a public base URL")
     # Only replace a dedicated generated output tree.
@@ -335,7 +369,8 @@ def build(out,config,records,css,source_groups=()):
           '<p class="small muted"><a href="methodology.html">How we verify claims</a> · <a href="about.html#contact">Request a verification or submit a correction</a></p></div>'+overview+'</section>')
     if latest:
         home+=('<section class="home-section"><div class="section-heading"><h2>Recent verification records</h2>'
-               f'<a href="records.html">All {count} records</a></div>'+''.join(record_summary(r) for r in latest[:4])+'</section>')
+               f'<a href="records.html">All {count} records</a></div>'+''.join(record_summary(r) for r in latest[:4])
+               + ('<p><a href="updates/index.html">Release and revision updates</a></p>' if show_updates else "")+'</section>')
     else:
         home+='<section class="home-section"><h2>Project in development</h2><p>No public verification records have been released.</p></section>'
     home+=('<section class="home-section"><div class="section-heading"><h2>Our approach</h2><a href="methodology.html">Methodology</a></div>'
@@ -345,12 +380,20 @@ def build(out,config,records,css,source_groups=()):
            '<p class="muted">A reproduced calculation does not establish causal validity or certify an entire evaluation.</p></section>')
     write("index.html","Home",home,active="home",canonical_path="",page_class="home")
 
+    def discovery_sections(record):
+        key=discovery.case_key(record)
+        return {
+            "classification": browse.case_facets(facets,assignments.get(key,{})),
+            "work_sources": browse.case_sources(source_cases.get(key,()),works,work_pages),
+            "timeline": timeline,
+        }
+
     for cid,versions in records.items():
         r=versions[-1]
         canonical=f"records/{cid}/"
         for v in versions:
             key=(cid,v["version"])
-            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get(key),related=shared.get(key,())),"../../",
+            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(v)),"../../",
                   active="records",canonical_path=canonical,description=v["scope"],historical=True,page_class="record-page")
             if v.get("_artifact_paths"):
                 artifact_dir=out/"records"/cid/f'v{v["version"]}'
@@ -358,7 +401,7 @@ def build(out,config,records,css,source_groups=()):
                 for f in v["_artifact_paths"]:
                     shutil.copy2(f,artifact_dir/f.name)
         key=(cid,r["version"])
-        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get(key),related=shared.get(key,())),"../../",
+        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(r)),"../../",
               active="records",canonical_path=canonical,description=r["scope"],page_class="record-page")
         if cid in reports:
             family=reports[cid]
@@ -368,16 +411,48 @@ def build(out,config,records,css,source_groups=()):
                       active="notes",canonical_path=report["path"],description=report["abstract"],historical=historical,
                       page_class="prose report-page",citation=scholarly.citation_tags(report,config))
 
-    rows="".join(record_summary(r,search=True,related=shared.get((r["id"],r["version"]),())) for r in latest)
-    controls=('<div id="record-filters" class="record-filters" hidden><label class="search-label">Search records <input id="record-search" type="search" autocomplete="off" placeholder="Title, DOI, work or finding"></label>'
+    rows=[]
+    for r in latest:
+        key=discovery.case_key(r)
+        work_keys=dict.fromkeys(source["work_key"] for source in source_cases.get(key,()) if source["status"]=="matched")
+        rows.append(record_summary(r,search=True,related=shared.get((r["id"],r["version"]),()),
+                                   taxonomy=assignments.get(key,{}),works=(works[slug] for slug in work_keys)))
+    controls=(f'<div id="record-filters" class="record-filters" data-topic-terms="{esc(json.dumps(facets.get("topic",[])))}" hidden>'
+              '<label class="search-label">Search records <input id="record-search" type="search" autocomplete="off" placeholder="Title, DOI, work or finding"></label>'
               '<label class="outcome-label">Outcome <select id="record-outcome"><option value="">All outcomes</option>'+
               ''.join(f'<option value="{esc(k)}">{esc(v)}</option>' for k,v in OUTCOMES.items() if any(r["outcome"]==k for r in latest))+
-              '</select></label><button id="clear-filters" type="button">Clear</button></div>'
+              '</select></label><button id="clear-filters" type="button">Clear</button>'+browse.facet_controls(facets)+'</div>'
               f'<p id="filter-status" role="status" aria-live="polite">{count} of {count} records shown</p><p id="no-results" hidden>No records match the selected filters.</p>') if latest else ""
+    discovery_links=[]
+    if facets:
+        discovery_links.append('<a href="discovery/index.html">Browse classifications</a>')
+    if works:
+        discovery_links.append('<a href="works/index.html">Source identities</a>')
+    if show_updates:
+        discovery_links.append('<a href="updates/index.html">Updates</a>')
+    finder_links=('<p class="quiet-link">'+" · ".join(discovery_links)+'</p>') if discovery_links else ""
     write("records.html","Verification records",'<h1>Verification records</h1><p class="lead">Each finding is limited to its stated source version and checked claim.</p>'
-          '<p class="small muted">Records are selected for targeted investigation, not sampled at random.</p>'+controls+rows+
+          '<p class="small muted">Records are selected for targeted investigation, not sampled at random.</p>'+finder_links+controls+"".join(rows)+
           ('<script src="static/filter.js" defer></script>' if latest else '<p>No released records yet.</p>'),
           active="records",canonical_path="records.html",page_class="index-page")
+    if facets:
+        write("discovery/index.html","Browse record classifications",browse.catalogue(facets,assignments,latest),"../",
+              active="records",canonical_path="discovery/",page_class="prose")
+    if works:
+        write("works/index.html","Audited and supporting sources",browse.work_index(works,memberships,checked_works,work_pages,versions_by_key),"../",
+              active="records",canonical_path="works/",page_class="index-page")
+        for slug in sorted(work_pages):
+            work=works[slug]
+            write(f"works/{slug}/index.html",work["title"],browse.work_page(work,checked_works[slug],versions_by_key),"../../",
+                  active="records",canonical_path=f"works/{slug}/",page_class="prose")
+    if show_updates:
+        base=config["base_url"].rstrip("/")+"/"
+        write("updates/index.html","Updates",browse.updates_page(timeline),"../",active="updates",canonical_path="updates/",page_class="prose")
+        browse.write_feed(out/"updates/feed.xml",base,timeline)
+        downloads=out/"data"
+        downloads.mkdir()
+        browse.write_data(downloads,base,data,versions_by_key,timeline)
+        shutil.copy2(ROOT/"discovery.schema.json",downloads/"discovery.schema.json")
     note_rows=[]
     superseded_rows=[]
     for r in notes:
@@ -467,13 +542,15 @@ def main():
     if c["channel"]!="published":raise ValueError("Only the published channel may be built")
     records=read_releases(ROOT/"content"/"published")
     source_groups=read_json(ROOT/"related_sources.json")
+    catalogue=discovery.load(ROOT/"content"/"discovery",records,validate_text,validate_links)
     if a.command=="check":
-        scholarly.collect_reports(records)
+        _,report_versions=scholarly.collect_reports(records)
+        discovery.events(records,report_versions,catalogue["updates"])
         related_cases(records,source_groups)
     if a.command=="build":
         out=(ROOT/a.out).resolve()
         if out not in {(ROOT/"dist").resolve(),(ROOT/"_site").resolve()}:raise ValueError("Use dedicated dist or _site output")
-        build(out,c,records,ROOT/"static"/"style.css",source_groups)
+        build(out,c,records,ROOT/"static"/"style.css",source_groups,catalogue)
     print(f"{a.command}: {len(records)} released case families, {sum(map(len,records.values()))} versions")
 if __name__=="__main__":main()
 
