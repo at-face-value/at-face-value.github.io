@@ -1,0 +1,13 @@
+MUSKI EUR million, 6% with 2024 as period one
+  Benefit PV 198.734678; cost PV 88.804368; BCR 2.237893
+  Printed cash-flow PV 109.929594; benefits minus costs 109.930310
+  IRR from printed cash flows 19.828628%; from all costs 19.826372%
+  BCR with all periods shifted one year earlier: 2.237893
+  Costs implied by printed benefit PV and BCR: 50.060453
+  Capital PV alone: 61.320755; gross benefit / capital 3.240904
+DESKI EUR million, 6% with 2024 as period one
+  Benefit PV 104.205261; cost PV 64.375494; BCR 1.618710
+  Printed cash-flow PV 56.865639; benefits minus costs 39.829768
+  IRR from printed cash flows 20.638741%; from all costs 16.563663%
+  BCR with all periods shifted one year earlier: 1.618710
+  PV of operating costs after 2024: 17.035871

@@ -1,0 +1,21 @@
+{
+  "title": "Monetised benefits in the West Midlands Cultural Pillar evaluation",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Cultural Pillar evaluation reports monetised benefits and a benefit-cost ratio.",
+  "reported_result": "The detailed table and summary report £5.996 million of benefits and the summary gives a BCR of 1.43.",
+  "reconstruction": "The eleven detailed benefit amounts sum to £5.641 million. A term of £355,000 would reconcile the reported total. The methods list a potential component without a separate amount.",
+  "scope": "Monetised benefits for the Cultural Pillar at 2024/25 prices, across both pages of Table 4-2.",
+  "implications": "The reported totals give a BCR of 1.430. With the same costs, the visible benefit rows give 1.345. Both fall in the reported acceptable range for monetised benefits.",
+  "limitations": "A separately valued component or other undisclosed worksheet detail could explain the difference. The original workbook and qualitative valuation judgments are not reproduced.",
+  "sources": [
+    {
+      "label": "Audited source",
+      "url": "https://www.wmca.org.uk/media/in1hqtcp/cwglef-cultural-pillar-final-evaluation-report-submitted-31st-march-2025.pdf"
+    }
+  ],
+  "work": "AMION Consulting for West Midlands Combined Authority, Commonwealth Games Legacy Enhancement Fund Cultural Pillar Evaluation, Final Evaluation Report, March 2025. Table 4-2, printed pp. 77–78; methods pp. 73–74; Table 4-5, printed p. 80.",
+  "id": "AFV-2026-246",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

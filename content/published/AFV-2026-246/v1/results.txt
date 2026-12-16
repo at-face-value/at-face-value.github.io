@@ -1,0 +1,7 @@
+Table 4-2: 11 entries total GBP 5,641 thousand
+Amount needed to reconcile the displayed total: GBP 355 thousand
+Gap as share of reported benefit: 5.921%
+Maximum gap from nearest-thousand rounding: GBP 6 thousand
+Table 4-5 totals yield BCR 1.429661
+Using only the visible benefit amounts yields BCR 1.345017 and NPSV GBP 1,447 thousand
+Table 4-5's printed totals subtract to GBP 1,802 thousand versus its printed GBP 1,799 thousand

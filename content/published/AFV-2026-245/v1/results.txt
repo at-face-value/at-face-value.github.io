@@ -1,0 +1,6 @@
+Cost PV implied by the reported NPV and BCR: US$45.459119 million
+Benefit PV on that same basis: US$117.739119 million
+Maximum BCR at 10% if IRR is 9.7% and all costs occur by period seven: 1.019301
+Maximum bound allowing displayed IRR rounding: 1.022559
+Minimum 10% BCR given the reported NPV and nominal cost ceiling: 2.231136
+IRR shortfall relative to the 10% selected rate: 0.3 percentage points

@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-244}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-244/}
+\begin{document}
+\AFVTitle{Economic returns for Türkiye's Sustainable Cities project}
+\AFVAbstract{The World Bank completion report gives a benefit-cost ratio of 3.97 for the Muğla investments. Discounting the published rows at 6\% with 2024 as the first period matches the reported benefit and net present values within EUR 0.01 million, and gives a benefit-cost ratio of about 2.24. The same convention gives the reported Denizli ratio of 1.62 and matches the reported cash-flow net present value of EUR 56.86 million within EUR 0.01 million. Subtracting all listed Denizli costs from benefits gives about EUR 39.83 million.}
+
+\AFVSection{Reported returns}
+Annex 4 of the January 2025 completion report gives annual economic streams for Muğla's water and wastewater administration (MUSKI) from 2024 through 2044 and Denizli's water and sewerage administration (DESKI) from 2024 through 2043 \cite{icr}. The report places both capital outlays in 2024 and shows annual operating and maintenance costs. It reports a net present value (NPV) of EUR 109.93 million, a benefit-cost ratio (BCR) of 3.97 and a 20\% economic return for MUSKI. It reports EUR 56.86 million, 1.62 and 21\% for DESKI.
+
+\AFVSection{A common discount convention}
+Applying 6\% with 2024 at exponent one matches the completion present values within EUR 0.01 million from the rounded annual rows. The report specifies 10\% for appraisal. The completion reconstruction below is in EUR million.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Utility & Benefits PV & Costs PV & BCR & Cash-flow PV & Benefits less costs\\
+\midrule
+MUSKI & 198.73 & 88.80 & 2.238 & 109.93 & 109.93\\
+DESKI & 104.21 & 64.38 & 1.619 & 56.87 & 39.83\\
+\bottomrule
+\end{tabular}
+\end{center}
+For MUSKI, a ratio of 3.97 at the printed benefit present value would require a cost present value of EUR 50.06 million. The EUR 65.00 million 2024 capital outlay alone has a present value of EUR 61.32 million. Moving all flows one period scales both present values equally and leaves the ratio unchanged. At the reconstructed ratio the comparison still exceeds one.
+
+\AFVSection{Operating costs in the Denizli cash-flow column}
+After 2024, each printed DESKI cash flow equals its corresponding benefit before the annual operating costs. The present value of those later costs is EUR 17.04 million. The benefits-minus-costs series has an economic return of 16.56\%, while the printed cash-flow series gives 20.64\%. The annual benefit figures closely match avoided water losses valued at the tariff. The source displays operating costs separately. The Independent Evaluation Group review repeats the reported NPVs and economic returns \cite{ieg}. An underlying worksheet could explain a different scope for these figures. Both reconstructed net present values remain positive.
+
+\begin{thebibliography}{2}
+\bibitem{icr} World Bank. \emph{Sustainable Cities: Implementation Completion and Results Report}. ICR00006551, P128605, 29 January 2025, Annex 4, pp. 35, 37--39. \href{https://documents1.worldbank.org/curated/en/099021125124017303/pdf/BOSIB-ed9bfba3-4cf2-4091-890c-de09b83686a5.pdf}{Official report}.
+\bibitem{ieg} World Bank Independent Evaluation Group. \emph{Implementation Completion Report Review: Sustainable Cities}. P128605, 2025, section 5. \href{https://documents1.worldbank.org/curated/en/099062725174013815/pdf/P128605-1e10ddbb-0ac7-4ddb-92e8-8921901346ba.pdf}{Official review}.
+\end{thebibliography}
+\end{document}

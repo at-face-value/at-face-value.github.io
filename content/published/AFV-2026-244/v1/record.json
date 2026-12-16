@@ -1,0 +1,25 @@
+{
+  "title": "Economic returns for Türkiye's Sustainable Cities project",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report gives economic returns from annual benefit and cost streams for two municipal utilities.",
+  "reported_result": "MUSKI has a reported BCR of 3.97. DESKI has a reported NPV of EUR 56.86 million and economic return of 21%.",
+  "reconstruction": "Discounting at 6% with 2024 as the first period matches the reported present values from the printed streams within EUR 0.01 million. Using the full cost columns gives a MUSKI BCR of 2.238 and DESKI net benefit of EUR 39.83 million and return of 16.56%.",
+  "scope": "Annual economic streams for the Muğla and Denizli municipal investments as disclosed in Annex 4 of the World Bank completion report.",
+  "implications": "The discrepancies change the reported magnitude of returns. Both reconstructed comparisons remain positive.",
+  "limitations": "The 6% convention is inferred by reproducing the displayed present values. The underlying workbook and any different cost or benefit scope remain unavailable.",
+  "sources": [
+    {
+      "label": "Audited source",
+      "url": "https://documents1.worldbank.org/curated/en/099021125124017303/pdf/BOSIB-ed9bfba3-4cf2-4091-890c-de09b83686a5.pdf"
+    },
+    {
+      "label": "Independent Evaluation Group review",
+      "url": "https://documents1.worldbank.org/curated/en/099062725174013815/pdf/P128605-1e10ddbb-0ac7-4ddb-92e8-8921901346ba.pdf"
+    }
+  ],
+  "work": "World Bank, Sustainable Cities: Implementation Completion and Results Report. 29 January 2025, ICR00006551, P128605. Annex 4, printed pp. 35, 37–39; main Table 4, printed p. 12.",
+  "id": "AFV-2026-244",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

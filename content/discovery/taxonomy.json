@@ -2916,6 +2916,51 @@
       "context": [
         "scenario"
       ]
+    },
+    "AFV-2026-244/v1": {
+      "topic": [
+        "water",
+        "infrastructure"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-245/v1": {
+      "topic": [
+        "education",
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-246/v1": {
+      "topic": [
+        "other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

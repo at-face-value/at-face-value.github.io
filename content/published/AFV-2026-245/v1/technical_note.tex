@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-245}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-245/}
+\begin{document}
+\AFVTitle{The reported economic return in Malawi's early-years appraisal}
+\AFVAbstract{The World Bank completion report gives a net present value of US\$72.28 million at 10\%, a benefit-cost ratio of 2.59 and an internal rate of return of 9.7\%. If the internal rate of return uses the same cash flows and the costs occur during the stated project period, the benefit-cost ratio at 10\% cannot exceed about 1.02. The published annual inputs are insufficient to identify which figure or accounting basis differs.}
+
+\AFVSection{Completion figures and cash-flow timing}
+The World Bank's November 2025 completion report lists nominal project costs of US\$58.71 million and a 10\% discount rate for the economic analysis \cite{icr}. Annex 4 Table 2 gives a net present value (NPV) of US\$72.28 million, a benefit-cost ratio (BCR) of 2.59 and a 9.7\% internal rate of return (IRR). The report identifies the project period as 2019--2025 and monetises gains as higher adult earnings for children with reduced stunting or improved cognitive development.
+
+\AFVSection{A bound using the same cash flows}
+For nonnegative benefit and cost streams, an IRR of 9.7\% sets their present values equal at that rate. When the rate rises to 10\%, a flow at time $t$ gets an additional factor $(1.097/1.10)^t$. For benefits received from the base date onwards, the factor is at most one. If every cost occurs by period seven, its factor is at least $(1.097/1.10)^7$. The BCR at 10\% can therefore be no higher than 1.0193. Seven periods allow for the annual entries from 2019 to 2025 with the first one at period one. The bound also allows benefits and costs to overlap in time.
+
+The printed NPV and BCR would require US\$45.46 million in present-value costs on a common basis. Separately, the positive NPV at 10\% implies a same-basis ratio of at least 2.23 if the complete nominal costs are US\$58.71 million and are dated at or after the base date.
+
+\AFVSection{Implications at the 10\% rate}
+For the conventional early-cost, later-benefit sequence described, an IRR of 9.7\% would place the 10\% hurdle above break-even. A positive NPV at 10\% gives the opposite indication. Different scopes, horizons or transformations could explain the figures. The report discusses both a six-year project period and working-life earnings profiles. It does not disclose the annual streams or a separate basis for its IRR. The Independent Evaluation Group repeats the figures \cite{ieg}. The published numbers alone cannot establish a revised return or change in the project's economic merits.
+
+\begin{thebibliography}{2}
+\bibitem{icr} World Bank. \emph{Investing in Early Years for Growth and Productivity in Malawi Project: Implementation Completion and Results Report}. ICR00615, P164771, 26 November 2025, Annex 4, Tables 1--2. \href{https://documents1.worldbank.org/curated/en/099052726195011888/pdf/BOSIB-68c1d4dd-3802-4acc-8dca-9464f4d6a751.pdf}{Official report}.
+\bibitem{ieg} World Bank Independent Evaluation Group. \emph{Implementation Completion Report Review: Investing in the Early Years in Malawi}. ICRR0025004, 2026, section 5. \href{https://documents1.worldbank.org/curated/en/099061726193515733/pdf/P164771-da24ba08-b228-49f0-b4ea-cd871c950ff9.pdf}{Official review}.
+\end{thebibliography}
+\end{document}

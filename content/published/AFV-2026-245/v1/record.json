@@ -1,0 +1,25 @@
+{
+  "title": "The reported economic return in Malawi's early-years appraisal",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion appraisal presents an NPV, BCR and IRR for the early-years project.",
+  "reported_result": "The report shows an NPV of US$72.28 million at 10%, a BCR of 2.59 and an IRR of 9.7%.",
+  "reconstruction": "A 9.7% IRR bounds a same-stream BCR at 10% to about 1.02, if all costs fall within seven periods and no benefits precede the valuation date.",
+  "scope": "The completion analysis with dated project costs and subsequent earnings benefits, conditional on a common cash-flow scope.",
+  "implications": "Under conventional early-cost, later-benefit flows, the reported IRR and NPV imply different conclusions at a 10% hurdle.",
+  "limitations": "Annual cash flows and any distinct IRR scope are unavailable. The reconstruction cannot establish a revised return or an economic decision for the project.",
+  "sources": [
+    {
+      "label": "Audited source",
+      "url": "https://documents1.worldbank.org/curated/en/099052726195011888/pdf/BOSIB-68c1d4dd-3802-4acc-8dca-9464f4d6a751.pdf"
+    },
+    {
+      "label": "Independent Evaluation Group review",
+      "url": "https://documents1.worldbank.org/curated/en/099061726193515733/pdf/P164771-da24ba08-b228-49f0-b4ea-cd871c950ff9.pdf"
+    }
+  ],
+  "work": "World Bank, Investing in Early Years for Growth and Productivity in Malawi Project: Implementation Completion and Results Report. 26 November 2025, ICR00615, P164771. Annex 4 Tables 1–2, printed pp. 40–41; main text ¶22.",
+  "id": "AFV-2026-245",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

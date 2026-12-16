@@ -2563,6 +2563,62 @@
         "work_key": "doi-10-1002-alz-71941",
         "locator": "Table 3 and Supplemental S2 and Table 4"
       }
+    ],
+    "AFV-2026-244/v1": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099021125124017303/pdf/BOSIB-ed9bfba3-4cf2-4091-890c-de09b83686a5.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-turkiye-sustainable-cities-icr00006551",
+        "edition": "29 January 2025, completion report",
+        "locator": "Annex 4, pp. 35, 37–39"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099062725174013815/pdf/P128605-1e10ddbb-0ac7-4ddb-92e8-8921901346ba.pdf",
+        "label": "Independent Evaluation Group review",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-turkiye-sustainable-cities-icrr0024474",
+        "edition": "2025, IEG completion review",
+        "locator": "Section 5"
+      }
+    ],
+    "AFV-2026-245/v1": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099052726195011888/pdf/BOSIB-68c1d4dd-3802-4acc-8dca-9464f4d6a751.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-malawi-early-years-icr00615",
+        "edition": "26 November 2025, completion report",
+        "locator": "Annex 4, Tables 1–2"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099061726193515733/pdf/P164771-da24ba08-b228-49f0-b4ea-cd871c950ff9.pdf",
+        "label": "Independent Evaluation Group review",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-malawi-early-years-icrr0025004",
+        "edition": "2026, IEG completion review",
+        "locator": "Section 5"
+      }
+    ],
+    "AFV-2026-246/v1": [
+      {
+        "url": "https://www.wmca.org.uk/media/in1hqtcp/cwglef-cultural-pillar-final-evaluation-report-submitted-31st-march-2025.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "amion-wmca-cwglef-cultural-pillar-2025-final",
+        "edition": "March 2025, final evaluation report",
+        "locator": "Tables 4-2 and 4-5"
+      }
     ]
   },
   "works": {
@@ -8138,6 +8194,133 @@
           "url": "https://search.worldbank.org/api/v3/wds?format=json&guid=099031325103080456&fl=display_title%2Cdocdt%2Crepnb%2Cpdfurl%2Curl%2Cdocm_id%2Cdocty%2Cprojectid&rows=3",
           "retrieved_on": "2026-12-16",
           "match": "Exact World Bank curated accession 099031325103080456 and matching Implementation Completion Report Review, report number and project ID."
+        }
+      ],
+      "year": 2025
+    },
+    "wb-turkiye-sustainable-cities-icr00006551": {
+      "title": "Sustainable Cities: Implementation Completion and Results Report",
+      "url": "https://documents.worldbank.org/curated/en/099021125124017303",
+      "organization": "World Bank",
+      "identifiers": [
+        {
+          "type": "report",
+          "value": "ICR00006551"
+        },
+        {
+          "type": "project",
+          "value": "P128605"
+        },
+        {
+          "type": "document",
+          "value": "099021125124017303"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/099021125124017303/pdf/BOSIB-ed9bfba3-4cf2-4091-890c-de09b83686a5.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer-controlled PDF identifies the work and edition. 29 January 2025, completion report."
+        }
+      ],
+      "year": 2025
+    },
+    "wb-turkiye-sustainable-cities-icrr0024474": {
+      "title": "Implementation Completion Report Review: Sustainable Cities",
+      "url": "https://documents.worldbank.org/curated/en/099062725174013815",
+      "organization": "World Bank Independent Evaluation Group",
+      "identifiers": [
+        {
+          "type": "report",
+          "value": "ICRR0024474"
+        },
+        {
+          "type": "project",
+          "value": "P128605"
+        },
+        {
+          "type": "document",
+          "value": "099062725174013815"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank Independent Evaluation Group",
+          "url": "https://documents1.worldbank.org/curated/en/099062725174013815/pdf/P128605-1e10ddbb-0ac7-4ddb-92e8-8921901346ba.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer-controlled PDF identifies the work and edition. 2025, IEG completion review."
+        }
+      ],
+      "year": 2025
+    },
+    "wb-malawi-early-years-icr00615": {
+      "title": "Investing in Early Years for Growth and Productivity in Malawi Project: Implementation Completion and Results Report",
+      "url": "https://documents.worldbank.org/curated/en/099052726195011888",
+      "organization": "World Bank",
+      "identifiers": [
+        {
+          "type": "report",
+          "value": "ICR00615"
+        },
+        {
+          "type": "project",
+          "value": "P164771"
+        },
+        {
+          "type": "document",
+          "value": "099052726195011888"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/099052726195011888/pdf/BOSIB-68c1d4dd-3802-4acc-8dca-9464f4d6a751.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer-controlled PDF identifies the work and edition. 26 November 2025, completion report."
+        }
+      ],
+      "year": 2025
+    },
+    "wb-malawi-early-years-icrr0025004": {
+      "title": "Implementation Completion Report Review: Investing in the Early Years in Malawi",
+      "url": "https://documents.worldbank.org/curated/en/099061726193515733",
+      "organization": "World Bank Independent Evaluation Group",
+      "identifiers": [
+        {
+          "type": "report",
+          "value": "ICRR0025004"
+        },
+        {
+          "type": "project",
+          "value": "P164771"
+        },
+        {
+          "type": "document",
+          "value": "099061726193515733"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank Independent Evaluation Group",
+          "url": "https://documents1.worldbank.org/curated/en/099061726193515733/pdf/P164771-da24ba08-b228-49f0-b4ea-cd871c950ff9.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer-controlled PDF identifies the work and edition. 2026, IEG completion review."
+        }
+      ],
+      "year": 2026
+    },
+    "amion-wmca-cwglef-cultural-pillar-2025-final": {
+      "title": "Commonwealth Games Legacy Enhancement Fund Cultural Pillar Evaluation: Final Evaluation Report",
+      "url": "https://www.wmca.org.uk/media/in1hqtcp/cwglef-cultural-pillar-final-evaluation-report-submitted-31st-march-2025.pdf",
+      "organization": "AMION Consulting",
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "AMION Consulting",
+          "url": "https://www.wmca.org.uk/media/in1hqtcp/cwglef-cultural-pillar-final-evaluation-report-submitted-31st-march-2025.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer-controlled PDF identifies the work and edition. March 2025, final evaluation report."
         }
       ],
       "year": 2025
