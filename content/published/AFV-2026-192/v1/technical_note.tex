@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-192}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-192/}
+\begin{document}
+\AFVTitle{Maintenance payment timing in the China coastal wetland appraisal}
+\AFVAbstract{Zhou et al. describe 30 annual maintenance payments discounted from years 1 through 30. All nine published habitat-by-rate maintenance estimates agree instead with payments from years 0 through 29. Using the published equation would change aggregate restoration costs by about plus 1.03\%, minus 1.29\%, or minus 1.73\%, depending on the discount rate, if the same capital base and annual maintenance share are used.}
+
+\AFVSection{Two timing conventions}
+For each habitat and province, Zhou et al. specify annual maintenance of 2.5\% of capital cost \cite{paper}. Equation 2 gives the present value as
+\[
+0.025 K\sum_{t=1}^{30}(1+r)^{-t},
+\]
+where $K$ is capital cost and $r$ is the annual discount rate. Moving all 30 payments forward by one year gives an otherwise identical expression multiplied by $(1+r)$.
+
+\AFVSection{Comparison with Table 1}
+The study reports maintenance costs for three habitats at discount rates of minus 2\%, 4.5\% and 8\%. For example, at 8\%, salt marsh capital cost is US\$95.4 thousand per hectare and the table shows maintenance of US\$29.0 thousand. Equation 2 gives US\$26.850 thousand, while starting in year zero gives US\$28.998 thousand. At minus 2\%, the same capital cost and equation give US\$99.363 thousand, against US\$97.4 thousand in the table. Starting in year zero gives US\$97.376 thousand.
+
+Independent rounding of displayed capital and maintenance values can reconcile all nine table cells with year-zero payments. It reconciles none with Equation 2. The provincial adjustment to capital cost cannot change the implied maintenance-to-capital ratio if both terms use the same capital base and weights. Applying Equation 2's timing instead of the table's implied timing would change total cost by plus 1.03\%, minus 1.29\% and minus 1.73\% at the three rates. These are timing comparisons at fixed inputs. Either convention could be appropriate if it matches when maintenance begins. The published results do not establish which payment dates were intended.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Zhou J, Zhang J, Qin G, et al. Investment in coastal wetland restoration yields high returns in blue carbon and ecosystem services in China. \emph{Communications Earth \& Environment}. 2026;7:500, Table 1 and equation 2. \href{https://doi.org/10.1038/s43247-026-03458-3}{DOI}.
+\end{thebibliography}
+\end{document}

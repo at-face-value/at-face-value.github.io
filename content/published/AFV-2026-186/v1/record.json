@@ -1,0 +1,21 @@
+{
+  "title": "Annual compliance cost arithmetic in the EPA chemical manufacturing analysis",
+  "outcome": "accounting_discrepancy",
+  "claim": "The EPA distinguishes capital, yearly operating costs and recoveries in annual private costs.",
+  "reported_result": "The narrative describes an approximately 4% reduction from gross to net cost.",
+  "reconstruction": "The displayed US$7.11 million and US$5.69 million imply a 19.97% reduction. Annualising the pressure-relief device inputs using the stated factors gives US$6.18 million versus US$4.71 million shown.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The pressure-relief cost basis and the stated size of the cost reduction need reconciliation.",
+  "limitations": "The workbook would be needed for a full correction of the rule analysis.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.epa.gov/system/files/documents/2026-03/cmas-neshap-final-eia.pdf"
+    }
+  ],
+  "work": "Economic Impact Analysis for the Final NESHAP: Chemical Manufacturing Area Sources. 2026-03 final, EPA-452/P-25-001 (identifier retained as printed). Section 3.3.1 and Table 3-1, printed pp.3-2 to 3-3, PDF pp.15-16.",
+  "id": "AFV-2026-186",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

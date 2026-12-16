@@ -1,0 +1,12 @@
+Salt marshes, -2.00%: published 97.4, start-paid 97.376, end-paid 99.363 thousand USD/ha
+Mangroves, -2.00%: published 98.4, start-paid 98.397, end-paid 100.405 thousand USD/ha
+Seagrass beds, -2.00%: published 46.6, start-paid 46.646, end-paid 47.598 thousand USD/ha
+Relative total restoration cost change when moving to end-year: +1.031%
+Salt marshes, +4.50%: published 40.6, start-paid 40.597, end-paid 38.849 thousand USD/ha
+Mangroves, +4.50%: published 41.0, start-paid 41.023, end-paid 39.256 thousand USD/ha
+Seagrass beds, +4.50%: published 19.4, start-paid 19.448, end-paid 18.610 thousand USD/ha
+Relative total restoration cost change when moving to end-year: -1.285%
+Salt marshes, +8.00%: published 29.0, start-paid 28.998, end-paid 26.850 thousand USD/ha
+Mangroves, +8.00%: published 29.3, start-paid 29.302, end-paid 27.131 thousand USD/ha
+Seagrass beds, +8.00%: published 13.9, start-paid 13.891, end-paid 12.862 thousand USD/ha
+Relative total restoration cost change when moving to end-year: -1.727%

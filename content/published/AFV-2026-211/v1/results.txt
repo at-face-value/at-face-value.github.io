@@ -1,0 +1,3 @@
+Table 3 total 20,055,235; per 17,494 hours 1146.4065; per 12,086 hours 1659.3774; abstract 1720 implies denominator 11660.0203 or cost 20,787,920
+worst: benefit EUR 18,205,000; one-month net ROI -9.2257%; break-even 33.0490 days (30-day month), 34.1506 (31-day month)
+base: benefit EUR 116,012,500; one-month net ROI 478.4649%; break-even 5.1861 days (30-day month), 5.3590 (31-day month)

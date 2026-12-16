@@ -1,0 +1,21 @@
+{
+  "title": "The 2036–2040 benefits in Canada's volatile organic compounds analysis",
+  "outcome": "source_discrepancy",
+  "claim": "The regulation’s cost-benefit analysis publishes detailed and summary benefit values.",
+  "reported_result": "The detailed table gives CAD 392.8 million for 2036–2040 while the summary gives CAD 382.8 million.",
+  "reconstruction": "The summary cost and net benefit imply CAD 392.8 million and the overall net benefit still reconciles.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The discrepancy changes the reported gross benefits for one of the periods.",
+  "limitations": "The underlying total and overall sign are unaffected in this reconstruction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-03-26/html/sor-dors88-eng.html"
+    }
+  ],
+  "work": "Reduction in the Release of Volatile Organic Compounds (Storage and Loading of Volatile Petroleum Liquids) Regulations: final Regulatory Impact Analysis Statement. SOR/2025-88; registered 2025-03-07, Gazette 2025-03-26. Tables 23 and 25, Gazette pp.2435-2436; full-issue PDF pp.862-863.",
+  "id": "AFV-2026-188",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "A percentile and probability check on simulated net benefits",
+  "outcome": "conditional_incompatibility",
+  "claim": "The same Monte Carlo results report a positive-NPV probability and a fifth percentile.",
+  "reported_result": "Mechanical control is reported as 92.3% positive with a positive fifth percentile of RM 3.8 million.",
+  "reconstruction": "Even with probability rounding, more than 5% of draws must be nonpositive, requiring a nonpositive fifth percentile for the same full sample.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The downside interpretation depends on whether both results refer to all draws.",
+  "limitations": "A percentile conditional on positive draws could coexist with the probability, but is not specified in the table.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1590/1519-6984.308042"
+    }
+  ],
+  "work": "Bioeconomic management of invasive alien species: cost-benefit analysis of control strategies in protected ecosystems. 2026; Brazilian Journal of Biology 86:e308042; online 10 August 2026. Table 9, printed p7, Mechanical Control row; Methods section 2.4 p3.",
+  "id": "AFV-2026-191",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

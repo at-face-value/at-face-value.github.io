@@ -1,0 +1,21 @@
+{
+  "title": "Sensitivity scenario arithmetic in Canada's landfill methane analysis",
+  "outcome": "accounting_discrepancy",
+  "claim": "The federal regulatory analysis describes combined and single-factor sensitivity scenarios.",
+  "reported_result": "Two descriptions apply different percentage changes to a combined case, and the 50%-higher compliance-cost case lists CAD 1,217 million in all costs.",
+  "reconstruction": "The stated combined scenario result follows the 50% changes. Applying 50% even to every nonnegative reported cost gives CAD 1,212 million, short of the table value.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The package and cost scope require clarification to reproduce the sensitivity cases.",
+  "limitations": "An unpublished baseline or scope change could affect the table.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-31/html/sor-dors279-eng.html"
+    }
+  ],
+  "work": "Landfill Methane Regulations: final Regulatory Impact Analysis Statement. SOR/2025-279; registered 2025-12-12, Gazette 2025-12-31. Sensitivity paragraph and Table 9; Gazette pp.6316-6317; full-issue PDF pp.567-568.",
+  "id": "AFV-2026-189",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

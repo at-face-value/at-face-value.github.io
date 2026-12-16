@@ -1,0 +1,4 @@
+Appendix A4: 17 rows; GBP 108,324 capital and GBP 1,851.78/year
+10-year NPV: GBP -92,923.48
+20-year NPV: GBP -82,005.76
+Prose less A4: GBP 87,676 capital and GBP 1,482.72/year

@@ -1,0 +1,4 @@
+CCM + OMT: undiscounted bound 11,865.00; loose bound 12,268.25; discounted bound 9,654.85; reported 12,731.
+OMT: undiscounted bound 10,230.00; loose bound 10,578.75; discounted bound 8,324.41; reported 11,237.
+ICUR from displayed totals: EUR 7032.77 per QALY.
+CCM conventional utility-at-most-one discounted cap: 12,205.88 QALYs.

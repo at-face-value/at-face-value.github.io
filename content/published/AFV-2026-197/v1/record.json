@@ -1,0 +1,21 @@
+{
+  "title": "Currency conversion and dominance in a cost-effectiveness table",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article reports an incremental cost-effectiveness ratio in yuan and US dollars and characterises the choice as dominant.",
+  "reported_result": "The displayed yuan ratio is CNY 71,651.76 and the displayed dollar ratio is US$9,069.84.",
+  "reconstruction": "The stated exchange rate yields US$10,106.03. Positive cost and positive effectiveness differences imply a trade-off.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The exchange conversion and dominance wording affect interpretation of the reported comparison.",
+  "limitations": "The outcome and costs are aggregate results and no underlying data were accessed.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s40121-025-01164-9"
+    }
+  ],
+  "work": "Efficacy, Safety, and Cost-Effectiveness Analysis of Ceftazidime-Avibactam versus Polymyxin B in the Treatment of Carbapenem-Resistant Enterobacteriaceae Infections: A Target Trial Emulation. 2025; VoR 17 May 2025; Infect Dis Ther 14:1419-1437. Statistical analysis p1425; Table4 p1430; supplement eSection2.",
+  "id": "AFV-2026-197",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-199}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-199/}
+\begin{document}
+\AFVTitle{Discounted survivor QALYs in an economic model}
+\AFVAbstract{The displayed survivor formula evaluates to 10.05 quality-adjusted life-years. The article gives 9.83 and repeats that value in a note to its base-case table.}
+
+\AFVSection{Reproducing the stated calculation}
+Wu and colleagues use a remaining lifetime of 16 years, utility of 0.80 and annual discount rate of 3\% to calculate discounted future quality-adjusted life-years for a survivor. Table 1's footnote and the Methods show this annuity explicitly:
+\[
+  0.80\,\frac{1-1.03^{-16}}{0.03}=10.04888.
+\]
+The article gives 9.83 for the expression, a difference of about 0.219 QALYs. The footnote to Table 2 again lists 9.83 as the survivor value used in the results.
+
+\AFVSection{Alternative input assumptions}
+At the stated discount rate and horizon, a utility of about 0.7826 would give 9.83. At the stated utility and rate, an annuity of about 15.56 years would give the same number. Moving the entire 16-year stream a year later gives about 9.76, while starting it immediately gives about 10.35. The published summaries do not identify which term was used in the underlying model. Any change in incremental QALYs would depend on how that term is weighted in each arm.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{paper} Wu BS, Chang YY, Chen SC, et al. Cost-effectiveness of empirical ceftazidime-avibactam for hospital-acquired urinary tract infections: a modeling study identifying key beneficiary subgroups. \emph{Cost Eff Resour Alloc}. 2026;24:131. \href{https://doi.org/10.1186/s12962-026-00805-1}{Article}, Tables 1 and 2.
+\end{thebibliography}
+}
+\end{document}

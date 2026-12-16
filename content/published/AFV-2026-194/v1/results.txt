@@ -1,0 +1,5 @@
+Year-one component sum: USD 28,564
+Year-one narrative amount: USD 25,864
+Difference per recipient: USD 2,700
+Hypothetical undiscounted difference if applied to all 1,675 at entry: USD 4,522,500
+Subsequent-year components: USD 5,769

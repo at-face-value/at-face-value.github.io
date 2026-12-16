@@ -1,0 +1,21 @@
+{
+  "title": "Contracted hourly funding for a regional palliative care service",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation compares realised service delivery costs with a funding benchmark.",
+  "reported_result": "The Results give about AUD 116 per contracted hour and the Discussion gives AUD 166.",
+  "reconstruction": "AUD 1,001,689 divided by 8,632 contractual hours gives AUD 116.04 per hour.",
+  "scope": "Published aggregate economic results in the stated comparisons.",
+  "implications": "The Discussion’s benchmark is about 43% higher than the amount supported by the contract figures.",
+  "limitations": "The check does not recalculate service delivery expenses or other reported savings.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1080/09699260.2024.2374604"
+    }
+  ],
+  "work": "Feasibility and economic benefits of community-based palliative care in regional Australia: A case study with cost analysis. Same VOR as P17-07. Table3 p262 and Results3.3.1 versus Discussion p263.",
+  "id": "AFV-2026-209",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

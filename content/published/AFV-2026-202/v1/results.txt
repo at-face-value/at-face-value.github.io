@@ -1,0 +1,7 @@
+FF/UMEC/VI: implied NMB USD 12,619.60; reported USD 266,250.00
+  Difference USD 253,630.40; WTP implied by displayed NMB and arm outcomes USD 31,007.94
+BUD/GLY/FOR: implied NMB USD 8,938.80; reported USD 262,570.00
+  Difference USD 253,631.20; WTP implied by displayed NMB and arm outcomes USD 32,422.88
+Reported NMB difference: USD 3,680.00
+Using arm differences: USD 3,680.80
+Using separately printed increments: USD 3,679.80

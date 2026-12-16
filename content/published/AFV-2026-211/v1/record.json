@@ -1,0 +1,21 @@
+{
+  "title": "One-month cost recovery in an ICU workforce training model",
+  "outcome": "source_discrepancy",
+  "claim": "The economic evaluation reports return timing and cost per quality-adjusted healthcare worker.",
+  "reported_result": "The Discussion says the lowest scenario pays back within a month and the abstract gives EUR 1,720 per quality-adjusted healthcare worker.",
+  "reconstruction": "The cost and benefit figures give payback after about 33 days, in agreement with Table 4. The total cost and worker count give EUR 1,659.38 per quality-adjusted healthcare worker.",
+  "scope": "Published aggregate economic results in the stated comparisons.",
+  "implications": "The abstract and discussion differ from the detailed results on two measures.",
+  "limitations": "The paper's probabilistic analysis and training effectiveness are separate from these checks.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s00134-025-08033-6"
+    }
+  ],
+  "work": "Return on investment of rapid ICU workforce upskilling: an economic and cost-effectiveness analysis. VOR21Jul2025; Intensive Care Med51:1453-1461. Printed pp.1453,1455-1458; Tables1-4; Results and Discussion worst-case statements.",
+  "id": "AFV-2026-211",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

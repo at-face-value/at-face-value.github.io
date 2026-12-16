@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-189}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-189/}
+\begin{document}
+\AFVTitle{Sensitivity scenario arithmetic in Canada's landfill methane analysis}
+\AFVAbstract{Canada's landfill methane regulatory analysis describes a combined sensitivity with 25\% changes to benefits and costs, while its numerical result uses 50\% changes. Its single-cost sensitivity also shows CAD~1,217 million, above the CAD~1,212 million obtained by raising all central-case costs by 50\%. Both combined interpretations still give positive net benefits in a calculation using the published inputs.}
+
+\AFVSection{The combined sensitivity}
+The Canada Gazette introduction to the sensitivity analysis names a combined scenario with 25\% lower benefits, 25\% higher compliance costs, and a 7\% discount rate \cite{gazette}. Table 9 gives the standalone 7\% scenario as CAD~6,091 million in benefits and CAD~618 million in costs. The combined scenario appears in the text following the table, where each shock is described as 50\% and the net benefit is given as CAD~2,119 million. Halving the benefits and increasing all costs by half gives CAD~2,118.50 million before rounding. Applying the stated 25\% changes to those same aggregates instead gives CAD~3,795.75 million. The two net amounts correspond to materially different assumptions even though both stay positive.
+
+\AFVSection{The single-cost sensitivity}
+Table 9 shows central costs of CAD~808 million and a 50\%-higher compliance cost scenario of CAD~1,217 million. Applying the 50\% increase to all costs gives CAD~1,212 million. Increasing only the CAD~794 million in industry costs in Table 4 and holding government administration fixed at CAD~14 million gives CAD~1,205 million. Even the maximum after rounding the CAD~808 million base to the nearest million falls at least CAD~3.75 million below the lowest figure that rounds to CAD~1,217 million.
+
+The single-cost total could reflect changes to other model inputs or an undisclosed negative fixed cost offset. The published tables do not identify such an adjustment. These calculations compare the described cost and benefit changes with the reported totals and cannot recover the original inputs to either sensitivity.
+
+\begin{thebibliography}{1}
+\bibitem{gazette} Government of Canada. \emph{Landfill Methane Regulations}, SOR/2025-279. Regulatory Impact Analysis Statement. \emph{Canada Gazette}, Part II. 31 December 2025, Table 4 and the text surrounding Table 9. \href{https://gazette.gc.ca/rp-pr/p2/2025/2025-12-31/html/sor-dors279-eng.html}{Official text}.
+\end{thebibliography}
+\end{document}

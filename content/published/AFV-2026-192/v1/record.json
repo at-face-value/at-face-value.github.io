@@ -1,0 +1,21 @@
+{
+  "title": "Maintenance payment timing in the China coastal wetland appraisal",
+  "outcome": "method_discrepancy",
+  "claim": "The wetland restoration analysis gives a maintenance present-value equation and table.",
+  "reported_result": "Its equation sums years one through 30.",
+  "reconstruction": "The nine displayed maintenance amounts reproduce from years zero through 29. For salt marsh at 8%, the table gives US$29.0 thousand per hectare and year-one timing gives US$26.85 thousand.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The timing difference affects the valuation of maintenance.",
+  "limitations": "This exercise follows the stated schedules and does not re-estimate ecological benefits.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1038/s43247-026-03458-3"
+    }
+  ],
+  "work": "Investment in coastal wetland restoration yields high returns in blue carbon and ecosystem services in China. 2026; Communications Earth & Environment 7:500; 11 April 2026. Table 1 p4; Eq 2 p6.",
+  "id": "AFV-2026-192",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

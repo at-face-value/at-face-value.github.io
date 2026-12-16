@@ -1,0 +1,6 @@
+At 7% with 25% opposite shocks: benefits CAD 4,568.25m, costs CAD 772.50m, net CAD 3,795.75m
+At 7% with 50% opposite shocks: benefits CAD 3,045.50m, costs CAD 927.00m, net CAD 2,118.50m
+50% uplift of all CAD808m: CAD 1,212.00m
+50% uplift of CAD794m private only, CAD14m govt fixed: CAD 1,205.00m
+Minimum rounding gap versus CAD1,217m: CAD 3.75m
+Hypothetical fixed cost needed for CAD1,217m with unchanged total baseline: CAD -10.00m

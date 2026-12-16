@@ -1,0 +1,21 @@
+{
+  "title": "First-year transplant costs in a Ukrainian economic model",
+  "outcome": "source_discrepancy",
+  "claim": "The Ukraine analysis reports a first-year transplantation cost in several places.",
+  "reported_result": "The abstract and results give US$25,864.",
+  "reconstruction": "The components and their printed total give US$28,564.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The economic comparison has two different reported first-year input values.",
+  "limitations": "The executable model would identify which cost was used.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf"
+    }
+  ],
+  "work": "Cost-effectiveness of dialysis and kidney transplantation to treat end-stage renal disease in Ukraine. 2024-04; Wiad Lek 77(4):765-771; VOR. VOR p767 Table4 versus abstract and p768 results.",
+  "id": "AFV-2026-194",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

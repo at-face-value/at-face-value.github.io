@@ -1,0 +1,21 @@
+{
+  "title": "Firm and facility cost totals in the EPA taconite analysis",
+  "outcome": "accounting_discrepancy",
+  "claim": "An EPA analysis presents facility cost entries and firm-level totals for U.S. Steel.",
+  "reported_result": "Facility entries show no cost for one facility and do not add to the firm cost total.",
+  "reconstruction": "About US$24.3 million of capital and US$19.8 million of annual operating and maintenance costs are unallocated to the listed facility cost entries.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The facility breakdown does not support the indicated distribution of costs.",
+  "limitations": "The annualised firm subtotal adds correctly, and the check does not identify which facility or field was intended.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.epa.gov/system/files/documents/2024-02/taconite-eia-12866-final.pdf"
+    }
+  ],
+  "work": "Economic Impact Analysis for the Final National Emission Standards for Hazardous Air Pollutants: Taconite Iron Ore Processing Amendments. 2024-01 final, EPA-452/R-24-008. Tables 3-8 and 3-12, printed pp.3-13 and 3-15, PDF pp.48 and 50.",
+  "id": "AFV-2026-185",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

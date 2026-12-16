@@ -1,0 +1,21 @@
+{
+  "title": "The insulation portfolio costs in a London retrofit case study",
+  "outcome": "source_discrepancy",
+  "claim": "A study of energy-efficient homes reports capital and annual savings for an insulation portfolio.",
+  "reported_result": "The narrative gives GBP 196,000 and GBP 3,334.50 per year.",
+  "reconstruction": "The insulation appendix gives GBP 108,324 and GBP 1,851.78 per year. Both amounts in the prose match the separate double-glazing appendix.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The results prose can be read as assigning the wrong portfolio costs and savings.",
+  "limitations": "The published insulation appendix and chart account for the intended scope.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3390/en19122870"
+    }
+  ],
+  "work": "Assessing the Profitability of Energy-Efficient Houses: A Business Perspective on Photovoltaic, Air Source Heat Pumps, Double Glazing and Insulation. 2026; VOR 17 June; September HTML update. Section 4.2 p.14; Figure 3; Appendix A4 p.25.",
+  "id": "AFV-2026-184",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

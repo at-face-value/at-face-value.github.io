@@ -1,0 +1,5 @@
+Minimum nonpositive draws under reported rounding: 765/10,000
+Both order positions 500 and 501 are necessarily nonpositive.
+Published fifth percentile: +RM 3.8m
+Even with 501 nonpositive draws allowed, positive share would have to be at least 94.99%.
+At least 2.64 percentage points above the rounding ceiling.

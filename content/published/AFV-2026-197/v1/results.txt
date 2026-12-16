@@ -1,0 +1,7 @@
+Cost increment CNY 20,134.15; effect increment 28.1%
+ICER from rounded CNY costs and effects 71,651.78
+USD values at CNY 7.09 per USD: both arms 10,372.79, 13,212.58; increment 2,839.80
+Reported CNY ICER converted at stated rate: USD 10,106.03
+Implied CNY/USD conversion from the published ICER pair: 7.900003
+Incremental NMB from Table 4 at the source threshold: CNY 40,938.67
+Printed dollar numerator and printed dollar ICER imply an effect of 31.310%

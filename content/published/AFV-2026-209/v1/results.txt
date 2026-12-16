@@ -1,0 +1,3 @@
+Funded 116.043675, actual clock 57.608063, actual occasions 33.043775, provider cost per occasion 57.216600
+Difference AUD 166 vs funded: +43.05%; 166 would require 6034.27 hours or funding AUD 1,432,912
+Actual as % of correct benchmark: 49.6%, 28.5%; vs 166: 34.7%, 19.9%

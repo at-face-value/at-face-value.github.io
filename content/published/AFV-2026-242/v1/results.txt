@@ -1,0 +1,3 @@
+Societal base: incremental CNY 463,228.00, QALYs 1.2432, ICER CNY 372,609.40, NMB CNY -91,517.42.
+Insurance scenario: incremental CNY 233,313.10, QALYs 1.2432, ICER CNY 187,671.41, NMB CNY 138,397.48.
+Difference in recorded costs: CNY 229,914.90.

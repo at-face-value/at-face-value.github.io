@@ -1,0 +1,6 @@
+Capital recovery factor: 0.113287236
+Category annualized capital and O&M: USD 6.178610m
+Gap versus printed category cost: USD 1.468610m
+Lower endpoint allowing input rounding: USD 6.167945m
+Gross less net private annual cost: USD 1.42m, 19.9719% of gross
+Four percent off gross would give USD 6.8256m

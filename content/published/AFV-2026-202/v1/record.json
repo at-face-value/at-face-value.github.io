@@ -1,0 +1,21 @@
+{
+  "title": "Absolute net monetary benefits in a Colombian COPD model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The model reports arm-level and incremental net monetary benefits.",
+  "reported_result": "The reported arm levels are US$266,250 and US$262,570.",
+  "reconstruction": "Applying the stated threshold and arm figures gives US$12,619.60 and US$8,938.80. The reported difference still reconciles to rounding.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The unexplained common amount affects reported absolute levels.",
+  "limitations": "The checks preserve the incremental comparison and do not infer the source of the common offset.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12913-026-14551-w"
+    }
+  ],
+  "work": "Cost-Effectiveness of FF/UMEC/VI vs BUD/GLY/FOR in Moderate-to-Very Severe COPD. 2026; first published 16 May; publisher VoR 13 July; current PDF and DOCX captured 14 December. p5 NMB equation; p6 Table2.",
+  "id": "AFV-2026-202",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

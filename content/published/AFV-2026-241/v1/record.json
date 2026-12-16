@@ -1,0 +1,21 @@
+{
+  "title": "Bounds on quality-adjusted life years in an Italian heart failure model",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10804153/"
+    }
+  ],
+  "work": "Narducci ML, Nurchis MC, Ballacci F, et al. Cost--utility of cardiac contractility modulation in patients with heart failure with reduced ejection fraction in Italy. ESC Heart Fail. 2024;11:229--239. Methods and Tables 1--2.",
+  "outcome": "conditional_incompatibility",
+  "claim": "A published cost-utility analysis reports discounted QALY totals above the maximum attainable with its displayed fixed utilities, model horizon and cohort size. The displayed costs and QALYs reproduce the approximate reported incremental ratio.",
+  "reported_result": "Narducci and colleagues specify 1,000 people per arm, 15 years in six-month cycles, and 3% yearly discounting. Table 1 gives the highest base-case utilities as 0.791 with cardiac contractility modulation and 0.682 for control. Table 2 reports discounted totals of 12,731 and 11,237 QALYs.",
+  "reconstruction": "The stated horizon and cohort cannot reach the reported QALY totals under the fixed utility estimates, even before discounting.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "The displayed table algebra reproduces the ratio, but its QALY totals need clarification.",
+  "limitations": "The reported costs and effects imply about EUR 7,033 per QALY, consistent with the printed ratio after rounding. The bounds apply with fixed published utility estimates. Table 2 includes intervals. The paper also specifies lognormal utility inputs for uncertainty analyses, which can exceed one. These checks do not bound every simulated draw or establish how Table 2 point estimates were generated. The check identifies a reconstruction problem without establishing the original model's error or a replacement estimate.",
+  "id": "AFV-2026-241",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Converting reusable gown savings to a disposable cost increase",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation reports a percentage saving for reusable gowns and a reciprocal percentage for disposable costs.",
+  "reported_result": "The paper describes aggregate reusable savings of roughly 52–53% and an increase of over 200% for disposable gowns.",
+  "reconstruction": "The stated savings imply disposable costs about 108–113% higher than reusable. Disposables are about 208–213% of reusable costs.",
+  "scope": "Published aggregate economic results in the stated comparisons.",
+  "implications": "The numerical description of scale changes while the lower-cost ordering persists.",
+  "limitations": "The underlying dollar amounts and subgroup rankings are not re-estimated.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/24723444261472571"
+    }
+  ],
+  "work": "Hospital studies of reusable infection control textiles as isolation gowns: Lower annual hospital and national healthcare economic costs, but also better for the environment. 2026; published online 10 August; AATCC Journal of Research 13(4); current publisher PDF, 6 pages. Abstract; equation 1 p3; Table 2 and results/conclusion p5.",
+  "id": "AFV-2026-214",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

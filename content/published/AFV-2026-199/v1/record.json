@@ -1,0 +1,21 @@
+{
+  "title": "Discounted survivor QALYs in an economic model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The economic model reports a discounted QALY amount per survivor.",
+  "reported_result": "The reported model value is 9.83.",
+  "reconstruction": "The stated annuity with utility 0.80 gives 10.04888 QALYs under the printed years and discount rate.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The published methods and reported QALY input do not agree on the stated timing.",
+  "limitations": "The underlying timing or model setting remains unresolved.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12962-026-00805-1"
+    }
+  ],
+  "work": "Cost-effectiveness of empirical ceftazidime-avibactam for hospital-acquired urinary tract infections: a modeling study identifying key beneficiary subgroups. 2026; published 30 July 2026; publisher current VoR metadata 27 October 2026; Cost Eff Resour Alloc 24:131; frozen retrieved bytes 14 December 2026. Table1 footnote c PDF p4; QALY_survivor equation p5; Table2 footnote p6.",
+  "id": "AFV-2026-199",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

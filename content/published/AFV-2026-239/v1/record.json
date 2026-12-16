@@ -1,0 +1,21 @@
+{
+  "title": "Positive financial benefit in a regional virtual ward evaluation",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://ppl.org.uk/wp-content/uploads/2024/05/ANONYMISED-South-East-Region-Virtual-Wards-Evaluation-Final-version-1.3.pdf#page=50"
+    }
+  ],
+  "work": "South East Region Virtual Wards Evaluation. Final report, anonymised version 1.3, May 2024. Pages 10, 50 and 66.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation reports a regional annualised net benefit of GBP 10.4 million and says a majority of the wards analysed had positive net benefit. The published financial table has positive estimates in eight of 18 rows.",
+  "reported_result": "The South East Region Virtual Wards Evaluation reports a row-level cost-benefit comparison on page 50. It separately says two pathways lacked sufficient financial data. Pages 10 and 66 describe a majority of the virtual wards analysed as having a positive estimated net financial benefit.",
+  "reconstruction": "Eight of 18 published financial rows are positive. The rows still sum to approximately GBP 10.4 million.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "A positive aggregate value and a majority of positive rows are distinct claims.",
+  "limitations": "The report describes a larger set of wards and groupings elsewhere. The published financial table does not establish a majority by unreported underlying ward counts. NHS England's accompanying summary communicates the aggregate GBP 10.4 million estimate.",
+  "id": "AFV-2026-239",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

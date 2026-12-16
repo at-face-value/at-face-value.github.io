@@ -1,0 +1,21 @@
+{
+  "title": "One-year sensitivity ratios for inpatient hospice and day therapy",
+  "outcome": "source_discrepancy",
+  "claim": "The same one-year hospice sensitivity analysis is described in the abstract, Results and Discussion.",
+  "reported_result": "The abstract and Results assign 6.83 to inpatient hospice and 19.51 to day therapy. The Discussion swaps the figures.",
+  "reconstruction": "Only the Results assignment reproduces the reported 146.56% and 64.68% changes from the service baselines.",
+  "scope": "Published aggregate economic results in the stated comparisons.",
+  "implications": "The reversal affects comparative interpretation of the two services.",
+  "limitations": "Both ratios remain above one.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1016/j.jval.2025.01.004"
+    }
+  ],
+  "work": "Social Return on Investment Analysis: A Mixed Methods Approach to Assessing the Value of Adult Hospice Services. Final Value in Health 2025;28(3):424-430; VOR lists online publication 2025-02-14. VOR Results and Discussion p428; Results base ratios p427; abstract.",
+  "id": "AFV-2026-208",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}
