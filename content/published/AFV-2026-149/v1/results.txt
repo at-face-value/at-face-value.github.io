@@ -1,0 +1,8 @@
+Arm NMBs from displayed cost/effect: robotic 130,008.60, manual 129,380.65
+Incremental NMB using published increments: +627.95
+Incremental NMB allowing rounding of the stated increments: +546.685 to +709.215
+Incremental NMB subtracting published arm NMBs: -613
+NMB if published arm values were exchanged, robotic minus manual: +613
+QALYs implied by exchanged arm NMBs at printed costs: 9.203554, 9.054479
+Fixed-input crossover (PPP dollars/QALY): 11,966.67
+Incremental NMB at the prose crossover of 2000: -1,495.00

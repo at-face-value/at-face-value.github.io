@@ -1,0 +1,6 @@
+Year 1: factor at 1.5% 1.00000000; factor at 3.5% 1.00000000
+Year 5: factor at 1.5% 0.94218423; factor at 3.5% 0.87144223
+Year 10: factor at 1.5% 0.87459224; factor at 3.5% 0.73373097
+Year 15: factor at 1.5% 0.81184928; factor at 3.5% 0.61778179
+PV of one constant unit annually at 1.5%: 13.54338150
+PV of one constant unit annually at 3.5%: 11.92052028

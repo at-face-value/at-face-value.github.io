@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-152}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-152/}
+\begin{document}
+\AFVTitle{Opposite QALY signs in a Caresyntax model scenario}
+\AFVAbstract{The main article and supplementary table give opposite QALY signs for a scenario with the same incremental cost and input settings. The reported signs imply different decisions at the paper's \pounds20,000 per QALY threshold.}
+
+\AFVSection{Matching the scenario}
+Moloney and colleagues report a scenario with 37.70\% sensitivity and 94.00\% specificity for the Caresyntax platform. Section 3.3 and supplementary Table S1 both give an incremental cost of \pounds58.95 per patient for those settings. Section 3.3 reports +0.004 incremental QALYs, while Table S1 reports \(-0.004\). Reversing the comparator would also reverse the cost sign, which is positive in both places.
+
+\AFVSection{Conditional economic result}
+At \pounds20,000 per QALY, the effect in the main article gives \(\pounds20{,}000\times0.004-\pounds58.95\), or +\pounds21.05 in incremental net monetary benefit. The supplementary effect gives \(-\)\pounds138.95. Both signs persist after allowing for rounding at the precision shown. The main text and supplement therefore imply opposite rankings for this particular scenario. The underlying scenario output would be needed to determine which effect was intended.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{moloney} Moloney E, Mashayekhi A, Javanbakht M, et al. Cost-utility analysis of the Caresyntax platform to identify patients at risk of surgical site infection undergoing colorectal surgery. \emph{PharmacoEconomics Open}. 2023;7:285--298. \href{https://doi.org/10.1007/s41669-023-00389-z}{Article and supplement}.
+\end{thebibliography}
+}
+\end{document}

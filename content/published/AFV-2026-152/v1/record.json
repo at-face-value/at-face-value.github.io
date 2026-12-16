@@ -1,0 +1,21 @@
+{
+  "title": "Opposite QALY signs in a Caresyntax model scenario",
+  "outcome": "source_discrepancy",
+  "claim": "The study and supplement present the same cost-effectiveness scenario.",
+  "reported_result": "One reports a QALY increment of +0.004, while the other reports −0.004.",
+  "reconstruction": "With the displayed additional cost and a 20,000 threshold, net monetary benefit is +21.05 or −138.95.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The sign changes the threshold reading of this scenario.",
+  "limitations": "The source does not identify the underlying scenario estimate.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s41669-023-00389-z"
+    }
+  ],
+  "work": "Cost-Utility Analysis of the Caresyntax Platform to Identify Patients at Risk of Surgical Site Infection Undergoing Colorectal Surgery. 2023-02-03; PharmacoEconomics Open 7:285-298; VOR + original supplement. PDF p292 section3.3; supplementary TableS1 sensitivity37.7%/specificity94% column.",
+  "id": "AFV-2026-152",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

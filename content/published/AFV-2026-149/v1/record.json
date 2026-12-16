@@ -1,0 +1,21 @@
+{
+  "title": "Net monetary benefit in an Iranian knee surgery model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation applies a threshold of PPP$16,153 per QALY to its knee-surgery comparison.",
+  "reported_result": "The arms’ net monetary benefits imply a negative increment.",
+  "reconstruction": "The published incremental costs and QALYs imply about PPP$628 positive net monetary benefit, and the difference survives rounding.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The printed costs and effects imply the opposite preference from the displayed arm net benefits at that threshold.",
+  "limitations": "Swapped net-benefit cells are plausible. The underlying model output is unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s13561-025-00648-1"
+    }
+  ],
+  "work": "Cost-effectiveness analysis of robotic-arm assisted total knee arthroplasty (TKA) versus conventional TKA in Iranian population. 2025-07-04; Health Economics Review 15:54; VOR. NMB equation PDF p5; Table 2 and Figure 2 p6; results/discussion on WTP crossover.",
+  "id": "AFV-2026-149",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

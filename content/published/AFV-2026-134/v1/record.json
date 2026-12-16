@@ -1,0 +1,21 @@
+{
+  "title": "A bound on mean kidney transplant savings across 14 EU countries",
+  "outcome": "conditional_incompatibility",
+  "claim": "The study gives mean NPV, savings and payback for a common simulated sample.",
+  "reported_result": "The mean NPV is reported as US$238,803.",
+  "reconstruction": "The published identities and standard deviations give an upper bound of US$218,908.42 even with rounding.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The reported figures cannot all describe the same simulation sample under the printed identities.",
+  "limitations": "The original draws are unavailable, and different samples or formulas could explain the difference.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1801439/full"
+    }
+  ],
+  "work": "Kidney transplantation versus maintenance dialysis in 14 EU countries: cost savings, payback time, and budget impact. 2026-03-10; Front Public Health 14:1801439; VOR. PDF p4 Eqs 1-3; pp6-7 Table 1.",
+  "id": "AFV-2026-134",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "A UK Hydrus evaluation reports different discount rates and an incompatible scenario ratio",
+  "outcome": "source_discrepancy",
+  "claim": "The article and supplement report the discount convention and scenario cost-effectiveness for Hydrus.",
+  "reported_result": "The base-case discount rates are 3.5% and 1.5% in different locations. A scenario with lower costs and higher QALYs displays a positive ICER.",
+  "reconstruction": "The scenario indicates dominance under the printed incremental values and the displayed positive ratio cannot be recovered.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "Independent readers cannot select a unique base-case discount rate or use the scenario ratio as printed.",
+  "limitations": "The validation cannot identify the discount rate or scenario cells used by the executable model.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1038/s41433-026-04970-8"
+    }
+  ],
+  "work": "Hydrus microstent combined with cataract surgery or used alone: cost-utility analysis for UK. Final published VOR; 2026-10-21. Main Methods model structure; ESM Table3.",
+  "id": "AFV-2026-143",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

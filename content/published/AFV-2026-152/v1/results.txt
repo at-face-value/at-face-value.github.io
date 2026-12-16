@@ -1,0 +1,4 @@
+Main text: NMB GBP +21.05 at GBP 20,000/QALY
+  NMB range with displayed rounding: GBP +11.045 to +31.055
+Supplement: NMB GBP -138.95 at GBP 20,000/QALY
+  NMB range with displayed rounding: GBP -148.955 to -128.945

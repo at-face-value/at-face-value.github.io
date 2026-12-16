@@ -1,0 +1,7 @@
+1 Bevacizumab: published 174916, reconstructed from rounded inputs 174912.00
+2 Subthreshold micropulse laser: published 174414, reconstructed from rounded inputs 174422.00
+3 Standard threshold laser: published 173646, reconstructed from rounded inputs 173641.00
+Published first-place margin: GBP 502.00
+Minimum gap when both published NMBs are rounded pounds: GBP 501.00
+Published rank margin as proportion of lower NMB: 0.287821%
+Pairwise slope using rounded absolute cost and QALY: GBP 18164.79/QALY

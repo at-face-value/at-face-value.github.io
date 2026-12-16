@@ -1,0 +1,21 @@
+{
+  "title": "Sensitivity ranges in a biosimilar cost-effectiveness analysis",
+  "outcome": "source_discrepancy",
+  "claim": "The abstract and main results report sensitivity intervals for two biosimilar comparisons.",
+  "reported_result": "The abstract assigns the two intervals in the opposite order from the main text.",
+  "reconstruction": "The supplement verifies that the infliximab interval crosses zero and the adalimumab interval remains negative.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The abstract switches which comparison has a sensitivity interval crossing zero.",
+  "limitations": "The check does not reconstruct individual simulations or treatment recommendations.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.18800"
+    }
+  ],
+  "work": "Cost-Effectiveness of Biosimilars vs Leflunomide in Patients With Rheumatoid Arthritis. 2024-06-26 VOR; JAMA Network Open 7(6):e2418800; PMC11208978.1. Abstract Results versus Results/Sensitivity Analyses; supplement eFigures 2-3 not recovered.",
+  "id": "AFV-2026-146",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

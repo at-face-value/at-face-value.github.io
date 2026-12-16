@@ -1,0 +1,21 @@
+{
+  "title": "A migraine model includes initial treatment costs without initial QALYs",
+  "outcome": "methodological_sensitivity",
+  "claim": "The migraine model includes an initial decision-tree phase before the Markov model.",
+  "reported_result": "The phase contributes six months of costs without corresponding utilities in the reconstructed calculation.",
+  "reconstruction": "The appendix-based model reproduces both baseline ICERs. Illustrative changes to reward timing move an erenumab pairwise comparison across US$150,000 per QALY.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The pairwise result is sensitive to the treatment of the first six months. The maximum-net-benefit strategy stays the same in the tested cases.",
+  "limitations": "The sensitivity calculations use illustrative utilities and timing rather than a new clinical effect estimate.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s40273-026-01624-1"
+    }
+  ],
+  "work": "Cost-Utility Analysis of Calcitonin Gene-Related Peptide Monoclonal Antibodies for Patients with Episodic Migraine Headache in the USA. 2026; VOR 2026-06-03; PharmacoEconomics44:1093-1107. §2.1 p1094;Table2;ESM1 Appendix I rewards/run_model/deterministic_result;S5/S6;ESM2 scenarios5/6.",
+  "id": "AFV-2026-141",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

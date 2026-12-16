@@ -1,0 +1,9 @@
+Mean 0.97; printed SD 0.18; maximum SD with rounding 0.18378; robust violation False; percent-point scale 0.0018; admissible after rescaling True
+Mean 0.94; printed SD 0.18; maximum SD with rounding 0.24653; robust violation False; percent-point scale 0.0018; admissible after rescaling True
+Mean 0.06; printed SD 0.84; maximum SD with rounding 0.24653; robust violation True; percent-point scale 0.0084; admissible after rescaling True
+Mean 0.03; printed SD 0.25; maximum SD with rounding 0.18378; robust violation True; percent-point scale 0.0025; admissible after rescaling True
+Mean 0.88; printed SD 0.18; maximum SD with rounding 0.33072; robust violation False; percent-point scale 0.0018; admissible after rescaling True
+Mean 0.08; printed SD 1.83; maximum SD with rounding 0.27888; robust violation True; percent-point scale 0.0183; admissible after rescaling True
+Mean 0.01; printed SD 0.94; maximum SD with rounding 0.12155; robust violation True; percent-point scale 0.0094; admissible after rescaling True
+Mean 0.02; printed SD 1.15; maximum SD with rounding 0.15612; robust violation True; percent-point scale 0.0115; admissible after rescaling True
+Distinct robust violations: 5

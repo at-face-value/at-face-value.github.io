@@ -1,0 +1,21 @@
+{
+  "title": "The reference cost in a reported surgical cost reduction",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study compares the costs of two surgical pathways.",
+  "reported_result": "The abstract describes a roughly 51% cost reduction.",
+  "reconstruction": "Relative to staged treatment, the simultaneous cost is 33.97% lower. The staged cost is 51.44% higher relative to the simultaneous cost.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The percentage requires the comparison base stated in the text.",
+  "limitations": "The check concerns the displayed economic figures only.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3390/medicina62020330"
+    }
+  ],
+  "work": "Simultaneous TEP Inguinal Hernia Repair and Laparoscopic Cholecystectomy: A Retrospective Analysis of Safety, Cost-Effectiveness, and Outcomes. 2026-02-06; Medicina 62(2):330; VOR. Abstract and section3.3; HTML Table3, unilateral cost rows.",
+  "id": "AFV-2026-153",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

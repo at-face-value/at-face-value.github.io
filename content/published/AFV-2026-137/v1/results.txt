@@ -1,0 +1,6 @@
+Published rounded calculation: 0.696365498
+Unrounded formula with OR 0.53: 0.696282368
+Closed form: 0.696282368
+Same derivation with illustrative starting OR 0.30: 0.696282368
+Same derivation with illustrative starting OR 0.80: 0.696282368
+Gross reported hospitalization offset: USD 2,239.38 per patient-year

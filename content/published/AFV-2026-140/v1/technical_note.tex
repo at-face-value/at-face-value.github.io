@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-140}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-140/}
+\begin{document}
+\AFVTitle{A Dutch CardioMEMS scenario reports incompatible costs, QALYs and ratio}
+\AFVAbstract{A Dutch cost-effectiveness study reports an incremental cost of \texteuro20,162, a gain of 1.6 quality-adjusted life-years and a ratio of \texteuro19,148 per quality-adjusted life-year for the same mortality scenario. The first two figures imply \texteuro12,601 per quality-adjusted life-year. Rounding cannot explain the difference.}
+
+\AFVSection{A mortality scenario in the lifetime model}
+Mokri et al.\ model remote haemodynamic monitoring against standard care for chronic heart failure in the Netherlands. They define the incremental cost-effectiveness ratio (ICER) as the difference in costs divided by the difference in quality-adjusted life-years (QALYs). Table~3 lists a scenario using the mortality hazard ratio of 0.80 from the CHAMPION trial. The row reports 1.6 incremental QALYs and \texteuro20,162 in additional costs, with a ratio of \texteuro19,148 per QALY. \cite{study}
+
+\AFVSection{Checking the ratio}
+The displayed cost divided by the displayed QALYs gives \texteuro12,601 per QALY. Allowing rounding to the nearest euro for cost and to one decimal place for QALYs gives a range of approximately \texteuro12,219 to \texteuro13,008. The reported ratio of \texteuro19,148 would require about 1.053 incremental QALYs at the reported cost, or about \texteuro30,637 in costs at the reported 1.6 QALYs. The source does not identify which of these entries should change. \cite{study}
+
+\AFVSection{Scope}
+Both the table's ratio and the displayed-input calculation fall below the study's \texteuro50,000-per-QALY threshold in this scenario. The discrepancy is in one alternative mortality assumption in the Dutch model. It does not identify a revised lifetime base-case result or a different interpretation of the trial. \cite{study}
+
+\begin{thebibliography}{2}
+\bibitem{study} Mokri, H. et al. \emph{Cost-effectiveness of remote haemodynamic monitoring by an implantable pulmonary artery pressure monitoring sensor (CardioMEMS-HF system) in chronic heart failure in the Netherlands}. European Journal of Heart Failure 26(5), 1189--1198 (2024), Methods and Table~3. \href{https://doi.org/10.1002/ejhf.3213}{Version of record}.
+\end{thebibliography}
+\end{document}

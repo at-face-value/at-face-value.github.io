@@ -1,0 +1,21 @@
+{
+  "title": "The source report reconciles a levodopa social return with the lower investment figure",
+  "outcome": "source_discrepancy",
+  "claim": "The journal analysis presents the value of investment used in a social return calculation.",
+  "reported_result": "Two passages give AUD 227.16 million and AUD 277.16 million.",
+  "reconstruction": "The original investment schedule supports AUD 227.16 million, which reproduces the 1.79 return.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The second figure would give a different ratio for the same benefits.",
+  "limitations": "The check is limited to the investment denominator in the published evaluation.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3389/fpubh.2024.1351808"
+    }
+  ],
+  "work": "Levodopa-based device-aided therapies for the treatment of advanced Parkinson's disease: a social return on investment analysis. 2024;2024-06-06;Front Public Health12:1351808. Abstract Results p1;Results investment paragraph p4;discount method pp3-4.",
+  "id": "AFV-2026-142",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

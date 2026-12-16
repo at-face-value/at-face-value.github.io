@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-141}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-141/}
+\begin{document}
+\AFVTitle{A migraine model includes initial treatment costs without initial QALYs}
+\AFVAbstract{Published code for an economic evaluation of episodic migraine includes six months of initial treatment costs. Its quality-adjusted life-year totals begin at the later Markov phase. Reconstructing the code reproduces both reported incremental cost-effectiveness ratios. Adding initial utility changes the erenumab comparison with topiramate at US\$150,000 per QALY under some timing assumptions.}
+
+\AFVSection{The two phases in the published code}
+Dong and Bounthavong describe a six-month decision tree followed by a two-year Markov model. The base-case code discounts the decision-tree costs and adds one twenty-fourth of them to all states in each of 24 Markov cycles. It counts only utilities from the Markov states. The first six months contribute no QALYs to the reported totals. Rebuilding the deterministic calculation with the published costs, transition probabilities, utilities and mortality gives ICERs of US\$117,626 for eptinezumab and US\$155,259 for erenumab versus topiramate, matching the published figures. \cite{study}
+
+\AFVSection{Testing time horizons}
+One illustration uses the published on-treatment utilities for the initial six cycles and shifts Markov costs and effects forward by six cycles. That gives ICERs of US\$111,027 and US\$140,033. If the intended horizon is instead 24 monthly-equivalent cycles including the first six, the corresponding ICERs are US\$128,741 and US\$162,827. Using the same initial utility for all three groups would add the same amount to their QALY totals and leave incremental QALYs from that addition unchanged. \cite{study}
+
+\AFVSection{Decision at the published thresholds}
+Erenumab's pairwise comparison with topiramate changes sides of US\$150,000 per QALY across these illustrations. The strategy with highest net monetary benefit across all three options remains topiramate at US\$50,000 and US\$100,000 per QALY, and eptinezumab at US\$150,000 per QALY. The illustrations do not identify the true pattern of first-phase utility or recalculate the probabilistic results. \cite{study}
+
+\begin{thebibliography}{2}
+\bibitem{study} Dong, A. W. and Bounthavong, M. \emph{Cost-Utility Analysis of Calcitonin Gene-Related Peptide Monoclonal Antibodies for Patients with Episodic Migraine Headache in the USA}. PharmacoEconomics 44, 1093--1107 (2026), section 2.1, Table~2, and Electronic Supplementary Material 1, Table~S5 and Appendix~I. \href{https://doi.org/10.1007/s40273-026-01624-1}{Version of record}.
+\end{thebibliography}
+\end{document}

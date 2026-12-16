@@ -1,0 +1,21 @@
+{
+  "title": "A Dutch CardioMEMS scenario reports incompatible costs, QALYs and ratio",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Netherlands analysis reports a CardioMEMS scenario based on CHAMPION.",
+  "reported_result": "The scenario ICER is EUR 19,148 per QALY.",
+  "reconstruction": "The shown EUR 20,162 and 1.6 QALYs give EUR 12,601.25 per QALY.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The two ratios differ materially and are both below the stated threshold.",
+  "limitations": "The underlying model output is unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejhf.3213"
+    }
+  ],
+  "work": "Cost-effectiveness of remote haemodynamic monitoring by an implantable pulmonary artery pressure monitoring sensor (CardioMEMS-HF system) in chronic heart failure in the Netherlands. 2024 version of record; first online 1 April; Eur J Heart Fail 26(5):1189-1198. Table 3 CHAMPION mortality HR 0.80; repository publisher-PDF printed p.7 / physical p.8.",
+  "id": "AFV-2026-140",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

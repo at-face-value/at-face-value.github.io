@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-138}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-138/}
+\begin{document}
+\AFVTitle{A bound on discounted dialysis QALYs in a Ukrainian model}
+\AFVAbstract{Hryshchuk and Parii report 6,767 discounted quality-adjusted life-years for 1,675 haemodialysis patients over ten years. The published survival, utility and discount inputs imply a generous upper bound of 6,474.90 QALYs. Allowing the mortality and utility inputs to vary up to half of the last displayed unit raises the bound to 6,656.91. The published inputs do not identify a revised incremental ratio.}
+
+\AFVSection{Published inputs}
+The Ukrainian cost-effectiveness model follows 1,675 patients over ten one-year cycles and applies a 3\% annual discount rate \cite{paper}. For haemodialysis, Table 1 assigns an annual mortality probability of 0.08 in either living state. The text assigns utilities of 0.61 and 0.55 to those states and zero to death. The model's printed count of 728 survivors after ten years agrees with $1{,}675(0.92)^{10}\approx 727.60$.
+
+\AFVSection{Maximum QALYs}
+Give all survivors utility 0.61 and credit each survivor's full year at that utility at the start of the cycle. This maximises both the number accruing a QALY within each cycle and its discounted value under the stated inputs:
+\[
+1{,}675(0.61)\sum_{t=0}^{9}\left(\frac{0.92}{1.03}\right)^t
+=6{,}474.90\ \text{QALYs}.
+\]
+The reported haemodialysis total is 6,767. Using upper endpoints for survival and utility of 0.925 and 0.615 allows a more generous bound of 6,656.91, still 109.59 QALYs short of the lowest value that could round to 6,767.
+
+\AFVSection{Timing and discounting}
+Giving credit later within each cycle or using the lower living-state utility further reduces the maximum. Selecting a different discount rate can relax the contradiction. For example, the favourable rounded survival and utility values with a 2.5\% rate allow up to 6,776.16 QALYs, but the published method states 3\%. The calculation tests the comparator QALY total under the stated method. Deriving a revised incremental cost-effectiveness ratio would also require establishing how the model accumulated costs and outcomes in both arms.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Hryshchuk SM, Parii VD. Cost-effectiveness of dialysis and kidney transplantation to treat end-stage renal disease in Ukraine. \emph{Wiadomości Lekarskie}. 2024;77:765--771. \href{https://doi.org/10.36740/WLek202404123}{DOI}.
+\end{thebibliography}
+\end{document}

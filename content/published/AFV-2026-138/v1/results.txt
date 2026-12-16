@@ -1,0 +1,5 @@
+Ten-year survivors from Table 1: 727.60
+Start-of-cycle maximum with published inputs: 6,474.90 QALYs
+Maximum including generous input rounding: 6,656.91 QALYs
+Gap to lower endpoint of reported QALYs: 109.59
+Loose rounding plus an alternate 2.5% discount: 6,776.16 QALYs

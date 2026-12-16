@@ -1,0 +1,21 @@
+{
+  "title": "A bound on discounted dialysis QALYs in a Ukrainian model",
+  "outcome": "conditional_incompatibility",
+  "claim": "The model reports discounted ten-year quality-adjusted life years for haemodialysis.",
+  "reported_result": "The total is 6,767.",
+  "reconstruction": "The stated rate, utility cap and discounting jointly give an upper bound below 6,657 even with expanded rounding.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The total needs a different model input or convention from those displayed.",
+  "limitations": "The test is conditional on the stated follow-up period, survival and utility constraints.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf"
+    }
+  ],
+  "work": "Cost-effectiveness of dialysis and kidney transplantation to treat end-stage renal disease in Ukraine. 2024-04; Wiad Lek 77(4):765-771; VOR. VOR p766 horizon/utilities; p767 Table1; p769 QALY totals.",
+  "id": "AFV-2026-138",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

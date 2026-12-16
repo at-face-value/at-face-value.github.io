@@ -1,0 +1,8 @@
+Infliximab: base-case ratio from printed totals -4,350.94 USD/QALY
+  Abstract range (-15797, -8615); Results range (-9088, 10238)
+  Results range includes estimated base case: True
+  Results range crosses zero: True
+Adalimumab: base-case ratio from printed totals -12,620.55 USD/QALY
+  Abstract range (-9088, 10238); Results range (-15797, -8615)
+  Results range includes estimated base case: True
+  Results range crosses zero: False

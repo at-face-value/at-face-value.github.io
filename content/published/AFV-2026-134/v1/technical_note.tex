@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-134}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-134/}
+\begin{document}
+\AFVTitle{A bound on mean kidney transplant savings across 14 EU countries}
+\AFVAbstract{Iuga et al. report mean ten-year net present value of US\$238,803 per kidney transplant from pooled country-year estimates. Their published payback and net present value equations link that mean to the joint distribution of annual savings and payback. The reported means and standard deviations put an upper bound of US\$218,908.42 on the mean, even allowing for rounding. The same check allows positive savings under the stated model.}
+
+\AFVSection{The common-sample identity}
+Iuga et al. report annual savings, payback and ten-year net present value (NPV) for the same 28 country-years in Table 1 \cite{paper}. Let $S$ denote annual savings, $P$ payback in years and $A$ the ten-year discount factor for an annual stream at 3\%, equal to 8.53020284. Under equations 2 and 3, the upfront cost is $SP$ and NPV is $S(A-P)$. Averaging these expressions gives
+\[
+\overline{\mathrm{NPV}}=\overline{S}(A-\overline{P})-\operatorname{Cov}(S,P).
+\]
+Thus averaging individually calculated NPVs can differ from multiplying the means, but the covariance has magnitude at most the product of the standard deviations.
+
+\AFVSection{Bound from Table 1}
+The mean annual saving of US\$37,471 and mean payback of 3.12 years give US\$202,725.71 before the covariance term. The reported NPV of US\$238,803 requires a covariance of minus US\$36,077.29, with payback measured in years. The two standard deviations, US\$12,845 and 1.24 years, allow magnitude at most 15,927.80 on that scale. Taking the most favourable values within the rounding intervals yields a mean NPV no higher than US\$218,908.42. This is US\$19,894.08 below the lower rounding endpoint of the reported mean.
+
+\AFVSection{Timing and scope}
+Moving all ten savings payments to the start of each year raises the rounding-adjusted upper bound to US\$228,497.61. Different weights or different samples for the three summaries could break the identity, but section 4.1 describes the pooled sample and explicitly says the NPV uses equation 3. The displayed payback maximum also remains below the annuity factor and the savings minimum is positive. The bound identifies a discrepancy in magnitude and leaves the model-implied direction of savings intact.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Iuga H, Balcı MA, Mihon S, Akgüller Ö, Elec FI. Kidney transplantation versus maintenance dialysis in 14 EU countries: cost savings, payback time, and budget impact. \emph{Frontiers in Public Health}. 2026;14:1801439. \href{https://doi.org/10.3389/fpubh.2026.1801439}{DOI}.
+\end{thebibliography}
+\end{document}

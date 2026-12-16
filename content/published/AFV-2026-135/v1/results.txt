@@ -1,0 +1,5 @@
+Unnormalised printed shares: GBP 47,835.06
+Normalised printed shares: GBP 47,882.94
+Complement of printed 73.7% share: GBP 47,892.70
+Main less supplementary result: GBP 5,417
+Routine and hospital-related cost components: home HD GBP 57,641, in-centre HD GBP 70,857

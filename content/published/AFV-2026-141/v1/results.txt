@@ -1,0 +1,49 @@
+Source timing, midpoint counts
+Topiramate: cost 13325.223446, QALY 1.24999137, versus topiramate ICER NaN
+Eptinezumab: cost 21767.138705, QALY 1.32176051, versus topiramate ICER 117625.98
+Erenumab: cost 21739.055914, QALY 1.30418371, versus topiramate ICER 155258.70
+At 50000: incremental NMB 0, -4853.46, -5704.22; maximum Topiramate
+At 100000: incremental NMB 0, -1265, -2994.6; maximum Topiramate
+At 150000: incremental NMB 0, 2323.46, -284.98; maximum Eptinezumab
+Source timing, midpoint counts, first-cycle discount
+Topiramate: cost 13296.280484, QALY 1.24687418, versus topiramate ICER NaN
+Eptinezumab: cost 21725.574995, QALY 1.31846435, versus topiramate ICER 117743.75
+Erenumab: cost 21698.404989, QALY 1.30093138, versus topiramate ICER 155430.26
+At 50000: incremental NMB 0, -4849.79, -5699.26; maximum Topiramate
+At 100000: incremental NMB 0, -1270.28, -2996.4; maximum Topiramate
+At 150000: incremental NMB 0, 2309.23, -293.54; maximum Eptinezumab
+Source timing, start counts
+Topiramate: cost 13294.803089, QALY 1.25094399, versus topiramate ICER NaN
+Eptinezumab: cost 21788.415084, QALY 1.32231152, versus topiramate ICER 119012.28
+Erenumab: cost 21764.378917, QALY 1.30476159, versus topiramate ICER 157375.58
+At 50000: incremental NMB 0, -4925.24, -5778.7; maximum Topiramate
+At 100000: incremental NMB 0, -1356.86, -3087.82; maximum Topiramate
+At 150000: incremental NMB 0, 2211.52, -396.94; maximum Eptinezumab
+Source timing, end counts
+Topiramate: cost 13355.643802, QALY 1.24903875, versus topiramate ICER NaN
+Eptinezumab: cost 21745.862326, QALY 1.32120950, versus topiramate ICER 116255.10
+Erenumab: cost 21713.732911, QALY 1.30360583, versus topiramate ICER 153170.90
+At 50000: incremental NMB 0, -4781.68, -5629.73; maximum Topiramate
+At 100000: incremental NMB 0, -1173.14, -2901.38; maximum Topiramate
+At 150000: incremental NMB 0, 2435.39, -173.03; maximum Eptinezumab
+Add initial utility, carry source timing for later rewards
+Topiramate: cost 13325.223446, QALY 1.59964559, versus topiramate ICER NaN
+Eptinezumab: cost 21767.138705, QALY 1.67606990, versus topiramate ICER 110461.12
+Erenumab: cost 21739.055914, QALY 1.66003741, versus topiramate ICER 139320.72
+At 50000: incremental NMB 0, -4620.7, -5394.24; maximum Topiramate
+At 100000: incremental NMB 0, -799.48, -2374.65; maximum Topiramate
+At 150000: incremental NMB 0, 3021.73, 644.94; maximum Eptinezumab
+Add initial utility, offset later rewards by six cycles
+Topiramate: cost 13152.644735, QALY 1.58105869, versus topiramate ICER NaN
+Eptinezumab: cost 21519.306040, QALY 1.65641582, versus topiramate ICER 111026.80
+Erenumab: cost 21496.665928, QALY 1.64064470, versus topiramate ICER 140033.24
+At 50000: incremental NMB 0, -4598.8, -5364.72; maximum Topiramate
+At 100000: incremental NMB 0, -830.95, -2385.42; maximum Topiramate
+At 150000: incremental NMB 0, 2936.91, 593.88; maximum Eptinezumab
+Model 24 monthly-equivalent cycles including the decision tree
+Topiramate: cost 10253.979518, QALY 1.28350957, versus topiramate ICER NaN
+Eptinezumab: cost 17597.951120, QALY 1.34055418, versus topiramate ICER 128740.85
+Erenumab: cost 17680.135782, QALY 1.32911729, versus topiramate ICER 162826.75
+At 50000: incremental NMB 0, -4491.74, -5145.77; maximum Topiramate
+At 100000: incremental NMB 0, -1639.51, -2865.38; maximum Topiramate
+At 150000: incremental NMB 0, 1212.72, -585; maximum Eptinezumab

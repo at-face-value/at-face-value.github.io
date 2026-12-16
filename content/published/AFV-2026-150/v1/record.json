@@ -1,0 +1,21 @@
+{
+  "title": "Probability dispersion in a day-surgery economic model",
+  "outcome": "conditional_incompatibility",
+  "claim": "A day-surgery evaluation lists probability parameters and their uncertainty.",
+  "reported_result": "Several standard deviations are too large for a probability with the stated mean.",
+  "reconstruction": "Five distinct pairs exceed the bounded variance limit even after rounding. Reading standard deviations as percentage points restores feasibility.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The uncertainty scale needs clarification for an executable reproduction.",
+  "limitations": "The feasible interpretation does not identify which parameter scale was used in the actual simulation.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.2196/76807"
+    }
+  ],
+  "work": "Cost-Effectiveness of Day Surgery With Remote Patient Monitoring for Acute Cholecystitis: Economic Modeling Study. 2025-10-20; JMIR Perioperative Medicine 8:e76807; VOR; PMC12536997.1. Table 1 probability rows, bracketed SDs and footnote a; Model Development/uncertainty paragraph.",
+  "id": "AFV-2026-150",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

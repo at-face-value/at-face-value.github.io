@@ -1,0 +1,21 @@
+{
+  "title": "Total cost differences in a robotic knee surgery study",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports total mean costs for robotic and conventional knee surgery.",
+  "reported_result": "The comparison states a mean difference of 62.",
+  "reconstruction": "The published arm totals give 313, supported by the aggregate per-person reconstruction of 312.58.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The displayed mean difference understates the contrast implied by the arm totals.",
+  "limitations": "The check concerns the reported cost contrast and cannot recover its underlying patient-level estimator.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s11701-026-03658-1"
+    }
+  ],
+  "work": "Cost-utility analysis of robotic and conventional total knee arthroplasty: A 200-patient micro-costing study in a public sector institution. 2026-07-20; Journal of Robotic Surgery 20:684; VOR. Table 3, PDF p5, total mean costs and difference column; abstract/results pp1,3,5.",
+  "id": "AFV-2026-148",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

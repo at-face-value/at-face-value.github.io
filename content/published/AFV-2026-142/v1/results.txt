@@ -1,0 +1,5 @@
+First payment t=0: PV AUD 227,156,236.90
+First payment t=1: PV AUD 216,339,273.24
+Undiscounted annual stream total: AUD 238,324,902
+Investment AUD 227.16m: SROI 1.79067618; net value AUD 179.61m
+Investment AUD 277.16m: SROI 1.46763602; net value AUD 129.61m

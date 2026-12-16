@@ -1,0 +1,21 @@
+{
+  "title": "The annual home-dialysis cost in a UK economic model",
+  "outcome": "source_discrepancy",
+  "claim": "The annual cost of home dialysis is presented as a weighted total.",
+  "reported_result": "The main article reports GBP 47,894 and the supplement reports GBP 42,477.",
+  "reconstruction": "The main figure is compatible with the displayed weighted modality costs and the supplement figure is below both components.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The model input can be read differently depending on the source location.",
+  "limitations": "The original model and exact input are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://link.springer.com/article/10.1007/s40258-025-00976-7"
+    }
+  ],
+  "work": "The Cost-Effectiveness of Initiating Patients on Home Dialysis Compared with In-Centre Haemodialysis. 2025-05-25 online; Appl Health Econ Health Policy 23:919-929; VOR plus linked DOCX supplement. VOR p924 Table3 and linked Supplementary Text S2.",
+  "id": "AFV-2026-135",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

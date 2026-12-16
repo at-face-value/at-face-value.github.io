@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-143}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-143/}
+\begin{document}
+\AFVTitle{A UK Hydrus evaluation reports different discount rates and an incompatible scenario ratio}
+\AFVAbstract{The methods of a UK economic model for the Hydrus microstent specify annual discounting at 3.5\%, while its supplement gives 1.5\% for the base case. In a standalone sensitivity scenario, the reported costs and effects indicate dominance, while the displayed ratio is positive.}
+
+\AFVSection{Discounting}
+Gazzard et al.\ report a 15-year horizon for the combined cataract surgery and standalone comparisons. The main Methods give a 3.5\% discount rate for all costs and effects after year one. Supplementary Table~3 lists 1.5\% for costs and effects in both comparisons under its base-case settings. In year 15, the present value of one unit is 0.618 at 3.5\% and 0.812 at 1.5\%, taking year one as the base. The difference can matter when costs and effects accrue at different times. The published materials do not identify the rate used to calculate the reported results. \cite{study}
+
+\AFVSection{The standalone blindness-associated death scenario}
+In Supplementary Table~7, standalone scenario~13 gives \pounds547 in savings and a gain of 0.064 quality-adjusted life-years (QALYs) for Hydrus versus iStent. On those figures Hydrus is dominant, meaning it costs less and produces more health. The signed quotient is approximately \(-8{,}547\) pounds per QALY. The table instead prints a positive \pounds597 per QALY. Rounding or positive currency conversion cannot reverse the sign. The adjacent combined comparison reports different increments whose quotient closely matches its own displayed ratio. \cite{study}
+
+\AFVSection{Scope}
+The displayed standalone increments give \pounds1,827 of incremental net monetary benefit at \pounds20,000 per QALY. A positive \pounds597-per-QALY ratio at the reported positive QALY gain would also favor Hydrus at that threshold, but would imply additional cost. The source leaves the executed discount rate and the correct scenario entry unresolved. \cite{study}
+
+\begin{thebibliography}{2}
+\bibitem{study} Gazzard, G., King, A., Rhee, D. J., Rather, F. and Muratov, S. \emph{Hydrus microstent combined with cataract surgery or used alone: cost-utility analysis for UK}. Eye (2026), Methods and Supplementary Tables~3 and 7. \href{https://doi.org/10.1038/s41433-026-04970-8}{Version of record}.
+\end{thebibliography}
+\end{document}

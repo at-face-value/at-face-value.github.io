@@ -1,0 +1,6 @@
+10-year annuity, 3%: 8.53020284
+Required covariance: -36,077.29; maximum magnitude 15,927.80
+Rounding-permitted NPV upper bound: USD 218,908.42
+Gap to lower endpoint of reported mean: USD 19,894.08
+Rounding-permitted upper bound with start-of-year deposits: USD 228,497.61
+Illustrative positive floor at the displayed savings/payback extremes: USD 31,541.60

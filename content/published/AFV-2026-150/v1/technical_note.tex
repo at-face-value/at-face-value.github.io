@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-150}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-150/}
+\begin{document}
+\AFVTitle{Probability dispersion in a day-surgery economic model}
+\AFVAbstract{Five distinct mean and standard-deviation pairs in the published sensitivity-analysis inputs exceed the mathematical dispersion limit for a probability. A percentage-point interpretation would make the pairs feasible, but the paper leaves the actual input units unspecified.}
+
+\AFVSection{Checking the reported probability inputs}
+Kuwornu and colleagues identify the bracketed values in Table 1 as standard deviations for the probabilistic sensitivity analysis. The Methods say the branch probabilities were sampled from beta distributions. If \(X\) is a probability and its mean is \(\mu\), then \(X^2\leq X\) and \(\mathrm{Var}(X)\leq \mu(1-\mu)\). The bound applies to any distribution supported on \([0,1]\).
+
+One row has mean 0.08 and standard deviation 1.83. Even after allowing for rounding of the mean, its maximum possible standard deviation is about 0.279. The printed pairs with means 0.06, 0.03, 0.01 and 0.02 also exceed their maximum possible standard deviations after ordinary display rounding. Repeated inputs across model arms are counted once.
+
+\AFVSection{An interpretation that fits the scale}
+Reading the bracketed values as percentage points would make 1.83 correspond to 0.0183 and would put all five pairs within the variance bound. The table footnote specifies which values were used in each sensitivity analysis and gives no probability-scale conversion or beta shape parameters. The reported simulation probabilities cannot be reproduced from the printed inputs as specified.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{kuwornu} Kuwornu JP, Brain D, Ng KS, et al. Cost-effectiveness of day surgery with remote patient monitoring for acute cholecystitis: economic modeling study. \emph{JMIR Perioper Med}. 2025;8:e76807. \href{https://doi.org/10.2196/76807}{Article}.
+\end{thebibliography}
+}
+\end{document}

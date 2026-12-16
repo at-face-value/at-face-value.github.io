@@ -1,0 +1,7 @@
+Difference between Table 3 arm means: GBP 313
+Rounding range: GBP 312 to 314
+Difference of aggregate costs divided by 100: GBP 312.58
+Difference between Table 3 arm medians: GBP 413
+Published ex-robotic-cost comparison: GBP -399
+Ratio using the arm means: GBP 6,019.23/QALY
+Ratio using the reported difference-column amount: GBP 1,192.31/QALY
