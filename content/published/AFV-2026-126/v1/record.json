@@ -1,0 +1,21 @@
+{
+  "title": "The client count used to model ACCO-led family supports",
+  "outcome": "method_discrepancy",
+  "claim": "The appraisal uses 6,756 Aboriginal children as the number of existing clients served by community-controlled providers.",
+  "reported_result": "The cited source counts all individually identified clients of those providers.",
+  "reconstruction": "The displayed model arithmetic reproduces the reported BCR of 3.83 to its stated precision while revealing the mismatch in the cited denominator.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "A subgroup count and matching costs and benefits are needed to estimate the subgroup-specific return.",
+  "limitations": "The correct subgroup denominator is unavailable in the cited table.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://absec.org.au/wp-content/uploads/2025/08/AbSec_The-Economic-and-Social-Returns-of-Reinvesting-in-Families_Aug2025-FINAL.pdf"
+    }
+  ],
+  "work": "The Economic and Social Returns of Reinvesting in Families. 2025-08; FINAL. AppendixC pp48-50 versus TEI Fig8.4 p83.",
+  "id": "AFV-2026-126",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

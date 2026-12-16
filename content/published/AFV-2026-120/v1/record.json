@@ -1,0 +1,21 @@
+{
+  "title": "Incremental comparisons of care-home heat interventions",
+  "outcome": "method_discrepancy",
+  "claim": "The care-home appraisal identifies strategies at a stated willingness to pay.",
+  "reported_result": "The ranking described in the results does not include all alternatives shown in the appendix.",
+  "reconstruction": "Using expected net monetary benefit across the published alternatives changes the preferred strategy in three case studies.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "Including the Appendix A1 comparator changes which strategy has the greatest expected net benefit.",
+  "limitations": "The check uses tabulated means and the published threshold.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1088/2752-5309/ae25c8"
+    }
+  ],
+  "work": "Cost-benefit analysis of interventions to protect care home residents in England against heat risks. 2025-12-11; Environmental Research: Health 3(4):045014; final VoR. Section 2.3 pp.4-5; Table 4 and sections 3.4-3.5 p.12; Appendix Table A1 p.17.",
+  "id": "AFV-2026-120",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

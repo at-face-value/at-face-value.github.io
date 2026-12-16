@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-121}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-121/}
+\begin{document}
+\AFVTitle{Break-even probabilities and benefit-cost ratio intervals}
+\AFVAbstract{Seven scenario intervals in the Health-led Employment Trial economic report lie entirely above break-even even though more than 5\% of the corresponding simulated results fall below break-even. Those intervals cannot contain 95\% of the outcomes from the same simulations.}
+
+\AFVSection{Comparing intervals with break-even frequencies}
+Section 4.6 of the Department for Work and Pensions report presents 95\% benefit-cost ratio (BCR) confidence intervals and the share of simulated BCRs below 1. A range wholly above 1 can contain at most \(1-p\) of those simulated outcomes, where \(p\) is the share below 1.
+
+For Sheffield City Region participants out of work, the pessimistic scenario gives an interval of 1.02 to 1.04 and a non-break-even probability of 47.02\% (Table 4.8). The range can contain at most 52.98\% of the same simulations. The reference scenario for the pooled out-of-work group gives 1.21 to 1.22 and 30.44\% non-break-even (Table 4.7), so the corresponding bound is 69.56\%. Tables 4.6 to 4.8 contain seven above-break-even intervals whose bound falls short of 95\%.
+
+\AFVSection{Which uncertainty is described}
+An interval for the mean of 10,000 simulated BCRs can be much narrower than an interval covering 95\% of their values. For example, a draw-level standard deviation of 0.51 would give a large-sample 95\% half-width of about 0.01 for the mean. A mean interval and a break-even frequency could coexist, but they describe different quantities. The published tables do not identify how the intervals were constructed. The executive summary already cautions that costs may exceed benefits in some simulations.
+{\small
+\begin{thebibliography}{1}
+\bibitem{dwp} Department for Work and Pensions. \emph{Health-led Employment Trial Evaluation: 12-month outcomes report, Economic evaluation}. Research Report 1036. July 2023. \href{https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf}{Official report}.
+\end{thebibliography}}
+\end{document}

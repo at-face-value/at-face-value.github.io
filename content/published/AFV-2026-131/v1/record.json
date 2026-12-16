@@ -1,0 +1,21 @@
+{
+  "title": "Two IFAD GREEN sensitivity returns fall below the stated hurdle",
+  "outcome": "conditional_incompatibility",
+  "claim": "The appraisal describes its economic return as robust to sensitivity tests.",
+  "reported_result": "Two sensitivity EIRRs are 3% and 8% against an 8.9% hurdle, with positive NPVs reported in both rows.",
+  "reconstruction": "The static calculations reproduce the published benefit–cost ratios and approximately reproduce the NPVs, leaving an EIRR interpretation problem.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The stated hurdle interpretation cannot be inferred consistently from the displayed measures.",
+  "limitations": "The underlying annual cash flows and any alternate IRR roots are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://members.ifad.org/eb/146/docs/en/EB-2025-146-R-2-Project-Design-Report.pdf"
+    }
+  ],
+  "work": "Growth for Climate Resilient and Environmental Entrepreneurship and Nutrition: Project Design Report. 2025; 19 October; report7318-BD; project2000004922; EB2025/146/R2. Annex4 p12 paras27(d),28-30 Table10; PDFp90; mainTable7.",
+  "id": "AFV-2026-131",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

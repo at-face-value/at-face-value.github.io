@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-131}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-131/}
+\begin{document}
+\AFVTitle{Two IFAD GREEN sensitivity returns fall below the stated hurdle}
+\AFVAbstract{The Bangladesh GREEN project design report gives an economic hurdle rate of 8.9\%. It reports returns of 3\% and 8\% in two adverse scenarios, while both scenarios have positive net present value and benefit--cost ratios above one. The design report also describes the 20\% benefit reduction as clearing the hurdle.}
+
+\AFVSection{Published hurdle and sensitivity results}
+IFAD uses an 8.9\% opportunity cost of capital in Annex~4 of the October 2025 GREEN project design report, rounded to 9\% in the main text. Annex~4 says that the two standalone benefit reductions of 10\% and 20\% yield economic internal rates of return (EIRRs) above that opportunity cost. Table~10 reports 3\% for the 20\% benefit reduction, 5.9 percentage points below the stated hurdle. The joint case of a 10\% cost increase and 10\% benefit reduction reports 8\%, also below the hurdle. Main report Table~7 repeats these entries. \cite{design}
+
+\begin{center}\small
+\begin{tabular}{p{0.46\linewidth}rrr}
+\toprule
+Scenario & EIRR & BCR & NPV (US\$m)\\
+\midrule
+Base case & 41\% & 1.26 & 843\\
+20\% reduction in benefits & 3\% & 1.01 & 38\\
+10\% higher costs and 10\% lower benefits & 8\% & 1.03 & 122\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{What can be checked from the table}
+The net present values and benefit--cost ratios can be recovered closely by applying the scenario changes to base present values inferred from the 10\% sensitivity cases. For a conventional cash flow with early net costs and later net benefits, positive NPV at the hurdle implies an EIRR above it. A cash flow with further sign changes can have multiple internal rates of return and leave NPV positive above a lower root. The published sensitivity tables do not give the annual flows needed to decide how the rates were obtained. The statement that the 20\% benefit reduction clears the hurdle conflicts with its printed rate under either interpretation. \cite{design}
+
+\begin{thebibliography}{2}
+\bibitem{design} International Fund for Agricultural Development. \emph{Bangladesh: Growth for Climate Resilient and Environmental Entrepreneurship and Nutrition, Project Design Report}, project 2000004922 (19 October 2025), Table~7 and Annex~4, Table~10. \href{https://members.ifad.org/eb/146/docs/en/EB-2025-146-R-2-Project-Design-Report.pdf}{Project design report}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-127}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-127/}
+\begin{document}
+\AFVTitle{The unit cost of replaced household water in the Kathmandu Valley appraisal}
+\AFVAbstract{ADB's Kathmandu Valley water appraisal reports a network-area replacement water cost of NRs146.4 per kilolitre. The listed source volumes and prices imply NRs53,507.06 per household-year across 170.0 kilolitres, or NRs314.75 per kilolitre. Dividing annual household expenditure by 365 gives a numerically similar figure to the published rate, in rupees per household-day. The published inputs cannot identify the project-wide effect of using a different rate.}
+
+\AFVSection{Reconstructing the unit cost}
+The economic analysis for phase 2 of the Kathmandu Valley Water Supply Improvement Project assigns US\$1.10 per kilolitre to network-area replacement savings in Table 2 \cite{adb}. Footnote a gives annual household volumes of 29.6, 26.6, 59.1, 26.6 and 28.1 kilolitres for the five sources. Their respective unit costs are NRs32.0, 585.4, 23.6, 1,338.1 and 0.0 per kilolitre. Multiplying volumes by prices and dividing the resulting household expenditure by the volume gives
+\[
+\frac{\sum_i \mathrm{annual\ volume}_i \times \mathrm{unit\ price}_i}
+{\sum_i \mathrm{annual\ volume}_i}
+=\frac{53{,}507.06}{170.0}=314.75
+\quad\text{NRs per kilolitre}.
+\]
+At the exchange rate of NRs133.6 per dollar in paragraph 5 this is US\$2.36 per kilolitre. The footnote's NRs146.4 per kilolitre would instead require about 365.49 kilolitres at the listed expenditure, or NRs24,888 of expenditure at the listed volume.
+
+\AFVSection{Possible denominators}
+Dividing by 365 gives NRs146.59 per household-day. A rate per kilolitre would require a volume denominator and cannot be derived by dividing by days alone. Excluding the zero-price source increases the volume-weighted cost to NRs377.08 per kilolitre. An adjustment for subsidised or partly displaced sources could imply a different number, but footnote a does not provide additional weights, and the stated bulk-water adjustment in footnote f is for a different beneficiary group.
+
+This check is limited to the network unit rate. Updating the project's reported economic return would require the replacement quantities over time, the precise application of the bulk-water adjustment and the model's other economic inputs.
+
+\begin{thebibliography}{1}
+\bibitem{adb} Asian Development Bank. \emph{Kathmandu Valley Water Supply Improvement Project (Phase 2): Economic and Financial Analysis}. Project 45339-002. October 2024, pp. 2--4. \href{https://www.adb.org/sites/default/files/linked-documents/45339-002-ea.pdf}{Official linked document}.
+\end{thebibliography}
+\end{document}

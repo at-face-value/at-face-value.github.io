@@ -1,0 +1,4 @@
+Appraisal: country NPV sum 265.8; cost PV 275.143; additive BCR 1.9660; input rounding 1.9589 to 1.9732; printed 1.96
+ICR: country NPV sum 130.0; cost PV 174.968; additive BCR 1.7430; input rounding 1.7339 to 1.7519; printed 2.27
+ICR cost PV implied by printed aggregate: 102.362; gap 72.606
+ICR with carbon: country NPV sum 220.3; cost PV 173.724; additive BCR 2.2681; input rounding 2.2622 to 2.2740; printed 2.27

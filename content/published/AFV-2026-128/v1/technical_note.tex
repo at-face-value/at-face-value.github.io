@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-128}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-128/}
+\begin{document}
+\AFVTitle{The aggregate benefit-cost ratio at completion for Rusumo Falls}
+\AFVAbstract{The World Bank completion report gives a benefit-cost ratio of 2.27 without carbon shadow pricing, exceeding all three country ratios. If the country benefits and costs add to the project totals, the printed country ratios and net present values imply about 1.74. The same calculation with carbon shadow pricing gives 2.27, consistent with the report. The later Independent Evaluation Group review does not provide an aggregate benefit-cost ratio.}
+
+\AFVSection{Country and project results}
+Table 2 of the Rusumo Falls project completion report gives economic results in 2013 US dollars and applies a 10\% discount rate \cite{icr}. The three country benefit-cost ratios without carbon shadow pricing are 2.13, 1.89 and 1.22, with net present values of US\$65.3 million, US\$51.7 million and US\$13.0 million. Their net present values sum to the project total of US\$130.0 million. The aggregate ratio shown is 2.27, also the reported aggregate ratio with carbon.
+
+\AFVSection{Reconstructing the aggregate}
+If each country ratio $r_i=B_i/C_i$ uses the same present-value basis as its reported net benefit $N_i=B_i-C_i$, the implied cost is $C_i=N_i/(r_i-1)$. For additive costs and benefits the aggregate ratio is $1+\sum_i N_i/\sum_i C_i$. It is also a cost-weighted mean of the country ratios. Without carbon these ratios and net present values imply a cost present value of US\$174.97 million and an aggregate ratio of 1.743. Allowing for rounding in both inputs gives 1.734 to 1.752. The carbon-inclusive calculation yields 2.268, which rounds to the published 2.27. The appraisal values likewise allow for the printed aggregate at their stated precision.
+
+\AFVSection{Scope of the aggregate}
+A non-additive accounting definition could yield a different ratio. At the no-carbon project net benefit of US\$130 million, achieving a ratio of 2.27 would require a cost present value of US\$102.36 million, around US\$72.61 million below the implied country sum. Making both costs and benefits smaller by that amount preserves the reported aggregate net benefit, but Table 2 does not identify an adjustment on that scale. The Independent Evaluation Group repeats the US\$130 million no-carbon net present value and internal rates of return of 16.0\% without carbon and 19.3\% with carbon. It does not report a revised ratio \cite{ieg}.
+
+\begin{thebibliography}{2}
+\bibitem{icr} World Bank. \emph{Regional Rusumo Falls Hydroelectric Project: Implementation Completion and Results Report}. P075941, December 2025, Table 2. \href{https://documents1.worldbank.org/curated/en/099122425100027962/pdf/BOSIB-e1c46266-eaa4-4982-b7f4-360842274b50.pdf}{Official report}.
+\bibitem{ieg} World Bank Independent Evaluation Group. \emph{Implementation Completion Report Review: NELSAP Rusumo Falls MP SIL}. P075941, 2026, section 5. \href{https://documents1.worldbank.org/curated/en/099061526102515157/pdf/P075941-01d58fd9-d0b4-41b4-8c31-f254a27d1fa2.pdf}{Official review}.
+\end{thebibliography}
+\end{document}

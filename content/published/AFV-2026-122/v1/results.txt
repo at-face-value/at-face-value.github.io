@@ -1,0 +1,7 @@
+Table 11 avoided incidents: 88.22
+Number times displayed per-person cost (GBP): 3,000,803.30
+Table 11 reproduction with that multiplier: 82.7945
+Implied same-price uplift factor: 1.232512
+Displayed priced-offence average before uplift (GBP): 12,901.11
+If the Table 10 with-injury classification applies: revised average before uplift GBP 15,736.67
+Implied cost-one ratio, displayed row versus same-uplift conditional reprice: 38.7034 versus 47.2101

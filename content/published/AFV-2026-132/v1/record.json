@@ -1,0 +1,21 @@
+{
+  "title": "Published unit prices give different fuel and labour benefits in a farm evaluation",
+  "outcome": "method_discrepancy",
+  "claim": "The farm evaluation specifies diesel and labour prices for valuing resource savings.",
+  "reported_result": "The ratios of values to physical quantities in the results imply different prices.",
+  "reconstruction": "Applying both prices printed in the methods to the displayed quantities gives an illustrative BCR of 2.28 versus 2.10.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "Input prices affect the reported economic margin while benefits continue to exceed costs in the tested substitutions.",
+  "limitations": "The original valuation model and exact wage estimand are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s43621-025-01697-6"
+    }
+  ],
+  "work": "Beyond economics: a social cost-benefit assessment of happy seeder adoption in the rice-wheat systems of India's trans-gangetic plain. 2025; Discover Sustainability6:1086; VOR14 October. Section2.4.3/Table3 pp9-11; p11 parameters; Table8/Section3.4 p18.",
+  "id": "AFV-2026-132",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

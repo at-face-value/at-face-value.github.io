@@ -1,0 +1,7 @@
+Listed annual quantity: 170.0 kL per household
+Listed annual expenditure: NRs 53,507.06 per household
+Weighted cost: NRs 314.75 or USD 2.36 per kL
+Annual quantity implied by reported cost: 365.49 kL
+Annual expenditure implied by reported cost: NRs 24,888.00
+Annual expenditure divided by days: NRs 146.59 per household-day
+Excluding zero-priced water: NRs 377.08 per kL

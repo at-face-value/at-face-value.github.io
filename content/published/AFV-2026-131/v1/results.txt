@@ -1,0 +1,17 @@
+Reconstructed base PVs from 10% scenario deltas, BDT million: B=338420.0, C=267570.0
+Base: EIRR 41%, margin +32.1 points; BCR 1.26; NPV USD 843m
+  static implied BCR 1.26479; NPV BDT 70850.0m; printed 70845m
+Cost +10%: EIRR 26%, margin +17.1 points; BCR 1.15; NPV USD 525m
+  static implied BCR 1.14981; NPV BDT 44093.0m; printed 44088m
+Cost +20%: EIRR 11%, margin +2.1 points; BCR 1.05; NPV USD 206m
+  static implied BCR 1.05399; NPV BDT 17336.0m; printed 17330m
+Benefits -10%: EIRR 25%, margin +16.1 points; BCR 1.14; NPV USD 440m
+  static implied BCR 1.13831; NPV BDT 37008.0m; printed 37003m
+Benefits -20%: EIRR 3%, margin -5.9 points; BCR 1.01; NPV USD 38m
+  static implied BCR 1.01183; NPV BDT 3166.0m; printed 3161m
+Joint adverse: EIRR 8%, margin -0.9 points; BCR 1.03; NPV USD 122m
+  static implied BCR 1.03483; NPV BDT 10251.0m; printed 10246m
+One-year delay: EIRR 16%, margin +7.1 points; BCR 1.22; NPV USD 713m
+Multiple-root example at 3.0%: NPV -0.00000000
+Multiple-root example at 8.9%: NPV +0.00446787
+Multiple-root example at 20.0%: NPV +0.00000000

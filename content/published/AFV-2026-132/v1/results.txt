@@ -1,0 +1,6 @@
+Table 8 sum: B 11864.90, C 5654.65, BCR 2.098255
+Fuel implied price 122.790262/L; fuel at 90.03/L 1201.900500
+Employment at 156.25/day 812.500; employment at 438.06/day 2277.912
+fuel only: B 11427.55; net value 5772.90; BCR 2.020912
+wage only: B 13330.31; net value 7675.66; BCR 2.357407
+both methods values: B 12892.96; net value 7238.31; BCR 2.280064

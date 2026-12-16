@@ -1,0 +1,17 @@
+Summary, Base: net AUD +7,838,871.00; BCR 1.946684
+Summary, Expansion: net AUD +10,859,021.00; BCR 1.815247
+Summary, Expansion with added costs: net AUD +27,434.00; BCR 1.000759
+Summary: expansion minus base net AUD 3,020,150.00
+Appendix, Base: net AUD +11,289,444.69; BCR 2.001604
+Appendix, Expansion: net AUD +18,788,834.97; BCR 2.081157
+Appendix, Expansion with added costs: net AUD -27,434.76; BCR 0.999242
+Appendix: expansion minus base net AUD 7,499,390.28
+Base costs: appendix NPV minus displayed annual amounts summed (AUD) -50,467.94
+Base benefits: appendix NPV minus displayed annual amounts summed (AUD) -119,191.25
+Expansion costs: appendix NPV minus displayed annual amounts summed (AUD) -89,734.78
+Expansion benefits: appendix NPV minus displayed annual amounts summed (AUD) -192,713.81
+Expansion plus added costs: appendix NPV minus displayed annual amounts summed (AUD) -187,050.05
+Base costs: common time-zero convention, implied annual rate for appendix 0.1289%; summary 10.2784%
+Base benefits: common time-zero convention, implied annual rate for appendix 0.1234%; summary 8.9311%
+Expansion costs: common time-zero convention, implied annual rate for appendix 0.1241%; summary 7.1312%
+Expansion benefits: common time-zero convention, implied annual rate for appendix 0.1232%; summary 10.7703%

@@ -1,0 +1,6 @@
+Displayed population minus input count: 5526
+Implied per-client cost before service uplift: AUD 1,596.57
+Cost reconstructed from displayed inputs: AUD 25,491,730.94
+Difference from published costing: AUD 435.94
+Sum of published benefits: AUD 97,566,323
+BCR at the published cost: 3.82744

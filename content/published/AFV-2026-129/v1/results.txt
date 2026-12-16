@@ -1,0 +1,8 @@
+Lifetime tons: 507,856; fixed-price gross benefit: USD 25,392,800
+Reported NPV increment: USD 37,000,000; excess over gross value: USD 11,607,200
+Minimum increment under whole-million rounding: USD 36,000,000
+Illustrative undiscounted break-even accounting price: USD 72.86/t
+First payment t=0: carbon PV USD 16,041,764.92; implied price USD 115.32/t
+First payment t=1: carbon PV USD 14,992,303.67; implied price USD 123.40/t
+First payment t=4: carbon PV USD 12,238,185.65; implied price USD 151.17/t
+First payment t=5: carbon PV USD 11,437,556.68; implied price USD 161.75/t

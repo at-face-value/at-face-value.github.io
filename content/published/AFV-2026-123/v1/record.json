@@ -1,0 +1,21 @@
+{
+  "title": "Summary and appendix values in a Youth Koori Court appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation reports net benefit and a benefit–cost ratio in the summary and appendix.",
+  "reported_result": "The summary shows positive A$27,434. Appendix G.7 gives negative A$27,434.76.",
+  "reconstruction": "The two displayed orders of the cost and benefit totals yield opposite NPV signs while both ratios round to 1.00.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The displayed appraisal is near break-even and the summary sign differs from its detailed table.",
+  "limitations": "No robust change in the economic decision is established.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://childrenscourt.nsw.gov.au/documents/reports/An_evaluation_of_the_Youth_Koori_Court_Process.pdf"
+    }
+  ],
+  "work": "An evaluation of the Youth Koori Court Process. 2022; final 6 June. Summaryp63 versus AppendixG1/G2 pp82-83.",
+  "id": "AFV-2026-123",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

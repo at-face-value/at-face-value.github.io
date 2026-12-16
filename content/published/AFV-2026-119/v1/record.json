@@ -1,0 +1,21 @@
+{
+  "title": "Prosthesis outcome scores and the QALY threshold",
+  "outcome": "method_discrepancy",
+  "claim": "The reported outcome is presented as quality-adjusted life years.",
+  "reported_result": "Some values exceed the corresponding life years, and the footnote identifies the Q-TFA instrument.",
+  "reconstruction": "The reported values fail the usual utility-times-duration upper bound for QALYs anchored at 1.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "Conventional QALY units and conclusions based on them require an explicit mapping.",
+  "limitations": "The original patient-level model is unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1302/2633-1462.53.BJO-2023-0089.R1"
+    }
+  ],
+  "work": "Lifetime cost-effectiveness analysis osseointegrated transfemoral versus socket prosthesis using Markov modelling. 2024-03-15; Bone Jt Open 5(3):218-226; VOR. Table I p219; Methods pp219-220; Discussion pp223-224.",
+  "id": "AFV-2026-119",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

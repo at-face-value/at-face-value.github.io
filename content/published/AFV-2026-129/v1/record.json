@@ -1,0 +1,21 @@
+{
+  "title": "Reported carbon savings fall short of the stated NPV increase in Madagascar",
+  "outcome": "conditional_incompatibility",
+  "claim": "The completion report attributes an increase in NPV to carbon savings valued at a stated unit price.",
+  "reported_result": "It reports a US$37 million NPV increase.",
+  "reconstruction": "The displayed quantity and unit price yield US$25.39 million before discounting.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The stated carbon inputs do not account for the reported increment on a common basis.",
+  "limitations": "The time path and model workbook are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://documents1.worldbank.org/curated/en/099082924102037953/pdf/BOSIB1142f9e8205a183e71997a81056028.pdf"
+    }
+  ],
+  "work": "MG-Electricity Sector Operations and Governance Improvement Project (ESOGIP), implementation completion and results report. 2024-08-27; ICR00087; P151785. Annex4 Table4.2 p46/PDF51; Table4.7 and para13 p50/PDF55.",
+  "id": "AFV-2026-129",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

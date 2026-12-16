@@ -1,0 +1,21 @@
+{
+  "title": "The unit cost of replaced household water in the Kathmandu Valley appraisal",
+  "outcome": "numerical_discrepancy",
+  "claim": "The project appraisal reports a weighted unit cost for replaced household water.",
+  "reported_result": "The report gives NRs146.4 per kL.",
+  "reconstruction": "The displayed annual water volumes and prices imply NRs314.75 per kL, outside the range allowed by display rounding.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The figures imply a different value for the reported replacement-cost input under the printed weighting.",
+  "limitations": "The household weights and full model workbook are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/45339-002-ea.pdf"
+    }
+  ],
+  "work": "Kathmandu Valley Water Supply Improvement Project (Phase 2). October 2024; RRP NEP 45339-002. pp.3-4 Table2 footnotea.",
+  "id": "AFV-2026-127",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

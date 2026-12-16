@@ -1,0 +1,21 @@
+{
+  "title": "Cost units in a domestic abuse economic appraisal",
+  "outcome": "method_discrepancy",
+  "claim": "The appraisal monetises domestic abuse averted using a published tariff.",
+  "reported_result": "Its calculation applies a per-person cost to estimated incidents and assigns an injury tariff to a different category.",
+  "reconstruction": "The incident calculation reproduces 82.79. Substituting the tariff labelled for the relevant injury category gives a conditional ratio of 47.21.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The valuation depends on how incidents map to people and injury categories.",
+  "limitations": "The check does not estimate a replacement economic return or a count of unique victims.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://assets.college.police.uk/s3fs-public/2025-08/Evaluation-of-a-forensic-marking-intervention-for-domestic-abuse.pdf"
+    }
+  ],
+  "work": "Evaluation of a forensic marking intervention for domestic abuse: Technical report. 2025; September technical report. Table11 p44; Oliver2019 pp5-6 Table2.",
+  "id": "AFV-2026-122",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

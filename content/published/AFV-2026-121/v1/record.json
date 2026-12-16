@@ -1,0 +1,21 @@
+{
+  "title": "Break-even probabilities and benefit-cost ratio intervals",
+  "outcome": "conditional_incompatibility",
+  "claim": "The trial reports both intervals for benefit–cost ratios and probabilities that the ratio falls below one.",
+  "reported_result": "Several intervals and probabilities conflict under a common distributional interpretation.",
+  "reconstruction": "Seven scenarios cannot have 95% coverage on that interpretation. An eighth rules out a central equal-tail reading.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The uncertainty intervals require an explicit estimand before they can be read as decision probabilities.",
+  "limitations": "Intervals for a mean ratio and probabilities over individual draws could differ legitimately.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf"
+    }
+  ],
+  "work": "Health-led Employment Trial Evaluation: 12-month outcomes report, Economic evaluation. Official July 2023 PDF, RR1036; cover bears First draft March 2022; HTML added 8 April 2024. Official PDF section 4.6 p 55; Tables 4.6-4.8 pp 56-57.",
+  "id": "AFV-2026-121",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

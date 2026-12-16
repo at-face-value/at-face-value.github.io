@@ -1,0 +1,21 @@
+{
+  "title": "The aggregate benefit-cost ratio at completion for Rusumo Falls",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report shows aggregate and country benefit–cost ratios with and without carbon pricing.",
+  "reported_result": "The aggregate ratio without carbon is 2.27, higher than all three national ratios.",
+  "reconstruction": "The country figures imply 1.743 without carbon under additive cost and benefit scopes. The carbon-inclusive calculation reproduces 2.27.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The comparison remains above one but its reported magnitude differs.",
+  "limitations": "The reconstruction presumes common scopes and does not resolve unpublished workbook choices.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://documents1.worldbank.org/curated/en/099122425100027962/pdf/BOSIB-e1c46266-eaa4-4982-b7f4-360842274b50.pdf"
+    }
+  ],
+  "work": "AFR RI-Regional Rusumo Falls Hydroelectric Project, implementation completion and results report. 2025-12-09; ICR00541; P075941. Table2 printedp9/PDF18; Annex4 paras6-8 printedp32/PDF41.",
+  "id": "AFV-2026-128",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

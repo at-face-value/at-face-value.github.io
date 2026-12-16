@@ -1,0 +1,9 @@
+Undiscounted per-person upper bound: 42 QALYs
+Illustrative discounted bound, annual 3% and cycles from time zero: 24.4124 QALYs
+Implant labelled QALYs / undiscounted upper bound: 42.1429
+Treatment-naive: cost increment USD 99,606, effect increment 357
+  USD per printed effect unit: 279.01
+  USD per effect unit if the input scale alone is divided by 100: 27,900.84
+Treatment-refractory: cost increment USD 142,459, effect increment 520
+  USD per printed effect unit: 273.96
+  USD per effect unit if the input scale alone is divided by 100: 27,395.96
