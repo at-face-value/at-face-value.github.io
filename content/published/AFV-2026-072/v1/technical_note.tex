@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-072}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-072/}
+\begin{document}
+\AFVTitle{Scotland's peatland finance report describes 90-year benefit totals as annual benefits}
+\AFVAbstract{A Scottish Government report on financing peatland restoration describes societal benefits of \pounds{}2.8 billion to \pounds{}3.1 billion per year. The same range matches the four total societal benefit estimates in Table~4.7 for a 90-year appraisal. Dividing those amounts by the corresponding total societal costs reproduces the four published ratios of 3.09, 3.90, 3.48 and 4.31. The annual wording changes the scale conveyed by the results. The report provides no annual series from which to infer a specific year's benefits.}
+
+\AFVSection{Published claim}
+The Scottish Government's February 2026 report compares four financing arrangements for restoring 175,000 hectares of degraded peat. The core analysis models impacts over 90 years (sections~4.1 and 4.4). Section~4.5.5 describes the societal benefits across the four options as \pounds{}2.8 billion to \pounds{}3.1 billion per year. The wording appears both on the official results page and in the report PDF (p.~26). \cite{report,results}
+
+\AFVSection{Check against Table 4.7}
+The minimum and maximum numbers in the table's \emph{Total societal benefits} row are \pounds{}2,840,315,370 and \pounds{}3,135,272,527. They round to the endpoints given in the prose. In each option, the total agrees to within \pounds{}1 with the sum of the published government-and-society benefit line and the private producer-and-trader benefit line. Dividing these reported totals by the corresponding total societal costs reproduces all four ratios. Appendix~3 specifies 2020 as the valuation base and 3.5\% as the core discount rate, also shown in Table~4.6. \cite{report}
+
+\begin{center}\small
+\begin{tabular}{p{0.40\linewidth}rrr}
+\toprule
+Financing option & Total costs & Total benefits & BCR \\
+\midrule
+Peatland Code & 998.823 & 3,087.654 & 3.09 \\
+Individual Carbon Contracts & 768.254 & 2,995.667 & 3.90 \\
+Financial Vehicle Fund & 901.662 & 3,135.273 & 3.48 \\
+First Loss Fund & 659.308 & 2,840.315 & 4.31 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Costs and benefits in millions of pounds from Table~4.7.}\\
+\emph{BCR is the ratio of the published benefit total to the published cost total.}
+\end{center}
+
+\newpage
+\AFVSection{What the amounts represent}
+Treating the table amounts as present values, the constant annual payments with the same value at 3.5\% over 90 years are approximately \pounds{}104 million to \pounds{}115 million, assuming year-end payments. Conversely, receiving the table's full benefit totals each year on the same basis would imply present values of \pounds{}77.5 billion to \pounds{}85.5 billion. The report phases in ecosystem services and assumes annual growth in carbon prices. A constant annual equivalent illustrates the scale of the time-unit difference and does not estimate the path of benefits in the model. \cite{report}
+
+The report holds the type of restoration and ecosystem services per hectare common across the options. Its societal benefit total also includes private revenues, and its government-and-society row includes proceeds from government sales of carbon credits where relevant. Different financing arrangements can therefore yield different reported totals even with the same restoration activities. The published figures supply no separate annual societal amount or annual ecosystem-service-only total matching the range in section~4.5.5. \cite{report,results}
+
+As of 16 December 2026, the official text still describes the range as annual. The publication's supporting documents page links the report PDF. The check reproduces the table's arithmetic and identifies the time unit conveyed by the prose. A full assessment of annual flows or of which items count as social benefits would require the underlying model. \cite{report,results}
+
+\begin{thebibliography}{2}
+\bibitem{report} Scottish Government. \emph{Financial Solutions for Peatland Restoration: Additional Modelling Method and Results Overview}. 20 February 2026, ISBN 9781806437443, sections~4.1, 4.4 and 4.5.5, Tables~4.6 and 4.7, and Appendix~3, assumptions~1, 3 and 4. \href{https://www.gov.scot/publications/financial-solutions-peatland-restoration-additional-modelling-method-results-overview/documents/}{Official supporting documents and report PDF}.
+\bibitem{results} Scottish Government. \emph{Financial Solutions for Peatland Restoration: Additional Modelling Method and Results Overview. Chapter 4, Analysis Results}. 20 February 2026, section~4.5.5. \href{https://www.gov.scot/publications/financial-solutions-peatland-restoration-additional-modelling-method-results-overview/pages/4/}{Official HTML results}.
+\end{thebibliography}
+\end{document}

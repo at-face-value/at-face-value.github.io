@@ -1,0 +1,10 @@
+1 versus 0: benefits 13,755,690.4, vaccination cost 9,603,122.5, NPV 4,152,567.9, BCR 1.432418508
+2 versus 0: benefits 15,082,726.8, vaccination cost 17,898,660.8, NPV -2,815,934.0, BCR 0.842673481
+2 versus 1: benefits 1,327,036.4, vaccination cost 8,295,538.3, NPV -6,968,501.9, BCR 0.159969896
+Two versus zero printed NPV +2,815,934.0
+Two versus zero NPV from printed one versus zero and two versus one NPVs -2,815,934.0
+Two versus zero NPV rounding interval [-2,815,934.10, -2,815,933.90]
+Signed discrepancy 5,631,868.0
+1 versus zero, direct-cost BCR 2.178857378
+2 versus zero, direct-cost BCR 1.283128137
+Signed net saving per case prevented, two versus zero -13.88

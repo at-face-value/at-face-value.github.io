@@ -1,0 +1,10 @@
+Table 4, displayed strategy totals
+PCV13: QALYs 96,416,365, disease cost 346,522,127, total cost 405,974,110
+PCV15: QALYs 96,421,180, disease cost 340,046,667, total cost 411,002,089
+PCV20: QALYs 96,430,859, disease cost 326,744,171, total cost 425,526,923
+PCV20 versus PCV13: QALY gain 14,494, disease savings 19,777,956, incremental cost 19,552,813, ICER 1,349.028081, NMB at 40,377 EUR/QALY 565,671,425
+  Additional vaccine costs minus disease savings: 19,552,812 EUR
+PCV20 versus PCV15: QALY gain 9,679, disease savings 13,302,496, incremental cost 14,524,834, ICER 1,500.654406, NMB at 40,377 EUR/QALY 376,284,149
+  Additional vaccine costs minus disease savings: 14,524,833 EUR
+Abstract QALYs equal PCV20 strategy total: True
+PCV20 strategy disease costs in millions: 326.744171, rounds to abstract figure 326.7

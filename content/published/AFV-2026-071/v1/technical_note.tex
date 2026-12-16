@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-071}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-071/}
+\begin{document}
+\AFVTitle{The published inputs imply higher 40-year global net benefit--cost ratios for mangrove restoration}
+\AFVAbstract{Zhang and colleagues report 40-year global net benefit--cost ratios of 14.0, 6.45 and 4.29 for mangrove restoration across three discount scenarios. Dividing the published present values of net ecosystem service gains by the corresponding restoration costs gives 24.06, 10.97 and 7.24. The global gross ratios at all four horizons and the global net ratios at 10, 20 and 30 years reproduce from the workbook. The 40-year reconstruction raises the estimated global net ratios and leaves all three above one. The 20-year gross range reported in the abstract also reproduces.}
+
+\AFVSection{Published measure}
+Zhang and colleagues estimate the economic returns from restoring former mangrove areas used for aquaculture or classified as tidal flats. Their benefit--cost ratio (BCR) divides the present value of ecosystem services by the present value of restoration and management costs. To calculate the measure they call the net BCR, the authors subtract the value of the displaced aquaculture and tidal-flat services from the mangrove benefits before dividing by restoration costs. Supplementary Table~S8 reports the global net ratios at 10, 20, 30 and 40 years. \cite{article,supplement}
+
+\AFVSection{Reconstruction from publisher Source Data}
+The 40-year global net benefit estimates are in cells M121--O121 of the \emph{Net ESV change of restoration} sheet, and the corresponding costs are in AK121--AM121 of \emph{Cost of restoration}. Dividing those totals gives the reconstructed ratios below. Cells M121--O121 of the ratio sheet reproduce the published Table~S8 ratios when rounded. The workbook's country-level dollar entries sum to the global values in each scenario. \cite{source,supplement}
+
+\begin{center}\small
+\begin{tabular}{p{0.32\linewidth}rrrr}
+\toprule
+40-year scenario & Net benefits & Costs & Reported & Reconstructed \\
+\midrule
+Negative rate & 1,974.535 & 82.055 & 14.02 & 24.06 \\
+Middle rate (4.5\% in workbook) & 514.489 & 46.898 & 6.45 & 10.97 \\
+8\% rate & 301.858 & 41.697 & 4.29 & 7.24 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Monetary amounts are present values in billions of 2020 US dollars.}\\
+\emph{Reported ratios are publisher workbook values rounded to two decimals.}
+\end{center}
+
+\newpage
+\AFVSection{Checks on aggregation and scope}
+The same division reproduces all nine global net ratios for 10, 20 and 30 years. Dividing gross benefits by restoration costs reproduces all twelve global gross ratios. At 40 years the net ratios for all 105 country entries with positive costs and available ratios reproduce as well. Their simple means across countries, 24.25, 10.89 and 7.09, differ from the reported global ratios. Using gross benefits and adding the displaced ecosystem service value to costs gives 9.35, 6.21 and 4.75. Each approach answers a different accounting or aggregation question. The workbook also labels a separate sensitivity analysis for ecosystem service values. Its 40-year global net ratios differ from the main table. \cite{source,supplement}
+
+The article, supplement and workbook use inconsistent rate labels, including different labels for the negative-rate scenario. The reconstruction matches the scenario columns within each horizon. The source gives the global net ratios as stored values, so the workbook leaves their calculation unresolved. The publisher and Crossref records and a search for corrections through 16 December 2026 yielded no applicable correction. \cite{article,supplement,source}
+
+The discrepancy affects the magnitude and time profile of the global net ratios. For the middle and 8\% scenarios, the reported global net ratios fall between 30 and 40 years, while dividing the published monetary totals gives increases. All three reconstructed global ratios still exceed one. The study's headline 20-year gross range of 6.35 to 15.0 agrees with the Source Data values. \cite{article,source}
+
+\begin{thebibliography}{3}
+\bibitem{article} Zhang, J., Lu, Z., Zhou, J., et al. \emph{Getting the best of carbon bang for mangrove restoration buck}. Nature Communications 16, 1297 (2025), pp.~3--4 and 8, eq.~15. \href{https://doi.org/10.1038/s41467-025-56587-2}{Published article}.
+\bibitem{supplement} Zhang, J., et al. \emph{Supplementary Information for Getting the best of carbon bang for mangrove restoration buck}. Tables~S6--S8 and S11. \href{https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56587-2/MediaObjects/41467_2025_56587_MOESM1_ESM.pdf}{Publisher supplementary PDF}.
+\bibitem{source} Zhang, J., et al. \emph{Source Data for Getting the best of carbon bang for mangrove restoration buck}. Global row 121 in the cost, gross and net ecosystem service, and benefit--cost worksheets. \href{https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56587-2/MediaObjects/41467_2025_56587_MOESM3_ESM.xlsx}{Publisher workbook}.
+\end{thebibliography}
+\end{document}

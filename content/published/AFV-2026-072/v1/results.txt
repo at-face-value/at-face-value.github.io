@@ -1,0 +1,18 @@
+Financing option, total cost, total societal benefits, public plus private less total, implied BCR
+Peatland Code: GBP 998,823,097, GBP 3,087,653,809, GBP 0, 3.091292
+Individual Carbon Contracts: GBP 768,253,601, GBP 2,995,666,716, GBP 0, 3.899320
+Financial Vehicle Fund: GBP 901,662,259, GBP 3,135,272,527, GBP 1, 3.477214
+First Loss Fund: GBP 659,308,191, GBP 2,840,315,370, GBP -1, 4.308024
+Table endpoint GBP 2,840,315,370
+  90-year level annual equivalent at 3.5%: GBP 104,119,744
+  Annual flow after 0%, 20%, 40%, 60%, 80% ramp, if assumed for all benefits: GBP 115,892,516
+  PV if the full reported amount were paid every year at 3.5%: GBP 77,481,859,484
+  Implied annual amount per hectare if headline read literally at target area: GBP 16,230.37
+Table endpoint GBP 3,135,272,527
+  90-year level annual equivalent at 3.5%: GBP 114,932,228
+  Annual flow after 0%, 20%, 40%, 60%, 80% ramp, if assumed for all benefits: GBP 127,927,562
+  PV if the full reported amount were paid every year at 3.5%: GBP 85,528,088,869
+  Implied annual amount per hectare if headline read literally at target area: GBP 17,915.84
+Level 90-year end-of-year factor: 27.279315636
+Phased 90-year factor: 24.508186353
+Annualised figures are illustrative transforms, not estimates of the model's yearly flows.

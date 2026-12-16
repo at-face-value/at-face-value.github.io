@@ -1,0 +1,25 @@
+{
+  "title": "The published inputs imply higher 40-year global net benefit–cost ratios for mangrove restoration",
+  "work": "Zhang et al., Nature Communications 16, 1297 (2025), DOI 10.1038/s41467-025-56587-2, Supplementary Table S8 and publisher Source Data workbook.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The published supplement reports 40-year global net BCRs of 14.02, 6.45 and 4.29 in its three discount scenarios.",
+  "reported_result": "The same workbook provides investment costs and net ecosystem service values and reproduces the reported net ratios at 10, 20 and 30 years under division of those totals.",
+  "reconstruction": "The corresponding 40-year global net ecosystem service value divided by global cost gives 24.0636, 10.9705 and 7.2394. Underlying country totals, individual ratios and all global gross ratios were checked.",
+  "scope": "The finding applies to three global net ratios in the 40-year extension, using the definition consistent with the other horizons and separate baseline land-use valuation.",
+  "implications": "The displayed decline between 30 and 40 years disappears in the reconstruction. The 40-year global net ratios remain above one under both calculations.",
+  "limitations": "The underlying valuation model was not re-estimated. No unique explanation for the published 40-year net ratios or applicable publisher correction was established.",
+  "sources": [
+    {
+      "label": "Nature Communications article and publisher supplement",
+      "url": "https://www.nature.com/articles/s41467-025-56587-2"
+    },
+    {
+      "label": "Full-text archive",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790923/"
+    }
+  ],
+  "id": "AFV-2026-071",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

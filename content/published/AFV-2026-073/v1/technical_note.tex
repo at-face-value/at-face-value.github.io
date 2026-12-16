@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-073}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-073/}
+\begin{document}
+\AFVTitle{The sign of the societal net present value in a Korean varicella cost-benefit analysis}
+\AFVAbstract{Lee and Choe report a positive societal net present value of US\$2,815,934 for two-dose varicella vaccination versus no vaccination in their Korean base case. In the same table, disease costs avoided are US\$15,082,726.8 and vaccination costs are US\$17,898,660.8. These amounts give a net present value of minus US\$2,815,934. The negative value also follows from adding the reported one-dose net present value and the reported incremental net present value of adding the second dose. The reconstructed sign agrees with the published societal benefit-cost ratio of 0.84. The separately reported direct-cost ratio of 1.28 uses a different set of costs and is compatible with the displayed inputs.}
+
+\AFVSection{Published comparison}
+Lee and Choe compare no vaccination, one-dose vaccination and two-dose vaccination for the 2022 South Korean birth cohort over ten years. Costs and benefits are in 2022 present values. Table~4 (p.~3) gives separate direct-cost and total (direct plus indirect) benefit-cost ratios. Table~4 displays US\$2,815,934.0 as the total net saving of two doses versus no vaccination. \cite{article,deposit}
+
+\AFVSection{Reconstruction}
+For the two-dose strategy, the displayed total disease costs avoided minus the displayed total vaccination costs give
+\[
+  \mathrm{US}\$15{,}082{,}726.8-\mathrm{US}\$17{,}898{,}660.8
+  =-\mathrm{US}\$2{,}815{,}934.0.
+\]
+Allowing both operands to vary by half of their last displayed digit leaves a net cost between US\$2,815,933.90 and US\$2,815,934.10. The same result follows from the printed one-dose net saving of US\$4,152,567.9 plus the printed net saving of $-$US\$6,968,501.9 for two doses versus one. The ratio of total avoided costs to vaccination costs is 0.842673, which rounds to the reported 0.84. A ratio below one with positive costs entails a negative net saving. \cite{article}
+
+\AFVSection{Perspective and interpretation}
+The direct-cost ratio uses a narrower set of costs. Table~3 assigns US\$24.6 of the US\$40.0 vaccination cost per dose to direct costs. Applying that direct share to total vaccination costs and dividing US\$14,124,259.3 of direct disease costs avoided by the resulting direct vaccination costs gives 1.2831, consistent with Table~4. Gross avoided disease costs of about US\$15.1 million can also coexist with a societal net cost after vaccination spending. The negative societal net present value applies to this base-case two-versus-zero comparison. The reported incremental societal benefit-cost ratio of 0.16 for two doses versus one is consistent with its separately reported negative net present value. \cite{article}
+
+\begin{thebibliography}{2}
+\bibitem{article} Lee YH, Choe YJ. A cost benefit analysis of varicella vaccination in South Korea. \emph{Vaccine: X}. 2024;19:100521. \href{https://doi.org/10.1016/j.jvacx.2024.100521}{doi:10.1016/j.jvacx.2024.100521}.
+\bibitem{deposit} Lee YH, Choe YJ. A cost benefit analysis of varicella vaccination in South Korea. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC11277761/}{PubMed Central version of record}, Tables 3 and 4.
+\end{thebibliography}
+\end{document}

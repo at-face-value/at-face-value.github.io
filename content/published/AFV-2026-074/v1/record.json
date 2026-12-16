@@ -1,0 +1,25 @@
+{
+  "title": "Strategy totals presented as incremental outcomes in a Slovak PCV20 cost-effectiveness abstract",
+  "work": "Wannaadisai et al., Journal of Medical Economics 29(1), 213–226 (2026), DOI 10.1080/13696998.2025.2610060, abstract, section 3.1.1 and Table 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The abstract describes about 96.4 million QALYs and €326.7 million in disease costs as gains and savings for PCV20 versus PCV13.",
+  "reported_result": "Table 4 identifies those quantities as absolute PCV20 totals. It separately identifies 96,416,365 total PCV13 QALYs and €346,522,127 in PCV13 disease costs.",
+  "reconstruction": "The strategy differences are 14,494 QALYs gained and €19,777,956 disease costs avoided. Net additional payer cost of €19,552,813 divided by 14,494 reproduces the abstract's €1,349 per QALY.",
+  "scope": "The discrepancy is between two abstract quantities and the article’s matching comparator, time horizon and incremental table rows.",
+  "implications": "The abstract overstates the scale of the stated gains and savings. The published base-case ICER reproduces.",
+  "limitations": "The primary table was checked through the publisher’s indexed version-of-record PDF text. Direct download was unavailable. This arithmetic does not re-estimate the model.",
+  "sources": [
+    {
+      "label": "Publisher’s version of record",
+      "url": "https://doi.org/10.1080/13696998.2025.2610060"
+    },
+    {
+      "label": "PubMed indexed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41553236/"
+    }
+  ],
+  "id": "AFV-2026-074",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Scotland's peatland finance report describes 90-year benefit totals as annual benefits",
+  "work": "Scottish Government and ekosgen, Financial Solutions for Peatland Restoration: Additional Modelling Method and Results Overview, Table 4.7 and section 4.5.5.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The appraisal states in section 4.5.5 that benefits would quantify to £2.8–£3.1 billion per year.",
+  "reported_result": "Table 4.7 reports matching values of £2.840–£3.135 billion as total societal benefits over the 90-year evaluation. They reproduce the table’s benefit–cost ratios against total costs.",
+  "reconstruction": "All four BCRs reproduce from the table’s lifetime societal benefits and costs. At a constant illustrative 3.5% over 90 years, those benefit totals have a level annual equivalent of approximately £104–£115 million.",
+  "scope": "The result concerns the time unit in the summary, not the model’s actual annual flow profile or the decomposition of benefits.",
+  "implications": "The annual description materially overstates the scale supported by the benefit totals. The reported lifetime BCRs reproduce.",
+  "limitations": "The annual streams were unavailable. The level annuity is illustrative and cannot identify the timing or size of particular years’ benefits.",
+  "sources": [
+    {
+      "label": "Scottish Government report and supporting documents",
+      "url": "https://www.gov.scot/publications/financial-solutions-peatland-restoration-additional-modelling-method-results-overview/"
+    }
+  ],
+  "id": "AFV-2026-072",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}
