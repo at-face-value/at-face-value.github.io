@@ -1,0 +1,4 @@
+PHP: BCR 15.377009746; NPV 778,641,595,456.89
+USD: BCR 15.377009747; NPV 13,393,795,617.84
+Table 9 implied exchange rate PHP 58.134499 per USD; numerically converting the dimensionless BCR gives 0.264507.
+Table 4 printed USD million benefit 14.33 implies BCR 0.015382 if used literally.

@@ -1,0 +1,21 @@
+{
+  "title": "Vehicle occupancy in Northern Tier rail operating-cost savings",
+  "outcome": "method_discrepancy",
+  "claim": "The rail appraisal converts passenger miles to vehicle miles before valuing vehicle operating costs.",
+  "reported_result": "Its reported savings are consistent with applying the cost rate directly to passenger miles.",
+  "reconstruction": "All six offsets reproduce using the direct passenger-mile calculation. Dividing by the stated 1.67 occupancy reduces present-value savings by up to US$16.43 million.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The change is material for this stream and does not reverse the whole-project ordering tested here.",
+  "limitations": "The original model implementation and other benefit streams are outside this reconstruction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.mass.gov/doc/northern-tier-passenger-rail-study-final-report-appendices/download"
+    }
+  ],
+  "work": "Northern Tier Passenger Rail Study: Benefit-Cost Analysis, Appendix F. Final November 2024. Appendix F pp.6,17 Tables 3,17; physical PDF pp.607,618.",
+  "id": "AFV-2026-233",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

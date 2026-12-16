@@ -1,0 +1,6 @@
+2019: net AUD -3.6m, BCR 0.000
+2020: net AUD -3.8m, BCR 0.255
+2021: net AUD -1.2m, BCR 0.812
+2022: net AUD +2.7m, BCR 1.409
+2023: net AUD +2.9m, BCR 1.382
+Highest 2021 from rounding 0.827; lowest 2022 1.391

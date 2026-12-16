@@ -1,0 +1,21 @@
+{
+  "title": "The Level 3 apprenticeship achievement rate in England",
+  "outcome": "source_discrepancy",
+  "claim": "The DfE worked example illustrates the distinction between NPV per achiever and per start.",
+  "reported_result": "It labels 53% as the Level 3 noncompletion rate.",
+  "reconstruction": "The model annex labels 53% as achievement, which implies 47% noncompletion.",
+  "scope": "Published economic figures and defined comparison, as tested in the technical note.",
+  "implications": "The label can reverse the interpretation of the example’s completion assumption.",
+  "limitations": "Costs and benefits both depend on achievement, so the check does not replace the reported per-start net present value.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://assets.publishing.service.gov.uk/media/67adc0ba69d39abb04adce22/The_net_present_value_of_further_education_in_England_2021_to_2022_.pdf"
+    }
+  ],
+  "work": "The Net Present Value of further education in England: Analytical report. February 2025; AY2021/22; annex downloaded 14 Dec 2026. p.8 worked example; p.43; Excel Model_inputs!A10:C10.",
+  "id": "AFV-2026-223",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

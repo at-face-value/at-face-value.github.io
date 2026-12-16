@@ -1,0 +1,21 @@
+{
+  "title": "The combined downside case in Indonesia's sanitation appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal assesses EIRRs under sensitivity tests against a 9% hurdle.",
+  "reported_result": "It says all the tested returns are above 9%.",
+  "reconstruction": "The named combined worst case has an 8.7% return and a negative net present value of JPY 1,439.4 million.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The published worst-case row crosses below the stated threshold.",
+  "limitations": "The published base-case return and policy decision are outside this check.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/54428-001-ea.pdf"
+    }
+  ],
+  "work": "Citywide Inclusive Sanitation Project. January 2024; RRP INO 54428-001. p.4 para11 and Table3.",
+  "id": "AFV-2026-236",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Currency conversion in the EDSA Busway benefit–cost analysis",
+  "outcome": "numerical_discrepancy",
+  "claim": "The busway evaluation gives its benefit–cost ratio in pesos and parenthetically in US dollars.",
+  "reported_result": "The reported ratio is about 15.38 and the parenthetical value is 0.26.",
+  "reconstruction": "Dividing both benefit and cost by the same exchange rate preserves the 15.38 ratio. Dividing the ratio itself by the exchange rate yields approximately 0.26.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The two printed ratios fall on opposite sides of one.",
+  "limitations": "The check uses the displayed benefit and cost operands and does not independently revalue project benefits.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3390/futuretransp5040178"
+    }
+  ],
+  "work": "Analysis of the EDSA Busway’s Cost Benefit: Impacts for Metro Manila’s Sustainable Urban Transportation Through Bus Rapid Transit (BRT). 2025-11-26 PDF VoR; HTML updated 2026-09-02. Table 9 p.15; Table 4 p.9.",
+  "id": "AFV-2026-232",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

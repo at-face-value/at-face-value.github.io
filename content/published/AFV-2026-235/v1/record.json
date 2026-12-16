@@ -1,0 +1,21 @@
+{
+  "title": "Sanitation sensitivity in the Luganville economic appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal describes whether its sensitivity tests pass the economic hurdle.",
+  "reported_result": "The narrative says all tested returns exceed the 6% benchmark.",
+  "reconstruction": "When sanitation benefits are reduced by 10%, the Table 5 sanitation return is 5.8% and its net present value at 6% is negative. The combined project still passes.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The narrative overstates robustness for the sanitation component.",
+  "limitations": "The appraisal’s combined project is distinct from the component comparison.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/51335-001-ea.pdf"
+    }
+  ],
+  "work": "Luganville Resilient Urban Water Supply and Sanitation Project. August 2024; RRP VAN 51335-001. p.5 Table4 and para10/Table5.",
+  "id": "AFV-2026-235",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

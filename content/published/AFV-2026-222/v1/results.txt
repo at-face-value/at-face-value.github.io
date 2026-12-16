@@ -1,0 +1,4 @@
+Mean 73454.67; per child 0.059333; 2024 cost per SD 28.11; 2011 cost per SD 20.54
+Mean 734554.67; per child 0.593340; 2024 cost per SD 2.81; 2011 cost per SD 2.05
+Combined 220364; 2011 gender cost per SD 23.43
+Table 17 mean 38020.60, combined 114061.81

@@ -1,0 +1,5 @@
+payer delivery: cost EUR 79; cost/CBCL point EUR 56.348; cost/positive parenting point EUR 603.053; cost/dysfunctional parenting point EUR 669.492
+payer total: cost EUR 118; cost/CBCL point EUR 84.165; cost/positive parenting point EUR 900.763; cost/dysfunctional parenting point EUR 1000.000
+societal delivery: cost EUR 99; cost/CBCL point EUR 70.613; cost/positive parenting point EUR 755.725; cost/dysfunctional parenting point EUR 838.983
+societal total: cost EUR 138; cost/CBCL point EUR 98.431; cost/positive parenting point EUR 1053.435; cost/dysfunctional parenting point EUR 1169.492
+EUR 99 as payer total would be -16.10% below the supplement's payer total.

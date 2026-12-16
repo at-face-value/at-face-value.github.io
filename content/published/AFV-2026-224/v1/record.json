@@ -1,0 +1,21 @@
+{
+  "title": "The first year of positive net benefits in the ACT sentencing list",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation identifies when the programme first generated positive annual net benefits.",
+  "reported_result": "The executive summary names 2021.",
+  "reconstruction": "The displayed 2021 benefit and cost give a negative net result and the published ratio 0.81. The first positive year is 2022.",
+  "scope": "Published economic figures and defined comparison, as tested in the technical note.",
+  "implications": "The annual break-even date is one year later than the executive wording implies.",
+  "limitations": "The independently stated aggregate result concerns a different comparison.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.justice.act.gov.au/__data/assets/pdf_file/0012/2568378/Cost-Benefit-Analysis-Report-of-the-Drug-and-Alcohol-Sentencing-List.pdf"
+    }
+  ],
+  "work": "Cost-Benefit Analysis of the Drug and Alcohol Sentencing List. 2024; final 19 August; portal September. Executive summary printedp9/PDF10 versusTable7.",
+  "id": "AFV-2026-224",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

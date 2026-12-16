@@ -1,0 +1,6 @@
+Alt 1: table 1.50m; rate×PMT 1.5167m; rate×PMT/1.67 0.9082m; same-basis PV reduction 6.1637m; NPV after isolated adjustment about -787.06m.
+Alt 2: table 2.60m; rate×PMT 2.6332m; rate×PMT/1.67 1.5767m; same-basis PV reduction 10.0009m; NPV after isolated adjustment about -1161.20m.
+Alt 3: table 4.60m; rate×PMT 4.6092m; rate×PMT/1.67 2.7600m; same-basis PV reduction 16.3609m; NPV after isolated adjustment about -1882.16m.
+Alt 4: table 4.30m; rate×PMT 4.3272m; rate×PMT/1.67 2.5911m; same-basis PV reduction 16.4348m; NPV after isolated adjustment about -1136.83m.
+Alt 5: table 2.60m; rate×PMT 2.5996m; rate×PMT/1.67 1.5567m; same-basis PV reduction 9.8735m; NPV after isolated adjustment about -1546.37m.
+Alt 6: table 0.03m; rate×PMT 0.0324m; rate×PMT/1.67 0.0194m; same-basis PV reduction 0.1316m; NPV after isolated adjustment about -1115.23m.

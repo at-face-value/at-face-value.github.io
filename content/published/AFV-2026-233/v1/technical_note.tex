@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-233}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-233/}
+\begin{document}
+\AFVTitle{Vehicle occupancy in Northern Tier rail operating-cost savings}
+\AFVAbstract{The Massachusetts Northern Tier Passenger Rail study says it divides diverted passenger miles by 1.67 passengers per vehicle before valuing vehicle operating savings. Across all six rail alternatives, the published savings instead match applying the per-vehicle-mile rate directly to passenger miles. Applying the stated conversion reduces this savings line by about 40\%.}
+
+\AFVSection{Reproducing the annual savings}
+Appendix F gives annual passenger miles by alternative in Table 3 and the avoided cost of personal vehicle travel in Table 17 \cite{study}. Section 7.2 specifies USD~0.46 per vehicle mile and an occupancy of 1.67 passengers per vehicle. For Alternative 3, the reported 10,020,074 passenger miles therefore imply \(\$0.46(10{,}020{,}074/1.67)=\$2.76\) million of avoided annual cost. Applying USD~0.46 directly gives USD~4.61 million, which matches the displayed USD~4.6 million. The direct passenger-mile calculation reproduces Table 17 for all six alternatives at the published precision.
+
+\AFVSection{Effect on the reported results}
+For the six alternatives, applying the stated conversion reduces annual savings by about USD~0.01 million to USD~1.85 million. Using the study's 7\% discount rate, construction schedules and 30 end-of-year operating cash flows, the isolated reduction in present value is approximately USD~0.13 million to USD~16.43 million in 2021 dollars. The six negative published NPVs remain negative and retain their order with only this line adjusted. This calculation uses the appendix's own rate and occupancy.
+
+\begin{thebibliography}{1}
+\bibitem{study} Massachusetts Department of Transportation. \emph{Northern Tier Passenger Rail Study. Appendix F: Benefit-Cost Analysis}. Final report, November 2024. Tables 3, 17 and 18 and \S7.2. \href{https://www.mass.gov/doc/northern-tier-passenger-rail-study-final-report-appendices/download}{Final appendices}.
+\end{thebibliography}
+\end{document}

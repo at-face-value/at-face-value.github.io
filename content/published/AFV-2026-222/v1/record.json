@@ -1,0 +1,21 @@
+{
+  "title": "The average effect in Busara's educational television costing",
+  "outcome": "numerical_discrepancy",
+  "claim": "The programme evaluation gives a combined-effect total and an average effect in Table 16.",
+  "reported_result": "The printed average is 734,554.67.",
+  "reconstruction": "The three domain values average 73,454.67. This corrected input reproduces the published average-effect cost ratios in both comparisons.",
+  "scope": "Published economic figures and defined comparison, as tested in the technical note.",
+  "implications": "The average cell is about ten times the value supported by the domain totals.",
+  "limitations": "The ratio arithmetic uses a coherent average despite the printed cell.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.62372/GKQN1155"
+    }
+  ],
+  "work": "Estimating the Impact of Educational Television on Literacy, Gender, and SEL. 24October2024 cover; Busara/Ubongo report; hosted file V5. Section3.7 p.38; Tables16-17 p.39.",
+  "id": "AFV-2026-222",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

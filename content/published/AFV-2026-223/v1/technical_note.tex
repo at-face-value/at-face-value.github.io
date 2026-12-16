@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-223}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-223/}
+\begin{document}
+\AFVTitle{The Level 3 apprenticeship achievement rate in England}
+\AFVAbstract{A Department for Education worked example describes 53\% of Level 3 apprentices as starting without finishing. The model input annex gives 53\% as the achievement rate for the same provision, leaving a 47\% non-achievement rate. The difference matters because the model assigns benefits only to achievers.}
+
+
+\AFVSection{Which learners the 53\% counts}
+The Department for Education estimates value from Level~3 apprenticeships started in England in 2021/22. Its worked example reports an average net present value of GBP~89,000 per achiever and GBP~43,000 per start. In explaining the difference, the example gives 53\% as the share who start and do not finish \cite{report}. The matching Level~3 apprenticeship row in the published Excel annex, \texttt{Model\_inputs!A10:D10}, gives 0.53 under \emph{Achievement rate} \cite{annex}. The complement is 47\%. The sensitivity section separately describes 53\% as the 2021/22 achievement rate for apprenticeships overall.
+
+\AFVSection{What the achievement rate affects}
+The model estimates benefits only for achievers and adjusts costs because people who withdraw typically spend less time in training \cite{report}. Holding the gross benefit per achiever fixed, a 47\% achievement rate would imply 11.3\% lower gross benefits per start than a 53\% rate, before any cost adjustments. Multiplying the published net figure for achievers by either rate omits the model's cost adjustments. The annex resolves which group the 53\% describes. It does not supply a complete calculation of the net present value per start.
+
+{\small
+\begin{thebibliography}{2}
+\bibitem{report} Department for Education. \emph{The Net Present Value of further education in England: Analytical report}. February 2025, pp.~7--8, 18, 20--21 and 43. \href{https://assets.publishing.service.gov.uk/media/67adc0ba69d39abb04adce22/The_net_present_value_of_further_education_in_England_2021_to_2022_.pdf}{Report PDF}.
+\bibitem{annex} Department for Education. \emph{Annex: the net present value of further education}. February 2025, \texttt{Model\_inputs!A10:D10}. \href{https://assets.publishing.service.gov.uk/media/67adc12a6188682fd372a3f2/Annex_net_present_value_analytical_report_.xlsx}{Annex workbook}.
+\end{thebibliography}}
+\end{document}

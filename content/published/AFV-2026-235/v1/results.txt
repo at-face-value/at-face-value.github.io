@@ -1,0 +1,3 @@
+Table 4 combined ENPV residual USD 0.20m; rounding interval 0.05 to 0.35m.
+Combined benefits less subprojects: -0.00m. Combined costs less projects: -0.20m.
+Sanitation benefits -10% via rounded Table 4 streams: 0.9×7.8−7.2 = -0.18m; Table 5 −0.1m and EIRR 5.8% vs 6% hurdle. Combined 10.8% and 29.5m.
