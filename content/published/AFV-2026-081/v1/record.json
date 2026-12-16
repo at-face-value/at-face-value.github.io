@@ -1,0 +1,21 @@
+{
+  "title": "The published Greek radiotherapy comparison gives IMRT positive net monetary benefit versus no radiotherapy",
+  "work": "Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life, Current Oncology (2026), DOI 10.3390/curroncol33040220, Table 1 and section 7.2.",
+  "outcome": "method_discrepancy",
+  "claim": "The article classifies IMRT as unlikely to be cost-effective because the printed ICER exceeds the threshold.",
+  "reported_result": "The displayed IMRT comparison with its hypothetical no-radiotherapy comparator saves €826.73 and gives about 0.0060 fewer QALYs.",
+  "reconstruction": "At €30,000/QALY, the displayed pair gives positive incremental net monetary benefit of €646.73. Using the loss implied by the printed ICER gives approximately €643.73, still positive.",
+  "scope": "The result concerns the point-estimate comparison against this modality’s own hypothetical comparator, in the lower-cost, lower-QALY quadrant.",
+  "implications": "The deterministic pairwise classification reverses under the stated threshold. This does not determine the most cost-effective radiotherapy modality.",
+  "limitations": "The probability from the study’s uncertainty analyses answers a different question. Modality-specific comparator and cohort assumptions limit cross-modality rankings.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/curroncol33040220"
+    }
+  ],
+  "id": "AFV-2026-081",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

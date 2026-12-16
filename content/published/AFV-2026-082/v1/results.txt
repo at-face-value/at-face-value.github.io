@@ -1,0 +1,8 @@
+Narrative Table 5-29 discounted line sum: USD 15,652,730
+Workbook discounted benefit total: 15,652,729.60
+Discounted travel time: 6,457,635.92; O&M saving: 3,993,141.83
+Without travel time: 9,195,093.68; without O&M: 11,659,587.78
+Narrative Table 5-29 discounted total: 9,195,094
+Workbook / Table 5-33: capital 6,142,305.72; NPV 9,510,423.88; BCR 2.548348
+With Table 5-29 total: capital 6,142,305.72; NPV 3,052,788.28; BCR 1.497010
+Workbook corresponding undiscounted benefits: 39,794,453.20

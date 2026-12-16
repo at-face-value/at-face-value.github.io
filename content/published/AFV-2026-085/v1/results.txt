@@ -1,0 +1,13 @@
+Benchmark: relative 17.2%, absolute 2.5%, baseline 14.7%
+  Published input: relative as probability    NNT   5.81 BCR (mean/max net cost) 3.653481 / 1.534941
+  Absolute coefficient                        NNT  40.00 BCR (mean/max net cost) 0.531029 / 0.223102
+  Relative multiplied by baseline risk        NNT  39.55 BCR (mean/max net cost) 0.537062 / 0.225636
+Most conservative: relative 12.8%, absolute 1.9%, baseline 14.8%
+  Published input: relative as probability    NNT   7.81 BCR (mean/max net cost) 2.718870 / 1.142282
+  Absolute coefficient                        NNT  52.63 BCR (mean/max net cost) 0.403582 / 0.169557
+  Relative multiplied by baseline risk        NNT  52.79 BCR (mean/max net cost) 0.402393 / 0.169058
+Least conservative: relative 23.0%, absolute 3.7%, baseline 16.2%
+  Published input: relative as probability    NNT   4.35 BCR (mean/max net cost) 4.885469 / 2.052537
+  Absolute coefficient                        NNT  27.03 BCR (mean/max net cost) 0.785923 / 0.330191
+  Relative multiplied by baseline risk        NNT  26.84 BCR (mean/max net cost) 0.791446 / 0.332511
+Absolute probability reductions to break even: 4.7078% (mean), 11.2056% (max)

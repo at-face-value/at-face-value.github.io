@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-088}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-088/}
+
+\begin{document}
+\AFVTitle{Incompatible inputs and ratio in NICE CardioMEMS scenario CS5}
+\AFVAbstract{A supporting economic analysis for NICE guidance HTG769 reports an incremental cost of GBP~4,289 and an incremental cost-effectiveness ratio of GBP~25,865 per quality-adjusted life year for CardioMEMS in deterministic scenario CS5. The displayed arm costs differ by GBP~7,426 and the arm outcomes differ by 0.243 quality-adjusted life years. The printed arm differences imply GBP~30,559.67 per quality-adjusted life year, while the printed incremental cells imply GBP~17,650.21. Neither is compatible with the printed ratio under rounding. The source does not identify which displayed cost corresponds to the historical scenario output.}
+
+\AFVSection{Published scenario}
+NICE's supporting document reports a deterministic analysis in Table~3 (pp.~9--10). Scenario CS5 changes the trigger for intensified monitoring relative to the base case. The CardioMEMS and standard-care arm costs are GBP~45,218 and GBP~37,792, with 3.049 and 2.806 quality-adjusted life years (QALYs), respectively. The same row reports GBP~4,289 as incremental cost, 0.243 as incremental QALYs, and GBP~25,865 per QALY as the incremental ratio. \cite{article}
+
+\AFVSection{Reconstruction}
+The arm outcomes give \(3.049-2.806=0.243\) QALYs. The cost difference of GBP~7,426 exceeds the printed cost increment by GBP~3,137. Using the arm costs gives
+\[
+  \frac{\mathrm{GBP}\ (45{,}218-37{,}792)}{0.243}
+  = \mathrm{GBP}\ 30{,}559.67\ \text{per QALY}.
+\]
+Using the printed incremental cost gives GBP~17,650.21 per QALY. Allowing each printed cost and the printed QALY increment to vary by half of the last displayed unit yields ranges of GBP~30,492.81--30,626.80 and GBP~17,611.91--17,688.66 for the two calculations. The reported ratio lies between these ranges. At 0.243 QALYs, it would require incremental cost of about GBP~6,285.
+
+\AFVSection{Scope}
+The supplementary report presents the probabilistic base case in a separate table. Table~3 labels the comparison as deterministic, so different probabilistic summary estimands do not explain the discrepancy. Depending on which displayed cost applies, the resulting ratio is on a different side of GBP~30,000 per QALY. The published values leave the original scenario ratio unresolved. This check concerns the supporting scenario and does not re-evaluate the NICE decision. \cite{article}
+
+\begin{thebibliography}{1}
+\bibitem{article} National Institute for Health and Care Excellence. \emph{Further detail on EAG response to stakeholder comments on monitoring frequency and baseline HFH, and additional EAG results}. Supporting documentation for \emph{Pulmonary artery pressure technologies for remote monitoring of chronic heart failure}, HTG769, Table~3. \href{https://www.nice.org.uk/guidance/htg769/documents/supporting-documentation-2}{Official supporting PDF}.
+\end{thebibliography}
+\end{document}

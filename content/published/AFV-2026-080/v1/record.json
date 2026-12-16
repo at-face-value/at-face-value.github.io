@@ -1,0 +1,21 @@
+{
+  "title": "Cost savings outweigh the modeled QALY losses in two cataract-surgery stress tests",
+  "work": "Cost-Utility Analysis of Immediate Sequential and Delayed Sequential Bilateral Cataract Surgery in a Middle-Income Country, DOI 10.2147/OPTH.S599816, Table 4 and adjacent Results.",
+  "outcome": "method_discrepancy",
+  "claim": "The article's Results reject the immediate sequence as a cost-effective alternative beginning at the 5% QALY-loss scenario.",
+  "reported_result": "Table 4 displays savings of THB3,335 with QALY losses of 0.0065, 0.018 and 0.0295 across the 5%, 10% and 15% scenarios.",
+  "reconstruction": "At the stated THB160,000/QALY threshold, incremental net monetary benefit is +THB2,295, +THB455 and −THB1,385 respectively.",
+  "scope": "This compares the deterministic displayed scenario values at the reported willingness-to-pay threshold. It distinguishes loss of dominance from a negative net benefit.",
+  "implications": "The immediate sequence is favoured at 5% and 10% under the stated rule. The 15% scenario and reproduced base-case direction are unaffected.",
+  "limitations": "The note makes no inference about real clinical effects or whether any scenario better describes the target population.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.2147/OPTH.S599816"
+    }
+  ],
+  "id": "AFV-2026-080",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

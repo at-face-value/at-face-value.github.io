@@ -1,0 +1,25 @@
+{
+  "title": "Benefit switching values in Uganda's Agriculture Cluster Development Project appraisal",
+  "work": "World Bank, Uganda Agriculture Cluster Development Project P145037 ICR00126, Annex 4 paragraph 50 and Tables 6 and 9.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 9 reports all-benefit switching reductions of 16.0% and 22.8% for low and high carbon valuation.",
+  "reported_result": "The same table reports total benefit present values of US$314.07 million and US$327.04 million, with common costs of US$103.83 million.",
+  "reconstruction": "To make NPV zero with fixed costs, all benefits would have to fall 66.94% and 68.25%. The printed reductions leave positive NPVs of US$159.99 million and US$148.64 million.",
+  "scope": "This checks the reported sensitivity as defined by Annex 4. The no-carbon benefit switching value and carbon-scenario cost switching values reproduce to reported precision.",
+  "implications": "The printed carbon-case margins to break-even do not reflect the reported cost and benefit levels. The baseline NPV and economic return are outside this correction.",
+  "limitations": "The underlying workbook was not obtained. Reducing carbon benefits alone cannot bring the displayed positive no-carbon NPV to zero within a 100% cut. The IEG review does not supply the disputed switching values.",
+  "sources": [
+    {
+      "label": "Official World Bank ICR",
+      "url": "https://documents1.worldbank.org/curated/en/099120324155511959/pdf/BOSIB-0ba8f4a1-76f8-45ef-8403-7fb54b40dbe1.pdf"
+    },
+    {
+      "label": "Official independent evaluation",
+      "url": "https://documents1.worldbank.org/curated/en/099031325103080456/pdf/P145037-e2280352-d83b-4926-a213-904846a99b05.pdf"
+    }
+  ],
+  "id": "AFV-2026-083",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

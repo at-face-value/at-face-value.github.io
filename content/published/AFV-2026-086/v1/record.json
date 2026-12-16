@@ -1,0 +1,21 @@
+{
+  "title": "Etrasimod acceptability at EUR 30,000 per QALY",
+  "work": "Spanish etrasimod cost-effectiveness model, DOI 10.1007/s41669-025-00619-6, Table 5 and Supplementary Figure S23.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The published Table 5 displays 64.4% probability of cost-effectiveness at €30,000/QALY against IV vedolizumab among advanced-therapy-experienced patients.",
+  "reported_result": "For the same comparison, Table 5 gives probabilities of 93.8% and 95.1% at €27,000 and €34,000 per QALY.",
+  "reconstruction": "For common paired draws with affine net monetary benefit, every draw favourable at both endpoints is also favourable at the interior threshold. The printed endpoints imply a lower bound of 88.9% at €30,000.",
+  "scope": "The bound tests common-draw probability consistency without requiring that acceptability be monotone.",
+  "implications": "The 64.4% result conflicts with the endpoint probabilities under the common-draw interpretation. The supplement’s curve near €30,000 is above 90%.",
+  "limitations": "Unshared draws, differing scenarios or a reporting error could explain the table. The draw-level outputs and intended corrected percentage were not established.",
+  "sources": [
+    {
+      "label": "Publisher article and supplement",
+      "url": "https://doi.org/10.1007/s41669-025-00619-6"
+    }
+  ],
+  "id": "AFV-2026-086",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Risk reduction and benefit–cost ratios in the NSW Family Connect and Support evaluation",
+  "work": "NSW Department of Communities and Justice, Family Connect and Support Evaluation, October 2024, Tables 6 and 8 and Appendix Table 5.",
+  "outcome": "method_discrepancy",
+  "claim": "The published BCR treats the reciprocal of a relative risk reduction as the number of children per expected event avoided.",
+  "reported_result": "The underlying tables report relative reductions of 17.2%, 12.8% and 23.0% and corresponding absolute reductions of 2.5, 1.9 and 3.7 percentage points.",
+  "reconstruction": "Using the absolute changes with the printed event value and average cost gives conditional BCRs of 0.531, 0.404 and 0.786. The published calculation gives ratios above one.",
+  "scope": "This checks the conversion from risk estimates to expected counts for the published illustrative comparisons, holding printed values and costs fixed.",
+  "implications": "The benefit–cost threshold classification changes for these reconstructions. The underlying within-program comparison cannot identify whole-program value against no service.",
+  "limitations": "The cost unit differs from the outcome unit and may require a service-case-to-child conversion. The adjustment does not validate causal identification or the empirical cost of an avoided event.",
+  "sources": [
+    {
+      "label": "Official evaluation report",
+      "url": "https://dcj.nsw.gov.au/documents/service-providers/deliver-services-to-children-and-families/community-and-family-support-program/evaluations/fcs-evaluation-report.pdf"
+    }
+  ],
+  "id": "AFV-2026-085",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

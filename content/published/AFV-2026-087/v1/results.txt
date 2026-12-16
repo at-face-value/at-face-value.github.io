@@ -1,0 +1,8 @@
+Worst with PlGF vs baseline without PlGF at zero reagent cost: EUR -243,101.10
+At EUR 4.31 per pregnancy: EUR -485,943.74
+Equalizing unit price under this comparison: EUR -4.314587
+Absolute value produces EUR 4.314587, a different sign.
+Separate baseline against baseline: test threshold EUR 19.598612; reagent threshold EUR 13.998612
+Fitting ex-reagent and inclusive worst-case values: EUR 18.852000 per pregnancy; 20% higher reagent EUR 18.852000
+Worst against worst: hypothetical actual paid reagent threshold EUR 38.844063, conditional on the same other costs
+Worst against no screening at EUR 4.31: net savings EUR 2,898,838.96

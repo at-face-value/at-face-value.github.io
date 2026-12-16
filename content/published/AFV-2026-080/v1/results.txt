@@ -1,0 +1,15 @@
+Base case                          dC -3335 THB   dQ +0.0050   ICER -667,000.00   INMB +4,135.00 THB   Immediate preferred
+Drug cost +100%                    dC -2673 THB   dQ +0.0050   ICER -534,600.00   INMB +3,473.00 THB   Immediate preferred
+Outpatient cost +100%              dC -1012 THB   dQ +0.0050   ICER -202,400.00   INMB +1,812.00 THB   Immediate preferred
+Travel cost +100%                  dC -1345 THB   dQ +0.0050   ICER -269,000.00   INMB +2,145.00 THB   Immediate preferred
+Food cost +100%                    dC -2834 THB   dQ +0.0050   ICER -566,800.00   INMB +3,634.00 THB   Immediate preferred
+Indirect cost +100%                dC -1040 THB   dQ +0.0050   ICER -208,000.00   INMB +1,840.00 THB   Immediate preferred
+Second-eye reimbursement -25%      dC -1585 THB   dQ +0.0050   ICER -317,000.00   INMB +2,385.00 THB   Immediate preferred
+Second-eye reimbursement -50%      dC  +165 THB   dQ +0.0050   ICER +33,000.00   INMB +635.00 THB   Immediate preferred
+Second-eye reimbursement -75%      dC +1915 THB   dQ +0.0050   ICER +383,000.00   INMB -1,115.00 THB   Delayed preferred
+QALYs lowered by 5%                dC -3335 THB   dQ -0.0065   ICER +513,076.92   INMB +2,295.00 THB   Immediate preferred
+QALYs lowered by 10%               dC -3335 THB   dQ -0.0180   ICER +185,277.78   INMB +455.00 THB   Immediate preferred
+QALYs lowered by 15%               dC -3335 THB   dQ -0.0295   ICER +113,050.85   INMB -1,385.00 THB   Delayed preferred
+QALY loss at break-even if the saving holds: 0.02084375
+Equivalent reduction from published ISBCS QALYs: 11.2364%
+Second-eye reimbursement reduction at parity if the table's linear change continues: 59.0714%

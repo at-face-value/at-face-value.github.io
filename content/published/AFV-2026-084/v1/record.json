@@ -1,0 +1,21 @@
+{
+  "title": "Acquisition accounting and payback in a hospital supply study",
+  "work": "Kottink et al., BMC Health Services Research, DOI 10.1186/s12913-026-14391-8, abstract, Results, Table 4 and Figure 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The abstract reports payback after about six years, while Figure 3 and Results give three years and nine months.",
+  "reported_result": "The published base inputs include investment of €1,352,792, 201,725 sets annually and ongoing costs of €2.75 versus €0.97 per set before acquisition depreciation.",
+  "reconstruction": "Counting acquisition once gives 3.77 years. Excluding the separately valued staff-time saving gives 5.68 years. Charging acquisition upfront and again through included depreciation gives 6.04 years.",
+  "scope": "The published abstract does not identify a separate scenario. Several alternative calculations can yield approximately six years, and the published base-case setup reproduces the shorter figure.",
+  "implications": "The report communicates two different timelines for recovering the investment. Whether staff capacity is valued or realised as cash materially affects the calculation.",
+  "limitations": "The provenance of the six-year abstract value and actual cash savings are unresolved. The check concerns published economics.",
+  "sources": [
+    {
+      "label": "Version of record and associated materials",
+      "url": "https://doi.org/10.1186/s12913-026-14391-8"
+    }
+  ],
+  "id": "AFV-2026-084",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

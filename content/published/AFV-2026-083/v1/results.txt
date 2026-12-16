@@ -1,0 +1,16 @@
+No carbon: benefits 301.07, costs 103.83, NPV 197.24, BCR 2.899644
+  All-benefit reduction for zero NPV: 65.5130%; published 65.50%
+  NPV under published reduction: 0.03915
+  Cost increase for zero NPV: 189.9644%; published 190.00%
+Low carbon price: benefits 314.07, costs 103.83, NPV 210.24, BCR 3.024848
+  All-benefit reduction for zero NPV: 66.9405%; published 16.00%
+  NPV under published reduction: 159.98880
+  Cost increase for zero NPV: 202.4848%; published 202.50%
+  Carbon-only cut required: 1617.23%; NPV removing carbon: 197.24
+  Hypothetical benefit stream to be cut at published rate: 1314.000
+High carbon price: benefits 327.04, costs 103.83, NPV 223.21, BCR 3.149764
+  All-benefit reduction for zero NPV: 68.2516%; published 22.80%
+  NPV under published reduction: 148.64488
+  Cost increase for zero NPV: 214.9764%; published 215.00%
+  Carbon-only cut required: 859.49%; NPV removing carbon: 197.24
+  Hypothetical benefit stream to be cut at published rate: 978.991

@@ -1,0 +1,5 @@
+Results cash-flow basis: upfront acquisition once: difference EUR 1.78/set; annual EUR 359,070.50; simple payback 3.7675 years
+Upfront acquisition plus allocation in running cost: difference EUR 1.11/set; annual EUR 223,914.75; simple payback 6.0415 years
+Upfront acquisition once; no modelled labour value: difference EUR 1.18/set; annual EUR 238,035.50; simple payback 5.6832 years
+Table 4 cost decrease including asset allocation: 40.3636%
+Cycles for unit recovery at EUR 1.78: 267.42

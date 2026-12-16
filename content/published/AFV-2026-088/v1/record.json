@@ -1,0 +1,21 @@
+{
+  "title": "Incompatible inputs and ratio in NICE CardioMEMS scenario CS5",
+  "work": "NICE, pulmonary artery pressure technologies for remote monitoring of chronic heart failure, supporting documentation 2, Table 3, deterministic scenario CS5.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The table gives incremental cost of £4,289 and an ICER of £25,865/QALY for deterministic CS5.",
+  "reported_result": "The two cost levels are £45,218 and £37,792. The table shows an incremental gain of 0.243 QALY.",
+  "reconstruction": "The cost levels imply £7,426 incremental cost and about £30,560/QALY. Dividing the printed £4,289 increment by 0.243 gives about £17,650/QALY. Neither is the printed ICER.",
+  "scope": "The finding applies to the printed deterministic scenario row. Rounding is too small to reconcile either route.",
+  "implications": "The distinct readings fall on different sides of conventional reference values under the displayed scenario. The official guidance decision cannot be inferred from this row.",
+  "limitations": "The historical model and intended scenario outputs were not available. No unique corrected ICER is identified.",
+  "sources": [
+    {
+      "label": "Official NICE evidence documentation",
+      "url": "https://www.nice.org.uk/guidance/htg769/documents/supporting-documentation-2"
+    }
+  ],
+  "id": "AFV-2026-088",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

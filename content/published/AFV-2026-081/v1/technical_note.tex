@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-081}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-081/}
+\begin{document}
+\AFVTitle{The published Greek radiotherapy comparison gives IMRT positive net monetary benefit versus no radiotherapy}
+\AFVAbstract{A Greek radiotherapy study interprets an incremental ratio of 135,529.51 euros per quality-adjusted life-year as evidence that intensity-modulated radiotherapy is unlikely to be cost-effective. In its deterministic comparison with hypothetical no radiotherapy, the technique saves 826.73 euros and loses about 0.006 quality-adjusted life-year. The positive ratio measures savings per quality-adjusted life-year forgone. At the study's value of 30,000 euros per quality-adjusted life-year, the published inputs give a positive incremental net monetary benefit of about 647 euros. This pairwise result applies to the study's modeled comparator.}
+
+\AFVSection{Published pairwise result}
+Vardaki and colleagues compare costs and quality-adjusted life-years (QALYs) for several radiotherapy techniques with hypothetical no radiotherapy. The study evaluates six months without discounting and applies a willingness-to-pay threshold of 30,000 euros per QALY. Section~7.2 and the abstract cite a positive incremental cost-effectiveness ratio of 135,529.51 euros per QALY for intensity-modulated radiotherapy (IMRT) as evidence of limited cost-effectiveness. Section~7.2 also identifies IMRT as less costly and less effective than the hypothetical comparator. \cite{study}
+
+\AFVSection{Threshold calculation from Table 1}
+The expected monetary gain equals the savings minus the value of the QALYs forgone. The threshold comparison reverses when both increments are negative: a larger positive ratio means greater savings per QALY forgone. At 30,000 euros per QALY, the loss of 0.0060 QALY is valued at 180 euros, compared with savings of 826.73 euros. Thus the incremental net monetary benefit of IMRT versus no radiotherapy is positive 646.73 euros per patient. \cite{study}
+
+\begin{center}\small
+\begin{tabular}{p{0.28\linewidth}rrr}
+\toprule
+Table 1 measure & No radiotherapy & IMRT & Difference \\
+\midrule
+Cost (euros) & 6,143.78 & 5,317.05 & $-826.73$ \\
+QALYs & 0.388 & 0.3820 & $-0.0060$ \\
+Net monetary benefit (euros) & 5,496.22 & 6,142.95 & $+646.73$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Net monetary benefit values QALYs at 30,000 euros each.}
+\end{center}
+
+\newpage
+\AFVSection{Precision and alternative comparisons}
+The rounded inputs in Table~1 imply 137,788 euros saved per QALY forgone. The article's ratio of 135,529.51 implies a QALY loss of approximately 0.0061, consistent with rounding of the table. That loss gives a positive incremental net monetary benefit of 643.73 euros. Allowing for rounding in all four values yields a range of positive 630 to 663 euros at the stated threshold. \cite{study}
+
+This result compares IMRT with its own hypothetical comparator without radiotherapy. Each technique's row uses a different comparator cost and QALY, and the observed radiotherapy cohorts include patients with different cancer types. A comparison across radiotherapy modalities would require costs and effects for a common population. The study's probability of cost-effectiveness is also a different measure. Table~S2 gives IMRT a probability of 47.8\% at 30,000 euros per QALY, which does not change the sign of the deterministic result. \cite{study,supplement}
+
+The publisher's version history lists an HTML update in September 2026. The current HTML still interprets the high positive ratio as unfavorable in section~7.2, and a search through 16 December 2026 found no applicable public correction. The reinterpretation resolves the direction of the reported pairwise threshold comparison. It leaves the comparator assumptions and uncertainty in the underlying estimates to be assessed separately. \cite{study,versions}
+
+\begin{thebibliography}{3}
+\bibitem{study} Vardaki, E., Tolia, M., Michalakelis, C. and Vozikis, A. \emph{Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life: A Real-World Cost Utility Analysis in Greece}. Current Oncology 33, 220 (2026), abstract, sections~4 and 7.2, Table~1. \href{https://doi.org/10.3390/curroncol33040220}{Publisher article}.
+\bibitem{supplement} Vardaki, E., et al. \emph{Supplementary Materials for Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life}. Table~S2. \href{https://www.mdpi.com/article/10.3390/curroncol33040220/s1}{Publisher supplement}.
+\bibitem{versions} MDPI. \emph{Article Version Notes for Current Oncology 33, 220}. \href{https://www.mdpi.com/1718-7729/33/4/220/notes}{Publisher version history}.
+\end{thebibliography}
+\end{document}

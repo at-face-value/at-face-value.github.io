@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-083}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-083/}
+\begin{document}
+\AFVTitle{Benefit switching values in Uganda's Agriculture Cluster Development Project appraisal}
+\AFVAbstract{The World Bank's completion report for Uganda's Agriculture Cluster Development Project lists benefit reductions of 16.00\% and 22.80\% as switching values under low and high carbon prices. Applying those reductions to all benefits in Table~9 gives positive economic net present values of US\$159.99 million and US\$148.64 million. Holding costs fixed, the printed present values imply break-even benefit reductions of 66.94\% and 68.25\%. The reported cost-side switching values and the no-carbon benefit switching value reproduce to the precision of the table.}
+
+\AFVSection{Definition and published values}
+Annex~4 of the World Bank's December 2024 completion report ICR00126 evaluates Uganda's Agriculture Cluster Development Project over 20 years with a 6\% social discount rate. Paragraph~50 describes a benefit switching value as the change in all benefits that makes economic net present value (ENPV) zero. Table~6 reports the case without carbon mitigation. Table~9 adds monetised climate benefits under low and high shadow prices of carbon. The benefit present values are US\$301.07 million, US\$314.07 million and US\$327.04 million, respectively, with costs of US\$103.83 million in each case. \cite{icr}
+
+\AFVSection{Break-even calculation}
+With benefit present value \(B\) and cost present value \(C\), the reduction \(d\) that gives zero ENPV solves \(B(1-d)=C\). Thus \(d=1-C/B\). The cost increase required to break even with unchanged benefits is \(B/C-1\). These calculations use the same discount rate and stream coverage as the reported present values. The magnitude of each published benefit switching value is compared below. \cite{icr}
+
+\begin{center}\small
+\begin{tabular}{p{0.34\linewidth}rrr}
+\toprule
+& No carbon & Low price & High price \\
+\midrule
+Reported benefit reduction & 65.5\% & 16.00\% & 22.80\% \\
+Implied benefit reduction & 65.51\% & 66.94\% & 68.25\% \\
+ENPV at reported cut (US\$m) & 0.04 & 159.99 & 148.64 \\
+Reported cost increase & 190.0\% & 202.5\% & 215.0\% \\
+Implied cost increase & 189.96\% & 202.48\% & 214.98\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Alternative scope and follow-up}
+If reductions applied only to the added carbon benefit, removing it entirely would leave a positive ENPV of US\$197.24 million. Switching at 16.00\% or 22.80\% would require shock bases of about US\$1.314 billion or US\$979 million at the respective reported ENPVs. Each exceeds the corresponding entire benefit present value. No such alternative basis is specified in Table~9. The discrepancy changes the implied sensitivity to benefit reductions and leaves the unshocked ENPVs and cost-side comparisons intact. \cite{icr}
+
+The Independent Evaluation Group's subsequent review discusses the no-carbon economic rate of return of 26.80\%, the 20.70\% estimate for Component~1 alone, and the carbon-inclusive rate range of 24.64--26.36\% reported in the completion report's main text. The review does not revisit the benefit switching values. The rate-of-return figures in that review provide a different metric from the zero-ENPV calculation using Table~9's reported benefit and cost present values. Both public downloads of the completion report contain the switching values checked here. \cite{icr,alt,ieg}
+
+\begin{thebibliography}{3}
+\bibitem{icr} World Bank. \emph{Implementation Completion and Results Report: Agriculture Cluster Development Project (P145037)}. ICR00126, 2 December 2024, Annex~4, pp.~41--44, Tables~6 and~9. \href{https://documents1.worldbank.org/curated/en/099120324155511959/pdf/BOSIB-0ba8f4a1-76f8-45ef-8403-7fb54b40dbe1.pdf}{Official completion report}.
+\bibitem{alt} World Bank. \emph{Implementation Completion and Results Report: Agriculture Cluster Development Project (P145037)}. \href{https://documents1.worldbank.org/curated/en/099120324155511959/pdf/BOSIB10ba8f4a10ef1840317fb54b40dbe1.pdf}{Alternate World Bank PDF}.
+\bibitem{ieg} Independent Evaluation Group. \emph{Implementation Completion Report Review: UG-Agriculture Cluster Develop Project (P145037)}. ICRR0024384, sec.~5, pp.~11--12. \href{https://documents1.worldbank.org/curated/en/099031325103080456/pdf/P145037-e2280352-d83b-4926-a213-904846a99b05.pdf}{Official IEG review}.
+\end{thebibliography}
+\end{document}

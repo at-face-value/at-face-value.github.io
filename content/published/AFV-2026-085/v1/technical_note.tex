@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-085}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-085/}
+\begin{document}
+\AFVTitle{Risk reduction and benefit--cost ratios in the NSW Family Connect and Support evaluation}
+\AFVAbstract{The NSW Family Connect and Support evaluation reports benefit--cost ratios of 1.1--4.9 for successfully meeting clients' needs. Table~8 estimates the number of cases needed to avoid one substantiation by taking the reciprocal of a relative risk reduction. The underlying benchmark regression instead implies an absolute reduction of about 2.5 percentage points, or about 40 children per avoided outcome rather than 5.8. Using the report's three absolute risk reductions and holding its costs and monetised benefit fixed, the ratios range from 0.17 to 0.79. This reconstruction applies to the evaluation's comparison of clients whose needs were met with clients whose needs were unmet.}
+
+\AFVSection{Relative and absolute reductions}
+The October 2024 evaluation compares later substantiated maltreatment among clients who exited Family Connect and Support with their needs met or unmet. Table~6, Panel~D, gives an estimated benchmark absolute reduction of 2.5 percentage points. The pre-program control risk is 14.7\%. The report expresses the reduction relative to that risk as 17.2\% using its underlying estimates. Table~8 then treats 17.2\% as an absolute probability reduction and calculates 5.8 cases per avoided outcome from \(1/0.172\). A reduction of 0.025 in the probability for each eligible child instead corresponds to \(1/0.025=40\) children per avoided outcome. \cite{fcs}
+
+The same distinction applies to the other scenarios. Appendix Table~5 gives absolute model coefficients of 0.019 and 0.037 in magnitude for the most and least conservative scenarios, respectively. These imply about 52.6 and 27.0 children per avoided outcome. Table~8 instead gives 7.8 and 4.3 using relative reductions of 12.8\% and 23.0\%. Multiplying the respective relative reductions by their own baseline risks of 14.7\%, 14.8\% and 16.2\% gives nearly the same absolute reductions as the reported rounded coefficients. \cite{fcs}
+
+\AFVSection{Effect on the published ratios}
+Table~8 assigns A\$66,761 of monetised lifetime benefit to one avoided substantiation, and uses incremental costs of A\$3,143 or A\$7,481 per case. Under the report's case-cost conversion, an absolute reduction of \(d\) assigns \(d\) times the benefit per avoided outcome to each case. The reconstruction retains these values and the report's mapping of child outcomes to case costs. \cite{fcs}
+
+\begin{center}\small
+\begin{tabular}{p{0.28\linewidth}rrrr}
+\toprule
+& \multicolumn{2}{c}{Published BCR} & \multicolumn{2}{c}{Using absolute reductions} \\
+Estimate & Mean cost & Max cost & Mean cost & Max cost\\
+\midrule
+Benchmark & 3.7 & 1.5 & 0.531 & 0.223 \\
+Most conservative & 2.7 & 1.1 & 0.404 & 0.170 \\
+Least conservative & 4.9 & 2.1 & 0.786 & 0.330 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Scope of the comparison}
+Keeping the published valuations and net costs fixed, all six ratios move below one. Under the two net costs the absolute reduction required to break even is 4.71 or 11.21 percentage points. The relative percentages could serve as absolute reductions in a group otherwise certain to experience the outcome. Such an interpretation is incompatible with the report's control risks and its costing of additional successfully served cases. The evaluation also reports other service outcomes which are outside the Table~8 numerator. \cite{fcs}
+
+The analysis compares two groups who received some Family Connect and Support. Needs met is assessed at exit, and the regression comparison adjusts for measured differences. The interpretation of this contrast as the causal effect of making needs met requires assumptions about selection, comparability and services received. The same estimates cannot establish the effect of receiving the program compared with receiving no program. The reconstruction also preserves the evaluation's conversion between child-level outcomes and case-based costs. A program-wide calculation would require a separately justified conversion and estimate of causal impact. \cite{fcs}
+
+\begin{thebibliography}{2}
+\bibitem{fcs} Witbreuk N and Kendall Z. \emph{Family Connect and Support Program Evaluation: Final Report}. Version~3, October 2024. Research Centre for Children and Families, The University of Sydney, and Curijo Pty Ltd, for NSW Department of Communities and Justice. Table~6, Panel~D, Table~8 and Appendix Table~5. \href{https://dcj.nsw.gov.au/documents/service-providers/deliver-services-to-children-and-families/community-and-family-support-program/evaluations/fcs-evaluation-report.pdf}{Official evaluation PDF}.
+\end{thebibliography}
+\end{document}
