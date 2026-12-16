@@ -8663,6 +8663,10 @@
         {
           "type": "doi",
           "value": "10.55981/j.mev.2024.991"
+        },
+        {
+          "type": "openalex",
+          "value": "W4405941409"
         }
       ],
       "provenance": [
@@ -8678,6 +8682,13 @@
           "retrieved_on": "2026-12-16",
           "match": "Registered DOI and bibliographic metadata match the publisher version. The record returned no DOI update relationships.",
           "metadata_policy": "Crossref bibliographic facts and CC0 aggregation. https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/"
+        },
+        {
+          "provider": "OpenAlex",
+          "url": "https://openalex.org/W4405941409",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact primary DOI, normalized title and publication year agree with the publisher and Crossref records.",
+          "metadata_policy": "CC0. https://help.openalex.org/api/"
         }
       ],
       "year": 2024
