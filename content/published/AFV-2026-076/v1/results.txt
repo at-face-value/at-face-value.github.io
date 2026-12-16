@@ -1,0 +1,32 @@
+
+Automotive: annual total-cost fits 36211.885, 70327.250, 98617.560, 116947.188
+Published                            benefit   352,103.88  cost   273,466.72  net    78,637.16  benefit/cost 1.287557
+Base apprentice salary               benefit   266,099.76  cost   273,466.72  net    -7,366.96  benefit/cost 0.973061
+Salary + 12% super + allowances      benefit   294,431.73  cost   273,466.72  net    20,965.01  benefit/cost 1.076664
+Published benefits above base-salary sensitivity: AUD 86,004.12
+
+Electrical: annual total-cost fits 59880.395, 112713.100, 148140.720, 169697.286
+Published                            benefit   516,431.50  cost   425,510.64  net    90,920.86  benefit/cost 1.213675
+Base apprentice salary               benefit   333,867.10  cost   425,510.64  net   -91,643.54  benefit/cost 0.784627
+Salary + 12% super + allowances      benefit   399,941.01  cost   425,510.64  net   -25,569.63  benefit/cost 0.939908
+Published benefits above base-salary sensitivity: AUD 182,564.40
+
+Carpentry: annual total-cost fits 28245.020, 57023.380, 90601.860, 120402.486
+Published                            benefit   316,272.74  cost   240,804.93  net    75,467.81  benefit/cost 1.313398
+Base apprentice salary               benefit   223,893.46  cost   240,804.93  net   -16,911.47  benefit/cost 0.929771
+Salary + 12% super + allowances      benefit   248,360.67  cost   240,804.93  net     7,555.74  benefit/cost 1.031377
+Published benefits above base-salary sensitivity: AUD 92,379.28
+
+GTO Engineering: annual total-cost fits 36142.710, 76008.390, 110978.820, 131515.812
+Published                            benefit   376,045.72  cost   295,344.02  net    80,701.70  benefit/cost 1.273246
+Base apprentice salary               benefit   256,347.44  cost   295,344.02  net   -38,996.58  benefit/cost 0.867962
+Salary + 12% super + allowances      benefit   284,541.13  cost   295,344.02  net   -10,802.89  benefit/cost 0.963423
+Published benefits above base-salary sensitivity: AUD 119,698.28
+
+Business Administration, two years, no subsidy
+Fit using first-year total cost in both years: (Decimal('30111.0120'), Decimal('70259.0280'))
+Using each year's own total cost and table rates: (Decimal('30111.0120'), Decimal('68147.4360'))
+Published                            benefit   100,370.04  cost    98,861.76  net     1,508.28  benefit/cost 1.015256
+Base salary, assumption rates        benefit    46,761.00  cost    98,861.76  net   -52,100.76  benefit/cost 0.472994
+Base salary, table rates             benefit    62,654.80  cost    98,861.76  net   -36,206.96  benefit/cost 0.633762
+Annual total cost, table rates       benefit    98,258.45  cost    98,861.76  net      -603.31  benefit/cost 0.993897

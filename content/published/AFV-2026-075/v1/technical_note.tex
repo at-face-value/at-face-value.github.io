@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-075}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-075/}
+\begin{document}
+\AFVTitle{Benefit present values in the Together Home Program evaluation}
+\AFVAbstract{The October 2025 Together Home Program evaluation reports four-year benefit present values of A\$6.870 million and A\$1.209 million for its upper and lower estimates. The annual costs in the published tables reproduce their reported present values at 5\% with end-of-year discounting. Applying that same calculation to the displayed public sector offsets, client wellbeing and wider societal wellbeing gives A\$8.249 million and A\$1.815 million, respectively. Relative to the reported cost of wrap-around support, these annual schedules imply benefit--cost ratios of 0.207 and 0.046, compared with the report's 0.17 and 0.03. Both ratios remain below one, and the evaluation does not monetise the benefit of being housed.}
+
+\AFVSection{Published estimates and cash flows}
+The Australian Housing and Urban Research Institute (AHURI) evaluated the Together Home Program for the NSW Department of Communities and Justice. Its cost--benefit analysis compares housed program clients with housed clients receiving standard support. Table~25 uses individually significant coefficients from the event study and Table~26 uses results based on an omnibus test. Both tables show annual public sector cost offsets, client wellbeing benefits and wider societal wellbeing effects from FY2020/21 through FY2023/24 for the respective estimates. Section~3.3 specifies a 5\% social discount rate and expresses amounts in FY2022/23 prices. Table~13 reports the same summary cost, benefit and ratio figures. \cite{ahuri}
+
+The sum of the three benefit rows in Table~25 is \(-\mathrm{A}\$791{,}461\), A\$1,116,509, A\$4,737,591 and A\$4,737,591 across the four years. In Table~26 the corresponding sums are \(-\mathrm{A}\$373{,}795\), A\$149,607, A\$1,206,823 and A\$1,206,823. Using annual end-of-year discounting, the four values are divided by \(1.05^1\) through \(1.05^4\) before summing. This reproduces the reported A\$39.808 million support cost and A\$74.073 million total expenditure to within A\$1 in each case. \cite{ahuri}
+
+\begin{center}\small
+\begin{tabular}{p{0.37\linewidth}rrrr}
+\toprule
+& \multicolumn{2}{c}{Upper estimate} & \multicolumn{2}{c}{Lower estimate} \\
+& Reported & Reconstructed & Reported & Reconstructed \\
+\midrule
+Benefit PV (A\$m) & 6.870 & 8.249 & 1.209 & 1.815 \\
+Support cost PV (A\$m) & 39.808 & 39.808 & 39.808 & 39.808 \\
+Support net PV (A\$m) & -32.938 & -31.559 & -38.600 & -37.993 \\
+Support benefit--cost ratio & 0.17 & 0.207 & 0.03 & 0.046 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The benefit present-value differences are A\$1.379 million for the upper estimate and A\$0.606 million for the lower estimate, equivalent to 20\% and 50\% of the corresponding reported values. Using the larger, property-inclusive cost denominator gives reconstructed ratios of 0.111 and 0.025, respectively, compared with reported values of 0.09 and 0.02. \cite{ahuri}
+
+\newpage
+\AFVSection{Timing, benefit coverage and interpretation}
+Changing the discount date cannot reconcile the two published benefit totals on a common basis. At 5\%, the implied timing of the FY2020/21 flow would need to be about 4.75 or 9.33 annual periods after the valuation date for the upper and lower estimates, respectively. The cost present values use one period. Beginning- or mid-year timing at 5\% would increase both benefit present values. Applying 3\% or 7\% with beginning-, mid- or end-of-year timing also fails to match either reported value using all four years. NSW Treasury's ex-post guidance specifies a common base year and a 5\% real central rate. \cite{ahuri,treasury}
+
+The report describes FY2023/24 benefits as extrapolated and displays the same annual amounts as in FY2022/23. Omitting the last year would give benefit present values of A\$4.351 million and A\$0.822 million. Holding the first three years fixed, matching the reported totals would require final-year benefits of A\$3.061 million and A\$0.470 million, below the A\$4.738 million and A\$1.207 million shown. The totals also fail to match any combination of entire benefit rows when discounted using the cost timing. The report names alternative extrapolations, excluding the final year, and other sensitivity tests in a separate statistical paper. Its cited publisher link returned a page-not-found response on 16 December 2026. \cite{ahuri,stat,publisher}
+
+The publicly displayed schedules and the reported present values are inconsistent under the discounting that reproduces the costs. The reconstruction identifies the implications of the annual values as printed. The unavailable statistical paper and model inputs limit conclusions about whether the annual schedules, the present values or differences in the calculation scope explain the gap. The comparison leaves both support ratios below one and addresses only the benefits monetised in the evaluation. \cite{ahuri}
+
+\begin{thebibliography}{4}
+\bibitem{ahuri} Brackertz N, Nygaard C, Randall S, Martin D and Alves T. \emph{Together Home Program Evaluation: Final Report}. AHURI Professional Services for NSW Department of Communities and Justice, October 2025, pp.~42, 66 and 68--69, Tables~13, 25 and~26. \href{https://www.ahuri.edu.au/sites/default/files/documents/2026-08/together-home-program-evaluation-final-report.pdf}{Official final report}.
+\bibitem{treasury} NSW Treasury. \emph{Technical Note: Ex-post Cost-Benefit Analysis}. June 2023, p.~5. \href{https://www.treasury.nsw.gov.au/sites/default/files/2023-07/202306_technical-note_ex-post-cba.pdf}{Official technical note}.
+\bibitem{stat} Nygaard C and Randall S. \emph{Together Home Program Evaluation: Economic Assessment Statistical Paper}. AHURI Professional Services for NSW Department of Communities and Justice, 2025. \href{https://www.ahuri.edu.au/research/research-papers/together-home-program-evaluation-statistical-paper}{Publisher link cited in the final report}.
+\bibitem{publisher} Australian Housing and Urban Research Institute. \emph{Together Home Program Evaluation}. \href{https://www.ahuri.edu.au/services/projects/together-home-program}{Project page}.
+\end{thebibliography}
+\end{document}

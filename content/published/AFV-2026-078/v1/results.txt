@@ -1,0 +1,14 @@
+Water capital 2,618.72; observed loss 586.7
+Rounding-aware minimum observed loss 586.600
+Rounding-aware maximum isolated 10% water capital loss 261.874
+Minimum excess beyond upper bound 324.726
+Minimum implied capital PV 5,866.00; minimum unlisted capital PV 3,247.26
+10% of water financial capital 376.979; 10% of combined water and sanitation economic capital 418.781
+Maximum water PV hit if all capital in 2025, assuming 2024 discount origin 240.251
+Transport-only undiscounted 10% capital upper bound 856.018
+Base: town sum-minus-total +0.0; sector sum-minus-total +394.1; water residual if other sectors are preserved 1509.8
+Construction: town sum-minus-total -0.1; sector sum-minus-total -13.3; water residual if other sectors are preserved 1330.5
+O&M: town sum-minus-total +0.0; sector sum-minus-total +354.7; water residual if other sectors are preserved 1485.8
+Benefit: town sum-minus-total -0.1; sector sum-minus-total -92.0; water residual if other sectors are preserved 1155.4
+Delay: town sum-minus-total +0.0; sector sum-minus-total +206.3; water residual if other sectors are preserved 1311.7
+Water loss from residual only, assuming both other sector rows are right: 179.3

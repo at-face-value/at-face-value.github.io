@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-076}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-076/}
+\begin{document}
+\AFVTitle{The productivity valuation base in GAN Australia's apprenticeship examples}
+\AFVAbstract{GAN Australia's 2025 apprenticeship return-on-investment paper describes employer charge-out as twice base apprentice salary multiplied by apprentice productivity. In its four trade examples, all 16 annual charge-out values instead agree with twice total employer cost multiplied by productivity, within the precision of the published amounts. Applying the stated base-salary method while retaining the published costs, rates and subsidies changes the employer benefit--cost ratios from 1.21--1.31 to 0.78--0.97. The two-year Business Administration example has additional inconsistencies in the productivity rates and the second-year cost base. These findings concern the worked examples and the sensitivity of their results to the valuation basis.}
+
+\AFVSection{Written method and tabulated charge-outs}
+GAN Australia's discussion paper models employer costs, charge-out income and government subsidies for four trade apprenticeships and a business administration traineeship. Page~9 states that the trade charge-out values equal the apprentice's base salary doubled and multiplied by productivity of 25\%, 50\%, 75\% and 90\% in years one through four. The assumption tables for Automotive, Electrical, Carpentry and Group Training Organisation (GTO) Engineering repeat the salary basis (pp.~11, 14, 17 and 20). The employer tables list salary separately from supervision, accredited training, equipment and superannuation (pp.~12, 15, 18 and 21). \cite{gan}
+
+The Automotive example's first year has base salary of A\$44,445.44 and total employer costs of A\$72,423.77. Multiplying the base salary by \(2\times0.25\) gives A\$22,222.72. The displayed charge-out value, A\$36,211.89, matches the calculation using total employer costs. The same total-cost calculation fits all 16 trade-year values to within 1.2 cents using the displayed inputs. The live Automotive example repeats the written salary assumption and the published amounts. \cite{gan,auto}
+
+\AFVSection{Employer results under the stated salary basis}
+The table adds the published employer subsidy amounts to charge-out and divides total employer benefits by total employer costs. A ratio of one means employer benefits equal costs under those assumptions. Applying the base-salary rule with published costs, rates and subsidies produces employer losses in the four examples. \cite{gan}
+
+\begin{center}\small
+\begin{tabular}{p{0.25\linewidth}rrrr}
+\toprule
+& \multicolumn{2}{c}{Published} & \multicolumn{2}{c}{Base-salary calculation} \\
+Apprenticeship & Ratio & Net (A\$k) & Ratio & Net (A\$k) \\
+\midrule
+Automotive & 1.288 & 78.637 & 0.973 & -7.367 \\
+Electrical & 1.214 & 90.921 & 0.785 & -91.644 \\
+Carpentry & 1.313 & 75.468 & 0.930 & -16.911 \\
+GTO Engineering & 1.273 & 80.702 & 0.868 & -38.997 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Alternative cost base and traineeship rates}
+A charge-out price can include overhead. The paper's general discussion (p.~6) describes wages and entitlements, while p.~9 specifically describes base salary. Including 12\% superannuation and the separately listed Electrical allowances in the salary calculation gives ratios of 1.077 for Automotive, 0.940 for Electrical, 1.031 for Carpentry and 0.963 for GTO Engineering. This restores positive net benefits in two examples and still falls short of the published charge-out amounts in each. The arithmetic fit identifies the cost base consistent with the trade tables. The paper does not explain whether it intended to include all employer costs in the valuation. \cite{gan}
+
+Business Administration is a two-year traineeship with no employer subsidy. Its assumptions table on p.~23 gives productivity rates of 25\% and 50\%, while the cost--benefit table on p.~24 gives 30\% and 70\%. Both published charge-out amounts match the table's rates applied to twice the first-year total cost of A\$50,185.02, including in year two when the data list total costs of A\$48,676.74. The live Business Administration example retains both rate pairs and the same published charge-outs. \cite{gan,business}
+
+Applying the table rates to each year's own total cost gives a benefit--cost ratio of 0.994, compared with 1.015 as published. Applying twice the annual base salary instead gives 0.473 with the assumptions-table rates and 0.634 with the data-table rates. These calculations use the same reported costs of A\$98,861.76. The published examples are sensitive to both the charge-out base and the traineeship's productivity assumptions. The examples do not establish an empirical employer return under any one of these rules. \cite{gan,business}
+
+\begin{thebibliography}{3}
+\bibitem{gan} GAN Australia. \emph{The Return on Investment in Supporting Australian Apprenticeships}. Discussion paper, 2025, pp.~6, 9, 11--12, 14--15, 17--18, 20--21 and 23--24. \href{https://gan-australia.org/wp-content/uploads/sites/10/2025/10/The-ROI-in-Supporting-Australian-Apprenticeships-Sept2025.pdf}{Official discussion paper}. \href{https://gan-australia.org/roi/}{Project page}.
+\bibitem{auto} GAN Australia. \emph{Automotive Apprentice}. \href{https://gan-australia.org/roi-automotive/}{Online example}.
+\bibitem{business} GAN Australia. \emph{Business Administration Trainee}. \href{https://gan-australia.org/roi-business/}{Online example}.
+\end{thebibliography}
+\end{document}

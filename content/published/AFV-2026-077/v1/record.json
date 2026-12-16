@@ -1,0 +1,25 @@
+{
+  "title": "Sensitivity net present values in the ADB Uzbekistan water management appraisal",
+  "work": "Asian Development Bank, Climate-Smart Water Management Improvement Project 54272-001, economic Annex 3 pp. 4–5, Tables 1–2.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The sensitivity table reports US$0.281 million NPV for a 10% capital cost increase and a 10% decrease in benefits, and paragraph 14 also describes a combination including higher O&M.",
+  "reported_result": "The displayed annual streams reproduce the base NPV and IRR within printed precision. The standalone sensitivity NPVs do not reproduce from isolated 10% shocks to those streams.",
+  "reconstruction": "Adding the two printed one-factor changes implies US$0.871 million NPV. Including the printed O&M change conditionally implies negative US$0.943 million, whereas applying all three shocks directly to the annual streams gives positive US$0.829 million.",
+  "scope": "Separate printed sensitivities and disclosed annual streams support different reconstructions of the labelled combination.",
+  "implications": "The cash-flow table supports the base result. The summary does not establish the stated robustness claim for an unambiguously defined combined shock.",
+  "limitations": "The historical model and details of any interacting or differently scoped scenarios are unavailable, so the intended joint NPV and threshold outcome remain unresolved.",
+  "sources": [
+    {
+      "label": "ADB economic analysis",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/54272-001-ea.pdf"
+    },
+    {
+      "label": "Official report record",
+      "url": "https://www.adb.org/projects/documents/uzb-54272-001-rrp"
+    }
+  ],
+  "id": "AFV-2026-077",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

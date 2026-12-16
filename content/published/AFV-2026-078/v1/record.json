@@ -1,0 +1,25 @@
+{
+  "title": "Water-supply sensitivity and sector net present values in the ADB Sikkim appraisal",
+  "work": "Asian Development Bank, Sikkim Integrated Urban Development Project 57230-001, economic Annex 3(i), Tables 2 and 4.",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table 4 reports water-supply NPV falling by ₹586.7 million under a 10% construction cost increase.",
+  "reported_result": "Table 2 lists ₹2,618.72 million of water-supply economic capital. The five water and urban transport NPV cells in Table 4 are identical.",
+  "reconstruction": "If the stated input alone increased, the NPV decline could not exceed approximately ₹261.874 million even before positive discounting. The three sector baseline NPVs sum to ₹4,049.2 million, while the seven towns reproduce the ₹3,655.1 million project total.",
+  "scope": "The water bound is conditional on the disclosed cost scope and a single proportional cost shock. The sector comparison retains potential shared costs and non-additive scope.",
+  "implications": "The published sector sensitivity cannot be recovered under the simple stated shock. No unique corrected sector estimate or changed project-level decision is established.",
+  "limitations": "The workbook and sector scope allocation are unavailable. Differently scoped or jointly changed inputs could affect the interpretation.",
+  "sources": [
+    {
+      "label": "ADB economic analysis",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/57230-001-ea.pdf"
+    },
+    {
+      "label": "Official report record",
+      "url": "https://www.adb.org/projects/documents/ind-57230-001-rrp"
+    }
+  ],
+  "id": "AFV-2026-078",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

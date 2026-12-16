@@ -1,0 +1,18 @@
+NPV from printed net flows: 19251.110375; EIRR 11.413170%
+Component PVs: cap 70452.968001, O&M 12024.287815, benefit 101726.238770
+Base: NPV 19248.982955, EIRR 11.412915%, including display rounding <= 25.322; reported 19,251; gap -2.017
+Case 1: NPV 12203.686155, EIRR 10.437074%, including display rounding <= 25.819; reported 11,594; gap +609.686
+Case 2: NPV 18046.554173, EIRR 11.269838%, including display rounding <= 25.819; reported 17,437; gap +609.554
+Case 3 if only incremental water consumption benefits change: 9441.450039
+Case 3: NPV 9076.359078, EIRR 10.184143%, including display rounding <= 23.833; reported 8,528; gap +548.359
+Case 4, printed two changes: NPV 2031.062278, EIRR 9.248811%, including display rounding <= 24.330; reported 281; gap +1750.062
+Case 4, all three changes in paragraph 14: NPV 828.633496, EIRR 9.101891%, including display rounding <= 24.826
+Joint NPV implied by published individual stress cases: two 871, three -943
+Half-unit display bound on two-shock interaction residual: +/-2.0
+Percent of actual discounted O&M implied by joint adjustment: 4.906736%
+Implied 10% shock bases (capital, O&M, benefits): 76570, 18140, 107230
+Printed net flows at time 0, or at time 1 omitting the last operating row: 20983.710, 17343.493
+Two shocks, time offset 0, keep final row False: 365.574
+Two shocks, time offset 0, keep final row True: 2213.858
+Two shocks, time offset 1, keep final row False: 335.389
+Two shocks, time offset 1, keep final row True: 2031.062

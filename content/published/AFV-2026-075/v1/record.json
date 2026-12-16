@@ -1,0 +1,25 @@
+{
+  "title": "Benefit present values in the Together Home Program evaluation",
+  "work": "AHURI, Together Home Program Evaluation: Final Report, October 2025, Tables 25–26 and associated Results.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The evaluation reports four-year benefit present values of A$6.870 million and A$1.209 million under upper and lower benefit estimates.",
+  "reported_result": "The printed annual schedules report public sector offsets, client wellbeing and wider societal wellbeing. The cost schedules reproduce their published present values at 5% with end-of-year discounting.",
+  "reconstruction": "Applying the cost-reproducing discount convention to the printed benefit streams gives A$8.249 million and A$1.815 million. Wrap-around support BCRs are 0.207 and 0.046 versus reported 0.17 and 0.03.",
+  "scope": "The result checks two displayed four-year schedules and the discount convention evidenced by the accompanying cost calculations.",
+  "implications": "The reconstructed benefit levels differ materially and both benefit–cost ratios remain below one. Housing benefits were unmonetised in the evaluation.",
+  "limitations": "The cited statistical paper was unavailable and a different undisclosed benefit adjustment cannot be ruled out. The check does not identify a unique corrected economic model.",
+  "sources": [
+    {
+      "label": "AHURI final report",
+      "url": "https://www.ahuri.edu.au/sites/default/files/documents/2026-08/together-home-program-evaluation-final-report.pdf"
+    },
+    {
+      "label": "AHURI project page",
+      "url": "https://www.ahuri.edu.au/services/projects/together-home-program"
+    }
+  ],
+  "id": "AFV-2026-075",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

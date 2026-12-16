@@ -1,0 +1,50 @@
+Support cost PV: AUD 39,808,331.50 (published 39,808,331)
+Total cost PV: AUD 74,073,011.93 (published 74,073,012)
+
+Upper estimates
+Annual totals: [-791461, 1116509, 4737591, 4737591]; undiscounted total AUD 9,800,230
+Published PV 6,869,958; reconstructed PV 8,249,071.27; difference 1,379,113.27 (20.07%)
+Implied first period at 5%: 4.749580
+Without FY2023/24: 4,351,443.43; 2023/24 required to yield published PV: 3,061,270.20; disclosed 2023/24 4,737,591
+Cost 39,808,331; reconstructed BCR 0.207220; NPV -31,559,259.73; published-input BCR 0.172576
+Cost 74,073,012; reconstructed BCR 0.111364; NPV -65,823,940.73; published-input BCR 0.092746
+All rows, rate 3%, first period 0: 9,093,729.11
+All rows, rate 3%, first period 0.5: 8,960,317.54
+All rows, rate 3%, first period 1: 8,828,863.21
+All rows, rate 5%, first period 0: 8,661,524.83
+All rows, rate 5%, first period 0.5: 8,452,782.71
+All rows, rate 5%, first period 1: 8,249,071.27
+All rows, rate 7%, first period 0: 8,257,286.29
+All rows, rate 7%, first period 0.5: 7,982,619.96
+All rows, rate 7%, first period 1: 7,717,089.99
+5%, years 1–4, public: 1,506,919.14
+5%, years 1–4, client: 5,482,424.13
+5%, years 1–4, wider: 1,259,728.00
+5%, years 1–4, public+client: 6,989,343.26
+5%, years 1–4, public+wider: 2,766,647.14
+5%, years 1–4, client+wider: 6,742,152.13
+Closest tested subset/timing: 6,908,650.10 (client+wider, 5%, first period 0.5, 4 years); difference 38,692.10
+
+Lower estimates
+Annual totals: [-373795, 149607, 1206823, 1206823]; undiscounted total AUD 2,189,458
+Published PV 1,208,623; reconstructed PV 1,815,058.07; difference 606,435.07 (50.18%)
+Implied first period at 5%: 9.334380
+Without FY2023/24: 822,201.80; 2023/24 required to yield published PV: 469,697.38; disclosed 2023/24 1,206,823
+Cost 39,808,331; reconstructed BCR 0.045595; NPV -37,993,272.93; published-input BCR 0.030361
+Cost 74,073,012; reconstructed BCR 0.024504; NPV -72,257,953.93; published-input BCR 0.016317
+All rows, rate 3%, first period 0: 2,013,414.94
+All rows, rate 3%, first period 0.5: 1,983,876.69
+All rows, rate 3%, first period 1: 1,954,771.79
+All rows, rate 5%, first period 0: 1,905,810.98
+All rows, rate 5%, first period 0.5: 1,859,881.07
+All rows, rate 5%, first period 1: 1,815,058.07
+All rows, rate 7%, first period 0: 1,805,237.63
+All rows, rate 7%, first period 0.5: 1,745,189.08
+All rows, rate 7%, first period 1: 1,687,137.97
+5%, years 1–4, public: -924,139.87
+5%, years 1–4, client: 1,911,145.03
+5%, years 1–4, wider: 828,052.91
+5%, years 1–4, public+client: 987,005.16
+5%, years 1–4, public+wider: -96,086.96
+5%, years 1–4, client+wider: 2,739,197.95
+Closest tested subset/timing: 1,216,019.89 (client, 7%, first period 0, 3 years); difference 7,396.89

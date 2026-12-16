@@ -1,0 +1,21 @@
+{
+  "title": "The productivity valuation base in GAN Australia's apprenticeship examples",
+  "work": "GAN Australia, The Return on Investment in Supporting Australian Apprenticeships, September 2025, methodology and trade examples.",
+  "outcome": "method_discrepancy",
+  "claim": "The report describes apprentice charge-out as twice base apprentice salary times productivity.",
+  "reported_result": "All 16 annual charge-out values across the four trade examples reproduce using twice total employer cost times productivity instead. The two-year Business Administration example has a distinct rate and timing inconsistency.",
+  "reconstruction": "With the printed rates, cost amounts and subsidies fixed, applying the stated base-salary method gives four trade employer BCRs of 0.78–0.97 rather than 1.21–1.31.",
+  "scope": "The comparison concerns the distinction between the documented valuation rule and the arithmetic established by the worked examples.",
+  "implications": "Each of the four trade examples crosses employer break-even under the base-salary scenario. A broader pay base changes some classifications and the appropriate empirical charge-out rate remains open.",
+  "limitations": "The cost and performance inputs remain those of the published examples. The note does not estimate realised employer returns or an economy-wide effect.",
+  "sources": [
+    {
+      "label": "GAN Australia report",
+      "url": "https://gan-australia.org/wp-content/uploads/sites/10/2025/10/The-ROI-in-Supporting-Australian-Apprenticeships-Sept2025.pdf"
+    }
+  ],
+  "id": "AFV-2026-076",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

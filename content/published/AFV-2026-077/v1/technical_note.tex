@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-077}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-077/}
+\begin{document}
+\AFVTitle{Sensitivity net present values in the ADB Uzbekistan water management appraisal}
+\AFVAbstract{The Asian Development Bank's economic analysis for Uzbekistan's Climate-Smart Water Management Improvement Project reports a base-case economic internal rate of return of 11.41\% and net present value of US\$19.251 million. Both reproduce from the displayed annual net flows. Applying the individual capital, operation and maintenance, and benefit changes to the displayed components gives sensitivity net present values about US\$0.55--0.61 million above the published values. Combining the effects of the two published individual shocks named in Case 4 gives US\$0.871 million instead of US\$0.281 million. The surrounding text names an additional cost shock. The published information does not establish the actual joint scenario or a revised project decision.}
+
+\AFVSection{Reconstruction from annual flows}
+The January 2025 appraisal's economic analysis (Annex~3, Tables~1--2, p.~5) lists annual costs and benefits for 2024--2049 in thousands of US dollars. Discounting the printed net flows at 9\%, with the first row at period one, gives a net present value (NPV) of 19,251.110 and an economic internal rate of return of 11.413\%. The displayed component flows give a base NPV of 19,248.983, compatible with separate rounding of the table cells. \cite{adb}
+
+Applying the stated percentage changes to the respective displayed components and holding other flows fixed gives the following results. All values are thousands of US dollars.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Scenario & Published NPV & From Table 1 \\
+\midrule
+Capital cost up 10\% & 11,594 & 12,203.686 \\
+Operation and maintenance up 10\% & 17,437 & 18,046.554 \\
+Benefits down 10\% & 8,528 & 9,076.359 \\
+Capital up and benefits down (Case 4) & 281 & 2,031.062 \\
+\bottomrule
+\end{tabular}
+\end{center}
+A conservative bound that allows every underlying component and the reported NPV to vary by half its displayed unit is below 26 thousand US dollars for each row.
+
+\AFVSection{Joint scenario and interpretation}
+The two changes in the Case~4 row imply an NPV of \(11{,}594+8{,}528-19{,}251=871\) if the individual effects are additive. The 590 gap from the reported 281 exceeds the two-unit joint rounding bound. Paragraph~14 instead describes a three-shock scenario that would also increase operation and maintenance costs. Adding the third published individual effect gives \(-943\), while applying all three stated changes to the available annual components gives \(+828.633\). A different cost base or interaction could account for part of the difference. The publicly displayed flows and labels leave the historical scenario unresolved. The base-case result and the project decision are distinct from this sensitivity reporting issue. \cite{adb}
+
+\begin{thebibliography}{1}
+\bibitem{adb} Asian Development Bank. \emph{Climate-Smart Water Management Improvement Project: Economic Analysis}. Annex 3 to RRP UZB 54272-001. January 2025. \href{https://www.adb.org/sites/default/files/linked-documents/54272-001-ea.pdf}{Official annex PDF}, pp.~4--5.
+\end{thebibliography}
+\end{document}
