@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 import discovery
 
 
-DESCRIPTION = "Classifications describe the scoped published checks. Counts describe the records in this collection."
+DESCRIPTION = "Classifications describe the scoped published checks. Counts describe the records selected by At Face Value."
 
 
 def esc(value):
@@ -62,7 +62,7 @@ def catalogue(facets, assignments, current):
 
 
 def work_label(identifier):
-    names = {"doi": "DOI", "pmid": "PMID", "isbn": "ISBN", "report-number": "Report number"}
+    names = {"doi": "DOI", "pmid": "PMID", "isbn": "ISBN", "openalex": "OpenAlex", "report-number": "Report number"}
     kind = identifier["type"]
     return f'{names.get(kind, kind.replace("-", " ").capitalize())} {identifier["value"]}'
 

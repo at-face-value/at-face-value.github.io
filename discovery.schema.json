@@ -166,7 +166,9 @@
             "type": "object",
             "required": ["type", "value"],
             "additionalProperties": false,
-            "properties": {"type": {"$ref": "#/$defs/slug"}, "value": {"$ref": "#/$defs/text"}}
+            "properties": {"type": {"$ref": "#/$defs/slug"}, "value": {"$ref": "#/$defs/text"}},
+            "if": {"properties": {"type": {"const": "openalex"}}},
+            "then": {"properties": {"value": {"pattern": "^W[1-9][0-9]*$"}}}
           }
         },
         "organization": {"$ref": "#/$defs/text"},

@@ -18,6 +18,7 @@ UPDATE_KINDS = {
 }
 SLUG = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
 DOI = re.compile(r"10\.\d{4,9}/\S+", re.IGNORECASE)
+OPENALEX_WORK = re.compile(r"W[1-9][0-9]*")
 SOURCE_ROLES = {"audited", "alternate", "corroborating", "index", "supplement"}
 
 
@@ -108,6 +109,7 @@ def load_works(data, versions, validate_text, validate_links):
     if not isinstance(data["works"], dict) or not isinstance(data["cases"], dict):
         raise ValueError("Expected audited works keyed to stable slugs")
     known_dois = set()
+    known_openalex = set()
     for slug, work in data["works"].items():
         if not SLUG.fullmatch(slug):
             raise ValueError("Invalid audited work slug")
@@ -142,6 +144,10 @@ def load_works(data, versions, validate_text, validate_links):
                 if not DOI.fullmatch(value) or value.casefold() in known_dois:
                     raise ValueError(f"Invalid or repeated DOI: {slug}")
                 known_dois.add(value.casefold())
+            if kind == "openalex":
+                if not OPENALEX_WORK.fullmatch(value) or value in known_openalex:
+                    raise ValueError(f"Invalid or repeated OpenAlex work ID: {slug}")
+                known_openalex.add(value)
     linked = set()
     for key, sources in data["cases"].items():
         if key not in versions or not isinstance(sources, list):

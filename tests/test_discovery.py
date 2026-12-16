@@ -99,6 +99,22 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Expected discovery fields"):
             self.load()
 
+    def test_openalex_work_ids_are_valid_and_unique(self):
+        data = self.work_data()
+        work = data["works"]["verified-work"]
+        for invalid in ("A123", "W0", "https://openalex.org/W123"):
+            work["identifiers"] = [{"type": "openalex", "value": invalid}]
+            self.write("works.json", data)
+            with self.assertRaisesRegex(ValueError, "Invalid or repeated OpenAlex work ID"):
+                self.load()
+        work["identifiers"] = [{"type": "openalex", "value": "W123"}]
+        self.write("works.json", data)
+        self.assertEqual(self.load()["work_data"], data)
+        data["works"]["duplicate"] = dict(work)
+        self.write("works.json", data)
+        with self.assertRaisesRegex(ValueError, "Invalid or repeated OpenAlex work ID"):
+            self.load()
+
     def test_updates_use_the_report_edition_specific_to_the_case(self):
         for record in self.records["AFV-2026-001"]:
             record.update(title="Verification", release_date="2026-12-16", scope="Checked scope")

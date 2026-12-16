@@ -34,7 +34,7 @@ After changing presentation or navigation, build and check the complete site:
 
 The last command is a local Chromium smoke test (Node.js with built-in WebSocket support, Chrome or Edge; set CHROME_PATH if needed). It tests desktop/tablet/mobile widths, system and manual themes, search and version history using the built public corpus. Optional --screenshots DIRECTORY saves visual inspection images. CI checks generated HTML, internal links, assets, anchors, metadata and sitemap consistency before deploying.
 
-After deployment, run `node tests/browser_check.mjs --base-url https://at-face-value.github.io/` to exercise the same reader flows against the public site.
+After deployment, run `node tests/browser_check.mjs --base-url https://at-face-value.github.io/ --expect-taxonomy` to exercise the same reader flows and check the public taxonomy.
 
 ## Discovery data
 

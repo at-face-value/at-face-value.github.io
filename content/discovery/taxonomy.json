@@ -1,0 +1,2921 @@
+{
+  "schema_version": 1,
+  "dataset_date": "2026-12-16",
+  "codebook_version": "1.1.0",
+  "facets": {
+    "topic": [
+      {
+        "id": "oncology",
+        "label": "Cancer and oncology",
+        "synonyms": [
+          "cancer",
+          "oncology",
+          "oncological",
+          "neoplasm",
+          "radiotherapy"
+        ]
+      },
+      {
+        "id": "cardio",
+        "label": "Cardiovascular health",
+        "synonyms": [
+          "cardiovascular",
+          "cardiac",
+          "heart failure",
+          "cardiology"
+        ]
+      },
+      {
+        "id": "respiratory",
+        "label": "Respiratory health",
+        "synonyms": [
+          "respiratory",
+          "COPD",
+          "asthma"
+        ]
+      },
+      {
+        "id": "infection",
+        "label": "Infection and immunisation",
+        "synonyms": [
+          "infection",
+          "vaccine",
+          "vaccination",
+          "immunisation",
+          "tuberculosis"
+        ]
+      },
+      {
+        "id": "mental",
+        "label": "Mental health and substance use",
+        "synonyms": [
+          "mental health",
+          "addiction",
+          "substance use",
+          "suicide prevention"
+        ]
+      },
+      {
+        "id": "screening",
+        "label": "Screening and diagnosis",
+        "synonyms": [
+          "diagnostic",
+          "screening"
+        ]
+      },
+      {
+        "id": "health-other",
+        "label": "Other health and care",
+        "synonyms": [
+          "healthcare",
+          "health care"
+        ]
+      },
+      {
+        "id": "education",
+        "label": "Education and training",
+        "synonyms": [
+          "education",
+          "school",
+          "classroom",
+          "apprenticeship",
+          "educational"
+        ]
+      },
+      {
+        "id": "employment",
+        "label": "Employment and labour",
+        "synonyms": [
+          "employment",
+          "labour",
+          "job placement"
+        ]
+      },
+      {
+        "id": "social",
+        "label": "Social services and housing",
+        "synonyms": [
+          "housing",
+          "homelessness",
+          "family support",
+          "social services"
+        ]
+      },
+      {
+        "id": "justice",
+        "label": "Justice and public safety",
+        "synonyms": [
+          "justice",
+          "corrections",
+          "sentencing",
+          "reoffending",
+          "offending"
+        ]
+      },
+      {
+        "id": "transport",
+        "label": "Transport and mobility",
+        "synonyms": [
+          "transport",
+          "transit",
+          "road",
+          "rail",
+          "bridge",
+          "mobility"
+        ]
+      },
+      {
+        "id": "water",
+        "label": "Water, sanitation and floods",
+        "synonyms": [
+          "water",
+          "sanitation",
+          "flooding",
+          "wastewater",
+          "flood"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Environment, climate and energy",
+        "synonyms": [
+          "climate",
+          "environmental",
+          "emissions",
+          "energy",
+          "conservation"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "label": "Infrastructure and connectivity",
+        "synonyms": [
+          "broadband",
+          "infrastructure",
+          "connectivity",
+          "building retrofit"
+        ]
+      },
+      {
+        "id": "other",
+        "label": "Other sectors"
+      },
+      {
+        "id": "unknown",
+        "label": "Topic unclear"
+      }
+    ],
+    "evaluation": [
+      {
+        "id": "cua",
+        "label": "Cost–utility"
+      },
+      {
+        "id": "cea",
+        "label": "Cost-effectiveness"
+      },
+      {
+        "id": "cba",
+        "label": "Cost–benefit"
+      },
+      {
+        "id": "bia",
+        "label": "Budget impact"
+      },
+      {
+        "id": "roi",
+        "label": "Return on investment"
+      },
+      {
+        "id": "sroi",
+        "label": "Social return on investment"
+      },
+      {
+        "id": "cost",
+        "label": "Cost analysis"
+      },
+      {
+        "id": "cca",
+        "label": "Cost-consequence"
+      },
+      {
+        "id": "unknown",
+        "label": "Evaluation type unclear"
+      }
+    ],
+    "mechanism": [
+      {
+        "id": "report",
+        "label": "Reporting and source transfer"
+      },
+      {
+        "id": "input",
+        "label": "Model inputs and parameters"
+      },
+      {
+        "id": "scope",
+        "label": "Scope and accounting boundaries"
+      },
+      {
+        "id": "scale",
+        "label": "Units, currency and signs"
+      },
+      {
+        "id": "time",
+        "label": "Timing and discounting"
+      },
+      {
+        "id": "incremental",
+        "label": "Comparators and incremental analysis"
+      },
+      {
+        "id": "uncertainty",
+        "label": "Uncertainty and sensitivity"
+      },
+      {
+        "id": "model",
+        "label": "Model structure and assumptions"
+      },
+      {
+        "id": "calculation",
+        "label": "Arithmetic and reconciliation"
+      },
+      {
+        "id": "unknown",
+        "label": "Mechanism unclear"
+      }
+    ],
+    "context": [
+      {
+        "id": "deterministic",
+        "label": "Deterministic and fixed inputs"
+      },
+      {
+        "id": "probabilistic",
+        "label": "Probabilistic and simulation"
+      },
+      {
+        "id": "statistical",
+        "label": "Statistical estimation"
+      },
+      {
+        "id": "scenario",
+        "label": "Scenario and sensitivity"
+      },
+      {
+        "id": "unknown",
+        "label": "Analysis context unclear"
+      }
+    ]
+  },
+  "cases": {
+    "AFV-2026-001/v2": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "statistical"
+      ]
+    },
+    "AFV-2026-002/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input",
+        "time",
+        "calculation",
+        "report"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-003/v1": {
+      "topic": [
+        "screening",
+        "oncology"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope",
+        "report"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-004/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-005/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-006/v1": {
+      "topic": [
+        "mental",
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-007/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-008/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-009/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-011/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "unknown"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-013/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-023/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-024/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-025/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-026/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "model"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-027/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-028/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-029/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-030/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-031/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-032/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-033/v1": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-034/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-035/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-036/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-037/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-038/v1": {
+      "topic": [
+        "water",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-039/v1": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-040/v1": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-041/v1": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-042/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-043/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-044/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-045/v1": {
+      "topic": [
+        "infrastructure"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-046/v1": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-047/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-048/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-049/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-050/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-051/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-052/v1": {
+      "topic": [
+        "social",
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-053/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-054/v1": {
+      "topic": [
+        "screening",
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-055/v1": {
+      "topic": [
+        "mental",
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report",
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-056/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-057/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "model"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-058/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-059/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-060/v1": {
+      "topic": [
+        "screening",
+        "cardio"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-061/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-062/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-063/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-064/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-065/v1": {
+      "topic": [
+        "cardio",
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-066/v1": {
+      "topic": [
+        "water",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-067/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-068/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-069/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-070/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time",
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-071/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-072/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-073/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-074/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-075/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-076/v1": {
+      "topic": [
+        "education",
+        "employment"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-077/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-078/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty",
+        "calculation"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-079/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-080/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-081/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-082/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-083/v1": {
+      "topic": [
+        "other",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-084/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-085/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-086/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-087/v1": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-088/v2": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-089/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-090/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-091/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-092/v1": {
+      "topic": [
+        "respiratory"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report",
+        "incremental"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-093/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-094/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-095/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-096/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-097/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia",
+        "cua"
+      ],
+      "mechanism": [
+        "scope",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-098/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-099/v1": {
+      "topic": [
+        "screening",
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "model",
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-100/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-101/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-102/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-103/v1": {
+      "topic": [
+        "respiratory"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-104/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-105/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "report",
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-106/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-107/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input",
+        "model"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-108/v1": {
+      "topic": [
+        "respiratory"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-109/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-110/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-111/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-112/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "unknown"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-113/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua",
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "probabilistic",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-114/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation",
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-115/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope",
+        "report"
+      ],
+      "context": [
+        "probabilistic",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-116/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-117/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-118/v1": {
+      "topic": [
+        "education",
+        "employment"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-119/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-120/v1": {
+      "topic": [
+        "health-other",
+        "environment"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-121/v1": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-122/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope",
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-123/v1": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-124/v1": {
+      "topic": [
+        "social",
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-125/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-126/v1": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-127/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-128/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-129/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-131/v1": {
+      "topic": [
+        "environment",
+        "other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report",
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-132/v1": {
+      "topic": [
+        "other",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-133/v1": {
+      "topic": [
+        "other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-134/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-135/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-137/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "model"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-138/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-140/v1": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-141/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-142/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-143/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "time",
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-145/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-146/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-148/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-149/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-150/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua",
+        "cea"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-151/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-152/v1": {
+      "topic": [
+        "infection",
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-153/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-154/v1": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-155/v1": {
+      "topic": [
+        "screening",
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation",
+        "incremental"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-156/v1": {
+      "topic": [
+        "screening",
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-157/v1": {
+      "topic": [
+        "screening",
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-158/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report",
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-160/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-161/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-162/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-163/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-164/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-165/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-166/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-167/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-169/v1": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-170/v1": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-172/v1": {
+      "topic": [
+        "transport",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report",
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-174/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-176/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-177/v1": {
+      "topic": [
+        "water",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time",
+        "calculation",
+        "report"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
+    "AFV-2026-181/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-182/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "input",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-184/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-185/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-186/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "time",
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-188/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-189/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report",
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-191/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-192/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-194/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-197/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "scale",
+        "incremental"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-199/v1": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-202/v1": {
+      "topic": [
+        "respiratory"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-208/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-209/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-211/v1": {
+      "topic": [
+        "health-other",
+        "education"
+      ],
+      "evaluation": [
+        "roi",
+        "cea"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-214/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-222/v1": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-223/v1": {
+      "topic": [
+        "education",
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-224/v1": {
+      "topic": [
+        "justice",
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-230/v1": {
+      "topic": [
+        "social",
+        "mental"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-232/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-233/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-235/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-236/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-239/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "roi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-241/v1": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-242/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    }
+  }
+}

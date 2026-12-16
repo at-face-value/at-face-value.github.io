@@ -1,6 +1,6 @@
 // Dependency-free Chromium smoke test of the built site. Uses one disposable browser profile.
 // Run after python build.py build --out _site.
-// node tests/browser_check.mjs [--screenshots DIRECTORY] [--base-url https://at-face-value.github.io/]
+// node tests/browser_check.mjs [--screenshots DIRECTORY] [--base-url https://at-face-value.github.io/] [--expect-taxonomy]
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {createServer} from "node:http";
@@ -166,7 +166,15 @@ try {
 
   const hasFacets=await js("!!document.querySelector('fieldset[data-facet]')");
   const hasWorks=await js("!!document.querySelector('a[href=\"works/index.html\"]')");
+  if(process.argv.includes("--expect-taxonomy")) assert(hasFacets,"The published taxonomy controls are missing");
   if(hasFacets){
+    const assertPanel=(shown, expected, excluded)=> {
+      for(const id of expected.split(" ")) assert(shown.includes("AFV-2026-"+id),"Expected panel record "+id);
+      for(const id of excluded.split(" ")) assert(!shown.includes("AFV-2026-"+id),"Excluded panel record "+id);
+    };
+    await go(base+"records.html?topic=oncology");
+    const oncology=await visibleIds();
+    assertPanel(oncology,"023 034 047 105 160 161 162 081 109 027 104 106 155 156 158","095 145 086");
     for(const term of ["cancer","oncology"]){
       await go(base+`records.html?q=${term}&literal=1`);
       assert.equal(await js("document.getElementById('include-topic-matches').checked"),false);
@@ -175,16 +183,23 @@ try {
       await go(base+`records.html?q=${term}`);
       const expanded=await visibleIds();
       assert(literal.every(id=>expanded.includes(id)) && expanded.length>literal.length);
+      assert(oncology.every(id=>expanded.includes(id)));
       assert(await js("document.getElementById('filter-status').textContent.includes('added by topic match')"));
       await js("document.getElementById('include-topic-matches').click()");
       assert.deepEqual(await visibleIds(),literal);
       assert.equal(await js("new URLSearchParams(location.search).get('literal')"),"1");
     }
     await go(base+"records.html?topic=oncology&mechanism=uncertainty");
-    assert((await visibleIds()).includes("AFV-2026-109"));
+    assertPanel(await visibleIds(),"032 109 158","095 145 086");
     assert(await js(`[...document.querySelectorAll("article.record:not([hidden])")].every(record=>
       record.dataset.topic.split(" ").includes("oncology") && record.dataset.mechanism.split(" ").includes("uncertainty"))`));
-    await js("document.querySelector('fieldset[data-facet=topic] input[value=respiratory]').click()");
+    await js(`(() => {
+      const option=document.querySelector("fieldset[data-facet=topic] input[value=respiratory]");
+      option.closest("details").open=true;
+      option.focus();
+    })()`);
+    await cdp("Input.dispatchKeyEvent",{type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32});
+    await cdp("Input.dispatchKeyEvent",{type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32});
     assert.deepEqual(await js("new URLSearchParams(location.search).getAll('topic')"),["oncology","respiratory"]);
     assert(await js(`[...document.querySelectorAll("article.record:not([hidden])")].every(record=>
       record.dataset.topic.split(" ").some(topic=>["oncology","respiratory"].includes(topic))
@@ -193,13 +208,11 @@ try {
     assert((await visibleIds()).includes("AFV-2026-121"));
     await go(base+"records.html?evaluation=cba&mechanism=report");
     const agencyCases=await visibleIds();
-    assert(agencyCases.includes("AFV-2026-169") && !agencyCases.includes("AFV-2026-118"));
+    assertPanel(agencyCases,"063 170 188 223 224 051 169 235 045 049 072 131 177 189 236","057 066 118 185 239");
     await go(base+"records.html?q=QALY&mechanism=uncertainty");
     assert((await visibleIds()).length>0);
     await go(base+"records.html?evaluation=cua&context=probabilistic");
-    const probabilisticCases=await visibleIds();
-    assert(probabilisticCases.includes("AFV-2026-092") && probabilisticCases.includes("AFV-2026-109"));
-    assert(!probabilisticCases.includes("AFV-2026-079") && !probabilisticCases.includes("AFV-2026-161"));
+    assertPanel(await visibleIds(),"086 091 145 150 092 109 113 158","079 099 146 161 191 241");
     await go(base+"records.html?topic=unsupported&context=unsupported");
     assert.equal((await visibleIds()).length,searchTest.count);
     await go(base+"records.html?q=zz-no-match-afv-xxxxxxxx&topic=oncology");
@@ -231,6 +244,7 @@ try {
     return await response.json();
   })()`);
   assert.equal(data.schema_version,1);
+  assert.equal(Boolean(data.taxonomy),hasFacets);
   assert.equal(data.case_versions["AFV-2026-001/v2"].report_path,"records/AFV-2026-001/v1/");
   assert.equal(data.case_versions["AFV-2026-088/v2"].report_path,"records/AFV-2026-088/v2/");
   assert(!(data.taxonomy?.cases && "AFV-2026-088/v1" in data.taxonomy.cases));
