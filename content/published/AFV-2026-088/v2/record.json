@@ -1,0 +1,21 @@
+{
+  "title": "Incompatible costs and ratios in two NICE CardioMEMS scenarios",
+  "work": "NICE, pulmonary artery pressure technologies for remote monitoring of chronic heart failure, supporting documentation 2, Table 3, deterministic scenarios CS3 and CS5.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Two deterministic scenarios in the NICE supporting document report incremental costs and cost-effectiveness ratios.",
+  "reported_result": "CS5 prints an increment of GBP 4,289 and a ratio of GBP 25,865 per QALY. CS3 prints GBP 8,029 and GBP 33,017 per QALY.",
+  "reconstruction": "The arm costs imply approximately GBP 30,560 per QALY in CS5 and GBP 47,321 in CS3. The reported CS3 cost increment and ratio are mutually compatible after rounding. The CS5 ratios from the published arm costs and from the printed cost increment both conflict with its reported ratio.",
+  "scope": "Deterministic Table 3 scenarios CS3 and CS5 in NICE HTG769 supporting documentation 2. Edition 2 adds CS3 to the CS5 check.",
+  "implications": "In CS5 the choice among the displayed cost figures affects the comparison with GBP 30,000 per QALY. In CS3 both reconstructed ratios exceed that value.",
+  "limitations": "The published values do not identify the original model outputs. The check does not re-evaluate the NICE decision.",
+  "sources": [
+    {
+      "label": "Official NICE evidence documentation",
+      "url": "https://www.nice.org.uk/guidance/htg769/documents/supporting-documentation-2"
+    }
+  ],
+  "id": "AFV-2026-088",
+  "version": 2,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

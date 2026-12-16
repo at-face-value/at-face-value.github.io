@@ -1,0 +1,13 @@
+Difference of arm costs GBP 7,426; printed incremental cost GBP 4,289
+Difference of arm QALYs 0.243.
+ICER from arm differences GBP 30,559.67; rounding interval [30,492.81, 30,626.80]
+ICER from printed increments GBP 17,650.21; rounding interval [17,611.91, 17,688.66]
+Printed ICER GBP 25,865 would require GBP 6,285.195 with the displayed QALY gain.
+Keeping arm costs, implied QALY gain 0.287106; keeping reported incremental cost, implied QALY gain 0.165823.
+
+Companion scenario CS3
+CS3 arm difference GBP 11,499; arm-based ratio GBP 47,320.99
+CS3 printed increment / printed QALYs: GBP 33,041.15
+QALYs implied by printed cost and ratio: 0.24317776
+CardioMEMS cost implied by increment: GBP 45,821
+CS3 arm cost under a linear midpoint approximation: GBP 45,825

@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-088}{2}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-088/}
+
+\begin{document}
+\AFVTitle{Incompatible costs and ratios in two NICE CardioMEMS scenarios}
+\AFVAbstract{A supporting economic analysis for NICE guidance HTG769 reports an incremental cost of GBP~4,289 and an incremental cost-effectiveness ratio of GBP~25,865 per quality-adjusted life year for CardioMEMS in deterministic scenario CS5. The displayed arm costs differ by GBP~7,426 and the arm outcomes differ by 0.243 quality-adjusted life years. The printed arm differences imply GBP~30,559.67 per quality-adjusted life year, while the printed incremental cells imply GBP~17,650.21. Neither is compatible with the printed ratio under rounding. In scenario CS3 the arm costs imply GBP~47,321 per quality-adjusted life year, while the printed increments are consistent with the reported GBP~33,017 after rounding. The source leaves the underlying scenario outputs unresolved.}
+
+\AFVSection{Scenario CS5}
+Table~3 of the NICE supporting document reports deterministic scenarios. For CS5, the arm costs of GBP~45,218 and GBP~37,792 imply a GBP~7,426 increment. The 3.049 and 2.806 arm QALYs differ by 0.243. Using the arm costs gives GBP~30,559.67 per QALY. Using the printed cost increment of GBP~4,289 gives GBP~17,650.21 per QALY. Half-unit display rounding gives respective ranges of GBP~30,492.81--30,626.80 and GBP~17,611.91--17,688.66 per QALY. Both exclude the reported GBP~25,865, which at 0.243 QALYs would require an increment of about GBP~6,285. \cite{article}
+
+\AFVSection{Companion scenario CS3}
+On page 9, Table~3 lists GBP~49,291 and GBP~37,792 as the CS3 arm costs. Their difference is GBP~11,499, which at 0.243 QALYs implies GBP~47,320.99 per QALY. The same row reports GBP~8,029 in incremental cost and a ratio of GBP~33,017. Those values imply 0.243178 QALYs, consistent with the printed gain after rounding. Keeping standard-care cost and the printed increment would imply a CardioMEMS arm cost of GBP~45,821. The arm column shows GBP~49,291. A simple midpoint diagnostic using the neighbouring treatment-escalation scenarios gives GBP~45,825. The check supports a possible transcription explanation without establishing the original model output or that costs vary linearly with the schedule. Both CS3 ratio reconstructions exceed GBP~30,000 per QALY.
+
+\AFVSection{Scope}
+The supplementary report presents the probabilistic base case in a separate table. Table~3 labels the comparison as deterministic, so different probabilistic summary estimands do not explain the discrepancy. For CS5 the reconstructed ratio falls on a different side of GBP~30,000 per QALY depending on which displayed cost applies. The original CS5 ratio remains unresolved. This check concerns the supporting scenario and does not re-evaluate the NICE decision. \cite{article}
+
+\begin{thebibliography}{1}
+\bibitem{article} National Institute for Health and Care Excellence. \emph{Further detail on EAG response to stakeholder comments on monitoring frequency and baseline HFH, and additional EAG results}. Supporting documentation for \emph{Pulmonary artery pressure technologies for remote monitoring of chronic heart failure}, HTG769, Table~3. \href{https://www.nice.org.uk/guidance/htg769/documents/supporting-documentation-2}{Official supporting PDF}.
+\end{thebibliography}
+\end{document}
