@@ -37,7 +37,7 @@ jobs:
       - name: PDF tools for released notes
         shell: bash
         run: |
-          if find content/published -type f -iname '*.pdf' | grep -q .; then
+          if [[ -n "$(find content/published -type f -iname '*.pdf' -print -quit)" ]]; then
             if ! command -v pdftotext || ! command -v pdfinfo; then
               sudo apt-get update
               sudo apt-get install -y poppler-utils
