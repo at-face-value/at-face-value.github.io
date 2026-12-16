@@ -32,7 +32,7 @@ class Page(HTMLParser):
         if tag=="meta" and a.get("name"):
             self.meta[a["name"]]=a.get("content","")
             self.meta_counts[a["name"]]+=1
-        if a.get("id") in {"report-title","report-author","report-abstract","report-citation","report-references"}:
+        if a.get("id") in {"report-title","report-author","report-abstract","report-citation","report-bibtex","report-references"}:
             assert "hidden" not in a, a["id"]
             self.capture=(tag,a["id"])
             self.text_by_id[a["id"]]=""
@@ -77,6 +77,11 @@ def audit_reports(root,pages):
             assert page.text_by_id["report-abstract"]==report["abstract"],(p,"complete abstract")
             assert all(ref in page.text_by_id["report-references"] for ref in report["references"]),(p,"references")
             assert report["id"] in page.text_by_id["report-citation"],(p,"suggested citation")
+            assert page.canonicals[0] in page.text_by_id["report-citation"],(p,"citation edition URL")
+            assert page.text_by_id["report-bibtex"]==scholarly.bibtex(report,config),(p,"BibTeX")
+            if report != current:
+                assert "../"+report["path"]+"index.html" in catalogue.links,(p,"superseded edition discoverability")
+                assert f'../v{current["case_version"]}/index.html' in page.links,(p,"current edition link")
             assert report["pdf_name"] in page.links and "../index.html" in page.links,(p,"report access")
             assert scholarly.digest(p.parent/report["pdf_name"])==report["sha256"],(p,"released PDF bytes")
             assert ("noindex" in page.meta.get("robots",""))==(report!=current),(p,"report indexability")

@@ -126,6 +126,100 @@ try {
   const searchTest=await js("(()=>{const s=document.getElementById('record-search'),o=document.getElementById('record-outcome');const items=[...document.querySelectorAll('article.record')];const visible=()=>items.filter(x=>!x.hidden);const set=q=>{s.value=q;s.dispatchEvent(new Event('input',{bubbles:true}))};set('10.1027/0227-5910/a000362');const doi=visible().length===1&&visible()[0].textContent.includes('AFV-2026-001');set('MATES');const title=visible().some(x=>x.textContent.includes('AFV-2026-001'));set('zz-no-match-afv-xxxxxxxx');const empty=visible().length===0&&!document.getElementById('no-results').hidden;document.getElementById('clear-filters').click();const clear=visible().length===items.length&&s.value==='';o.value='methodological_sensitivity';o.dispatchEvent(new Event('change',{bubbles:true}));const outcome=visible().length>0&&visible().every(x=>x.dataset.outcome===o.value);document.getElementById('clear-filters').click();return {doi,title,empty,clear,outcome,count:items.length}})()");
   assert(searchTest.doi&&searchTest.title&&searchTest.empty&&searchTest.clear&&searchTest.outcome,JSON.stringify(searchTest));
   console.log("Search by DOI, text, empty state, clear and outcome filter passed: "+searchTest.count+" records");
+  await viewport(390);
+  const visibleIds=()=>js("[...document.querySelectorAll('article.record:not([hidden]) .eyebrow')].map(h=>h.textContent.split(' ')[0]).sort()");
+  const searchFor=async query=>js(`(() => {
+    const search=document.getElementById('record-search');
+    search.value=${JSON.stringify(query)};
+    search.dispatchEvent(new Event('input',{bubbles:true}));
+  })()`);
+  for(const [doi,ids] of [
+    ["10.1186/s12913-026-14551-w",["AFV-2026-092","AFV-2026-108","AFV-2026-202"]],
+    ["10.3390/curroncol33040220",["AFV-2026-081","AFV-2026-109"]],
+    ["10.36740/WLek202404123",["AFV-2026-138","AFV-2026-194"]]
+  ]){
+    for(const prefix of ["","https://doi.org/","doi: ","DOI:","http://dx.doi.org/"]){
+      await searchFor(prefix+doi);
+      assert.deepEqual(await visibleIds(),ids,prefix+doi);
+    }
+  }
+  await searchFor("AFV-2026-138");
+  assert.deepEqual(await visibleIds(),["AFV-2026-138"]);
+  await searchFor("RR1036");
+  assert.deepEqual(await visibleIds(),["AFV-2026-121","AFV-2026-169"]);
+  const bookmarked=base+"records.html?q=MATES&outcome=methodological_sensitivity#main";
+  await go(bookmarked);
+  assert.equal(await js("document.getElementById('record-search').value"),"MATES");
+  assert.equal(await js("document.getElementById('record-outcome').value"),"methodological_sensitivity");
+  assert.equal((await visibleIds()).length,2);
+  await js("document.getElementById('clear-filters').focus()");
+  await cdp("Input.dispatchKeyEvent",{type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32});
+  await cdp("Input.dispatchKeyEvent",{type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32});
+  assert.equal(await js("document.activeElement.id"),"record-search");
+  assert.equal(await js("location.href"),base+"records.html#main");
+  assert.equal((await visibleIds()).length,searchTest.count);
+
+  const reportPaths=["records/AFV-2026-001/v1/","records/AFV-2026-088/v1/","records/AFV-2026-088/v2/"];
+  const reports=[];
+  await cdp("Emulation.setFocusEmulationEnabled",{enabled:true});
+  await cdp("Browser.grantPermissions",{origin:new URL(base).origin,permissions:["clipboardReadWrite","clipboardSanitizedWrite"]});
+  for(const path of reportPaths){
+    await go(base+path);
+    const info=await js(`({
+      title: document.getElementById("report-title").textContent,
+      canonical: document.querySelector("link[rel=canonical]").href,
+      text: document.getElementById("report-citation").value,
+      bibtex: document.getElementById("report-bibtex").value
+    })`);
+    assert(info.text.includes(info.canonical) && info.bibtex.includes(info.canonical));
+    reports.push(info);
+    for(const id of ["report-citation","report-bibtex"]){
+      if(id==="report-bibtex") await js("document.querySelector('.report-bibtex').open=true");
+      const click=await cdp("Runtime.evaluate",{expression:`document.querySelector('[data-copy="${id}"]').click()`,userGesture:true});
+      assert(!click.exceptionDetails,JSON.stringify(click.exceptionDetails));
+      for(let i=0;i<30;i++){
+        if(await js(`document.querySelector('[data-copy="${id}"]').nextElementSibling.textContent`)) break;
+        await sleep(100);
+      }
+      const copied=await js("navigator.clipboard.readText()");
+      assert.equal(copied.replace(/\r\n/g,"\n"),id==="report-citation"?info.text:info.bibtex);
+    }
+    await checkPage(390,"dark",path);
+  }
+  assert.notEqual(reports[1].bibtex,reports[2].bibtex);
+  await js(`Object.defineProperty(navigator.clipboard,"writeText",{value:()=>Promise.reject(new Error("Clipboard denied"))});
+    document.querySelector('[data-copy="report-bibtex"]').click()`);
+  assert(await js(`(() => {
+    const text=document.getElementById("report-bibtex");
+    return document.activeElement===text && text.selectionStart===0 && text.selectionEnd===text.value.length
+      && document.querySelector('[data-copy="report-bibtex"]').nextElementSibling.textContent.includes("Copy the selected text manually");
+  })()`));
+  await cdp("Emulation.setFocusEmulationEnabled",{enabled:false});
+
+  await go(base+"technical-reports/");
+  const historicLink=await js(`[...document.querySelectorAll("#superseded-editions + ul a")]
+    .find(link=>link.textContent===${JSON.stringify(reports[1].title)}).href`);
+  assert.equal(historicLink,base+reportPaths[1]+"index.html");
+  await go(historicLink);
+  assert.equal(await js("document.querySelector('.history-notice strong').textContent"),"Superseded report edition.");
+  assert.equal(await js("document.querySelector('.history-notice a').href"),base+reportPaths[2]+"index.html");
+
+  for(const cluster of [["081","109"],["092","108","202"],["121","169"],["138","194"]]){
+    for(const id of cluster){
+      await go(base+"records/AFV-2026-"+id+"/");
+      assert.deepEqual(await js(`[...document.querySelectorAll("#related-records ~ ul li a")]
+        .map(link=>link.href.split("/").at(-2).slice(-3)).sort()`),cluster.filter(other=>other!==id).sort());
+      assert(await js('[...document.querySelectorAll("#related-records ~ ul li .small")].every(locator=>locator.textContent.trim())'));
+    }
+  }
+  await cdp("Emulation.setScriptExecutionDisabled",{value:true});
+  await go(bookmarked);
+  assert.equal((await visibleIds()).length,searchTest.count);
+  assert(await js("document.getElementById('record-filters').hidden"));
+  await go(historicLink);
+  assert(await js("document.getElementById('report-citation').readOnly && document.getElementById('report-bibtex').readOnly && document.querySelector('[data-copy]').hidden"));
+  await cdp("Emulation.setScriptExecutionDisabled",{value:false});
+  console.log("DOI forms, bookmarked filters, keyboard reset, edition citations, superseded title, reciprocal links and no-script access passed");
   await go(base+"records/AFV-2026-001/");
   assert(await js("document.body.textContent.includes('Substantive author response received on 14 December 2026') && !document.querySelector('.history-notice')"));
   await go(base+"records/AFV-2026-001/v1.html");

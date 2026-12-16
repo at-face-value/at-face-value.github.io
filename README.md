@@ -17,11 +17,13 @@ Python 3.12+; Poppler (pdftotext and pdfinfo) when releasing PDFs.
     python verify_live.py
     python -m http.server 8000 --directory dist
 
-File-relative links also work from dist/index.html. site.json controls identity. GitHub Actions validates the site and deploys successful builds from main to Pages; pull requests test only.
+File-relative links also work from dist/index.html. site.json controls identity. GitHub Actions validates the site for pushes, pull requests and manual dispatches. Only a successful push run for current main can deploy to Pages.
 
 ## Website presentation and checks
 
-The site's green visual identity includes a local SVG favicon, system-aware light/dark appearance and a persistent manual override. The public index, technical-note catalogue and counts are generated from the latest released records. Historical versions retain their own content and link back to the latest record. Website presentation changes must never modify immutable scientific release files.
+The site's green visual identity includes a local SVG favicon, system-aware light/dark appearance and a persistent manual override. The Records filter writes its text and outcome to the URL as `q` and `outcome`. The technical-report catalogue lists superseded editions by their exact titles. On each edition's landing page, the selectable plain citation and BibTeX refer to that edition. Historical versions retain their own content and link back to the latest record. Website presentation changes must never modify immutable scientific release files.
+
+`related_sources.json` records verified shared sources and exact case-version locators for reciprocal links. Add a relationship only after corroborating source identity and checking each released case's locator. A new case version needs its own confirmed entry to display the relationship.
 
 After changing presentation or navigation, build and check the complete site:
 
@@ -44,7 +46,9 @@ All notes and artifacts require source-grounded scientific review and a separate
 
 ## Deployment
 
-Build and test, commit reviewed public changes, then push to main. GitHub Actions verifies history, runs tests, builds and deploys through Pages. Verify the deployment run and live URL, and keep a private deployment receipt. The project has standing authorization for independently validated, scientifically defensible, public-safe findings; individual records still require their scientific and public-safety checks.
+Build and test, commit reviewed public changes, then push to main. Pushes and pull requests require an ancestor event base. Pull requests compare published history against that base. Before deployment, the serialized production job checks published history against the latest active successful main deployment in the `github-pages` environment, then confirms that the deployment commit is still current remote main. Verify the deployment run and live URL, and keep a private deployment receipt. The project has standing authorization for independently validated, scientifically defensible, public-safe findings. Individual records still require their scientific and public-safety checks.
+
+Manual dispatch runs validation without a deployment artifact. For a transient production failure, rerun the eligible push workflow while its SHA is still current main. If the production history check rejects a push, restore the exact published bytes from the trusted production baseline and make an authorized corrective push. A missing or inconsistent production baseline stops deployment. Check the GitHub Pages deployment record and live receipt before retrying. Local history validation uses `python build.py check-history --base <commit>`.
 
 ## Scholarly report contract
 

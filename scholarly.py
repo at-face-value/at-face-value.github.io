@@ -208,6 +208,32 @@ def collect_reports(records):
     return reports,by_version
 
 
+def bibtex(report, config):
+    """Export the identified report edition using its canonical landing URL."""
+    edition = report["printed_version"]
+    key = f'{report["id"]}-v{edition}'
+    url = config["base_url"].rstrip("/") + "/" + report["path"]
+    tex_special = {
+        **{char: "\\" + char for char in "&%$#_{}"},
+        "\\": r"\textbackslash{}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}",
+    }
+    def literal(value):
+        return "{" + "".join(tex_special.get(char, char) for char in value) + "}"
+
+    fields = {
+        "author": "{" + literal(report["author"]) + "}",
+        "title": "{" + literal(report["title"]) + "}",
+        "institution": literal(config["name"]),
+        "year": literal(report["publication_date"][:4]),
+        "date": literal(report["publication_date"]),
+        "number": literal(report["id"]),
+        "type": literal(f"Technical report, edition {edition}"),
+        "edition": literal(edition),
+        "url": "{" + url + "}",
+    }
+    return f"@techreport{{{key},\n" + ",\n".join(f"  {name} = {value}" for name, value in fields.items()) + "\n}"
+
+
 def citation_tags(report,config):
     base=config["base_url"].rstrip("/")+"/"
     return {

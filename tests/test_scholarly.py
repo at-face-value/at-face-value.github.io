@@ -86,4 +86,18 @@ class ScholarlyTests(unittest.TestCase):
         self.assertNotIn('name="citation_',ordinary)
 
 
+    def test_bibtex_uses_collective_author_and_specific_edition(self):
+        version = self.version(2)
+        report = dict(self.fake_metadata(version, version["_artifact_paths"][0]),
+                      title="US costs & QALYs in NICE")
+        text = scholarly.bibtex(report, self.config)
+        self.assertIn("@techreport{AFV-2026-999-v2,", text)
+        self.assertIn("author = {{At Face Value}}", text)
+        self.assertIn(r"title = {{US costs \& QALYs in NICE}}", text)
+        self.assertIn("edition = {2}", text)
+        self.assertIn("number = {AFV-2026-999}", text)
+        self.assertIn("url = {https://example.org/records/AFV-2026-999/v2/}", text)
+        self.assertNotIn("doi =", text)
+
+
 if __name__=="__main__":unittest.main()

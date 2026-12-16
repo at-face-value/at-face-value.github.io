@@ -1,5 +1,6 @@
 import hashlib, json, tempfile, unittest
 from pathlib import Path
+import subprocess
 import build
 
 class SiteTests(unittest.TestCase):
@@ -83,6 +84,61 @@ class SiteTests(unittest.TestCase):
     def test_refuse_unrelated_output(self):
         out=self.root/"unrelated";out.mkdir()
         with self.assertRaises(ValueError):build.build(out,self.config,{},self.css)
+
+class HistoryTests(unittest.TestCase):
+    def test_live_baseline_rejects_rewrites_and_allows_recovery(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+
+            def git(*args):
+                return subprocess.check_output(["git", *args], cwd=root, text=True).strip()
+
+            def commit(message):
+                git("add", ".")
+                git("-c", "user.name=History test", "-c", "user.email=history@example.org",
+                    "-c", "commit.gpgsign=false", "-c", "core.hooksPath=.git/test-no-hooks",
+                    "commit", "--quiet", "-m", message)
+                return git("rev-parse", "HEAD")
+
+            git("init", "--quiet")
+            family = root / "content/published/AFV-2026-999"
+            original = family / "v1/record.json"
+            original.parent.mkdir(parents=True)
+            original.write_text("released", encoding="utf-8")
+            live = commit("Live release")
+            build.check_history(live, root)  # A rerun of an already deployed SHA.
+
+            appended = family / "v2/record.json"
+            appended.parent.mkdir()
+            appended.write_text("new version", encoding="utf-8")
+            commit("Append a version")
+            build.check_history(live, root)
+
+            undeclared = original.parent / "extra.txt"
+            undeclared.write_text("added to an immutable version", encoding="utf-8")
+            commit("Add to existing release")
+            with self.assertRaisesRegex(ValueError, "extra.txt"):
+                build.check_history(live, root)
+            undeclared.unlink()
+
+            original.write_text("replacement", encoding="utf-8")
+            rejected = commit("Replace published bytes")
+            with self.assertRaisesRegex(ValueError, "record.json"):
+                build.check_history(live, root)
+            (root / "unrelated").touch()
+            commit("Follow-up to rejected push")
+            build.check_history(rejected, root)  # Only the production baseline sees the change.
+            with self.assertRaisesRegex(ValueError, "record.json"):
+                build.check_history(live, root)
+
+            original.unlink()
+            commit("Delete published bytes")
+            with self.assertRaisesRegex(ValueError, "record.json"):
+                build.check_history(live, root)
+            original.write_text("released", encoding="utf-8")
+            commit("Restore exact published bytes")
+            build.check_history(live, root)
+
 
 if __name__=="__main__":unittest.main()
 

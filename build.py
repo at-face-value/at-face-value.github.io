@@ -177,7 +177,32 @@ def artifact_link(r,f,prefix=""):
     return f'<a href="{prefix}v{r["version"]}/{esc(f.name)}">{esc(ARTIFACT_LABELS.get(f.name,f.name))}</a>'
 
 
-def record_body(r,versions,*,version_page=False,report=None):
+def related_cases(records, source_groups):
+    """Build reciprocal links only from curated, version-specific source matches."""
+    views = {(cid, r["version"]): r for cid, versions in records.items() for r in versions}
+    related = {}
+    for group in source_groups:
+        source = {k:group[k] for k in ("url", "label")}
+        validate_links([source])
+        members = {}
+        for case in group["cases"]:
+            key = (case["id"], case["version"])
+            member = views.get(key)
+            if not member or key in members or source["url"] not in {item["url"] for item in member["sources"]}:
+                raise ValueError(f"Invalid shared-source relationship for {key}")
+            validate_text(case["locator"])
+            target = "index.html" if member is records[case["id"]][-1] else f'v{case["version"]}.html'
+            members[key] = (f'<a href="../{esc(case["id"])}/{target}">{esc(member["title"])}</a>'
+                            f'<br><span class="small">{esc(case["locator"])}</span>')
+        if len(members) < 2:
+            raise ValueError("A shared source needs two verification records")
+        for key in members:
+            siblings = "".join(f'<li>{link}</li>' for other, link in members.items() if other != key)
+            related.setdefault(key, []).append((source, siblings))
+    return related
+
+
+def record_body(r,versions,*,version_page=False,report=None,related=()):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
     if r["version"]!=latest["version"]:
@@ -194,6 +219,11 @@ def record_body(r,versions,*,version_page=False,report=None):
         if key in r:
             parts.extend([f'<section class="record-section"><h2 id="{key.replace("_","-")}">{label}</h2>',paragraph(r[key]),'</section>'])
     parts.extend(['<section class="record-section"><h2 id="sources">Sources</h2>',links(r["sources"]),'</section>'])
+    if related:
+        parts.append('<section class="record-section"><h2 id="related-records">Other checks of the same source</h2>')
+        for source, siblings in related:
+            parts.append(f'<p><a href="{esc(source["url"])}">{esc(source["label"])}</a></p><ul>{siblings}</ul>')
+        parts.append('</section>')
     if r.get("evidence"):
         parts.extend(['<section class="record-section"><h2>Supporting evidence</h2>',links(r["evidence"]),'</section>'])
     files=reader_artifacts(r)
@@ -207,12 +237,13 @@ def record_body(r,versions,*,version_page=False,report=None):
     return "".join(parts)
 
 
-def record_summary(r,*,search=False):
+def record_summary(r,*,search=False,related=()):
     cid=esc(r["id"])
     attrs=f' data-outcome="{esc(r["outcome"])}"'
     if search:
         fields=[str(r[k]) for k in sorted(REQUIRED) if k!="sources"]
         fields.extend(item["label"]+" "+item["url"] for item in r["sources"])
+        fields.extend(source["label"] for source, _ in related)
         fields.extend([r.get("author_response",""),r.get("formal_check",""),OUTCOMES[r["outcome"]]])
         attrs+=f' data-search="{esc(" ".join(fields))}"'
     pdf=pdf_artifact(r)
@@ -230,8 +261,10 @@ def report_body(report, family, current, config):
     old=report["sha256"]!=family["current"]["sha256"]
     status=(f'<aside class="history-notice"><strong>Superseded report edition.</strong> '
             f'<a href="../v{family["current"]["case_version"]}/index.html">Read the current technical report</a>.</aside>') if old else ""
-    history="".join(f'<li><a href="../v{other["case_version"]}/index.html">Report version {esc(other["printed_version"])}</a>'
-                    f' · {esc(other["publication_date"])}</li>' for other in family["editions"] if other!=report)
+    history="".join(f'<li><a href="../v{other["case_version"]}/index.html">{esc(other["title"])}</a>'
+                    f' · Version {esc(other["printed_version"])} · {esc(other["publication_date"])}'
+                    + (' · Superseded' if other!=family["current"] else ' · Current')+'</li>'
+                    for other in family["editions"] if other!=report)
     return (f'<p class="back-link"><a href="../../../technical-reports/index.html">All technical reports</a></p>{status}'
             f'<div class="eyebrow">Technical report · {esc(cid)}</div>'
             f'<h1 id="report-title">{esc(report["title"])}</h1>'
@@ -243,7 +276,15 @@ def report_body(report, family, current, config):
             f'<a class="quiet-link" href="../index.html">Current verification record</a></div>'
             f'<p class="small muted">The note was issued on {esc(report["printed_date"])}. The scientific record is currently version {current["version"]}, dated {esc(current["release_date"])}. '
             'Read the current record for any subsequent author responses, corrections or changes to scope.</p>'
-            f'<section class="record-section"><h2>Cite this technical report</h2><p id="report-citation">{esc(citation)}</p></section>'
+            '<section class="record-section"><h2 id="citation-heading">Cite this technical report</h2>'
+            f'<textarea class="citation-text" id="report-citation" aria-labelledby="citation-heading" rows="5" readonly>{esc(citation)}</textarea>'
+            '<div class="citation-actions"><button type="button" class="outline-action" data-copy="report-citation" hidden>Copy citation</button>'
+            '<span class="small" role="status"></span></div>'
+            '<details class="report-bibtex"><summary id="bibtex-heading">BibTeX</summary>'
+            f'<textarea class="citation-text" id="report-bibtex" aria-labelledby="bibtex-heading" rows="12" readonly>{esc(scholarly.bibtex(report,config))}</textarea>'
+            '<div class="citation-actions"><button type="button" class="outline-action" data-copy="report-bibtex" hidden>Copy BibTeX</button>'
+            '<span class="small" role="status"></span></div></details>'
+            '<script src="../../../static/citation.js" defer></script></section>'
             '<section class="record-section"><h2>References</h2><ol id="report-references">'+
             "".join(f'<li>{esc(ref)}</li>' for ref in report["references"])+'</ol></section>'
             '<section class="record-section"><h2>Scope and disclosure</h2><p>Independent, AI-assisted research. This is a technical report, not a journal article. '
@@ -254,8 +295,9 @@ def report_body(report, family, current, config):
 
 
 
-def build(out,config,records,css):
+def build(out,config,records,css,source_groups=()):
     reports,report_versions=scholarly.collect_reports(records)
+    shared=related_cases(records,source_groups)
     if reports and not config.get("base_url"):
         raise ValueError("Scholarly reports require a public base URL")
     # Only replace a dedicated generated output tree.
@@ -267,7 +309,7 @@ def build(out,config,records,css):
     (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
-    for asset in ("filter.js","theme.js","favicon.svg"):
+    for asset in ("filter.js","theme.js","citation.js","favicon.svg"):
         shutil.copy2(ROOT/"static"/asset,out/"static"/asset)
     index_paths=[]
     def write(path,title,body,base="",**kwargs):
@@ -307,14 +349,16 @@ def build(out,config,records,css):
         r=versions[-1]
         canonical=f"records/{cid}/"
         for v in versions:
-            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get((cid,v["version"]))),"../../",
+            key=(cid,v["version"])
+            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get(key),related=shared.get(key,())),"../../",
                   active="records",canonical_path=canonical,description=v["scope"],historical=True,page_class="record-page")
             if v.get("_artifact_paths"):
                 artifact_dir=out/"records"/cid/f'v{v["version"]}'
                 artifact_dir.mkdir(parents=True,exist_ok=True)
                 for f in v["_artifact_paths"]:
                     shutil.copy2(f,artifact_dir/f.name)
-        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get((cid,r["version"]))),"../../",
+        key=(cid,r["version"])
+        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get(key),related=shared.get(key,())),"../../",
               active="records",canonical_path=canonical,description=r["scope"],page_class="record-page")
         if cid in reports:
             family=reports[cid]
@@ -324,7 +368,7 @@ def build(out,config,records,css):
                       active="notes",canonical_path=report["path"],description=report["abstract"],historical=historical,
                       page_class="prose report-page",citation=scholarly.citation_tags(report,config))
 
-    rows="".join(record_summary(r,search=True) for r in latest)
+    rows="".join(record_summary(r,search=True,related=shared.get((r["id"],r["version"]),())) for r in latest)
     controls=('<div id="record-filters" class="record-filters" hidden><label class="search-label">Search records <input id="record-search" type="search" autocomplete="off" placeholder="Title, DOI, work or finding"></label>'
               '<label class="outcome-label">Outcome <select id="record-outcome"><option value="">All outcomes</option>'+
               ''.join(f'<option value="{esc(k)}">{esc(v)}</option>' for k,v in OUTCOMES.items() if any(r["outcome"]==k for r in latest))+
@@ -335,6 +379,7 @@ def build(out,config,records,css):
           ('<script src="static/filter.js" defer></script>' if latest else '<p>No released records yet.</p>'),
           active="records",canonical_path="records.html",page_class="index-page")
     note_rows=[]
+    superseded_rows=[]
     for r in notes:
         cid=esc(r["id"])
         report=reports[r["id"]]["current"]
@@ -342,7 +387,17 @@ def build(out,config,records,css):
         note_rows.append(f'<article class="note-entry"><div class="eyebrow">{cid} · Report v{esc(report["printed_version"])} · {esc(report["publication_date"])}</div>'
                          f'<h2><a href="{esc(path)}index.html">{esc(report["title"])}</a></h2><p class="work">{esc(report["author"])}</p>'
                          f'<p><a href="{esc(path+report["pdf_name"])}">Full-text PDF</a> <span class="file-name">· <a href="../records/{cid}/index.html">Current verification record</a></span></p></article>')
-    catalogue='<h1>Technical reports</h1><p class="lead">Citable research reports and reproducible economic checks.</p>'+f'<p class="small muted">{len(notes)} current report families. Each report has its own landing page, complete abstract, bibliographic metadata, references and full-text PDF. Open the verification record for the latest scientific status.</p>'+(''.join(note_rows) or '<p>No technical notes have been released.</p>')
+        for earlier in reports[r["id"]]["editions"]:
+            if earlier != report:
+                superseded_rows.append(f'<li><a href="../{esc(earlier["path"])}index.html">{esc(earlier["title"])}</a>'
+                                       f' <span class="small">· {cid} · Version {esc(earlier["printed_version"])}'
+                                       f' · {esc(earlier["publication_date"])} · Superseded</span></li>')
+    history_link='<p><a href="#superseded-editions">Superseded report editions</a></p>' if superseded_rows else ""
+    history_section=('<section><h2 id="superseded-editions">Superseded report editions</h2><ul>'
+                     +''.join(superseded_rows)+'</ul></section>') if superseded_rows else ""
+    catalogue=('<h1>Technical reports</h1><p class="lead">Citable research reports and reproducible economic checks.</p>'
+               f'<p class="small muted">{len(notes)} current report families. Each report has its own landing page, complete abstract, bibliographic metadata, references and full-text PDF. Open the verification record for the latest scientific status.</p>'
+               +history_link+(''.join(note_rows) or '<p>No technical notes have been released.</p>')+history_section)
     write("technical-reports/index.html","Technical reports",catalogue,"../",
           active="notes",canonical_path="technical-reports/",page_class="index-page")
     # Preserve the old public URL as a navigable compatibility catalogue.
@@ -370,6 +425,31 @@ def build(out,config,records,css):
 
 
 
+def check_history(base, root=ROOT):
+    base = subprocess.check_output(
+        ["git", "rev-parse", "--verify", "--end-of-options", base + "^{commit}"],
+        cwd=root, text=True,
+    ).strip()
+    if subprocess.run(["git", "merge-base", "--is-ancestor", base, "HEAD"], cwd=root).returncode:
+        raise ValueError("Published history baseline is not an ancestor of HEAD")
+    old_paths = subprocess.check_output(
+        ["git", "ls-tree", "-r", "--name-only", "-z", base, "--", "content/published/"], cwd=root,
+    ).split(b"\0")
+    old_directories = {path.rpartition(b"/")[0] for path in old_paths if path}
+    changes = subprocess.check_output(
+        ["git", "diff", "--name-status", "--no-renames", "-z", base, "HEAD", "--", "content/published/"],
+        cwd=root,
+    ).split(b"\0")[:-1]
+    violations = [
+        path.decode("utf-8", errors="replace")
+        for status, path in zip(changes[::2], changes[1::2])
+        if path != b"content/published/.gitkeep"
+        and (status != b"A" or path.rpartition(b"/")[0] in old_directories)
+    ]
+    if violations:
+        raise ValueError("Published history changed: " + ", ".join(violations))
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("command",choices=["check","build","check-history"])
@@ -378,18 +458,22 @@ def main():
     a=parser.parse_args()
     if a.command=="check-history":
         if not a.base:parser.error("--base required")
-        changed=subprocess.check_output(["git","diff","--name-status","--no-renames","--diff-filter=MDTR",a.base,"HEAD","--","content/published/"],cwd=ROOT,text=True)
-        if any(line.split("\t")[-1]!="content/published/.gitkeep" for line in changed.splitlines()):raise SystemExit("Published history changed: "+changed)
+        try:
+            check_history(a.base)
+        except (ValueError, subprocess.CalledProcessError) as e:
+            raise SystemExit(str(e)) from e
         print("Published history unchanged");return
     c=read_json(ROOT/"site.json")
     if c["channel"]!="published":raise ValueError("Only the published channel may be built")
     records=read_releases(ROOT/"content"/"published")
+    source_groups=read_json(ROOT/"related_sources.json")
     if a.command=="check":
         scholarly.collect_reports(records)
+        related_cases(records,source_groups)
     if a.command=="build":
         out=(ROOT/a.out).resolve()
         if out not in {(ROOT/"dist").resolve(),(ROOT/"_site").resolve()}:raise ValueError("Use dedicated dist or _site output")
-        build(out,c,records,ROOT/"static"/"style.css")
+        build(out,c,records,ROOT/"static"/"style.css",source_groups)
     print(f"{a.command}: {len(records)} released case families, {sum(map(len,records.values()))} versions")
 if __name__=="__main__":main()
 

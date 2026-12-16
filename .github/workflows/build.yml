@@ -20,18 +20,21 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.12"
-      - name: Preserve released versions
+      - name: Verify event history
+        if: github.event_name == 'push' || github.event_name == 'pull_request'
         env:
           EVENT_NAME: ${{ github.event_name }}
           PUSH_BASE: ${{ github.event.before }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
         shell: bash
         run: |
-          BASE=""
-          if [ "$EVENT_NAME" = "pull_request" ]; then BASE="$PR_BASE"; fi
-          if [ "$EVENT_NAME" = "push" ]; then BASE="$PUSH_BASE"; fi
-          if [ -n "$BASE" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ]; then
-            git merge-base --is-ancestor "$BASE" HEAD
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then BASE="$PR_BASE"; else BASE="$PUSH_BASE"; fi
+          if [[ ! "$BASE" =~ ^[0-9a-f]{40}$ || "$BASE" =~ ^0+$ ]]; then
+            echo "Missing valid event history baseline" >&2
+            exit 1
+          fi
+          git merge-base --is-ancestor "$BASE" HEAD
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
             python build.py check-history --base "$BASE"
           fi
       - name: PDF tools for released notes
@@ -48,11 +51,11 @@ jobs:
       - run: python build.py build --out _site
       - run: python verify_site.py _site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
           path: _site
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04
     concurrency:
@@ -60,6 +63,7 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: read
+      deployments: read
       pages: write
       id-token: write
     environment:
@@ -68,7 +72,43 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          fetch-depth: 0
           persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Preserve all previously deployed releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_URL: https://at-face-value.github.io/
+        shell: bash
+        run: |
+          # Run inside the production concurrency group. An unsuccessful push
+          # may be in Git history but does not establish the deployed baseline.
+          ENDPOINT="repos/$GITHUB_REPOSITORY/deployments"
+          DEPLOYMENTS=$(gh api --paginate "$ENDPOINT?environment=github-pages&per_page=100" \
+            --jq '.[] | select(.environment == "github-pages" and .ref == "main") | [.id, .sha] | @tsv')
+          BASE=""
+          while IFS=$'\t' read -r ID SHA; do
+            if [[ -z "$ID" ]]; then continue; fi
+            STATUS=$(gh api "$ENDPOINT/$ID/statuses?per_page=1" \
+              --jq '.[0] | [(.state // ""), (.environment // ""), (.environment_url // "")] | @tsv')
+            IFS=$'\t' read -r STATE ENVIRONMENT URL <<< "$STATUS"
+            if [[ "$STATE" == "success" ]]; then
+              if [[ "$ENVIRONMENT" != "github-pages" || "$URL" != "$EXPECTED_URL" ]]; then
+                echo "Successful deployment $ID has an unexpected environment or live URL" >&2
+                exit 1
+              fi
+              BASE="$SHA"
+              break
+            fi
+          done <<< "$DEPLOYMENTS"
+          if [[ ! "$BASE" =~ ^[0-9a-f]{40}$ || "$BASE" =~ ^0+$ ]]; then
+            echo "No successful main deployment baseline for github-pages" >&2
+            exit 1
+          fi
+          echo "Production history baseline: $BASE"
+          python build.py check-history --base "$BASE"
       - name: Confirm deployment commit is current remote main
         shell: bash
         run: |
