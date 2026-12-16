@@ -1,0 +1,7 @@
+Six cost magnitudes (USD): 21,846,755
+Treating O&M as a credit reproduces published costs (USD): 21,513,834
+Treating O&M as an expense gives costs (USD): 22,179,676
+Cost difference (USD): 665,842
+published: present net benefits USD -17,623,157; BCR 0.180845357
+expense case: present net benefits USD -18,288,999; BCR 0.175416314
+Annual equivalent, credit vs expense (USD): 836,242 and 862,124

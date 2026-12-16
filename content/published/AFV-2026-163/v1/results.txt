@@ -1,0 +1,6 @@
+Reported ED counts / survey total: 19.2597%
+Missing count across printed categories: 3,304
+ED count implied by exhausting categories: 17,576 (23.7183%)
+101,416 visits: 19,532 at printed count share; 24,340 at the deterministic 24%
+100,868 visits: 19,427 at printed count share; 24,208 at the deterministic 24%
+Share implied by reported 24,385 diversions at overall volume: 24.0445%

@@ -1,0 +1,5 @@
+20%: cost 129152.00 vs 129152; QALYs 20.37008 vs 20.3701.
+40%: cost 125100.20 vs 125100; QALYs 20.39086 vs 20.3909.
+60%: cost 122799.40 vs 122799; QALYs 20.40594 vs 20.4059.
+80%: cost 122307.40 vs 116335; QALYs 20.41286 vs 20.4129.
+Conditional ICER using mixed costs and displayed Table 3 effects: JPY 96,239.63 per QALY.

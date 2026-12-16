@@ -1,0 +1,8 @@
+Literal ratios: USD 355,184.91/QALY; USD 238,288.61/LY
+Extrapolated full-price cost: USD 539,750.00
+70% of price: residual USD +0.00
+50% of price: residual USD +0.00
+30% of price: residual USD +0.00
+10% of price: residual USD -1.00
+Effects implied by extrapolation and printed ratios: 0.53371 QALY; 0.79372 LY
+Implied net health benefit: -4.864 QALYs

@@ -1,0 +1,8 @@
+LED posted alternatives: USD 1,486,022 and 3,063,434; difference USD 1,577,412
+Reefer total equals Table 4 LED environmental line: True
+Combined environmental total: USD 4,549,456; headline USD 4.55m
+Table 8 individual pollutant dollar amounts sum to USD 3,063,433
+LED environmental USD 1,486,022: gross LED benefits USD 4,164,956; net of printed O&M USD 2,974,956; component BCR 0.978604
+LED environmental USD 3,063,434: gross LED benefits USD 5,742,368; net of printed O&M USD 4,552,368; component BCR 1.497489
+Whole-project BCR conditional on lower LED value: 1.743181
+Upper discount convention scale, charging all flows at year 24: 1.293611 versus required 2.061500

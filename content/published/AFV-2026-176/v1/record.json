@@ -1,0 +1,21 @@
+{
+  "title": "Household water values in the Funafuti appraisal",
+  "outcome": "conditional_incompatibility",
+  "claim": "The appraisal presents willingness to pay in Australian dollars per household per month.",
+  "reported_result": "It reports a derived annual benefit of approximately A$1.3 million.",
+  "reconstruction": "Multiplying the stated household-month value by all 1,673 households implies roughly A$374,000 per year.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "A volumetric interpretation can approach the printed scale but changes the units supported by the cited footnotes.",
+  "limitations": "The original benefit calculation and realised quantities are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/53417-002-ea.pdf"
+    }
+  ],
+  "work": "Funafuti Water Supply and Sanitation Project. August 2024; RRP TUV 53417-002. p.1 para4; p.3 paras8-9/fns8-10.",
+  "id": "AFV-2026-176",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

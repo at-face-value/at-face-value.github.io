@@ -1,0 +1,21 @@
+{
+  "title": "Cost-effectiveness ratios and comparators in a cervical prevention table",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1508623/full"
+    }
+  ],
+  "work": "Liu et al. Cost-effectiveness of cervical cancer screening and HPV vaccination: a Markov model from the healthcare payer perspective. Front Public Health. 2025;13:1508623. Table 6 and Results 3.2.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Two cost-effectiveness ratios in a published cervical prevention model cannot be recovered from any pair of the displayed alternatives. The published cost and QALY totals also place one combination below another in effectiveness and above it in cost.",
+  "reported_result": "Liu and colleagues list thirteen alternatives in Table 6. HPV screening costs CNY 632,078.73 and yields 62.56 QALYs. Its listed ratio is CNY 983.87 per QALY. TCT plus nonavalent vaccination costs CNY 391,613.84 and yields 94.53 QALYs. Its listed ratio is CNY 193,240.60 per QALY.",
+  "reconstruction": "The pairwise ratios of the displayed totals exclude CNY 983.87 and CNY 193,240.60 for the two specified strategies after rounding.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "The displayed totals show strict dominance of HPV plus nonavalent vaccination over TCT plus nonavalent vaccination on the table’s stated basis.",
+  "limitations": "An implicit comparator, a different scaling of costs or health outcomes, or separate model output could generate another ratio. The table does not identify such a basis for these entries. This check addresses the economics of the printed table and does not produce a new screening recommendation.",
+  "id": "AFV-2026-155",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

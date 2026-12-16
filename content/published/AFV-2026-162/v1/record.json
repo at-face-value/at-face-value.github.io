@@ -1,0 +1,21 @@
+{
+  "title": "Reconstructing the pretreated subgroup cost in the mirvetuximab evaluation",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports baseline cost and utility increments for a pretreated population.",
+  "reported_result": "An incremental cost of US$188,248 is paired with US$1,011,310 per QALY and US$680,025 per life year.",
+  "reconstruction": "The displayed effects and cost imply about US$355,185 per QALY. The price-sensitivity slope supports an alternative baseline cost near US$539,750.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The baseline cost field is not consistent with the published price sensitivity.",
+  "limitations": "The unpublished model is unavailable and the illustrative baseline cost is not a unique correction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://ejgo.org/DOIx.php?id=10.3802/jgo.2024.35.e71"
+    }
+  ],
+  "work": "Mirvetuximab soravtansine in platinum-resistant recurrent ovarian cancer with high folate receptor-alpha expression: a cost-effectiveness analysis. Online 2024-03-21 per article and PDF; J Gynecol Oncol 35(6):e71 (November 2024); HTML metadata separately says 2024-04-22. Abstract; Results section1; Table3 PDF p6, pretreated baseline and70%/50%price rows.",
+  "id": "AFV-2026-162",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

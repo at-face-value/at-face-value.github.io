@@ -1,0 +1,21 @@
+{
+  "title": "The online report reverses net-benefit signs for the West Midlands employment trial",
+  "outcome": "source_discrepancy",
+  "claim": "Government PDF and HTML formats present the same combined authority employment results.",
+  "reported_result": "The HTML descriptions give positive signs for specified negative net benefits.",
+  "reconstruction": "The base figure components sum to about negative GBP 6.79 million. The official PDF and appendix support negative values.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The formats imply opposite signs for the same cases.",
+  "limitations": "The original model need not change to correct the HTML descriptions.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf"
+    }
+  ],
+  "work": "Health-led Employment Trial Evaluation: 12-month outcomes report, Economic evaluation. Official July 2023 PDF, RR1036; cover bears First draft March 2022; HTML added 8 April 2024. HTML Table 4.4 optimistic WMCA and Figure 4.4; PDF pp 48,51.",
+  "id": "AFV-2026-169",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-174}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-174/}
+\begin{document}
+\AFVTitle{Terminal 18 particulate savings exceed what the stated quantity can support}
+\AFVAbstract{A Northwest Seaport Alliance grant analysis assigns US\$272,693 in discounted benefits to 0.0036 metric tonnes of avoided fine particulate matter. At the highest published unit value in the analysis, the rounded quantity could yield at most US\$3,902 before discounting. Using that bound reduces the weigh-in-motion component's benefit--cost ratio below one, while the combined project remains above one.}
+
+\AFVSection{The stated valuation cannot yield the reported benefit}
+The Terminal~18 Efficiency Project report gives a 20-year analysis period. Its Table~12 reports 0.0036 metric tonnes of avoided fine particulate matter (\(\mathrm{PM}_{2.5}\)) and US\$272,693 in discounted benefits. Allowing for rounding, 0.00365 tonnes valued at the report's US\$1,069,000 per tonne would yield at most US\$3,902 before discounting. A positive discount rate only lowers that bound for nonnegative annual reductions. Even treating the quantity as an annual amount and repeating it for 20 years gives about US\$78,037 before discounting. \cite{app}
+
+\AFVSection{The unit values in the cited guidance}
+The report's listed 2029 unit values for nitrogen oxides, sulfur oxides and fine particles are US\$21,700, US\$60,100 and US\$1,069,000. The cited May~2025 U.S. Department of Transportation guidance gives US\$20,500, US\$55,800 and US\$988,400 for that year. Two of the report's prices match the earlier FY2024 guide for 2029, while the particulate price matches that guide's later-year value. None of these schedules reconciles the reported particulate benefit with the reported quantity. \cite{app,guide,old}
+
+\AFVSection{Effect on the component}
+Holding all other entries fixed and limiting the particulate benefit to US\$3,902 gives a weigh-in-motion benefit--cost ratio of at most about 0.70 versus the reported 1.27. The combined paving and weigh-in-motion ratio in the same calculation is about 1.14. This comparison assumes that the reported quantity and the other cost and benefit entries are correct. The published material leaves the source of the valuation discrepancy unresolved. \cite{app}
+
+\begin{thebibliography}{3}
+\bibitem{app} Northwest Seaport Alliance. \emph{Terminal 18 Efficiency Project: FY25 PIDP Grant Application BCA Report} (2025), Tables~2 and 10--12. \href{https://www.nwseaportalliance.com/2025-pidp-grant-application-terminal-18}{Application and analysis}.
+\bibitem{guide} U.S. Department of Transportation. \emph{Benefit-Cost Analysis Guidance for Discretionary Grant Programs} (May 2025), Table~A-6. \href{https://www.transportation.gov/sites/dot.gov/files/2025-05/Benefit\%20Cost\%20Analysis\%20Guidance\%202025\%20Update\%20II\%20\%28Final\%29.pdf}{Cited guidance}.
+\bibitem{old} U.S. Department of Transportation. \emph{Benefit-Cost Analysis Guidance for Discretionary Grant Programs}, FY2024 update, Table~A-6. \href{https://www.transportation.gov/sites/dot.gov/files/2023-12/Benefit\%20Cost\%20Analysis\%20Guidance\%202024\%20Update.pdf}{Earlier guidance}.
+\end{thebibliography}
+\end{document}

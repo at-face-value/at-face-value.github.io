@@ -1,0 +1,21 @@
+{
+  "title": "The maintenance sign in the Upper Turtle River Dam appraisal",
+  "outcome": "accounting_discrepancy",
+  "claim": "The appraisal includes an operation and maintenance entry in its total costs.",
+  "reported_result": "The reported total is US$21,513,834.",
+  "reconstruction": "The printed total is obtained by subtracting positive maintenance of US$332,921. Adding it as a cost yields US$22,179,676.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The sign convention changes the stated costs under an additive cost interpretation.",
+  "limitations": "A documented avoided-cost interpretation could explain the subtraction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2025-03/Economic%20Analysis.pdf"
+    }
+  ],
+  "work": "Upper Turtle River Dam 10 – Economics Analysis. 31 January 2025. Table52, printed/PDF p.52; Table51 p.51; introduction p.6.",
+  "id": "AFV-2026-181",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

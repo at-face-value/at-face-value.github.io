@@ -1,0 +1,21 @@
+{
+  "title": "Cost of a mixed colorectal screening strategy",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/deo2.70236"
+    }
+  ],
+  "work": "Sekiguchi M, Igarashi A, Esaki M, et al. Cost-effectiveness analysis of fecal immunochemical test- and colonoscopy-based colorectal cancer screening across varying uptake rates. DEN Open. 2026;6:e70236. Methods 2.2 and Tables 1--3.",
+  "outcome": "conditional_incompatibility",
+  "claim": "A simulation combines two screening routes with fixed population shares. The published component results reproduce three of the four combined cost estimates and all four combined QALY estimates. The fourth cost lies below both of its stated components.",
+  "reported_result": "Sekiguchi and colleagues assign 80% of the population to a faecal immunochemical test route and 20% to primary colonoscopy. With the specified 40% test participation and 70% follow-up, Table 1 shows a mean cost of JPY 120,219 per person. At 80% primary-colonoscopy participation, Table 2 shows JPY 130,661 per person.",
+  "reconstruction": "Applying the explicit 80% and 20% mixture to the two stated components gives JPY 122,307.40 per person. The reported cost JPY 116,335 is below both components.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "Under the stated component mixture, the gain has a positive additional cost and remains below the reported threshold.",
+  "limitations": "With the reconstructed cost and displayed gain of 0.0217 QALY relative to the reference route, the ratio is about JPY 96,240 per QALY. This changes the displayed classification from cost-saving and more effective to more effective at a positive additional cost, still below the model's stated threshold. Unreported shared costs or different inputs could affect the mixture, and the full model was unavailable.",
+  "id": "AFV-2026-156",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

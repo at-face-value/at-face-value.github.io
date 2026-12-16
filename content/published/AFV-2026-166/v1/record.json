@@ -1,0 +1,21 @@
+{
+  "title": "The pupil denominator in the school-led Tips by Text costing",
+  "outcome": "accounting_discrepancy",
+  "claim": "The programme evaluation reports school-led cost per pupil-year.",
+  "reported_result": "Table 64 gives GBP 22.57 on a stated 25-pupil basis.",
+  "reconstruction": "The school-cost component uses a 30-pupil denominator. Applying the stated 25 consistently gives GBP 23.86.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "A separate staff-time illustration can change the relative cost ordering of school-led and external delivery.",
+  "limitations": "The staff-time alternative is conditional and the underlying survey does not establish realised annual hours.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/tips-by-text_effectiveness-_evaluation-report_v.2.0.0.pdf?v=1797172333"
+    }
+  ],
+  "work": "The effectiveness of a text messaging programme (Tips by Text) to promote language development in early years: A randomised controlled trial. November 2026; official currently linked report v.2.0.0. Printed pp.101-104, Tables 60-64; p.166 survey Q20; PDF pages102-105,167.",
+  "id": "AFV-2026-166",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

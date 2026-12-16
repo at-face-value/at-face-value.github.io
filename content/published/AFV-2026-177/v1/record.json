@@ -1,0 +1,21 @@
+{
+  "title": "Cost schedules and baseline ratios in the Inishbofin appraisal",
+  "outcome": "accounting_discrepancy",
+  "claim": "The coastal appraisal reports a 50-year horizon, periodic maintenance, capital costs and sensitivity ratios.",
+  "reported_result": "The maintenance schedule stops at year 30, the stated professional fee differs from the rates used, and central and sensitivity tables give different ratios for the stated common base case.",
+  "reconstruction": "Displayed additions give EUR 1,492,552.25 for option 5, EUR 39,600 below the carried total. Two maintenance events reproduce the displayed present costs, and three professional fees are exactly 10% of their direct subtotals.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The printed schedules and labels produce different readings of the economics across the options.",
+  "limitations": "The check does not identify the intended project specification or investment decision.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.inishbofin.com/wp-content/uploads/2025/05/IBE1926_Inishbofin_Final_Draft_F05_25_06_2024_r12.pdf"
+    }
+  ],
+  "work": "Inishbofin Coastal Flooding and Erosion (CFERM) Study – Final Report. F05, 25 June 2024; updated economic appraisal 24 June 2024. §10.10.1; Tables 10.16–10.19, printed pp.136–138; Appendix D printed pp.175–176 / PDF pp.176–177.",
+  "id": "AFV-2026-177",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

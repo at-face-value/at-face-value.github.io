@@ -1,0 +1,4 @@
+BoneView, GBP 20000: implied 15.717190, printed 17.342, scaled display 17.342.
+BoneView, GBP 30000: implied 2.028127, printed 2.668, scaled display 2.668.
+Rayvolve, GBP 20000: implied -224.627591, printed -224.112, scaled display -224.112.
+Rayvolve, GBP 30000: implied -158.645061, printed -158.746, scaled display -158.746.

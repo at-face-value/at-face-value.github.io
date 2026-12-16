@@ -1,0 +1,21 @@
+{
+  "title": "Population net health benefit in a fracture imaging appraisal",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK622219/pdf/Bookshelf_NBK622219.pdf#page=82"
+    }
+  ],
+  "work": "Farmer C, Coelho H, Muthukumar M, et al. Artificial intelligence software to help detect fractures on X-rays in urgent care: an early value assessment. Health Technol Assess. 2026. Tables 44--45, p. 66.",
+  "outcome": "numerical_discrepancy",
+  "claim": "A population results table in an NIHR early value assessment reports incremental net health benefits that differ from values calculated from the costs and QALYs in the same rows. All four disclosed entries reproduce exactly when the rounded per-person net health benefits are multiplied by 1,334.",
+  "reported_result": "Farmer and colleagues discuss a base-case volume of 1,334 scans per year and present the population results in Table 45. For BoneView, the table gives a cost change of GBP -821,343.80 and a QALY change of -25.35. For Rayvolve it gives GBP 3,958,951.82 and -26.68 QALYs. Incremental net health benefit equals the QALY change less incremental cost divided by willingness to pay.",
+  "reconstruction": "The four disclosed population net health benefits differ from QALYs minus cost divided by threshold. Multiplying the rounded per-person estimates by 1,334 reproduces them exactly.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "The population cell discrepancies change the reported magnitude. Both signs are preserved.",
+  "limitations": "Scaling the rounded per-person estimates explains the pattern. Both signs are preserved at the two thresholds. The available rows do not identify an exact model output or justify extrapolating the correction to products whose costs were withheld.",
+  "id": "AFV-2026-154",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

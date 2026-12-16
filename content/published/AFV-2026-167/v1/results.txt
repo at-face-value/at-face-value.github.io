@@ -1,0 +1,8 @@
+Students reached: 420,300,000
+Aggregate cost: USD 7.552791 billion
+Future earnings PV rounded-input reconstruction: USD 487.548000 billion
+Full component-average benefits: USD 487.407900 billion
+Per-student ratio: 64.5520; printed aggregate quotient: 61.4474
+Generous input-rounding range: USD 484.112 to 490.993 billion
+Coverage to reach USD 467 billion at published unit gain: 86.21%
+Per-student gain needed for USD 467 billion at published reach: USD 1,111.11

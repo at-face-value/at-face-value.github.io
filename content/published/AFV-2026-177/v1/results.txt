@@ -1,0 +1,16 @@
+Option 5: PV from years 0, 15, 30 is EUR 1,942,668.79; year 45 adds EUR 81,381.60
+  BCR from appendix 0.871601; with year 45 0.836556; sensitivity baseline 0.87
+  Printed fee 80,678.50; share of displayed subtotal 10.0%; 12% fee difference EUR 16,135.70
+  Capital item sum EUR 1,492,552.25; posted capital minus sum EUR 39,600.00
+  BCR changing only capital to sum of displayed items: 0.889738
+  Benefit interval if the sensitivity BCR is rounded at fixed printed costs: EUR 1,680,408.50 to 1,699,835.19
+Option 6: PV from years 0, 15, 30 is EUR 684,475.46; year 45 adds EUR 62,879.46
+  BCR from appendix 1.583617; with year 45 1.450378; sensitivity baseline 1.42
+  Printed fee 22,260.00; share of displayed subtotal 10.0%; 12% fee difference EUR 4,452.00
+  Capital item sum EUR 367,290.00; posted capital minus sum EUR 0.00
+  Benefit interval if the sensitivity BCR is rounded at fixed printed costs: EUR 968,532.78 to 975,377.53
+Option 7: PV from years 0, 15, 30 is EUR 1,174,073.33; year 45 adds EUR 18,502.14
+  BCR from appendix 1.275382; with year 45 1.255596; sensitivity baseline 1.14
+  Printed fee 58,418.50; share of displayed subtotal 10.0%; 12% fee difference EUR 11,683.70
+  Capital item sum EUR 1,080,742.25; posted capital minus sum EUR 0.00
+  Benefit interval if the sensitivity BCR is rounded at fixed printed costs: EUR 1,332,573.23 to 1,344,313.96

@@ -1,0 +1,4 @@
+HPV: closest to printed ICER 983.87 is HPV+nonavalent, interval [-2825.54, -2824.88].
+TCT+nonavalent: closest to printed ICER 193240.60 is Nonavalent, interval [32837.00, 35573.50].
+HPV versus no intervention: 7,154.85.
+HPV+nonavalent costs 1034.01 less and gives 53.51 more QALYs than TCT+nonavalent.

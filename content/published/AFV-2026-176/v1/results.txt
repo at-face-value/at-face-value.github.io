@@ -1,0 +1,6 @@
+Mean of published alternative-source household costs and tariff (AUD/month): 18.62
+1,112 households at the stated monthly value (AUD/year): 248,198.40
+1,673 households at the stated monthly value (AUD/year): 373,413.60
+Households implied by the reported annual benefit: 5,824.37
+Annual result at full new capacity if AUD 18.6 were per cubic metre (AUD/year): 1,357,800.00
+Per-cubic-metre value needed at full new capacity for reported annual benefit (AUD): 17.81

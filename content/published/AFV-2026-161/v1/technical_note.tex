@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-161}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-161/}
+\begin{document}
+\AFVTitle{The deterministic comparator cost in the CDA-AMC glofitamab review}
+\AFVAbstract{Canada’s Drug Agency reports a deterministic ratio of CAD~140,607 per quality-adjusted life-year for Glofit-GemOx versus pola-BR. The arm costs and outcomes displayed in the same table imply CAD~443,860 per quality-adjusted life-year. Rounding cannot explain the difference. The separately reported probabilistic result is compatible with its displayed arm totals.}
+
+\AFVSection{The deterministic comparison}
+Canada's Drug Agency reports the deterministic reanalysis of Glofit-GemOx versus pola-BR in Table 7 of its pharmacoeconomic review \cite{review}. The Glofit-GemOx arm has cost CAD~383,468 and 3.14 quality-adjusted life-years (QALYs). The pola-BR arm has cost CAD~228,117 and 2.79 QALYs. The ratio of these arm differences is
+\[
+(383{,}468-228{,}117)/(3.14-2.79)
+=443{,}860\ \text{CAD per QALY}.
+\]
+The published ratio is CAD~140,607. Allowing for rounding in both displayed arm costs and both QALY totals gives a range of CAD~431,527.78 to CAD~456,917.65 per QALY.
+
+\AFVSection{Comparator cost and probabilistic results}
+The figure of CAD~228,117 is also the deterministic cost of R-GemOx in the other comparison in Table 7. At a 0.35-QALY gain and the displayed intervention cost, the published deterministic ratio would require about CAD~334,256 for pola-BR. This is close to the separately reported probabilistic comparator cost of CAD~334,305. The recurrence of the other comparator's exact cost makes a duplicated entry plausible, but the published data do not establish the deterministic comparator cost.
+
+The probabilistic row and the agency's recommendation use CAD~141,006 per QALY \cite{recommendation}. The associated arm cost difference of CAD~49,252 and printed ratio imply approximately 0.3493 incremental QALYs, consistent with the displayed outcomes at their precision. The published deterministic ratio and both reconstructions remain above CAD~50,000 per QALY. The discrepancy concerns the deterministic table and does not substantiate a change to the agency's probabilistic result.
+
+\begin{thebibliography}{2}
+\bibitem{review} Canada's Drug Agency. \emph{Glofitamab (Columvi): Pharmacoeconomic Review}. March 2026. \href{https://www.ncbi.nlm.nih.gov/books/NBK622589/table/tr8269868067040682_ch02_t07/}{Table 7}.
+\bibitem{recommendation} Canada's Drug Agency. \emph{Glofitamab (Columvi): Reimbursement Recommendation}. October 2025. \href{https://www.ncbi.nlm.nih.gov/books/NBK619912/}{Official recommendation}.
+\end{thebibliography}
+\end{document}

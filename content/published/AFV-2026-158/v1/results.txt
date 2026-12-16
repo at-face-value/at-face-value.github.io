@@ -1,0 +1,7 @@
+USD 49.81: remains 78.5957%, reduction 21.4043%.
+USD 56.43: remains 89.0414%, reduction 10.9586%.
+Linear price-only diagnostic for 50% price, USD -11,566; printed USD 11,565.
+USD 50,000 threshold: printed-sign net benefit USD -18,065; reversed signs USD 18,065.
+USD 100,000 threshold: printed-sign net benefit USD -24,565; reversed signs USD 24,565.
+USD 150,000 threshold: printed-sign net benefit USD -31,065; reversed signs USD 31,065.
+Implied absolute effects from the two ratios: 0.12695142 and 0.12694860 QALY.

@@ -1,0 +1,8 @@
+Report-price naive undiscounted multiply: USD 3,848.40
+2025 schedule quantity-rounded upper bound: USD 3,664.97
+Report-price quantity-rounded upper bound: USD 3,901.85; overstatement factor if same scoped quantity at least 69.88813
+Reported PM benefit implies price USD 75,748,055.56/tonne before restoring discount
+Implied minimum physical quantity at generous price: 0.25509167 t
+Alternative annual quantity repeated for all 20 years, undiscounted: USD 78,037.00
+Component from printed total, original BCR 1.2749748; conditional upper BCR 0.7011644; conditional upper NPV USD -139,984.15
+Whole project original BCR 1.1466840; conditional upper BCR 1.1371566

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-160}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-160/}
+\begin{document}
+\emergencystretch=1em
+\AFVTitle{Two ratios for the same Canadian drug appraisal base case}
+\AFVAbstract{Canada's Drug Agency reports two incremental cost-effectiveness ratios for the same comparison. The estimate in the results prose is inconsistent with the costs and outcomes in the table it cites.}
+
+\AFVSection{Published values}
+The pharmacoeconomic review for mirvetuximab, report PC0394, describes the agency's base-case comparison against pooled chemotherapy on page 122. Its prose gives CAD~481,709 per QALY and directs the reader to Table 3. That table gives CAD~642,249 per QALY. The appendix repeats the latter value.
+
+\AFVSection{Reconstruction}
+The two costs yield an increment of CAD~195,857. The displayed QALYs are 1.14 and 0.83. Allowing for nearest-unit cost rounding and QALYs rounded to two decimals gives an ICER range of about CAD~612,050 to CAD~652,860 per QALY. At the displayed cost difference, the prose estimate would require 0.40659 additional QALY. The table estimate implies 0.30495, compatible with both the displayed arm totals and the separately rounded 0.30 increment.
+
+\AFVSection{Scope}
+The agency recommendation independently cites CAD~642,249 per QALY for this base case. Different scenario estimates do not reconcile the same-label prose and table. This check supports the number in the table within display precision and does not reconstruct the full model.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{source} Canada's Drug Agency. \emph{Mirvetuximab Soravtansine (Elahere): Reimbursement Review}. PC0394. Combined review, p.~122, Table 3 and Appendix 4. \href{https://www.cda-amc.ca/sites/default/files/DRR/2026/PC0394-Elahere_Combined_Review.pdf#page=122}{Primary publication}.
+\end{thebibliography}
+}
+\end{document}

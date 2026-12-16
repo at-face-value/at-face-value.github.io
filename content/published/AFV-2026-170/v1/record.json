@@ -1,0 +1,21 @@
+{
+  "title": "Two Canadian web descriptions reverse a government receipt in an employment evaluation",
+  "outcome": "source_discrepancy",
+  "claim": "The government evaluation describes participant and government components of deductions.",
+  "reported_result": "The HTML text prints negative CAD 2,595 on both sides.",
+  "reconstruction": "The PDF has positive CAD 2,595 on the government side, which is needed to reproduce its CAD 821 government subtotal.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The text alternative changes the government's subtotal by CAD 5,190 per participant when used literally.",
+  "limitations": "The published PDF totals and participant-side entries reproduce on their own terms.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.canada.ca/en/employment-social-development/programs/opportunity-fund-disability/reports/technical-estimating-net-impact-2026.html"
+    }
+  ],
+  "work": "Technical report: Estimating the net impact of the Opportunities Fund for Persons with Disabilities program, 2026. 2026 technical report, HTML issued/modified 8 October 2026; companion 2025 evaluation is same family. Technical HTML Figure 9 government deductions; PDF Figure 9 printedp 35/PDF 37.",
+  "id": "AFV-2026-170",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

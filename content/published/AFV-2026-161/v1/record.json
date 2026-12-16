@@ -1,0 +1,21 @@
+{
+  "title": "The deterministic comparator cost in the CDA-AMC glofitamab review",
+  "outcome": "numerical_discrepancy",
+  "claim": "The agency reports a deterministic comparison of glofitamab against the specified alternative.",
+  "reported_result": "It prints CAD 140,607 per QALY.",
+  "reconstruction": "The deterministic arm totals give CAD 443,860 per QALY, outside the reported ratio even after rounding.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The inconsistency applies to the deterministic comparison.",
+  "limitations": "The distinct probabilistic headline estimate remains internally supported.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK622589/"
+    }
+  ],
+  "work": "Glofitamab (Columvi): Therapeutic area: Relapsed or refractory diffuse large B-cell lymphoma: Reimbursement Review; Pharmacoeconomic Review. March 2026; official published reimbursement review. Table7, Glofit-GemOx vs pola-BR, agency deterministic base-case block.",
+  "id": "AFV-2026-161",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

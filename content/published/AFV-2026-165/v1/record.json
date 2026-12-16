@@ -1,0 +1,21 @@
+{
+  "title": "The expenditure horizon in the CDA-AMC clascoterone budget analysis",
+  "outcome": "accounting_discrepancy",
+  "claim": "The agency reports total expenditures for a three-year budget impact horizon.",
+  "reported_result": "The expenditure column includes the same Year 0 baseline in both arms.",
+  "reconstruction": "Three-year expenditures excluding Year 0 are CAD 23.73 million and CAD 73.30 million in the agency base case.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The common baseline cancels from the CAD 49.57 million incremental budget impact.",
+  "limitations": "The correction concerns the absolute expenditures at the reported horizon.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.51731/cjht.2025.1151"
+    }
+  ],
+  "work": "Clascoterone (Winlevi): Reimbursement Review. CJHT5(6); 20June2025; DOI10.51731/cjht.2025.1151. Table11,pp139-140/141; Table9prior corrections; Table10summary.",
+  "id": "AFV-2026-165",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

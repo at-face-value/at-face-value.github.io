@@ -1,0 +1,4 @@
+Nonoverlapping ED + physician: CAD 381.97 (74.70%)
+With index day counted again: CAD 479.95 (93.86%)
+Days 2–30 physician costs saved: CAD 46.57
+Printed totals check: CAD 511.33 expenditure difference; CAD 362.21 after operating costs

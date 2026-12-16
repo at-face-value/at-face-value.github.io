@@ -1,0 +1,4 @@
+mail-out: GBP 223,892, 24 QALYs, GBP 9,328.83/QALY.
+opportunistic: GBP 57,112, 25 QALYs, GBP 2,284.48/QALY.
+combined: GBP 278,166, 34 QALYs, GBP 8,181.35/QALY.
+Summary mail-out cost less Table 9 cost: GBP 10,108.

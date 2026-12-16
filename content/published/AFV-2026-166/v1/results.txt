@@ -1,0 +1,6 @@
+School cost at 25 pupils: GBP 7.73
+School cost at 30 pupils: GBP 6.44
+Mixed-denominator total: GBP 22.57
+Total at 25 pupils: GBP 23.8624; at 30 pupils: GBP 19.89
+BIT-supported annualised cost: GBP 30.98
+Conditional annual 26.5 hours and GBP 5 in other school costs: GBP 32.2344

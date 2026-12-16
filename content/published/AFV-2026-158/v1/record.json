@@ -1,0 +1,21 @@
+{
+  "title": "Price changes and signs in a drug sensitivity table",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://link.springer.com/article/10.1186/s12876-025-03867-2"
+    }
+  ],
+  "work": "Liu W, Fang Y, Zhang C, et al. Cost-effectiveness of NALIRIFOX versus Nab-paclitaxel and gemcitabine in previously untreated metastatic pancreatic ductal adenocarcinoma. BMC Gastroenterol. 2025;25:266. Table 1, Discussion and Supplementary Table S3.",
+  "outcome": "source_discrepancy",
+  "claim": "A cost-effectiveness study describes the fraction of list price remaining as the discount. In a larger reduction scenario, its displayed incremental costs and effects imply dominance in the opposite direction from the probability summary.",
+  "reported_result": "Liu and colleagues give USD 63.375 per mg as the original price. The Discussion calls USD 49.81 a 78% discount and USD 56.43 an 89% discount. Those figures are 78.60% and 89.04% of the original price, equivalent to discounts of 21.40% and 10.96%. The label in Supplementary Table S3 is consistent with percentages of the original price.",
+  "reconstruction": "The cited prices are about 79% and 89% of the original price. The 50%-price row shows positive incremental costs and negative QALYs, while reporting a 100% probability of cost-effectiveness.",
+  "scope": "Published aggregate economic results and stated input values.",
+  "implications": "Reversing both signs reconciles the direction of the net benefit with the reported probability summary and agrees with a linear price-only scenario check to within one dollar.",
+  "limitations": "Reversing both incremental signs keeps the ratio's sign and yields a cost-saving, more effective result. Extrapolating a linear price-only effect from the 100% and 75% scenarios gives an incremental cost of USD -11,566 at 50%, within one dollar of that reversed cost. Both rows also imply an absolute gain of about 0.12695 QALY from cost divided by the magnitude of the ratio. A reversed comparator order is plausible. A single point cannot establish a probability across model draws, and the publication does not identify which entries represent the underlying run.",
+  "id": "AFV-2026-158",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

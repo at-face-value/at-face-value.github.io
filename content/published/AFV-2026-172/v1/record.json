@@ -1,0 +1,21 @@
+{
+  "title": "Pierce County Terminal reports conflicting lighting and maintenance benefits",
+  "outcome": "accounting_discrepancy",
+  "claim": "The appraisal lists separately labelled terminal emissions and maintenance benefits.",
+  "reported_result": "The summary LED entry matches the separate reefer benefit while the headline uses a higher LED value.",
+  "reconstruction": "The two LED entries differ by US$1,577,412. A US$800,421 maintenance entry appears both in a detailed net saving and as a separate summary deduction.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The schedule can be read as subtracting the same maintenance amount twice under a common scope.",
+  "limitations": "A separate undocumented maintenance stream would change that interpretation.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://s3.us-west-2.amazonaws.com/nwseaportalliance.com.if-us-west-2-or/s3fs-public/2024-05/2024%20PIDP%20Benefit%20Cost%20Analysis%20Narrative.pdf"
+    }
+  ],
+  "work": "Pierce County Terminal Efficiency Project: 2024 PIDP Grant Application Benefit-Cost Analysis Report. FY2024 current official linked PDF, 2024-05 asset. Table 4 p.5; Table 8 p.7; Tables 2-3 pp.3-4.",
+  "id": "AFV-2026-172",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

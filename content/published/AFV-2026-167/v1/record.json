@@ -1,0 +1,21 @@
+{
+  "title": "Scaling the aggregate benefits of primary-school learning interventions",
+  "outcome": "numerical_discrepancy",
+  "claim": "The scale-up estimates costs and present-value benefits for reaching 90% of 467 million students.",
+  "reported_result": "The headline gives US$7.6 billion in costs, US$467 billion in benefits and a BCR of 65.",
+  "reconstruction": "The common cohort and per-student values give US$7.55 billion in costs and US$487.55 billion in earnings gains, implying a ratio near 65.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "Dividing the displayed headline amounts gives a ratio near 61.",
+  "limitations": "Different valuation or population weights would require disclosure to reconcile the headlines.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1017/bca.2023.26"
+    }
+  ],
+  "work": "Improving Learning in Low- and Lower-Middle-Income Countries. JBCA 14(S1),55-80 (2023); online18Aug2023; final publisher PDF. p.68 model; Table2 p.69; Table3 p.71; section6 p.72; PDF pages14-18.",
+  "id": "AFV-2026-167",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

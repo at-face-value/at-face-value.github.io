@@ -1,0 +1,5 @@
+Deterministic incremental cost CAD 155,351; incremental QALYs 0.35
+Deterministic arm quotient: CAD 443,860.00 per QALY
+Rounding envelope: CAD 431,527.78 to 456,917.65
+Comparator cost implied by printed deterministic ICER at displayed effect: CAD 334,255.55
+Probabilistic effect implied by printed ratio: 0.34929

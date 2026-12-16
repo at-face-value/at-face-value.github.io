@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-163}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-163/}
+\begin{document}
+\AFVTitle{The emergency-diversion input in the VirtualCareNS evaluation}
+\AFVAbstract{The VirtualCareNS evaluation describes 24\% of survey responses as indicating that patients would otherwise seek emergency care. The printed count gives 19.26\% at the stated denominator. The economic appendix uses 24\% in the deterministic analysis. Applying the two shares to the published total visits yields about 24,340 and 19,532 modelled diversions, with the other inputs fixed.}
+
+\AFVSection{Survey counts and economic inputs}
+The VirtualCareNS evaluation asked respondents where they would have sought care without the virtual service \cite{paper}. Table 2 gives 74,103 answers and 14,272 emergency-room responses, labelled 24\%. The displayed count is 19.26\% of the stated denominator. The remaining rows contain 56,527 responses, so the printed rows are 3,304 short of the stated total.
+
+Appendix Table A2 lists a 0.24 deterministic emergency-department diversion probability and a separate 0.25 mean for the probabilistic sensitivity analysis. Multiplying the deterministic probability by the listed total volume of 101,416 gives 24,340 diversions. Using the printed count share gives 19,532. At the alternative reported volume of 100,868 consults after excluding emergency-flagged visits, the corresponding estimates are 24,208 and 19,427. The reported estimate of 24,385 is compatible with a share that rounds to 24\%.
+
+\AFVSection{Reading the discrepancy}
+The count of 14,272 also appears in Table 1 for dependents. If the five Table 2 categories exhaust all answers and the other category counts are correct, the emergency-room count would be 17,576, or 23.72\%, which rounds to 24\%. This supports a possible count transcription error. The exact survey count and the statistical weights actually used in the costing would need confirmation before revising the economic results. The counts in this check describe stated alternatives rather than observed diversions.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Tomblin Murphy G, Sampalli T, Murdoch J, et al. Virtual care Nova Scotia: an evaluation of a hybrid model of virtual primary care to inform scaling and sustainability considerations. \emph{Digital Health}. 2025;11:20552076251347011. \href{https://doi.org/10.1177/20552076251347011}{DOI}.
+\end{thebibliography}
+\end{document}

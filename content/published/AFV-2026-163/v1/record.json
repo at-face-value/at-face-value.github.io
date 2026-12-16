@@ -1,0 +1,21 @@
+{
+  "title": "The emergency-diversion input in the VirtualCareNS evaluation",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation uses survey responses to estimate emergency department diversions.",
+  "reported_result": "The relevant row gives 14,272 out of 74,103 and 24%.",
+  "reconstruction": "The printed count implies 19.26%. A count of 17,576 implied by exhaustion of the survey categories would round to 24%.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The diversion calculation uses a probability consistent with the displayed percentage.",
+  "limitations": "The underlying response records are needed to establish the intended count or correction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://journals.sagepub.com/doi/10.1177/20552076251347011"
+    }
+  ],
+  "work": "Virtual care Nova Scotia: An evaluation of a hybrid model of virtual primary care to inform scaling and sustainability considerations. 2025-08-06; DIGITAL HEALTH 11; version of record. Table 2, PDF p6; Appendix A2 pp13-14.",
+  "id": "AFV-2026-163",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

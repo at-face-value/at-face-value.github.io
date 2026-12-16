@@ -1,0 +1,11 @@
+Envelope: Table 15 O&M RMB 22,652.33; formula O&M RMB 11,326.16; excess RMB 11,326.17
+  Table 20 reported NPV RMB -314,589.78; rebuilt using Tables 14 and 15 RMB -314,589.78; treating Table 16 total as upfront RMB -314,589.78
+Windows: Table 15 O&M RMB 7,366.86; formula O&M RMB 3,683.43; excess RMB 3,683.43
+  Table 20 reported NPV RMB -115,660.22; rebuilt using Tables 14 and 15 RMB -115,660.26; treating Table 16 total as upfront RMB -115,660.26
+Lighting: Table 15 O&M RMB 108.61; formula O&M RMB 36.20; excess RMB 72.41
+  Table 20 reported NPV RMB 43,582.61; rebuilt using Tables 14 and 15 RMB 43,582.61; treating Table 16 total as upfront RMB 43,655.02
+  Table 16 total minus capital, formula O&M and applicable appraisal: RMB -0.0020
+Photovoltaics: Table 15 O&M RMB 12,668.64; formula O&M RMB 10,557.20; excess RMB 2,111.44
+  Table 20 reported NPV RMB 49,052.32; rebuilt using Tables 14 and 15 RMB 49,052.28; treating Table 16 total as upfront RMB 37,627.72
+  Table 16 total minus capital, formula O&M and applicable appraisal: RMB 0.0025
+  Explicit year-10 O&M and appraisal upfront: NPV RMB 43,294.90

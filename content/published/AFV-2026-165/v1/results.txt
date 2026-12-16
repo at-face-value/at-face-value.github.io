@@ -1,0 +1,9 @@
+Sponsor submitted: Years 1–3 reference 50,784,263; new 56,334,497; difference 5,550,234; printed impact 5,550,234; Year 0 14,162,623
+Sponsor corrected: Years 1–3 reference 53,613,440; new 59,005,153; difference 5,391,713; printed impact 5,391,713; Year 0 14,960,770
+CDA-AMC base: Years 1–3 reference 23,728,485; new 73,299,708; difference 49,571,223; printed impact 49,571,223; Year 0 5,735,745
+CDA-AMC scenario 1: Years 1–3 reference 14,948,945; new 46,178,816; difference 31,229,871; printed impact 31,229,870; Year 0 3,613,519
+CDA-AMC scenario 2: Years 1–3 reference 18,205,127; new 60,340,667; difference 42,135,540; printed impact 42,135,539; Year 0 4,177,533
+CDA-AMC scenario 3: Years 1–3 reference 23,728,485; new 47,944,506; difference 24,216,021; printed impact 24,216,021; Year 0 5,735,745
+CDA-AMC scenario 4: Years 1–3 reference 23,728,485; new 23,248,539; difference -479,946; printed impact -479,946; Year 0 5,735,745
+CDA-AMC scenario 5: Years 1–3 reference 23,728,485; new 26,088,322; difference 2,359,837; printed impact 2,359,836; Year 0 5,735,745
+Agency base Year 0 / Years 1–3: 24.17% reference; 7.83% new

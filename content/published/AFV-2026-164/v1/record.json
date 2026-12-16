@@ -1,0 +1,21 @@
+{
+  "title": "The share of Ontario virtual urgent care savings explained by emergency and physician costs",
+  "outcome": "accounting_discrepancy",
+  "claim": "The evaluation attributes most of the health spending difference to emergency department and physician visits.",
+  "reported_result": "It attributes about CAD 480, or 94%, to those categories.",
+  "reconstruction": "The physician period includes the index day that the prose adds again. The nonoverlapping amount is CAD 381.97, about 74.7% of CAD 511.33.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "The cost decomposition changes while the total spending difference reproduces.",
+  "limitations": "The published aggregate subgroup values do not recover detailed patient-level cost categories.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.jmir.org/2024/1/e50483/"
+    }
+  ],
+  "work": "Cost Evaluation of the Ontario Virtual Urgent Care Pilot Program: Population-Based, Matched Cohort Study. 2024-07-15; JMIR 26:e50483; version of record. Results paragraph before Table 4; Table 4 ED/physician rows and footnote e.",
+  "id": "AFV-2026-164",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-154}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-154/}
+\begin{document}
+\emergencystretch=1em
+\AFVTitle{Population net health benefit in a fracture imaging appraisal}
+\AFVAbstract{A population results table in an NIHR early value assessment reports incremental net health benefits that differ from values calculated from the costs and QALYs in the same rows. All four disclosed entries reproduce exactly when the rounded per-person net health benefits are multiplied by 1,334.}
+
+\AFVSection{Published values}
+Farmer and colleagues discuss a base-case volume of 1,334 scans per year and present the population results in Table 45. For BoneView, the table gives a cost change of GBP~$-821{,}343.80$ and a QALY change of $-25.35$. For Rayvolve it gives GBP~3,958,951.82 and $-26.68$ QALYs. Incremental net health benefit equals the QALY change less incremental cost divided by willingness to pay.
+
+\AFVSection{Reconstruction}
+At GBP~20,000 and GBP~30,000 per QALY the displayed inputs give 15.717 and 2.028 QALYs for BoneView. The published entries are 17.342 and 2.668. The corresponding calculations for Rayvolve give $-224.628$ and $-158.645$, with published values of $-224.112$ and $-158.746$. Each difference exceeds the maximum rounding of the population cells. Multiplying each rounded per-person value in Table 44 by 1,334 reproduces all four population net health benefit entries exactly.
+
+\AFVSection{Scope}
+Scaling the rounded per-person estimates explains the pattern. Both signs are preserved at the two thresholds. The available rows do not identify an exact model output or justify extrapolating the correction to products whose costs were withheld.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{source} Farmer C, Coelho H, Muthukumar M, et al. Artificial intelligence software to help detect fractures on X-rays in urgent care: an early value assessment. \emph{Health Technol Assess}. 2026. Tables 44--45, p.~66. \href{https://www.ncbi.nlm.nih.gov/books/NBK622219/pdf/Bookshelf_NBK622219.pdf#page=82}{Primary publication}.
+\end{thebibliography}
+}
+\end{document}

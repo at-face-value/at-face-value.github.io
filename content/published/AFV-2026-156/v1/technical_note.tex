@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-156}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-156/}
+\begin{document}
+\emergencystretch=1em
+\AFVTitle{Cost of a mixed colorectal screening strategy}
+\AFVAbstract{A simulation combines two screening routes with fixed population shares. The published component results reproduce three of the four combined cost estimates and all four combined QALY estimates. The fourth cost lies below both of its stated components.}
+
+\AFVSection{Published values}
+Sekiguchi and colleagues assign 80\% of the population to a faecal immunochemical test route and 20\% to primary colonoscopy. With the specified 40\% test participation and 70\% follow-up, Table 1 shows a mean cost of JPY~120,219 per person. At 80\% primary-colonoscopy participation, Table 2 shows JPY~130,661 per person.
+
+\AFVSection{Reconstruction}
+Using the fixed population shares gives JPY~122,307.40 per person. Table 3 shows JPY~116,335, a difference of JPY~5,972.40. The reported figure lies below both components, so any convex mixture at these inputs would exceed it. The same calculation matches all three other Table 3 cost values within one yen and all four QALY values within 0.0001.
+
+\AFVSection{Scope}
+With the reconstructed cost and displayed gain of 0.0217 QALY relative to the reference route, the ratio is about JPY~96,240 per QALY. This changes the displayed classification from cost-saving and more effective to more effective at a positive additional cost, still below the model's stated threshold. Unreported shared costs or different inputs could affect the mixture, and the full model was unavailable.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{source} Sekiguchi M, Igarashi A, Esaki M, et al. Cost-effectiveness analysis of fecal immunochemical test- and colonoscopy-based colorectal cancer screening across varying uptake rates. \emph{DEN Open}. 2026;6:e70236. Methods 2.2 and Tables 1--3. \href{https://onlinelibrary.wiley.com/doi/full/10.1002/deo2.70236}{Primary publication}.
+\end{thebibliography}
+}
+\end{document}

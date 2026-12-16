@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-155}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-155/}
+\begin{document}
+\emergencystretch=1em
+\AFVTitle{Cost-effectiveness ratios and comparators in a cervical prevention table}
+\AFVAbstract{Two cost-effectiveness ratios in a published cervical prevention model cannot be recovered from any pair of the displayed alternatives. The published cost and QALY totals also place one combination below another in effectiveness and above it in cost.}
+
+\AFVSection{Published values}
+Liu and colleagues list thirteen alternatives in Table 6. HPV screening costs CNY 632,078.73 and yields 62.56 QALYs. Its listed ratio is CNY 983.87 per QALY. TCT plus nonavalent vaccination costs CNY 391,613.84 and yields 94.53 QALYs. Its listed ratio is CNY 193,240.60 per QALY.
+
+\AFVSection{Reconstruction}
+The check divides each cost difference by its QALY difference against every other listed alternative, including no intervention. The bounds allow both costs and effects to vary by half their last displayed unit. No interval includes either reported ratio. Relative to the displayed no-intervention row, HPV screening gives CNY~7,154.85 per QALY. The HPV plus nonavalent row is CNY~1,034.01 cheaper and gains 53.51 more QALYs than TCT plus nonavalent vaccination on the table's displayed basis.
+
+\AFVSection{Scope}
+An implicit comparator, a different scaling of costs or health outcomes, or separate model output could generate another ratio. The table does not identify such a basis for these entries. This check addresses the economics of the printed table and does not produce a new screening recommendation.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{source} Liu et al. Cost-effectiveness of cervical cancer screening and HPV vaccination: a Markov model from the healthcare payer perspective. \emph{Front Public Health}. 2025;13:1508623. Table 6 and Results 3.2. \href{https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1508623/full}{Primary publication}.
+\end{thebibliography}
+}
+\end{document}
