@@ -92,6 +92,30 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "source not linked"):
             self.load()
 
+    def test_matched_source_can_link_a_distinct_public_archive(self):
+        data = self.work_data()
+        source = data["cases"][self.other][0]
+        archive_url = "https://example.org/archive/version#page=7"
+        source["archive_url"] = archive_url
+        self.write("works.json", data)
+        loaded = self.load()["work_data"]
+        rendered = browse.case_sources(loaded["cases"][self.other], loaded["works"], set())
+        self.assertIn('<h3>Supporting sources</h3>', rendered)
+        self.assertIn(f'href="{self.source["url"]}"', rendered)
+        self.assertIn(f'href="{archive_url}">Archived copy</a>', rendered)
+        for url, error in ((source["url"], "distinct URL"), ("http://example.org/archive", "public HTTPS")):
+            with self.subTest(url=url):
+                source["archive_url"] = url
+                self.write("works.json", data)
+                with self.assertRaisesRegex(ValueError, error):
+                    self.load()
+        source["archive_url"] = archive_url
+        source["status"] = "unresolved"
+        del source["work_key"]
+        self.write("works.json", data)
+        with self.assertRaisesRegex(ValueError, "matched work"):
+            self.load()
+
     def test_work_metadata_rejects_unapproved_author_fields(self):
         data = self.work_data()
         data["works"]["verified-work"]["authors"] = ["Synthetic individual"]

@@ -147,11 +147,12 @@
         "status": {"enum": ["matched", "cited", "unresolved"]},
         "work_key": {"$ref": "#/$defs/slug"},
         "locator": {"$ref": "#/$defs/text"},
-        "edition": {"$ref": "#/$defs/text"}
+        "edition": {"$ref": "#/$defs/text"},
+        "archive_url": {"$ref": "#/$defs/https"}
       },
       "if": {"properties": {"status": {"const": "matched"}}},
       "then": {"required": ["work_key"]},
-      "else": {"not": {"required": ["work_key"]}}
+      "else": {"properties": {"work_key": false, "archive_url": false}}
     },
     "work": {
       "type": "object",

@@ -157,7 +157,7 @@ def load_works(data, versions, validate_text, validate_links):
         listed = set()
         for source in sources:
             require_fields(source, ("url", "label", "role", "format", "status"),
-                           ("work_key", "locator", "edition"))
+                           ("work_key", "locator", "edition", "archive_url"))
             validate_text(source["url"])
             validate_text(source["status"])
             if source["url"] not in released:
@@ -174,6 +174,10 @@ def load_works(data, versions, validate_text, validate_links):
                 linked.add(source["work_key"])
             elif source["status"] not in {"cited", "unresolved"} or "work_key" in source:
                 raise ValueError(f"Invalid audited work match in {key}")
+            if "archive_url" in source:
+                if source["status"] != "matched" or source["archive_url"] == source["url"]:
+                    raise ValueError(f"Archived source must be a distinct URL for a matched work in {key}")
+                validate_links([{"label": "Archived copy", "url": source["archive_url"]}])
         if listed != released:
             raise ValueError(f"Missing audited work source URL in {key}")
     if set(data["works"]) != linked:

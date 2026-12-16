@@ -150,6 +150,9 @@ def audit_discovery(root,pages,records,report_versions,config):
         for page in case_pages:
             assert bool(page.ids["classifications"])==any(assignments.get(key,{}).values())
             assert bool(page.ids["source-identities"])==any(source["status"]=="matched" for source in sources["cases"].get(key,()))
+            for source in sources["cases"].get(key, ()):
+                if "archive_url" in source:
+                    assert source["url"] in page.links and source["archive_url"] in page.links, key
 
     groups=browse.work_groups(sources)
     checked=browse.work_groups(sources,checked_only=True)

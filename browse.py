@@ -113,8 +113,10 @@ def work_groups(work_data, *, checked_only=False):
 
 def source_link(source):
     details = [source.get(key) for key in ("role", "format", "edition", "locator")]
-    return (f'<a href="{esc(source["url"])}">{esc(source["label"])}</a>'
-            ' <span class="small">' + " · ".join(esc(value) for value in details if value) + '</span>')
+    links = f'<a href="{esc(source["url"])}">{esc(source["label"])}</a>'
+    if "archive_url" in source:
+        links += f' · <a href="{esc(source["archive_url"])}">Archived copy</a>'
+    return links + ' <span class="small">' + " · ".join(esc(value) for value in details if value) + '</span>'
 
 
 def case_sources(sources, works, work_pages):

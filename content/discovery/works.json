@@ -704,10 +704,14 @@
       },
       {
         "url": "https://www.pssru.ac.uk/pdf/dp2700.pdf#page=7",
-        "label": "Corroborating source",
+        "label": "Original PDF URL (redirects)",
         "role": "corroborating",
         "format": "pdf",
-        "status": "unresolved"
+        "status": "matched",
+        "work_key": "pssru-dp2700",
+        "locator": "Executive summary, pp. vii and xi",
+        "edition": "December 2009, PSSRU document v1.1",
+        "archive_url": "https://web.archive.org/web/20120216221304id_/http://www.pssru.ac.uk:80/pdf/dp2700.pdf#page=7"
       },
       {
         "url": "https://reader.health.org.uk/emergency-admissions/key-points",
@@ -2694,12 +2698,13 @@
       ],
       "provenance": [
         {
-          "provider": "At Face Value released citation and issuer document locator",
-          "url": "https://at-face-value.github.io/records/AFV-2026-077/v1/",
+          "provider": "Asian Development Bank",
+          "url": "https://www.adb.org/projects/documents/uzb-54272-001-rrp",
           "retrieved_on": "2026-12-16",
-          "match": "Economic analysis annex of the named Report and Recommendation of the President."
+          "match": "The January 2025 Report and Recommendation of the President links the exact economic and financial analysis annex for project 54272-001."
         }
-      ]
+      ],
+      "year": 2025
     },
     "adb-54428-001-ea": {
       "title": "Citywide Inclusive Sanitation Project: Economic Analysis",
@@ -2733,12 +2738,13 @@
       ],
       "provenance": [
         {
-          "provider": "At Face Value released citation and issuer document locator",
-          "url": "https://at-face-value.github.io/records/AFV-2026-078/v1/",
+          "provider": "Asian Development Bank",
+          "url": "https://www.adb.org/projects/documents/ind-57230-001-rrp",
           "retrieved_on": "2026-12-16",
-          "match": "Economic Annex 3(i) of the named Report and Recommendation of the President."
+          "match": "The August 2025 Report and Recommendation of the President links the exact economic analysis, Annex 3(i) for project 57230-001."
         }
-      ]
+      ],
+      "year": 2025
     },
     "ahuri-together-home-final": {
       "title": "Together Home Program Evaluation: Final Report",
@@ -2775,11 +2781,12 @@
         },
         {
           "provider": "Allegan County Road Commission",
-          "url": "https://www.alleganroads.org/lakeshore-drive.html",
+          "url": "https://www.alleganroads.org/uploads/4/8/8/5/488583/bca_narrative.pdf",
           "retrieved_on": "2026-12-16",
-          "match": "The FY2026 BUILD section links the BCA narrative and workbook. The website also presents the same link labels under the 2025 package."
+          "match": "The exact February 2026 BCA narrative identifies the FY2026 BUILD submission and cites the December 2025 USDOT guidance."
         }
-      ]
+      ],
+      "year": 2026
     },
     "alma-resonance-homelessness-funds": {
       "title": "Resonance Homelessness Property Funds: Financial and Social Impact",
@@ -7163,18 +7170,19 @@
       "year": 2017
     },
     "health-foundation-emergency-admissions": {
-      "title": "Emergency hospital admissions in England: Key points",
+      "title": "Emergency hospital admissions in England: which may be avoidable and how?",
       "url": "https://reader.health.org.uk/emergency-admissions/key-points",
       "organization": "The Health Foundation",
       "identifiers": [],
       "provenance": [
         {
-          "provider": "At Face Value released citation and issuer document locator",
-          "url": "https://at-face-value.github.io/records/AFV-2026-052/v1/",
+          "provider": "The Health Foundation publication information",
+          "url": "https://reader.health.org.uk/emergency-admissions",
           "retrieved_on": "2026-12-16",
-          "match": "Third-party contextual account of the POPP evaluation, distinct from the 2009 and 2024 reports."
+          "match": "May 2018 briefing. Part two discusses the POPP evaluation under social care and emergency admissions."
         }
-      ]
+      ],
+      "year": 2018
     },
     "home-office-move-on": {
       "title": "Evaluation of the Initiatives to Enhance the Move On Process",
@@ -7747,19 +7755,57 @@
       ],
       "year": 2024
     },
+    "pssru-dp2700": {
+      "title": "National Evaluation of Partnerships for Older People Projects: Final Report",
+      "url": "https://web.archive.org/web/20120216221304id_/http://www.pssru.ac.uk:80/pdf/dp2700.pdf",
+      "organization": "Personal Social Services Research Unit",
+      "identifiers": [
+        {
+          "type": "report-number",
+          "value": "DP2700"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Kent Academic Repository",
+          "url": "https://kar.kent.ac.uk/27165/",
+          "retrieved_on": "2026-12-16",
+          "match": "Official bibliographic record for the 2009 final report. It identifies the original PSSRU PDF path, which now redirects."
+        },
+        {
+          "provider": "Internet Archive, original PSSRU PDF path",
+          "url": "https://web.archive.org/web/20120216221304id_/http://www.pssru.ac.uk:80/pdf/dp2700.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Archived December 2009 PSSRU document v1.1. The 302-page PDF contains the emergency-bed-day savings estimates on printed pp. vii and xi."
+        },
+        {
+          "provider": "Internet Archive, alternate PSSRU PDF path",
+          "url": "https://web.archive.org/web/20250713180835id_/https://www.pssru.ac.uk/pub/dp2700.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "The alternate official-path capture contains the same 6,565,048 bytes as the original-path capture. SHA-256 95dae8a64ffecb45de2bee4ab1adf959a3e718bfddc2d3c6ddac03bf160b4b12."
+        }
+      ],
+      "year": 2009
+    },
     "scot-peatland-additional-modelling": {
       "title": "Financial Solutions for Peatland Restoration: Additional Modelling Method and Results Overview",
       "url": "https://www.gov.scot/publications/financial-solutions-peatland-restoration-additional-modelling-method-results-overview/",
       "organization": "Scottish Government / ekosgen",
-      "identifiers": [],
+      "identifiers": [
+        {
+          "type": "isbn",
+          "value": "9781806437443"
+        }
+      ],
       "provenance": [
         {
-          "provider": "At Face Value released citation and issuer document locator",
-          "url": "https://at-face-value.github.io/records/AFV-2026-072/v1/",
+          "provider": "Scottish Government publication",
+          "url": "https://www.gov.scot/publications/financial-solutions-peatland-restoration-additional-modelling-method-results-overview/",
           "retrieved_on": "2026-12-16",
-          "match": "Exact official publication and Table 4.7."
+          "match": "Published 20 February 2026. The Scottish Government publication gives the ISBN and links to the analysis results containing Table 4.7."
         }
-      ]
+      ],
+      "year": 2026
     },
     "usdol-hollenbeck-apprenticeships-roi": {
       "title": "The Return on Investment (ROI) to Employers from Registered Apprenticeships",
