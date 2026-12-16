@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-251}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-251/}
+\begin{document}
+\AFVTitle{Fuel choices in the NCC 2025 electrification break-even analysis}
+\AFVAbstract{The decision impact statement for Australian commercial building standards gives a 63\% break-even probability of future mandatory electrification. Its four published net benefits reproduce 62.70\%. The text assigns the calculation to 90\% immediate electrification and 10\% dual-fuel offset, while the same table's note gives a 50:50 split. The table values match scenarios described elsewhere using the 90:10 split. Published sensitivity results show that fuel choices can remove the crossover entirely.}
+
+\AFVSection{Reproducing the threshold}
+Table 7.16 of the December 2024 decision report compares Stringency Levels 2 and 3 under two future scenarios \cite{decision}. With no future requirement to electrify, Level 3 gives AUD 672.37 million less in net building energy benefits. With mandatory conversion after 20 years, it gives AUD 400.06 million more. A probability of $672.37/(672.37+400.06)$, or 62.70\%, sets the probability-weighted difference to zero. The Office of Impact Analysis repeats the rounded threshold of 63\% \cite{oia}.
+
+\AFVSection{Which fuel choices accompany the result?}
+The discussion preceding Table 7.16 assumes 90\% of relevant buildings electrify immediately and 10\% use a dual-fuel offset. The table's note specifies a 50:50 split. Its no-conversion values match the building energy totals in Table 7.1. Its mandatory-conversion values match Table 7.14, whose surrounding text explicitly specifies 90\% immediate electrification for Level 3.
+The April 2024 consultation report used the equal split and its own four printed amounts imply a threshold of 27.93\% \cite{consultation}. That supports the possibility that the decision table retained an earlier annotation. The decision report also documents changes to archetype modelling and other inputs, so the move from 28\% to 63\% cannot be attributed to the choice split alone.
+
+\AFVSection{Sensitivity to the choice split}
+The decision report separately tests all relevant buildings taking the dual-fuel offset. In Table 7.25, Level 3 then has higher net building energy benefits in both future states, by AUD 58 million with no mandatory conversion and AUD 400 million with it. If all relevant buildings instead electrify immediately, Level 3 has lower net benefits in both future states, by AUD 2,205 million and AUD 572 million. Neither end case has a crossover. The mandatory-conversion row for the all-offset case also matches all three Table 7.14 results at whole-million precision, although that table is discussed in the 90:10 case. The figures do not identify the model's actual mix or a separate decision-stage estimate at 50:50.
+
+\small
+\begin{thebibliography}{3}
+\bibitem{decision} Centre for International Economics. \emph{Increasing the stringency of the commercial building energy efficiency provisions in the 2025 National Construction Code: Decision Regulation Impact Statement}. December 2024, Tables 7.1, 7.14, 7.16 and 7.24--7.25. \href{https://oia.pmc.gov.au/sites/default/files/posts/2026/10/Decision\%20Regulation\%20Impact\%20Statement.pdf}{Official decision report}.
+\bibitem{consultation} Centre for International Economics. \emph{Increasing the stringency of the commercial building energy efficiency provisions in the 2025 National Construction Code: Consultation Regulation Impact Statement}. April 2024, Table 6.12. \href{https://oia.pmc.gov.au/sites/default/files/posts/2024/05/Consultation\%20Regulation\%20Impact\%20Statement.pdf}{Official consultation report}.
+\bibitem{oia} Office of Impact Analysis. \emph{Increasing the Stringency of the Commercial Building Energy Efficiency Provisions in the 2025 National Construction Code}. 7 October 2026. \href{https://oia.pmc.gov.au/published-impact-analyses-and-reports/increasing-stringency-commercial-building-energy-efficiency-0}{Publication summary}.
+\end{thebibliography}
+\end{document}

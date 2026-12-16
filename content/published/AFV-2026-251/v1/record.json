@@ -1,0 +1,29 @@
+{
+  "title": "Fuel choices in the NCC 2025 electrification break-even analysis",
+  "outcome": "numerical_discrepancy",
+  "claim": "The decision impact statement reports a probability of mandatory future electrification at which the net building energy benefits of Stringency Levels 2 and 3 are equal.",
+  "reported_result": "The break-even probability is 63%. The narrative describes 90% electing immediate electrification, while the table footnote describes an even split between immediate electrification and the dual-fuel offset.",
+  "reconstruction": "The decision table reproduces a 62.70% threshold from its published values. Its figures match the central and mandatory-conversion scenarios presented with the 90:10 immediate-electrification to dual-fuel-offset assumption. The earlier consultation model explicitly uses 50:50 and gives a 27.93% threshold with different inputs.",
+  "scope": "Decision-version building energy net benefits for Australian commercial buildings, with two future electrification scenarios and a 50-year building life.",
+  "implications": "The published threshold arithmetic reproduces. The compliance mix matters because the report's two end-case sensitivities favour different stringency levels in both future states.",
+  "limitations": "The source does not provide a decision-version 50:50 result or the underlying workbook. The 2024 consultation-to-decision change cannot be attributed to the mix alone. The scope is the reported energy-benefit comparison.",
+  "sources": [
+    {
+      "label": "Audited decision report",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2026/10/Decision%20Regulation%20Impact%20Statement.pdf"
+    },
+    {
+      "label": "Earlier consultation report",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/05/Consultation%20Regulation%20Impact%20Statement.pdf"
+    },
+    {
+      "label": "Office of Impact Analysis publication summary",
+      "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/increasing-stringency-commercial-building-energy-efficiency-0"
+    }
+  ],
+  "work": "Centre for International Economics for the Australian Building Codes Board, December 2024 Decision Regulation Impact Statement for commercial energy efficiency in the 2025 National Construction Code, publicly issued by the Office of Impact Analysis on 7 October 2026. Table 7.16 p. 118; companion Tables 7.1, 7.14 and 7.24–7.25; prior Consultation Regulation Impact Statement, April 2024, Table 6.12.",
+  "id": "AFV-2026-251",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

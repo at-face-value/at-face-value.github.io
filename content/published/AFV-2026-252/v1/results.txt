@@ -1,0 +1,8 @@
+Undiscounted utility ceiling: 3.750000 QALYs
+Ceiling counting the last partial 21-day cycle in full: 3.751540 QALYs
+BrECADD: reported 4.789; gap above ceiling 1.039; minimum mean utility if everyone alive 0.9578
+eBEACOPP: reported 4.303; gap above ceiling 0.553; minimum mean utility if everyone alive 0.8606
+Printed increments: USD 45,681.77, 0.486 QALYs
+Printed-input ICER: USD 93,995.41 per QALY
+Gain implied by the displayed ICER: 0.48591 QALYs
+Break-even gain at USD 100,000 per QALY: 0.456818 QALYs

@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-252}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-252/}
+\begin{document}
+\AFVTitle{Five-year QALY totals in a Hodgkin lymphoma appraisal}
+\AFVAbstract{Zeng and colleagues report 4.789 and 4.303 quality-adjusted life-years in a five-year comparison of Hodgkin lymphoma treatments. Their highest stated living-state utility is 0.75, which allows at most 3.75 undiscounted quality-adjusted life-years over five years. The difference between the reported totals reproduces the incremental comparison approximately, but the published assumptions do not reproduce either arm's result. The corrected incremental estimate and the effect on the cost-effectiveness comparison are unresolved.}
+
+\AFVSection{Published model and results}
+The published model has progression-free disease, progressed disease and death states, with 21-day cycles \cite{study}. Table 2 reports utilities of 0.75 and 0.66 for the two living states. The analysis uses 3\% annual discounting and applies adverse-event decrements. In the text for Scenario 1, described as shortening the horizon to five years, the authors report 4.789 QALYs for BrECADD and 4.303 for eBEACOPP. Table 5 reports an incremental cost-effectiveness ratio of US\$94,013.50 per QALY for this scenario.
+
+\AFVSection{Feasible totals under the displayed inputs}
+If all patients survive five years, remain in the highest-utility state throughout and experience no decrements, the undiscounted total is at most $5\times0.75=3.75$ QALYs per person. Discounting and lower-utility states reduce this maximum. Counting the final partial 21-day cycle in full would raise the generous bound only to 3.752. Neither displayed total fits these inputs, even allowing for rounding. Under full survival and with discounting set aside, the displayed totals would need average utilities of at least 0.958 and 0.861.
+
+\AFVSection{What the check establishes}
+Subtracting the reported arm costs gives US\$45,681.77. Dividing by the printed gain of 0.486 gives US\$93,995 per QALY, close to the reported ratio. Unrounded gains can account for that difference. If the reported absolute values represent life-years or use a different utility schedule, the information needed to convert them to the stated QALYs is missing. The incremental gain needed at the paper's US\$100,000 threshold is 0.457 QALYs with its costs fixed. The revised gain cannot be inferred from the upper bound on each arm. This check concerns the five-year scenario and leaves the 50-year base case and any treatment decision unresolved.
+
+\begin{thebibliography}{1}
+\bibitem{study} Zeng G, Cai B, Zhang H, et al. Cost-effectiveness analysis of PET-guided BrECADD with chemotherapy in advanced-stage, classical Hodgkin lymphoma. \emph{Cost Effectiveness and Resource Allocation}. 2026;24:110. Tables 1, 2, 4 and 5 and Scenario 1, pp. 3--5 and 9--10. \href{https://doi.org/10.1186/s12962-026-00757-6}{Version of record}.
+\end{thebibliography}
+\end{document}

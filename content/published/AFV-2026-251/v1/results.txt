@@ -1,0 +1,9 @@
+Decision, Table 7.16: Level 3 less Level 2, AUD million: -672.37, 400.06
+  Break-even probability: 62.69593353%
+  Common expected value from displayed inputs: 10039.82360210 AUD million
+Consultation, Table 6.12: Level 3 less Level 2, AUD million: -327.9, 846.0
+  Break-even probability: 27.93253258%
+  Common expected value from displayed inputs: 12304.41500128 AUD million
+Decision sensitivity, 100% dual-fuel offset: Level 3 less Level 2, AUD million: +58, +400. Level 3 has higher benefits in both.
+Decision sensitivity, 100% electrify now: Level 3 less Level 2, AUD million: -2205, -572. Level 2 has higher benefits in both.
+Table 7.14 rounding and the Table 7.25 all-offset mandatory row agree: 6,806, 10,027, 10,427 AUD million

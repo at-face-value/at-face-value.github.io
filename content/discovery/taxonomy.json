@@ -3005,6 +3005,37 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-251/v1": {
+      "topic": [
+        "infrastructure",
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report",
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-252/v1": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation",
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-252",
+  "title": "Five-year QALY totals in a Hodgkin lymphoma appraisal",
+  "outcome": "numerical_discrepancy",
+  "work": "Zeng et al., Cost-effectiveness analysis of PET-guided BrECADD with chemotherapy in advanced-stage, classical Hodgkin lymphoma. Cost Effectiveness and Resource Allocation 24:110, published 16 June 2026. Tables 1, 2 and 5 and Scenario 1.",
+  "claim": "A five-year comparison reports arm-specific QALYs and a cost-effectiveness ratio using a three-state Markov model.",
+  "reported_result": "Scenario 1 reports 4.789 QALYs for BrECADD and 4.303 for eBEACOPP, with an ICER of US$94,013.50 per QALY.",
+  "reconstruction": "At the highest living-state utility of 0.75, five years of full survival allow at most 3.75 undiscounted QALYs. Even counting the last partial 21-day cycle in full raises the ceiling only to 3.752. Dividing the reported incremental cost by the printed incremental gain gives US$93,995 per QALY, compatible with rounding in the reported ICER.",
+  "scope": "The deterministic five-year horizon scenario and the reported state utilities, adverse-event decrements, and outcome units.",
+  "implications": "Neither reported arm total follows from the stated utility and horizon. A gain of 0.457 QALYs would break even at the article's threshold and given its costs. The bounds do not determine the corrected incremental gain.",
+  "limitations": "The five-year workbook, any different utility schedule, and any alternative explanation of the QALY reporting are not available from the published material. The check does not establish a revised ICER or evaluate the 50-year base case.",
+  "sources": [
+    {
+      "label": "Journal version of record, Tables 1, 2 and 5 and Scenario 1",
+      "url": "https://link.springer.com/content/pdf/10.1186/s12962-026-00757-6.pdf"
+    }
+  ],
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

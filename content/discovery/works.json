@@ -2675,6 +2675,50 @@
         "edition": "Volume 15(2), 31 December 2024, version of record",
         "locator": "Equation (2), p. 244, and results pp. 246–249"
       }
+    ],
+    "AFV-2026-251/v1": [
+      {
+        "url": "https://oia.pmc.gov.au/sites/default/files/posts/2026/10/Decision%20Regulation%20Impact%20Statement.pdf",
+        "label": "Audited decision report",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "cie-ncc-commercial-energy-decision-ris-2024",
+        "edition": "December 2024 final decision report, 7 October 2026 public release",
+        "locator": "Table 7.16, p. 118; Tables 7.1, 7.14, 7.24–7.25"
+      },
+      {
+        "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/05/Consultation%20Regulation%20Impact%20Statement.pdf",
+        "label": "Earlier consultation report",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "cie-ncc-commercial-energy-consultation-ris-2024",
+        "edition": "April 2024 consultation report, 1 May 2024 public release",
+        "locator": "Table 6.12, p. 105"
+      },
+      {
+        "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/increasing-stringency-commercial-building-energy-efficiency-0",
+        "label": "Office of Impact Analysis publication summary",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "oia-ncc-commercial-energy-publication-summary-2026",
+        "edition": "7 October 2026 publication summary",
+        "locator": "Proposal, discussion of sensitivity analysis"
+      }
+    ],
+    "AFV-2026-252/v1": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12962-026-00757-6.pdf",
+        "label": "Journal version of record, Tables 1, 2 and 5 and Scenario 1",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00757-6",
+        "edition": "27 August 2026 version of record, first published 16 June 2026",
+        "locator": "Tables 1, 2, 4 and 5 and Scenario 1, pp. 3–5 and 9–10"
+      }
     ]
   },
   "works": {
@@ -8482,6 +8526,90 @@
         }
       ],
       "year": 2024
+    },
+    "cie-ncc-commercial-energy-decision-ris-2024": {
+      "title": "Increasing the stringency of the commercial building energy efficiency provisions in the 2025 National Construction Code: Decision Regulation Impact Statement",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2026/10/Decision%20Regulation%20Impact%20Statement.pdf",
+      "organization": "Centre for International Economics",
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "Office of Impact Analysis",
+          "url": "https://oia.pmc.gov.au/sites/default/files/posts/2026/10/Decision%20Regulation%20Impact%20Statement.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer PDF cover, attribution and currency agree with the current publication link. Cover date December 2024 differs from the 7 October 2026 public posting."
+        }
+      ],
+      "year": 2024
+    },
+    "cie-ncc-commercial-energy-consultation-ris-2024": {
+      "title": "Increasing the stringency of the commercial building energy efficiency provisions in the 2025 National Construction Code: Consultation Regulation Impact Statement",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/05/Consultation%20Regulation%20Impact%20Statement.pdf",
+      "organization": "Centre for International Economics",
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "Office of Impact Analysis",
+          "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/05/Consultation%20Regulation%20Impact%20Statement.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer PDF cover verifies April 2024 consultation edition. It is distinct from the December 2024 decision edition."
+        }
+      ],
+      "year": 2024
+    },
+    "oia-ncc-commercial-energy-publication-summary-2026": {
+      "title": "Increasing the Stringency of the Commercial Building Energy Efficiency Provisions in the 2025 National Construction Code",
+      "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/increasing-stringency-commercial-building-energy-efficiency-0",
+      "organization": "Office of Impact Analysis",
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "Office of Impact Analysis",
+          "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/increasing-stringency-commercial-building-energy-efficiency-0",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer summary dated 7 October 2026, reports the approval chronology and repeats the 63% threshold."
+        }
+      ],
+      "year": 2026
+    },
+    "doi-10-1186-s12962-026-00757-6": {
+      "title": "Cost-effectiveness analysis of PET-guided BrECADD with chemotherapy in advanced-stage, classical Hodgkin lymphoma",
+      "url": "https://doi.org/10.1186/s12962-026-00757-6",
+      "organization": "Springer Nature",
+      "venue": "Cost Effectiveness and Resource Allocation",
+      "year": 2026,
+      "identifiers": [
+        {
+          "type": "doi",
+          "value": "10.1186/s12962-026-00757-6"
+        },
+        {
+          "type": "openalex",
+          "value": "W7164911962"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Springer Nature",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12962-026-00757-6.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "The issuer version of record matches the DOI, work title and issue identity. The publisher's record identifies the version dated 27 August 2026."
+        },
+        {
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1186/s12962-026-00757-6",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact primary DOI, title, article number and publication date agree with the version of record.",
+          "metadata_policy": "Crossref bibliographic facts and CC0 aggregation. https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/"
+        },
+        {
+          "provider": "OpenAlex",
+          "url": "https://openalex.org/W7164911962",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact primary DOI, title and publication year agree with the issuer and Crossref records.",
+          "metadata_policy": "CC0. https://help.openalex.org/api/"
+        }
+      ]
     }
   }
 }
