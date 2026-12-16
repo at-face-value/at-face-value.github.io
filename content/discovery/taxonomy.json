@@ -3036,6 +3036,63 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-253/v1": {
+      "topic": [
+        "infrastructure"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-254/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic",
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-001/v1": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "statistical"
+      ]
+    },
+    "AFV-2026-088/v1": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

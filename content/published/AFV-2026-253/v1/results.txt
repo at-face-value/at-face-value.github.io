@@ -1,0 +1,15 @@
+Present values, USD thousands; 12%, 2012 as period one
+Incremental benefits: from rows 41975.574061; printed 41562
+Nonincremental benefits: from rows 9261.294308; printed 9188
+Gross benefits: from rows 51236.322047; printed 50750
+Capital cost: from rows 22948.183168; printed 20489
+Operating cost: from rows 7928.173146; printed 7027
+Gross costs: from rows 30877.068094; printed 27516
+Net benefits: from rows 20358.793652; printed 20359
+Maximum PV discrepancy from rounding one column and its PV: 4.471277
+Gross subtraction from printed PV cells: 23234
+Gross subtraction from annual columns: 20359.253953
+Printed gross subtraction less headline NPV: 2875
+Net series EIRR near reported root: 21.380142%
+Capital cost +10%: using annual columns 18063.975335; reported sensitivity 18064; using printed cost PV 18310.100
+Operating cost +10%: using annual columns 19565.976337; reported sensitivity 19566; using printed cost PV 19656.300

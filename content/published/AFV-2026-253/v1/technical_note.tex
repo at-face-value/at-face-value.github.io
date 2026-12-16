@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-253}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-253/}
+\begin{document}
+{\hyphenpenalty=10000\relax
+\AFVTitle{Present values in the Tonga--Fiji submarine cable completion appraisal}}
+\AFVAbstract{The Asian Development Bank completion report gives a net economic present value of US\$20.359 million for the Tonga--Fiji submarine cable project. The same table's printed benefit and cost present values subtract to US\$23.234 million. Discounting the annual rows at the stated 12\% reproduces the reported net result and both cost sensitivity results. The headline economic return also reproduces.}
+
+\AFVSection{Reported gross and net present values}
+The December 2020 completion report gives annual economic flows for 2012--2038, including the domestic extension \cite{completion}. In Table A9.4 the printed gross present values subtract to US\$23.234 million, or US\$2.875 million above the reported net figure.
+
+\AFVSection{Reconstructing the annual series}
+Discounting the annual columns at 12\%, with 2012 as period one, gives the values below in millions of US dollars. The annual net series yields a 21.38\% economic internal rate of return, which rounds to the reported 21.4\%. Input rounding cannot explain the gross differences.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Quantity & Printed PV & PV from the annual rows\\
+\midrule
+Total economic benefits & 50.750 & 51.236\\
+Capital costs & 20.489 & 22.948\\
+Operating costs & 7.027 & 7.928\\
+Total economic costs & 27.516 & 30.877\\
+Net economic benefits & 20.359 & 20.359\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Checking the cost sensitivities}
+Table A9.5 reports net present values of US\$18.064 million with 10\% higher capital costs and US\$19.566 million with 10\% higher operating costs. Increasing each reconstructed cost component gives those published values. Using the printed cost present values would give US\$18.310 million and US\$19.656 million. Discounting capital one extra year matches its printed value but a common date shift would also reduce net present value to US\$18.177 million.
+
+The June 2021 evaluation review repeats the 21.4\% return \cite{review}. The annual flows support the reported return and positive net economic value. The basis of the discrepant gross figures remains unresolved.
+
+\small
+\begin{thebibliography}{2}
+\bibitem{completion} Asian Development Bank. \emph{Tonga: Tonga--Fiji Submarine Cable Project. Completion Report}. Project 44172-022, Grant 0256, December 2020, Appendix 9, Tables A9.4--A9.5. \href{https://www.adb.org/sites/default/files/project-documents/44172/44172-022-pcr-en.pdf}{Official report}.
+\bibitem{review} Asian Development Bank, Independent Evaluation Department. \emph{Tonga: Tonga--Fiji Submarine Cable Project. Validation Report}. PVR-791, June 2021, efficiency of resource use. \href{https://www.adb.org/sites/default/files/evaluation-document/710601/files/pvr-0256_6.pdf}{Official review}.
+\end{thebibliography}
+\end{document}

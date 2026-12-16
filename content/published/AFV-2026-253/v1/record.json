@@ -1,0 +1,25 @@
+{
+  "title": "Present values in the Tonga–Fiji submarine cable completion appraisal",
+  "outcome": "numerical_discrepancy",
+  "claim": "The economic results table presents gross benefits, capital and operating costs, and a net economic value discounted at 12%.",
+  "reported_result": "Gross benefit and cost present values are US$50.750 million and US$27.516 million. The reported net present value is US$20.359 million.",
+  "reconstruction": "The gross cells subtract to US$23.234 million. Discounting the annual rows at 12% from period one gives US$51.236 million in benefits, US$30.877 million in costs and US$20.359 million in net benefits. The capital and operating sensitivity outcomes also reproduce from the annual rows.",
+  "scope": "Completion economic series for the Tonga–Fiji cable, including the domestic extension, using the annual rows in Appendix 9 Tables A9.4 and A9.5.",
+  "implications": "The published gross present values conflict with the disclosed annual flows. The reported positive net present value and 21.4% economic return reproduce.",
+  "limitations": "The original worksheet and any separate basis for the printed gross present values are unavailable. The separate financial appraisal is outside the scope of this check.",
+  "sources": [
+    {
+      "label": "Audited completion report",
+      "url": "https://www.adb.org/sites/default/files/project-documents/44172/44172-022-pcr-en.pdf"
+    },
+    {
+      "label": "Independent Evaluation Department validation",
+      "url": "https://www.adb.org/sites/default/files/evaluation-document/710601/files/pvr-0256_6.pdf"
+    }
+  ],
+  "work": "Asian Development Bank, Tonga: Tonga–Fiji Submarine Cable Project, Completion Report, December 2020, project 44172-022, Grant 0256. Appendix 9, Tables A9.4–A9.5, printed pp. 38–39, PDF pp. 48–49.",
+  "id": "AFV-2026-253",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

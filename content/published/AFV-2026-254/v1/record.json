@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-254",
+  "title": "Population scaling of research value in a migraine appraisal",
+  "outcome": "numerical_discrepancy",
+  "work": "Mistry et al., Preventive drug treatments for adults with chronic migraine: a systematic review with economic modelling. Health Technology Assessment 28(63), October 2024, chapter 5, pp. 80 and 84.",
+  "claim": "The report scales per-person expected value of perfect information using an assumed annual cohort of patients whose treatment could depend on the decision.",
+  "reported_result": "The report assumes an incidence of 1,142.5 per 10,000 and a decision population of 153,095. With per-person values of £2,374 and £4,047, it reports annual population values of £363 million and £620 million.",
+  "reconstruction": "The cited incidence is 1,142.5 per 100,000. The reported denominator and rounded ONS population reproduce 153,095 exactly. With the cited denominator the same proxy gives 15,309.5 and annual values of £36.34 million and £61.96 million.",
+  "scope": "Conversion of the source incidence unit and annual population scaling in the report's chronic-migraine decision analysis.",
+  "implications": "Under the same per-person estimates and at-risk population proxy, the cited denominator yields one-tenth of the population research-value upper bounds.",
+  "limitations": "The incidence estimate describes all migraine globally. Estimating the actual eligible UK chronic migraine population requires separate evidence. The value of a specific study depends on its expected value of sample information and costs.",
+  "sources": [
+    {
+      "label": "NIHR economic analysis, chapter 5, pp. 80 and 84",
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2046263#page=114"
+    },
+    {
+      "label": "Cited original annual incidence estimate, Safiri et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34001771/"
+    },
+    {
+      "label": "Cited ONS mid-2021 UK population bulletin",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021"
+    }
+  ],
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

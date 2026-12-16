@@ -1,0 +1,7 @@
+Rounded UK population
+  Per 10,000: 153,095.000 proxy entrants; GBP 363.44753m and 619.57546m annual EVPI
+  Per 100,000: 15,309.500 proxy entrants; GBP 36.34475m and 61.95755m annual EVPI
+Exact ONS population
+  Per 10,000: 153,155.077 proxy entrants; GBP 363.59015m and 619.81860m annual EVPI
+  Per 100,000: 15,315.508 proxy entrants; GBP 36.35902m and 61.98186m annual EVPI
+Proportional two-year report amounts: GBP 72.0m and 122.8m

@@ -2719,6 +2719,92 @@
         "edition": "27 August 2026 version of record, first published 16 June 2026",
         "locator": "Tables 1, 2, 4 and 5 and Scenario 1, pp. 3–5 and 9–10"
       }
+    ],
+    "AFV-2026-253/v1": [
+      {
+        "url": "https://www.adb.org/sites/default/files/project-documents/44172/44172-022-pcr-en.pdf",
+        "label": "Audited completion report",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "adb-tonga-fiji-44172-022-pcr-2020",
+        "edition": "December 2020 completion report",
+        "locator": "Appendix 9, Tables A9.4 and A9.5, printed pp. 38–39"
+      },
+      {
+        "url": "https://www.adb.org/sites/default/files/evaluation-document/710601/files/pvr-0256_6.pdf",
+        "label": "Independent Evaluation Department validation",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "adb-tonga-fiji-44172-022-pvr-791",
+        "edition": "June 2021, PVR-791",
+        "locator": "Efficiency of Resource Use"
+      }
+    ],
+    "AFV-2026-254/v1": [
+      {
+        "url": "https://njl-admin.nihr.ac.uk/document/download/2046263#page=114",
+        "label": "NIHR economic analysis, chapter 5, pp. 80 and 84",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "doi-10-3310-aywa5297",
+        "edition": "October 2024 final NIHR report, chapter 5",
+        "locator": "Chapter 5, pp. 80 and 84"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34001771/",
+        "label": "Cited original annual incidence estimate, Safiri et al.",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1097-j-pain-0000000000002275",
+        "edition": "Version of record, 2022 issue",
+        "locator": "Abstract, results"
+      },
+      {
+        "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021",
+        "label": "Cited ONS mid-2021 UK population bulletin",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "ons-uk-mid2021-population-estimates-20221221",
+        "edition": "21 December 2022 statistical bulletin",
+        "locator": "Section 2, UK population"
+      }
+    ],
+    "AFV-2026-001/v1": [
+      {
+        "url": "https://doi.org/10.1027/0227-5910/a000362",
+        "label": "Doran et al. 2016, Table 2 and Tables 5–6",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1027-0227-5910-a000362",
+        "locator": "Table 2 and Tables 5–6"
+      },
+      {
+        "url": "https://doi.org/10.3390/ijerph14040347",
+        "label": "Kinchin and Doran 2017, Tables 7–8",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3390-ijerph14040347",
+        "locator": "Tables 7–8"
+      }
+    ],
+    "AFV-2026-088/v1": [
+      {
+        "url": "https://www.nice.org.uk/guidance/htg769/documents/supporting-documentation-2",
+        "label": "Official NICE evidence documentation",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nice-htg769-supporting-documentation-2",
+        "edition": "NICE HTG769 supporting documentation 2",
+        "locator": "Table 3, deterministic scenario CS5"
+      }
     ]
   },
   "works": {
@@ -8608,6 +8694,155 @@
           "retrieved_on": "2026-12-16",
           "match": "Exact primary DOI, title and publication year agree with the issuer and Crossref records.",
           "metadata_policy": "CC0. https://help.openalex.org/api/"
+        }
+      ]
+    },
+    "adb-tonga-fiji-44172-022-pcr-2020": {
+      "title": "Tonga: Tonga–Fiji Submarine Cable Project. Completion Report",
+      "url": "https://www.adb.org/sites/default/files/project-documents/44172/44172-022-pcr-en.pdf",
+      "organization": "Asian Development Bank",
+      "identifiers": [
+        {
+          "type": "project",
+          "value": "44172-022"
+        },
+        {
+          "type": "grant",
+          "value": "0256"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Asian Development Bank",
+          "url": "https://www.adb.org/sites/default/files/project-documents/44172/44172-022-pcr-en.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact title, cover identifier, grant and December 2020 report date."
+        }
+      ],
+      "year": 2020
+    },
+    "adb-tonga-fiji-44172-022-pvr-791": {
+      "title": "Tonga: Tonga–Fiji Submarine Cable Project. Validation Report",
+      "url": "https://www.adb.org/sites/default/files/evaluation-document/710601/files/pvr-0256_6.pdf",
+      "organization": "Asian Development Bank Independent Evaluation Department",
+      "identifiers": [
+        {
+          "type": "project",
+          "value": "44172-022"
+        },
+        {
+          "type": "report",
+          "value": "PVR-791"
+        },
+        {
+          "type": "grant",
+          "value": "0256"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Asian Development Bank Independent Evaluation Department",
+          "url": "https://www.adb.org/sites/default/files/evaluation-document/710601/files/pvr-0256_6.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "The June 2021 report is an identified validation of the December 2020 completion analysis."
+        }
+      ],
+      "year": 2021
+    },
+    "doi-10-3310-aywa5297": {
+      "title": "Preventive drug treatments for adults with chronic migraine: a systematic review with economic modelling",
+      "url": "https://doi.org/10.3310/aywa5297",
+      "organization": "NIHR Journals Library",
+      "venue": "Health Technology Assessment",
+      "year": 2024,
+      "identifiers": [
+        {
+          "type": "doi",
+          "value": "10.3310/aywa5297"
+        },
+        {
+          "type": "openalex",
+          "value": "W4403131351"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "NIHR Journals Library",
+          "url": "https://journalslibrary.nihr.ac.uk/hta/AYWA5297",
+          "retrieved_on": "2026-12-16",
+          "match": "Official publisher report and PDF match the version of record DOI, title, volume and issue, and chapter 5."
+        },
+        {
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.3310/AYWA5297",
+          "retrieved_on": "2026-12-16",
+          "match": "DOI, title, publication month, and venue match the issuer.",
+          "metadata_policy": "Crossref bibliographic facts and CC0 aggregation. https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/"
+        },
+        {
+          "provider": "OpenAlex",
+          "url": "https://openalex.org/W4403131351",
+          "retrieved_on": "2026-12-16",
+          "match": "Primary DOI, title and publication year match the issuer and Crossref.",
+          "metadata_policy": "CC0. https://help.openalex.org/api/"
+        }
+      ]
+    },
+    "doi-10-1097-j-pain-0000000000002275": {
+      "title": "Global, regional, and national burden of migraine in 204 countries and territories, 1990 to 2019",
+      "url": "https://doi.org/10.1097/j.pain.0000000000002275",
+      "venue": "Pain",
+      "year": 2022,
+      "identifiers": [
+        {
+          "type": "doi",
+          "value": "10.1097/j.pain.0000000000002275"
+        },
+        {
+          "type": "openalex",
+          "value": "W3147563610"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34001771/",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact cited work, title, DOI and final issue. The abstract gives the rate unit."
+        },
+        {
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1097/j.pain.0000000000002275",
+          "retrieved_on": "2026-12-16",
+          "match": "DOI and title match the 2022 indexed issue and 2021 early-online record.",
+          "metadata_policy": "Crossref bibliographic facts and CC0 aggregation. https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/"
+        },
+        {
+          "provider": "OpenAlex",
+          "url": "https://openalex.org/W3147563610",
+          "retrieved_on": "2026-12-16",
+          "match": "Primary DOI and title match. The OpenAlex year reflects the 2021 early-online publication; the cited issue is 2022.",
+          "metadata_policy": "CC0. https://help.openalex.org/api/"
+        }
+      ]
+    },
+    "ons-uk-mid2021-population-estimates-20221221": {
+      "title": "Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2021",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021",
+      "organization": "Office for National Statistics",
+      "year": 2022,
+      "identifiers": [
+        {
+          "type": "report",
+          "value": "Mid-2021 UK population bulletin, 21 December 2022"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021",
+          "retrieved_on": "2026-12-16",
+          "match": "The official December 2022 bulletin matches reference 195, including its mid-2021 reference date."
         }
       ]
     }

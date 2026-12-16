@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-254}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-254/}
+\begin{document}
+\AFVTitle{Population scaling of research value in a migraine appraisal}
+\AFVAbstract{Mistry and colleagues report annual population expected values of perfect information of 363 and 620 million pounds for chronic migraine prevention. Their calculation uses a cited incidence rate of 1,142.5 per 10,000. The cited source reports that rate per 100,000. Keeping the report's other assumptions and per-person values fixed reduces its modeled annual cohort from about 153,100 to 15,310 and its annual research-value upper bounds to approximately 36.3 and 62.0 million pounds. The actual eligible population remains uncertain.}
+
+\AFVSection{The annual decision population}
+The report scales per-person expected value of perfect information (EVPI) using an assumed annual number of new patients whose treatment could depend on the decision \cite{report}. The economic model takes 2\% of the UK population reported by ONS \cite{population} as an at-risk proxy and applies an annual migraine incidence rate of 1,142.5 per 10,000. With the rounded population of 67 million, those inputs reproduce 153,095 people. The exact ONS population is 67,026,292 and changes the result by about 60 people at that denominator.
+
+\AFVSection{Reconstruction with the cited unit}
+The cited study reports a global age-standardised annual incidence rate for all migraine of 1,142.5 per 100,000 in 2019 \cite{incidence}. Keeping the at-risk share and rounded UK population fixed gives a modeled annual cohort of 15,309.5. With the report's per-person values of \pounds2,374 and \pounds4,047, this scales the annual amounts to \pounds36.34 million and \pounds61.96 million at thresholds of \pounds20,000 and \pounds30,000 per quality-adjusted life-year, respectively.
+
+\AFVSection{Interpretation}
+The source rate concerns all migraine globally. Estimating the actual eligible UK population requires separate incidence and eligibility data. The reconstruction isolates the rate denominator within the report's proxy. EVPI is an upper bound on the value of further information. Assessing the value of a particular study requires its expected value of sample information and research costs.
+
+\begin{thebibliography}{3}
+\bibitem{report} Mistry H, Naghdi S, Brown A, et al. Preventive drug treatments for adults with chronic migraine: a systematic review with economic modelling. \emph{Health Technology Assessment}. 2024;28(63). Chapter 5, pp. 80 and 84. \href{https://doi.org/10.3310/AYWA5297}{Report}.
+\bibitem{population} Office for National Statistics. Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2021. 21 December 2022. \href{https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021}{Bulletin}.
+\bibitem{incidence} Safiri S, Pourfathi H, Eagan A, et al. Global, regional, and national burden of migraine in 204 countries and territories, 1990 to 2019. \emph{Pain}. 2022;163(2):e293--e309. \href{https://doi.org/10.1097/j.pain.0000000000002275}{Article}.
+\end{thebibliography}
+\end{document}

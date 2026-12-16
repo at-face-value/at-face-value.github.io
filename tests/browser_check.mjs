@@ -247,7 +247,15 @@ try {
   assert.equal(Boolean(data.taxonomy),hasFacets);
   assert.equal(data.case_versions["AFV-2026-001/v2"].report_path,"records/AFV-2026-001/v1/");
   assert.equal(data.case_versions["AFV-2026-088/v2"].report_path,"records/AFV-2026-088/v2/");
-  assert(!(data.taxonomy?.cases && "AFV-2026-088/v1" in data.taxonomy.cases));
+  if(hasFacets){
+    for(const id of ["AFV-2026-001","AFV-2026-088"]){
+      assert.deepEqual(data.taxonomy.cases[id+"/v1"],data.taxonomy.cases[id+"/v2"]);
+    }
+    assert.equal(data.sources.cases["AFV-2026-001/v1"][1].locator,"Tables 7–8");
+    assert.equal(data.sources.cases["AFV-2026-088/v1"][0].locator,"Table 3, deterministic scenario CS5");
+    await go(base+"records/AFV-2026-088/v1.html");
+    assert(await js("Boolean(document.getElementById('classifications'))"));
+  }
 
   const reportPaths=["records/AFV-2026-001/v1/","records/AFV-2026-088/v1/","records/AFV-2026-088/v2/"];
   const reports=[];
