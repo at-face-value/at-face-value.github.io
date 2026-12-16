@@ -1,0 +1,13 @@
+Annual cost at 56 minutes per household: 358.676m
+At 45 seconds, annual cost from fixed transaction counts: 269.475m
+  Annual cost from stated hours per household: 256.197m
+  Hours per household implied by stated cost: 0.778
+At 127 seconds, annual cost from fixed transaction counts: 760.518m
+  Annual cost from stated hours per household: 845.451m
+  Hours per household implied by stated cost: 2.693
+2027 present values in 2023 prices, 2027 is year zero
+  Table 23 base consumer time: 2688.897m
+  Increment in the 127-second case: 3002.601m
+Table 25 base case, 2019 prices and 2020 present value
+  Reported benefits minus reported costs: 3964m
+  Reported benefits divided by reported costs: 1.404696

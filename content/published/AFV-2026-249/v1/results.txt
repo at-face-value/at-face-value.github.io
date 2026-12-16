@@ -1,0 +1,12 @@
+Table 8: equal purchaser payments and supplier receipts cancel.
+Door fitting labour cost from Tables 4 and 5: 10.70m
+As reported: NPSV -29.90m
+  Fatality-only break-even count per year: 2.136, whole count 3
+Restore stated fitting labour only: NPSV -40.60m
+  Fatality-only break-even count per year: 2.900, whole count 3
+Illustrative: 25% of the package is additional resource cost: NPSV -149.40m
+  Fatality-only break-even count per year: 10.671, whole count 11
+Illustrative: 50% of the package is additional resource cost: NPSV -268.90m
+  Fatality-only break-even count per year: 19.207, whole count 20
+Illustrative: all purchase expenditure proxies additional resource cost: NPSV -507.90m
+  Fatality-only break-even count per year: 36.279, whole count 37

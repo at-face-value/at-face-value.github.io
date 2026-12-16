@@ -1,0 +1,17 @@
+Reported NPV: -19.605808 Rp billion
+Nominal revenue / stated lifecycle cost: 0.603509
+Stated initial investment: 38.663104 Rp billion
+  Printed-expression lower bound including salvage: 14.292953
+  Printed-expression lower bound excluding salvage: -19.025104
+  Positive-rate discounting upper bound including salvage: -13.636507
+  Minimum additional nominal net outflow to reconcile reported NPV: 9.834242
+  Payback at the reported annual net flow: 35.423037 years
+Life-cycle cost less the separately displayed operating cost: 37.158932 Rp billion
+  Printed-expression lower bound including salvage: 14.500900
+  Printed-expression lower bound excluding salvage: -17.520931
+  Positive-rate discounting upper bound including salvage: -12.249587
+  Minimum additional nominal net outflow to reconcile reported NPV: 9.894569
+  Payback at the reported annual net flow: 34.044919 years
+Approximate chart revenue before rescaling: 23.347500
+Chart diagnostic, conventional rate and first period 0: -19.626501 Rp billion
+Chart diagnostic, conventional rate and first period 1: -20.618903 Rp billion

@@ -1,0 +1,21 @@
+{
+  "title": "The discount formula in the Bilacenge solar-grid appraisal",
+  "outcome": "numerical_discrepancy",
+  "claim": "The appraisal reports a 20-year net present value of minus 19.61 billion rupiah and refers to equation (2) at 6%.",
+  "reported_result": "The formula as printed divides future net flows by powers of one minus the positive interest rate.",
+  "reconstruction": "Using the disclosed receipts, operating costs, initial investment and 25% terminal salvage gives a lower bound of positive 14.29 billion rupiah under the printed equation. Conventional discounting gives a negative upper bound, and an approximate calculation with the charted revenue gives a result close to the reported figure under a plausible accounting and timing convention.",
+  "scope": "Published 20-year Bilacenge project cash-flow assumptions. The comparison concerns the printed net present value equation.",
+  "implications": "The printed equation does not reproduce the stated direction under the disclosed assumptions. The analysis does not establish a different economic decision.",
+  "limitations": "The bounds are conditional on the reported cash-flow scope. The annual model and any separate financing flows are unavailable. The chart calculation is an approximation and cannot establish the original implementation.",
+  "sources": [
+    {
+      "label": "Audited source",
+      "url": "https://doi.org/10.55981/j.mev.2024.991"
+    }
+  ],
+  "work": "Nurdiana et al., Techno-economic assessment of Bilacenge PV grid system in Southwest Sumba. Journal of Mechatronics, Electrical Power, and Vehicular Technology, 15(2), 242–251, published 31 December 2024, DOI 10.55981/j.mev.2024.991. Equation (2), p. 244, and results pp. 246–249.",
+  "id": "AFV-2026-250",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

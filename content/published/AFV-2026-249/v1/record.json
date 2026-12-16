@@ -1,0 +1,25 @@
+{
+  "release_date": "2026-12-16",
+  "version": 1,
+  "author_response": "No substantive author response verified for this release.",
+  "id": "AFV-2026-249",
+  "outcome": "accounting_discrepancy",
+  "title": "England's evacuation appraisal cancels equipment and installation costs as transfers",
+  "work": "Ministry of Housing, Communities and Local Government, Residential Personal Emergency Evacuation Plans (REEPS) and Building Level Evacuation Plans, final impact assessment, 4 July 2025.",
+  "claim": "The assessment offsets the market cost of additional equipment and installation against equal receipts for suppliers in the social appraisal. Paragraph 148 attributes this treatment to purchases staying within the UK economy.",
+  "reported_result": "Table 8 lists £478 million in central ten-year present value of in-flat and out-of-flat measures as equal purchaser costs and supplier benefits. The published central net present social value before quantified fire-safety benefits is −£29.9 million.",
+  "reconstruction": "Tables 4 and 5 separately identify £4.26 million of set-up and £6.44 million of discounted ongoing fire-door fitting labour within the canceled amount. Retaining the displayed fitting labour valuation alone gives a conditional NPSV of −£40.6 million. If the whole purchase total proxied omitted incremental resource cost, the corresponding illustration would be −£507.9 million.",
+  "scope": "The audit follows the resource cost and transfer treatment in the social appraisal. It leaves the distribution of payments and receipts between buyers and suppliers distinct from incremental goods and labour use.",
+  "implications": "The appraisal's £478 million in seller receipts does not offset the resources used for those measures. At the assessment's valuation of preventing one fatality each year, the full-expenditure illustration would require 37 annual fatalities prevented at whole-number precision, versus three under the published cost basis.",
+  "limitations": "The full expenditure is an illustrative proxy for incremental opportunity cost. The assessment does not identify producer surplus, residual assets or the actual amount of additional resource use. The effect on fires, deaths, injuries and wellbeing is unquantified. No unique revised social value or policy reversal is established.",
+  "sources": [
+    {
+      "label": "Final RPEEP impact assessment, paragraphs 60–65, 88–102 and 148 and Tables 4–5, 8 and 10",
+      "url": "https://www.legislation.gov.uk/ukia/2025/152/pdfs/ukia_20250152_en.pdf"
+    },
+    {
+      "label": "HM Treasury Green Book, valuation and economic transfers",
+      "url": "https://library2.nics.gov.uk/pdf/dof/2022/220081.pdf#page=66"
+    }
+  ]
+}

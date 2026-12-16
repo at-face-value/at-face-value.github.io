@@ -2619,6 +2619,62 @@
         "edition": "March 2025, final evaluation report",
         "locator": "Tables 4-2 and 4-5"
       }
+    ],
+    "AFV-2026-248/v1": [
+      {
+        "url": "https://www.legislation.gov.uk/ukia/2024/217/pdfs/ukia_20240217_en.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "defra-deposit-return-scheme-2024-217",
+        "edition": "Final impact assessment, 25 November 2024",
+        "locator": "Section 7.5 item 20, Tables 23 and 25, section 11.2"
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/6747342b77462f7809147501/RPC_Opinion_-_The_Deposit_Return_Scheme_for_Drinks_Containers__England_and_Northern_Ireland__Regulations_2024.pdf",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "rpc-deposit-return-scheme-4342-4",
+        "edition": "Opinion, 11 September 2024",
+        "locator": "Preferred option valuation bases, p. 4"
+      }
+    ],
+    "AFV-2026-249/v1": [
+      {
+        "url": "https://www.legislation.gov.uk/ukia/2025/152/pdfs/ukia_20250152_en.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "mhclg-residential-evacuation-2025-152",
+        "edition": "Final impact assessment, 4 July 2025",
+        "locator": "Paragraphs 60–65, 88–102 and 148, Tables 4–5, 8 and 10"
+      },
+      {
+        "url": "https://library2.nics.gov.uk/pdf/dof/2022/220081.pdf#page=66",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "hm-treasury-green-book-2020",
+        "edition": "2020 edition",
+        "locator": "Chapter 6, paragraphs 6.2 and 6.7–6.11"
+      }
+    ],
+    "AFV-2026-250/v1": [
+      {
+        "url": "https://doi.org/10.55981/j.mev.2024.991",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-55981-j-mev-2024-991",
+        "edition": "Volume 15(2), 31 December 2024, version of record",
+        "locator": "Equation (2), p. 244, and results pp. 246–249"
+      }
     ]
   },
   "works": {
@@ -8324,6 +8380,108 @@
         }
       ],
       "year": 2025
+    },
+    "defra-deposit-return-scheme-2024-217": {
+      "title": "Introducing a Deposit Return Scheme on beverage containers in England and Northern Ireland",
+      "url": "https://www.legislation.gov.uk/ukia/2024/217/pdfs/ukia_20240217_en.pdf",
+      "organization": "Department for Environment, Food and Rural Affairs",
+      "year": 2024,
+      "identifiers": [
+        {
+          "type": "report-number",
+          "value": "2024 No. 217"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "UK legislation website, The National Archives",
+          "url": "https://www.legislation.gov.uk/ukia/2024/217",
+          "retrieved_on": "2026-12-16",
+          "match": "Final-stage assessment dated 25 November 2024. Checked the preferred option's consumer time inputs and sensitivity."
+        }
+      ]
+    },
+    "rpc-deposit-return-scheme-4342-4": {
+      "title": "The Deposit Return Scheme for Drinks Containers (England and Northern Ireland) Regulations 2024",
+      "url": "https://assets.publishing.service.gov.uk/media/6747342b77462f7809147501/RPC_Opinion_-_The_Deposit_Return_Scheme_for_Drinks_Containers__England_and_Northern_Ireland__Regulations_2024.pdf",
+      "organization": "Regulatory Policy Committee",
+      "year": 2024,
+      "identifiers": [
+        {
+          "type": "report-number",
+          "value": "RPC-DEFRA-4342(4)"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "Regulatory Policy Committee",
+          "url": "https://assets.publishing.service.gov.uk/media/6747342b77462f7809147501/RPC_Opinion_-_The_Deposit_Return_Scheme_for_Drinks_Containers__England_and_Northern_Ireland__Regulations_2024.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Committee opinion dated 11 September 2024 describing the preferred option's consumer time costs and price and present-value bases."
+        }
+      ]
+    },
+    "mhclg-residential-evacuation-2025-152": {
+      "title": "Residential Personal Emergency Evacuation Plans (REEPS) and Building Level Evacuation Plans",
+      "url": "https://www.legislation.gov.uk/ukia/2025/152/pdfs/ukia_20250152_en.pdf",
+      "organization": "Ministry of Housing, Communities and Local Government",
+      "year": 2025,
+      "identifiers": [
+        {
+          "type": "report-number",
+          "value": "2025 No. 152"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "UK legislation website, The National Archives",
+          "url": "https://www.legislation.gov.uk/ukia/2025/152",
+          "retrieved_on": "2026-12-16",
+          "match": "Final-stage assessment dated 4 July 2025. Cost build-up and transfer treatment correspond to the independently hosted ministry PDF."
+        }
+      ]
+    },
+    "hm-treasury-green-book-2020": {
+      "title": "The Green Book: Central Government Guidance on Appraisal and Evaluation",
+      "url": "https://library2.nics.gov.uk/pdf/dof/2022/220081.pdf#page=66",
+      "organization": "HM Treasury",
+      "year": 2020,
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "Northern Ireland Civil Service Library",
+          "url": "https://library2.nics.gov.uk/pdf/dof/2022/220081.pdf#page=66",
+          "retrieved_on": "2026-12-16",
+          "match": "Archived copy with 2020 on the cover. Chapter 6 explains opportunity cost, transfer payments and residual values."
+        }
+      ]
+    },
+    "doi-10-55981-j-mev-2024-991": {
+      "title": "Techno-economic assessment of Bilacenge PV grid system in Southwest Sumba",
+      "url": "https://doi.org/10.55981/j.mev.2024.991",
+      "organization": "National Research and Innovation Agency",
+      "identifiers": [
+        {
+          "type": "doi",
+          "value": "10.55981/j.mev.2024.991"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "BRIN Publishing",
+          "url": "https://mev.brin.go.id/mev/article/download/991/490",
+          "retrieved_on": "2026-12-16",
+          "match": "Final issue PDF identifies title, authors, journal, DOI and publication date."
+        },
+        {
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.55981/j.mev.2024.991",
+          "retrieved_on": "2026-12-16",
+          "match": "Registered DOI and bibliographic metadata match the publisher version. The record returned no DOI update relationships.",
+          "metadata_policy": "Crossref bibliographic facts and CC0 aggregation. https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/"
+        }
+      ],
+      "year": 2024
     }
   }
 }

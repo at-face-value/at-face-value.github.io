@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-250}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-250/}
+\begin{document}
+\AFVTitle{The discount formula in the Bilacenge solar-grid appraisal}
+\AFVAbstract{Nurdiana and colleagues report a net present value of minus 19.61 billion rupiah at 6\% for the Bilacenge solar-grid project. Their printed equation divides later cash flows by powers of one minus the interest rate. With the disclosed project receipts, costs and terminal value, that expression gives a lower bound of positive 14.29 billion rupiah using the stated initial investment. Conventional discounting gives a negative upper bound. The evidence establishes an equation-to-result conflict and leaves the implemented calculation unresolved.}
+
+\AFVSection{The published equation and inputs}
+The Bilacenge paper uses equation (2) for its reported NPV at 6\% \cite{study}. Its denominator $(1-i)^t$ gives larger weights to later cash flows at positive $i$. The paper's other discounting equations use a plus sign. The stated 20-year electricity revenue is 23.33 billion rupiah, operating and maintenance costs are 1.50 billion, and initial investment is 38.66 billion. Terminal salvage is 25\% of investment.
+
+\AFVSection{Bounds from the published totals}
+Under the printed equation, putting revenue in year one and all operating costs in year 20 minimises the result. With salvage in year 20, the lower bound is positive 14.29 billion rupiah. Omitting salvage lowers the bound to minus 19.03 billion, still above the stated minus 19.61 billion.
+
+With the conventional denominator $(1+i)^t$, keeping revenue in year one and salvage in year 20 while allowing zero operating costs gives an upper bound of minus 13.64 billion rupiah. This is compatible with the reported NPV. Separately, total revenue divided by the stated life-cycle cost reproduces the reported benefit-cost ratio of 0.60.
+
+\AFVSection{Scope of the result}
+The paper prints the same amount for initial investment and life-cycle cost despite separately listing operating costs. Subtracting those costs from the life-cycle total gives an alternative investment figure of 37.16 billion rupiah, which also reproduces the rounded 34-year payback when divided by the reported average annual net cash flow. On that investment basis the corresponding bounds are positive 14.50 and negative 12.25 billion rupiah. The study gives no separate financing cash-flow series. With the stated investment, matching its NPV under the printed formula would require additional net outflows of at least 9.83 billion rupiah even if all fell in year 20. As a diagnostic, approximate Figure 4 revenues, level operating costs, the alternative investment, and conventional discounting from period zero give minus 19.63 billion rupiah. An equation transcription error could explain the conflict. The authors' exact timing and implementation remain unavailable.
+
+\begin{thebibliography}{1}
+\bibitem{study} Nurdiana E, Nugroho MV, Fikriyadi ZA, et al. Techno-economic assessment of Bilacenge PV grid system in Southwest Sumba. \emph{Journal of Mechatronics, Electrical Power, and Vehicular Technology}. 2024;15(2):242--251. Eq. (2) and pp. 246--249. \href{https://doi.org/10.55981/j.mev.2024.991}{Article and source PDF}.
+\end{thebibliography}
+\end{document}

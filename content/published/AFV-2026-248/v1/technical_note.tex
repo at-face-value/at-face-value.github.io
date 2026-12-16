@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-248}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-248/}
+\begin{document}
+\AFVTitle{Consumer-time sensitivity in the deposit return scheme appraisal}
+\AFVAbstract{Defra's final impact assessment for England and Northern Ireland reports that raising the time to return drinks containers to 127 seconds per transaction would raise the mature annual consumer time cost to \pounds1,035 million and take the scheme close to breaking even. Scaling the published annual cost proportionately at unchanged transaction counts gives \pounds761 million. The assessment provides no calculation linking its stated change in duration to the reported near-zero net present value.}
+
+\AFVSection{Reconstructing the time cost}
+Defra's preferred option covers plastic and metal drinks containers. Section~7.5 assumes one minute per transaction, about 56 minutes per household each year at the mature return rate, a value of \pounds15.88 per hour and 24.2 million households. These inputs give about \pounds359 million annually, in line with Table~23 \cite{defra}.
+
+Section~11.2 says the cost increases proportionately with transaction duration. At the same transaction counts, the mature annual cost of \pounds359.3 million scales to \pounds760.5 million at 127 seconds. The report instead gives \pounds1,035 million and 2.2 hours per household. With the stated wage and population, 2.2 hours gives \pounds845.5 million. The reported \pounds1,035 million requires about 2.69 hours. The shorter 45-second case also differs. Scaling Table~23 gives \pounds269.5 million, while the section gives \pounds299 million.
+
+\AFVSection{What the switch test establishes}
+Multiplying each year of the Table~23 stream by $127/60-1$ gives the additional time cost. Discounting at 3.5\%, with 2027 as year zero, gives \pounds3.003 billion in 2023 prices. On that same basis, the base time-cost stream gives \pounds2.689 billion, consistent with the Regulatory Policy Committee's rounded \pounds2.7 billion \cite{rpc}. Table~25 gives baseline net present social value of \pounds3.964 billion in 2019 prices at 2020 present value. Section~11.2 reports a sensitivity net present value of \pounds2 million without specifying its price and present-value bases or showing a calculation from the changed duration.
+
+A scenario that also changes how often households return containers, the time valuation, or other benefits and costs could give a different result. Section~11.2 supplies no such changes for the proportional calculation. The underlying workbook was unavailable. The checked figures establish a discrepancy in the stated sensitivity and leave the official break-even duration unresolved.
+
+{\small
+\begin{thebibliography}{2}
+\bibitem{defra} Department for Environment, Food and Rural Affairs. \emph{Introducing a Deposit Return Scheme on beverage containers in England and Northern Ireland}. Final impact assessment, 25 November 2024, pp.~2, 41--42, 53--54 and 65. \href{https://www.legislation.gov.uk/ukia/2024/217/pdfs/ukia_20240217_en.pdf}{Official final assessment}.
+\bibitem{rpc} Regulatory Policy Committee. \emph{The Deposit Return Scheme for Drinks Containers (England and Northern Ireland) Regulations 2024}. Opinion RPC-DEFRA-4342(4), p.~4. \href{https://assets.publishing.service.gov.uk/media/6747342b77462f7809147501/RPC_Opinion_-_The_Deposit_Return_Scheme_for_Drinks_Containers__England_and_Northern_Ireland__Regulations_2024.pdf}{Official opinion}.
+\end{thebibliography}}
+\end{document}

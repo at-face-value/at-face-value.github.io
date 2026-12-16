@@ -1,0 +1,25 @@
+{
+  "release_date": "2026-12-16",
+  "version": 1,
+  "author_response": "No substantive author response verified for this release.",
+  "id": "AFV-2026-248",
+  "outcome": "numerical_discrepancy",
+  "title": "The deposit return appraisal's consumer-time sensitivity does not reproduce",
+  "work": "Department for Environment, Food and Rural Affairs, Introducing a Deposit Return Scheme on beverage containers in England and Northern Ireland, final impact assessment, 25 November 2024, preferred Option 2.",
+  "claim": "Section 11.2 states that setting each return transaction at 127 seconds raises mature annual consumer time costs to £1,035 million and leaves a net present value of £2 million.",
+  "reported_result": "The base case assumes 60 seconds per transaction and gives a mature annual time cost of £359.3 million. The sensitivity reports £299 million at 45 seconds and £1,035 million at 127 seconds.",
+  "reconstruction": "At fixed transaction counts, scaling the Table 23 base gives £269.475 million annually at 45 seconds and £760.518 million at 127 seconds. The stated 2.2 hours per household gives £845.451 million at the assessment's wage and population. Discounting the proportional 127-second increment at 3.5%, with 2027 as year zero, gives £3.003 billion in 2023 prices.",
+  "scope": "The check covers the preferred plastic-and-metal option's stated proportional consumer-time sensitivity. The base case amounts and Table 25's central net present social value reproduce under their own stated units.",
+  "implications": "The stated 127-second scenario's mature annual consumer time cost is about £274 million higher than its proportional reconstruction. The published material gives no bridge from the duration change to the reported near-zero net present value.",
+  "limitations": "The sensitivity does not state a price or present-value basis for its net present value and the analysis workbook was unavailable. Other changes in transaction counts, time values or costs and benefits would require separate assumptions. No unique revised official switch point or policy decision is established.",
+  "sources": [
+    {
+      "label": "Defra final impact assessment, sections 7.5 and 11.2 and Tables 23 and 25",
+      "url": "https://www.legislation.gov.uk/ukia/2024/217/pdfs/ukia_20240217_en.pdf"
+    },
+    {
+      "label": "Regulatory Policy Committee opinion, preferred option and valuation bases",
+      "url": "https://assets.publishing.service.gov.uk/media/6747342b77462f7809147501/RPC_Opinion_-_The_Deposit_Return_Scheme_for_Drinks_Containers__England_and_Northern_Ireland__Regulations_2024.pdf"
+    }
+  ]
+}

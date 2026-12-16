@@ -2961,6 +2961,50 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-248/v1": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-249/v1": {
+      "topic": [
+        "infrastructure"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-250/v1": {
+      "topic": [
+        "environment",
+        "infrastructure"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }
