@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-255",
+  "title": "Internal rates of return in Micronesia's public financial management evaluation",
+  "outcome": "numerical_discrepancy",
+  "work": "World Bank, Project for Strengthening Public Financial Management, Federated States of Micronesia, Project P161969, Implementation Completion and Results Report ICR00703, 25 February 2026. Paragraphs 43–44, footnote 4 and Table 2.",
+  "claim": "The completion report gives the internal rate of return in a ten-year cost–benefit analysis and compares scenarios that vary benefits, capital costs or the discount rate.",
+  "reported_result": "Table 2 reports a baseline IRR of 32.28% and an IRR of 20.78% when the discount rate rises from 5% to 15% with the underlying cash flows held fixed.",
+  "reconstruction": "The ordinary IRR is 38.89% in both scenarios. Applying the IRR calculation to cash flows already discounted at each scenario rate reproduces all four printed IRRs. All four published net present values and benefit–cost ratios reproduce.",
+  "scope": "The cash flows and reported returns for the four modeled scenarios in Table 2, including the discount-rate-only comparison.",
+  "implications": "The reported sensitivity to the discount rate reflects the scale on which the rate is calculated. Under the cash-flow assumptions, the ordinary IRRs still exceed the applicable benchmarks and net present values remain positive.",
+  "limitations": "The original workbook and calculation sequence were not available in the public sources. This reconstruction does not establish any realized benefits or a revised project efficiency rating.",
+  "sources": [
+    {
+      "url": "https://documents1.worldbank.org/curated/en/099032526145523884/pdf/BOSIB-07e1d570-3c4d-43ec-9869-93c38050db1c.pdf",
+      "label": "World Bank completion report, Table 2 and paragraphs 43–44"
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/099080526124050312/pdf/P161969-3d2198f8-db28-4ba9-910f-ddbacc695cb6.pdf",
+      "label": "Independent Evaluation Group review, section 5"
+    }
+  ],
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

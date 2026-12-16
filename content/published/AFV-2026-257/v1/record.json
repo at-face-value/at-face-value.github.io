@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-257",
+  "title": "Scope of the reported investment returns in Ethiopia's urban development programme",
+  "outcome": "accounting_discrepancy",
+  "work": "World Bank Independent Evaluation Group, Ethiopia UIIDP, Implementation Completion Report Review ICRR0024479, 15 July 2025, section 4, Objective 2. Underlying World Bank Implementation Completion and Results Report ICR00006525, Project P163452.",
+  "claim": "The completion review cites economic returns in its summary of investments under a municipal infrastructure and services programme.",
+  "reported_result": "The review cites a 282.27% economic internal rate of return and a benefit–cost ratio of 38.91 for the investments under the project without identifying a category.",
+  "reconstruction": "The exact pair appears only in the road-improvement row of both completion-report tables. Six other investment categories have different figures. The completion report separately states an average economic rate of return of 146.40%.",
+  "scope": "The transfer of the two return figures from the underlying completion report to the multi-service objective summary in the Independent Evaluation Group review.",
+  "implications": "The two figures identify road improvements. Reading the pair as a result for the broader programme extends its scope beyond the underlying tables.",
+  "limitations": "The reports do not disclose the pooled cash flows or weights needed to verify a programme-wide return. The attribution check does not establish whether the review intended the road figures as an illustration or change its rating.",
+  "sources": [
+    {
+      "url": "https://documents.worldbank.org/curated/en/099071525092030425/pdf/P163452-83802955-781e-43bf-9d9e-b9fd30370551.pdf",
+      "label": "Independent Evaluation Group review, section 4, Objective 2"
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/099021025131529538/pdf/BOSIB-3b7498cf-62c5-4f55-ba9b-4a44f5588373.pdf",
+      "label": "World Bank completion report, paragraphs 26–28 and Tables 3 and 5"
+    }
+  ],
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

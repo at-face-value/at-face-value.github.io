@@ -1,0 +1,29 @@
+USD millions. Full-year spending included if listed in the spending row.
+Spending all five displayed years: 57.57. Spending first four: 47.98. Annex 3 actual connectivity-component disbursement: 57.51.
+2023 displayed net range: [60.500000, 61.500000].
+2023 gross GDP impact less spending range: [50.905000, 51.915000].
+Present value of the visible 2023 spend at 10% in period five: 5.954635.
+10-year source NPV 220.13. Reported net row PV 220.654647 with annual rounding range [217.582364, 223.726931].
+10-year direct gross-minus-cost PV 213.812579. Range preserving all compatible displayed annual net cells and including 2023 spend [211.901244, 216.620366].
+  First period: gross-minus-spend compatible PV interval.
+  0.0: [233.091368, 238.282403]
+  0.5: [222.243900, 227.193357]
+  1.0: [211.901244, 216.620366]
+  1.5: [202.039909, 206.539415]
+  2.0: [192.637494, 196.927605]
+  Fractional first-period values compatible with headline NPV alone: [0.600036, 0.831611].
+  Displayed net-row IRR: 80.761296%. Annual-rounding IRR range: [79.411096, 82.130233]%.
+  Annual-rounding IRR range allowing 2023 spend and matching other compatible rows: [78.380637, 79.894210]%.
+15-year source NPV 267.55. Reported net row PV 268.068445 with annual rounding range [264.265405, 271.871485].
+15-year direct gross-minus-cost PV 261.226377. Range preserving all compatible displayed annual net cells and including 2023 spend [258.584286, 264.764920].
+  First period: gross-minus-spend compatible PV interval.
+  0.0: [284.442714, 291.241412]
+  0.5: [271.205487, 277.687791]
+  1.0: [258.584286, 264.764920]
+  1.5: [246.550442, 252.443446]
+  2.0: [235.076623, 240.695382]
+  Fractional first-period values compatible with headline NPV alone: [0.642185, 0.890406].
+  Displayed net-row IRR: 81.015059%. Annual-rounding IRR range: [79.676195, 82.372995]%.
+  Annual-rounding IRR range allowing 2023 spend and matching other compatible rows: [78.662145, 80.164289]%.
+First-period range for the published 15-year less 10-year NPV difference, including rounding of both headlines: [0.833449, 1.161314].
+Joint necessary first-period intervals do not overlap: required earliest 0.833449, permitted latest 0.831611.

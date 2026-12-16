@@ -180,7 +180,9 @@
         "role": "corroborating",
         "format": "pdf",
         "status": "matched",
-        "work_key": "kpmg-maranguka"
+        "work_key": "kpmg-maranguka",
+        "edition": "November 2018 impact assessment",
+        "locator": "pp. 6 and 24"
       }
     ],
     "AFV-2026-013/v1": [
@@ -1621,7 +1623,8 @@
         "format": "pdf",
         "status": "matched",
         "work_key": "au-pharmacy-programs-evaluation",
-        "locator": "Printed pp.17-19,25"
+        "locator": "Section 4.3, pp. 18–19, Chart 4.1, Table 4.4 and Appendix E",
+        "edition": "June 2025 final report (Health/E24-251563)"
       }
     ],
     "AFV-2026-113/v1": [
@@ -2804,6 +2807,72 @@
         "work_key": "nice-htg769-supporting-documentation-2",
         "edition": "NICE HTG769 supporting documentation 2",
         "locator": "Table 3, deterministic scenario CS5"
+      }
+    ],
+    "AFV-2026-255/v1": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099032526145523884/pdf/BOSIB-07e1d570-3c4d-43ec-9869-93c38050db1c.pdf",
+        "label": "World Bank completion report, Table 2 and paragraphs 43–44",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "worldbank-p161969-icr00703",
+        "edition": "Final implementation completion and results report, 25 February 2026",
+        "locator": "Paragraphs 43–44, footnote 4 and Table 2, printed pp. 14–15 (PDF pp. 23–24)"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099080526124050312/pdf/P161969-3d2198f8-db28-4ba9-910f-ddbacc695cb6.pdf",
+        "label": "Independent Evaluation Group review, section 5",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "worldbank-p161969-icrr0025026",
+        "edition": "Independent Evaluation Group implementation completion report review, 5 August 2026",
+        "locator": "Section 5, printed pp. 10–11"
+      }
+    ],
+    "AFV-2026-256/v1": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099122324145517808/pdf/BOSIB-971c4e0d-0e65-47a2-9e2b-e9f369f20cb7.pdf",
+        "label": "Audited completion report",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-ghana-etransform-p144140-icr00028",
+        "edition": "23 December 2024, ICR00028",
+        "locator": "Paragraph 29, Annex 3 and Annex 5 Table 4, printed pp. 11, 30 and 35"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099050825195025156/pdf/P144140-08c7d1b7-a227-4a94-8a1c-25eb92c7097b.pdf",
+        "label": "Independent Evaluation Group review",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-ghana-etransform-p144140-icrr0024435",
+        "edition": "8 May 2025, ICRR0024435",
+        "locator": "Section 5, Efficiency, pp. 8-9"
+      }
+    ],
+    "AFV-2026-257/v1": [
+      {
+        "url": "https://documents.worldbank.org/curated/en/099071525092030425/pdf/P163452-83802955-781e-43bf-9d9e-b9fd30370551.pdf",
+        "label": "Independent Evaluation Group review, section 4, Objective 2",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "worldbank-p163452-icrr0024479",
+        "edition": "Final implementation completion report review, 15 July 2025",
+        "locator": "Section 4, Objective 2, last bullet under Outputs, p. 11 of 16"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099021025131529538/pdf/BOSIB-3b7498cf-62c5-4f55-ba9b-4a44f5588373.pdf",
+        "label": "World Bank completion report, paragraphs 26–28 and Tables 3 and 5",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "worldbank-p163452-icr00006525",
+        "edition": "Final implementation completion and results report, 24 January 2025",
+        "locator": "Paragraphs 26–28 and Table 3, printed p. 9 (PDF p. 17); Annex 6 Table 5, printed p. 38 (PDF p. 46)"
       }
     ]
   },
@@ -8843,6 +8912,150 @@
           "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2021",
           "retrieved_on": "2026-12-16",
           "match": "The official December 2022 bulletin matches reference 195, including its mid-2021 reference date."
+        }
+      ]
+    },
+    "worldbank-p161969-icr00703": {
+      "title": "Project for Strengthening Public Financial Management. Implementation Completion and Results Report",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099032526145523884",
+      "organization": "World Bank",
+      "year": 2026,
+      "identifiers": [
+        {
+          "type": "project-number",
+          "value": "P161969"
+        },
+        {
+          "type": "report-number",
+          "value": "ICR00703"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/099032526145523884/pdf/BOSIB-07e1d570-3c4d-43ec-9869-93c38050db1c.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer cover gives country, project title, report number, project ID and report date. The full report contains the audited four-scenario table."
+        }
+      ]
+    },
+    "worldbank-p161969-icrr0025026": {
+      "title": "FSM PFM improvement. Implementation Completion Report Review",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099080526124050312",
+      "organization": "World Bank Independent Evaluation Group",
+      "year": 2026,
+      "identifiers": [
+        {
+          "type": "project-number",
+          "value": "P161969"
+        },
+        {
+          "type": "report-number",
+          "value": "ICRR0025026"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank Independent Evaluation Group",
+          "url": "https://documents1.worldbank.org/curated/en/099080526124050312/pdf/P161969-3d2198f8-db28-4ba9-910f-ddbacc695cb6.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Issuer cover, project and report numbers identify the separate completion report review. Section 5 repeats the published baseline results and clarifies benefit timing."
+        }
+      ]
+    },
+    "wb-ghana-etransform-p144140-icr00028": {
+      "title": "GH eTransform Ghana. Implementation Completion and Results Report",
+      "url": "https://documents1.worldbank.org/curated/en/099122324145517808/pdf/BOSIB-971c4e0d-0e65-47a2-9e2b-e9f369f20cb7.pdf",
+      "organization": "World Bank",
+      "identifiers": [
+        {
+          "type": "project",
+          "value": "P144140"
+        },
+        {
+          "type": "report",
+          "value": "ICR00028"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/099122324145517808/pdf/BOSIB-971c4e0d-0e65-47a2-9e2b-e9f369f20cb7.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact title, report number, project and cover date of the public completion report."
+        }
+      ],
+      "year": 2024
+    },
+    "wb-ghana-etransform-p144140-icrr0024435": {
+      "title": "GH eTransform Ghana. Implementation Completion Report Review",
+      "url": "https://documents1.worldbank.org/curated/en/099050825195025156/pdf/P144140-08c7d1b7-a227-4a94-8a1c-25eb92c7097b.pdf",
+      "organization": "World Bank Independent Evaluation Group",
+      "identifiers": [
+        {
+          "type": "project",
+          "value": "P144140"
+        },
+        {
+          "type": "report",
+          "value": "ICRR0024435"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank Independent Evaluation Group",
+          "url": "https://documents1.worldbank.org/curated/en/099050825195025156/pdf/P144140-08c7d1b7-a227-4a94-8a1c-25eb92c7097b.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "Exact project, title and report number of the independent review."
+        }
+      ],
+      "year": 2025
+    },
+    "worldbank-p163452-icrr0024479": {
+      "title": "Ethiopia UIIDP. Implementation Completion Report Review",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099071525092030425",
+      "organization": "World Bank Independent Evaluation Group",
+      "year": 2025,
+      "identifiers": [
+        {
+          "type": "project-number",
+          "value": "P163452"
+        },
+        {
+          "type": "report-number",
+          "value": "ICRR0024479"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank Independent Evaluation Group",
+          "url": "https://documents.worldbank.org/curated/en/099071525092030425/pdf/P163452-83802955-781e-43bf-9d9e-b9fd30370551.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "The issuer catalogue identifies the 15 July 2025 review and archived PDF. The cover and report body match project ID P163452 and the review number."
+        }
+      ]
+    },
+    "worldbank-p163452-icr00006525": {
+      "title": "Ethiopia Urban Institutional and Infrastructure Development Program. Implementation Completion and Results Report",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099021025131529538",
+      "organization": "World Bank",
+      "year": 2025,
+      "identifiers": [
+        {
+          "type": "project-number",
+          "value": "P163452"
+        },
+        {
+          "type": "report-number",
+          "value": "ICR00006525"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "World Bank",
+          "url": "https://documents1.worldbank.org/curated/en/099021025131529538/pdf/BOSIB-3b7498cf-62c5-4f55-ba9b-4a44f5588373.pdf",
+          "retrieved_on": "2026-12-16",
+          "match": "The issuer cover identifies the final dated report for P163452. The main and annex tables independently identify the same investment category."
         }
       ]
     }

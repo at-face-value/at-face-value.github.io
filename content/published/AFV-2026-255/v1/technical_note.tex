@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-255}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-255/}
+\begin{document}
+\AFVTitle{Internal rates of return in Micronesia's public financial management evaluation}
+\AFVAbstract{The World Bank's completion report for Micronesia's public financial management project reports an internal rate of return of 32.28\% in its baseline and 20.78\% when only the discount rate changes. The ordinary internal rate of return is 38.89\% in both scenarios using the report's cash flows. All four reported returns reproduce if the discounted cash flows are used to calculate the rate. The published net present values and benefit--cost ratios also reproduce.}
+
+\AFVSection{Source and scope}
+The February 2026 completion report for project P161969 uses an upfront cost of US\$12.3 million, annual maintenance of US\$30,000 and two annual benefits of US\$2.5 million each \cite{icr}. The Independent Evaluation Group repeats the baseline results and states that the analysis excludes implementation-period benefits \cite{ieg}.
+
+\AFVSection{Reconstruction}
+We use the project cost at year zero and the stated recurring benefits and costs at the end of each of years 1--10. We increase annual gross benefits by 15\% in the higher-benefit scenario and increase the upfront project cost by 15\% in the higher-cost scenario. These changes reproduce the table's values. The final scenario increases only the discount rate, from 5\% to 15\%.
+
+Let \(F_t\) denote the annual net cash flow. Its ordinary internal rate of return, \(r\), solves \(\sum_{t=0}^{10} F_t/(1+r)^t=0\). Applying the same calculation to the discounted stream \(F_t/(1+d)^t\), where \(d\) is the appraisal discount rate, instead gives \((1+r)/(1+d)-1\). The final column below equals the reported rate in every scenario.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Scenario & NPV (US\$m) & BCR & Ordinary IRR & IRR of discounted flows\\
+\midrule
+Baseline & 26.08 & 3.08 & 38.89\% & 32.28\%\\
+Benefits \(+15\%\) & 31.87 & 3.54 & 45.40\% & 38.48\%\\
+Costs \(+15\%\) & 24.23 & 2.69 & 33.13\% & 26.79\%\\
+Discount rate 15\% & 12.64 & 2.02 & 38.89\% & 20.78\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Interpretation}
+The reported rates could be read as returns adjusted for the hurdle. On that scale an adjusted rate of zero corresponds to an ordinary return equal to the hurdle. The report labels the figures as IRRs and compares the baseline directly with 5\%. All four modeled NPVs remain positive and all ordinary IRRs exceed their hurdles. The public sources do not establish the original calculation or whether modeled benefits materialised.
+
+\begin{thebibliography}{9}
+\bibitem{icr} World Bank. \href{https://documents1.worldbank.org/curated/en/099032526145523884/pdf/BOSIB-07e1d570-3c4d-43ec-9869-93c38050db1c.pdf}{\emph{Project for Strengthening Public Financial Management}}, ICR00703, 25 February 2026. Paragraphs 43--44, footnote 4 and Table 2, pp.~14--15.
+\bibitem{ieg} Independent Evaluation Group. \href{https://documents1.worldbank.org/curated/en/099080526124050312/pdf/P161969-3d2198f8-db28-4ba9-910f-ddbacc695cb6.pdf}{\emph{FSM PFM improvement}}, ICRR0025026, 5 August 2026. Section 5, pp.~10--11.
+\end{thebibliography}
+\end{document}

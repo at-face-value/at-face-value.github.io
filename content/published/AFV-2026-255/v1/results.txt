@@ -1,0 +1,5 @@
+Scenario            NPV US$m    BCR  Ordinary IRR   Discounted-flow IRR
+Baseline               26.08   3.08       38.89%               32.28%
+Benefits +15%          31.87   3.54       45.40%               38.48%
+Costs +15%             24.23   2.69       33.13%               26.79%
+Discount rate 15%      12.64   2.02       38.89%               20.78%

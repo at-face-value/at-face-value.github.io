@@ -1,0 +1,25 @@
+{
+  "title": "Annual costs in the eTransform Ghana broadband appraisal",
+  "outcome": "numerical_discrepancy",
+  "claim": "The broadband completion appraisal reports gross benefits, annual spending, net benefits and discounted results for the same annual series.",
+  "reported_result": "The table lists US$9.59 million in 2023 spending alongside US$61 million each in gross and net benefits. It reports net present values of US$220.13 million over ten years and US$267.55 million over fifteen years at a 10% discount rate.",
+  "reconstruction": "Subtracting 2023 spending gives approximately US$51.4 million before annual rounding. The published net present values are compatible with discounting the displayed net series. At the stated rate and with 2019 as period one, including the displayed 2023 cost reduces net present value by about US$5.95 million in either horizon.",
+  "scope": "Annex 5 Table 4 of the eTransform Ghana completion report, using its broadband benefits and spending rows for 2019 onwards.",
+  "implications": "The table has no bridge from the displayed 2023 spending to the net result. The checked present-value ranges remain positive under either treatment.",
+  "limitations": "The original worksheet and the basis for excluding or separately treating the 2023 spending are unavailable. Table 4 and Annex 3 use different component numbering for connectivity.",
+  "sources": [
+    {
+      "label": "Audited completion report",
+      "url": "https://documents1.worldbank.org/curated/en/099122324145517808/pdf/BOSIB-971c4e0d-0e65-47a2-9e2b-e9f369f20cb7.pdf"
+    },
+    {
+      "label": "Independent Evaluation Group review",
+      "url": "https://documents1.worldbank.org/curated/en/099050825195025156/pdf/P144140-08c7d1b7-a227-4a94-8a1c-25eb92c7097b.pdf"
+    }
+  ],
+  "work": "World Bank, GH eTransform Ghana, Implementation Completion and Results Report, 23 December 2024, ICR00028, P144140, paragraph 29, Annex 3 and Annex 5 Table 4, printed pp. 11, 30 and 35.",
+  "id": "AFV-2026-256",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}
