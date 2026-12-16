@@ -1,0 +1,21 @@
+{
+  "title": "A shared-cost check on sensitivity ratios for home-based palliative care",
+  "outcome": "conditional_incompatibility",
+  "claim": "The one-way analysis changes a cost category and reports separate incremental cost-effectiveness ratios for days in hospital and home deaths.",
+  "reported_result": "The reported methods use the same incremental cost for both ratios, with outcome differences held fixed in each cost-only scenario.",
+  "reconstruction": "In the inpatient-cost +20% example, the published length-of-stay ratio implies about −US$4,446 in incremental cost, while the home-death ratio implies about −US$5,297. Printed precision cannot bridge the difference.",
+  "scope": "The calculation checks the common numerator implied by paired displayed ratios. It does not estimate patient outcomes.",
+  "implications": "Several pairs cannot both come from the stated cost-only change. The base-case arithmetic remains a separate result.",
+  "limitations": "The patient-level data and intended workbook scenarios were unavailable. The source does not uniquely identify which ratio should change.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12962-025-00699-5"
+    }
+  ],
+  "work": "Cost-effectiveness analysis of home-based palliative care for end-stage cancer patients. Online 2025-12-25; version of record 2026-01-27; Cost Effectiveness and Resource Allocation 24:15 (2026). VOR p3 equations and sensitivity methods; Table 2 p4; Tables 3-4 p5.",
+  "id": "AFV-2026-106",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

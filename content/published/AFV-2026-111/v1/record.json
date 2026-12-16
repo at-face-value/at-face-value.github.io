@@ -1,0 +1,21 @@
+{
+  "title": "The acceptance rate in a virtual pharmacy return model exceeds both published fractions",
+  "outcome": "conditional_incompatibility",
+  "claim": "The economic modelling uses a 73% proportion for intervention acceptance.",
+  "reported_result": "The model table gives 587 out of 878, while the cited upstream paper presents 587 out of 856.",
+  "reconstruction": "The reported counts imply 66.86% and 68.57% under their respective denominators. The downstream multiplication of $27.93 by 73% instead reproduces the published $20.43 contribution.",
+  "scope": "The result tests consistency of a model input with displayed counts and a cited denominator, without assuming they describe identical intervention eligibility.",
+  "implications": "The reported counts do not reproduce the model’s 73% input. Simple replacement-value illustrations are not recalculations of the published return on investment.",
+  "limitations": "A different eligible denominator or intervention-status definition could explain the published proportion. Raw intervention-level records are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1002/jppr.70078"
+    }
+  ],
+  "work": "Modelling the return on investment of a virtual clinical pharmacy service in rural and remote Australian hospitals. VOR 3 July 2026; J Pharm Pract Res 56:375-382; 4 Nov 2026 amendment concerns Open Access section. Tables 3-4; Modelling; upstream Nott 2024 Results: Detection and prevention of medication-related harm.",
+  "id": "AFV-2026-111",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

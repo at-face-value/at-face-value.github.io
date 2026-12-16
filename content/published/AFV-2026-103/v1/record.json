@@ -1,0 +1,21 @@
+{
+  "title": "A bound on standard-therapy costs in a Spanish severe asthma model",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table 3 reports standard-therapy costs of €85,564.39 and €78,835.21 in the two model arms.",
+  "reported_result": "The reported annual standard-therapy bundles cost €327.33 and €633.41. The model’s annual discount rate is 3%.",
+  "reconstruction": "Even perpetual maximum-cost treatment paid from time zero has present value of about €21,747 at 3%. Finite lifetime and mortality lower this upper bound.",
+  "scope": "The bound applies if the reported standard-therapy results contain only the stated recurring bundles at the given units and discount rate.",
+  "implications": "The standard-therapy output cannot be reconstructed from those inputs under the stated scope. The complete model results cannot be repaired from the publication alone.",
+  "limitations": "An undisclosed scope difference, additional components or an implementation issue could account for the difference. No unique corrected ICER is established.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s41669-026-00667-6"
+    }
+  ],
+  "work": "Cost-Effectiveness of Tezepelumab Versus Omalizumab in Patients with Severe Uncontrolled Allergic Asthma in Spain. 2026;online1 July;PharmacoEconomics Open10:859-871. Table1 p862;Sections2.2/2.3.3;Table3 p866;Supplement TableA2 p6.",
+  "id": "AFV-2026-103",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

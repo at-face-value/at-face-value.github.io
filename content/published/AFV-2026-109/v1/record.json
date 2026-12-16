@@ -1,0 +1,27 @@
+{
+  "title": "A Greek radiotherapy analysis reports incompatible means for one probabilistic input",
+  "outcome": "conditional_incompatibility",
+  "claim": "The paper presents means, standard deviations and beta shape parameters for uncertainty in modeled QALY results.",
+  "reported_result": "The 3D-CRT row prints a QALY mean of 0.5230 and beta shapes 0.2790 and 1.7210. It also prints SD 0.7524.",
+  "reconstruction": "The displayed shapes imply a mean of 0.1395. A proportion-valued variable with mean 0.5230 has SD no greater than approximately 0.4995. The unadjusted 2D row also violates the mean-conditioned variance bound.",
+  "scope": "The report describes adjustments to fit bounded distributions. The check distinguishes those adjustments from the failure of the displayed 3D shape parameters to preserve the printed mean.",
+  "implications": "The published distribution data do not reconstruct the declared model inputs without further transformations. This affects reproducibility of uncertainty results.",
+  "limitations": "The PSA draws and actual implementation are unavailable. This case is distinct from the deterministic pairwise interpretation in AFV-2026-081.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3390/curroncol33040220"
+    }
+  ],
+  "work": "Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life: A Real-World Cost Utility Analysis in Greece. 2026-04-16; Final journal article; 33(4); 2026 Apr. PDF p7 section7.4/Table3; supplement TableS2.",
+  "evidence": [
+    {
+      "label": "Related AFV note on the deterministic IMRT comparison",
+      "url": "https://at-face-value.github.io/records/AFV-2026-081/v1/"
+    }
+  ],
+  "id": "AFV-2026-109",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

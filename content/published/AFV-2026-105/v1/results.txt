@@ -1,0 +1,7 @@
+28: EUR 2,152,292.53 under Table 3; EUR 2,330,249.74 using Table 7 rates
+30: EUR 2,174,899.76 under Table 3; EUR 2,008,806.36 using Table 7 rates
+Table 4 cumulative difference: EUR 16,747,325.14
+Table 4 average annual difference: EUR 1,674,732.51
+Printed equation: 1.12 days
+Printed denominator divided by ten: 11.22 days
+Table 4 gap annualised: 10.90 days

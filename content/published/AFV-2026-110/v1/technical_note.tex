@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-110}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-110/}
+\begin{document}
+\AFVTitle{Upward compounding reproduces five-year NHS prescribing costs}
+\AFVAbstract{In an evaluation of non-medical prescribing in England, compounding recurring costs upward by 3.5\% each year reproduces the four published five-year totals within \pounds 4. Discounting the same real recurring streams gives smaller estimated savings for both professions.}
+
+\AFVSection{Reconstructing the five-year costs}
+Babashahi et al.\ report a one-year base case and a five-year scenario with training costs in year one and recurring costs for referrals, consultations and prescribing. They describe years two to five as adjusted at 3.5\% in line with NICE. Their recurrent unit costs draw on sources including 2021--22 NHS reference costs and pay scales. \cite{study}
+
+Let \(T\) be each group's year-one total and \(S\) its one-off training cost, including reimbursed out-of-pocket expenses. The undiscounted annual recurring input is \(T-S\). Applying \(S+(T-S)\sum_{t=0}^4(1.035)^t\) to the four sets of published inputs gives five-year totals of \pounds 360,470, \pounds 424,739, \pounds 613,105 and \pounds 629,671 after rounding. Each is within \pounds 4 of the corresponding reported total. \cite{study}
+
+\AFVSection{Present-value savings}
+For present value with year one as the base year and recurring costs constant in real terms, the multipliers are \((1.035)^{-t}\). In this calculation, savings fall from the reported \pounds 64,269 to \pounds 54,806 per dietitian and from \pounds 16,570 to \pounds 13,238 per therapeutic radiographer over five years. Savings remain positive in both comparisons. Upward compounding can estimate a nominal spending path when used to model future price growth. The published methods refer to NICE in describing the 3.5\% adjustment. This check concerns the five-year cost extrapolation. The one-year cost-effectiveness analysis has its own time horizon. \cite{study}
+
+\begin{thebibliography}{2}
+\bibitem{study} Babashahi, S. et al. \emph{A model-based cost-effectiveness analysis of prescribing by dietitians and therapeutic radiographers in England}. European Journal of Health Economics 27, 117--133 (2026), Methods, Table~3 and five-year results. \href{https://doi.org/10.1007/s10198-025-01813-3}{Version of record}.
+\end{thebibliography}
+\end{document}

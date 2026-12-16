@@ -1,0 +1,21 @@
+{
+  "title": "Programme costs and direct totals in a trial-based cost-utility analysis",
+  "outcome": "accounting_discrepancy",
+  "claim": "The reported direct totals are presented alongside €250 per-person programme cost in each active programme arm.",
+  "reported_result": "The printed means including that stated charge sum to €947.60 and €1,005.10. Reported direct costs are €822.70 and €880.10.",
+  "reconstruction": "The direct totals imply programme charges of €125.10 and €125.00 after the other displayed cost means. The control cost reproduces within rounding.",
+  "scope": "This compares unadjusted six-month Table 3 components and totals. The separately adjusted Table 4 contrasts answer a different question.",
+  "implications": "The report does not supply a bridge from the full programme charge to the reported direct totals.",
+  "limitations": "A half-allocation or a distinct costing rule might reconcile the values. Underlying cost records are unavailable and no revised incremental model result is inferred.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://link.springer.com/content/pdf/10.1007/s12671-024-02319-4.pdf"
+    }
+  ],
+  "work": "Cost-Utility of Attachment-Based Compassion Therapy (ABCT) and Mindfulness-Based Stress Reduction (MBSR) in the Management of Depressive, Anxious, and Adjustment Disorders in Mental Health Settings: Economic Evaluation Alongside a Randomized Controlled Trial. 2024-03-04; Mindfulness 15:559-569. Table2 p564; Table3 follow-up and Table4 p565; cost methods pp563-564.",
+  "id": "AFV-2026-116",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

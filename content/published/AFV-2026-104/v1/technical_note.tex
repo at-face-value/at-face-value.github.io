@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-104}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-104/}
+\begin{document}
+\AFVTitle{Reconstructing the deterministic ICER in the PROMISE model}
+\AFVAbstract{The PROMISE economic evaluation reports a base-case ratio of minus US\$22,857 per quality-adjusted life-year. Its published deterministic arm totals imply minus US\$10,904.47 per quality-adjusted life-year. Rounding the displayed inputs at their stated precision cannot explain the discrepancy. The signs of the displayed cost and effect differences still imply deterministic dominance.}
+
+\AFVSection{Inputs and calculation}
+Viani et al. compare proton with photon therapy for medulloblastoma over 30 years \cite{paper}. The abstract, results and discussion report 20.45 quality-adjusted life-years (QALYs) at US\$102,933 for proton therapy and 16.87 QALYs at US\$141,971 for photon therapy. The methods define the incremental cost-effectiveness ratio (ICER) as incremental cost divided by incremental QALYs. Applying this definition to the deterministic arm totals gives
+\[
+\frac{102{,}933-141{,}971}{20.45-16.87}
+=\frac{-39{,}038}{3.58}
+=-10{,}904.47\ \text{US dollars per QALY}.
+\]
+The abstract and main text report minus US\$22,857 per QALY. Nearest-dollar costs and nearest-hundredth QALYs imply a ratio between minus US\$10,935.29 and minus US\$10,873.82 per QALY. At the displayed cost difference, the published ratio would require a gain of about 1.708 QALYs. At the displayed effect difference, it would require a cost decrease of about US\$81,828.
+
+\AFVSection{Scope of the discrepancy}
+The paper also presents results across the model horizon and probabilistic net monetary benefit. Those quantities can differ from a ratio of the final deterministic arm totals. A reconciliation would need the alternative cost and effect operands, or a specified alternate scenario that generates the reported ratio. The published passages instead pair the ratio with the same deterministic totals. Proton therapy has lower cost and more QALYs at those point estimates, so the dominance classification follows directly from the two increments.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Viani GA, Cardoso CE, Hamamura AC, Salmon HA, Amaral GO. Proton radiotherapy outperforms medulloblastoma irradiation with photons in economic savings in Brazil (PROMISE). \emph{Dialogues in Health}. 2025;7:100241. \href{https://doi.org/10.1016/j.dialog.2025.100241}{DOI}. \href{https://repositorio.unesp.br/server/api/core/bitstreams/4cadb353-a0cd-4ac1-b39b-e2ed5b6aa2e7/content}{Institutional copy of the version of record}.
+\end{thebibliography}
+\end{document}

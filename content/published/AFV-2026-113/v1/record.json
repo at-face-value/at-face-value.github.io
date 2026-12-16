@@ -1,0 +1,21 @@
+{
+  "title": "Recurring QALYs and economic returns in an Australian vaccination report",
+  "outcome": "numerical_discrepancy",
+  "claim": "The report describes cost-effectiveness through its 95th percentile, recurring 10,257 QALYs, and a companion headline near A$1.1 billion in net annual return.",
+  "reported_result": "The printed population and female 95th-percentile ratios are A$53,443 and A$57,405 per QALY above the A$50,000 threshold. The recurring table records 3,209 QALYs.",
+  "reconstruction": "Other published recurring valuations independently support 3,209. In the first expenditure-year presentation, A$1,142,667,500 monetised health gains less A$323,580,000 residual cost gives A$819,087,500 after residual cost.",
+  "scope": "Three distinct comparisons use the specified sensitivity, recurring cohort and headline value for the same technical report and companion brief.",
+  "implications": "The reported threshold and recurring quantities are not consistently communicated. The A$1.1 billion description tracks health valuation before subtracting remaining cost.",
+  "limitations": "The precise joint cost-effectiveness distribution and any bridge between calendar-year and cohort-based values are unavailable. No independent estimate of programme outcomes is made.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://au.gsk.com/media/gdfpcfog/the-economic-value-of-adult-vaccination-in-australia-october-2024-final.pdf"
+    }
+  ],
+  "work": "The economic value of adult vaccination in Australia; GSK companion summary/press release. 2024-10 final technical report; companion dated October 2024. p21 sensitivity conclusion; Table11 p22; Table7 p20 threshold.",
+  "id": "AFV-2026-113",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

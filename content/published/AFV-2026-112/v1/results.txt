@@ -1,0 +1,8 @@
+Annual chart values: (14.0, 19.9, 23.4, 27.8, 28.2), simple mean 22.66%
+13% of annual benchmark: 2,314,000; 28.2%: 5,019,600
+All period claims divided by one-year benchmark: 2.689275%
+Benchmark per 100 for elapsed years: 0.597617
+Benchmark per 100 for five chart year bins: 0.537855
+All period claims at 13% would imply denominator 3,682,238
+Distinct suspected ADE ratio using Table 4.3 totals: 13.110336%
+FY24-25 28.2% of 18.3 million national PBS patients: 5,160,600

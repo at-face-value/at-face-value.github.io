@@ -1,0 +1,21 @@
+{
+  "title": "Upward compounding reproduces five-year NHS prescribing costs",
+  "outcome": "method_discrepancy",
+  "claim": "The paper describes five-year recurring costs as adjusted by 3.5% in line with NICE.",
+  "reported_result": "The reported five-year cost savings are £64,269 for dietitians and £16,570 for therapeutic radiographers.",
+  "reconstruction": "Applying upward 3.5% compounding to the recurring costs, with one-off training in year one, reproduces all four arm totals within £3.49. Standard 3.5% discounting of the same recurring streams gives savings of about £54,806 and £13,238.",
+  "scope": "This check isolates the five-year cost projection from the one-year per-consultation cost-utility analysis.",
+  "implications": "The five-year published savings agree with upward adjustment. Discounting the inferred fixed-price costs gives smaller positive savings under the stated timing.",
+  "limitations": "Any intended price or activity escalation and the original workbook are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s10198-025-01813-3"
+    }
+  ],
+  "work": "A model-based cost-effectiveness analysis of prescribing by dietitians and therapeutic radiographers in England. VOR 3 July 2025; Eur J Health Econ 27:117-133 (2026). Printed pp.120,123-125; Table 3; Overall costs; supplementary Appendix 4; TRaDiP report pp.48,160,163.",
+  "id": "AFV-2026-110",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

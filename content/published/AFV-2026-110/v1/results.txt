@@ -1,0 +1,8 @@
+D-SP: printed 360469, compounded 360469.90, residual +0.90, discounted 315329.55, level 336736.00
+D-NP: printed 424738, compounded 424739.47, residual +1.47, discounted 370135.91, level 396030.00
+TR-IP: printed 613102, compounded 613105.48, residual +3.48, discounted 535484.68, level 572294.00
+TR-NP: printed 629672, compounded 629671.47, residual -0.53, discounted 548722.31, level 587110.00
+printed: D savings 64269.00, TR savings 16570.00
+compounded: D savings 64269.57, TR savings 16565.99
+discounted: D savings 54806.36, TR savings 13237.63
+level: D savings 59294.00, TR savings 14816.00

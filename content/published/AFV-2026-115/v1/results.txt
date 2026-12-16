@@ -1,0 +1,14 @@
+statutory insurance: arm-mean difference (EUR) -2,049.03
+  ratio at printed effect (EUR/QALY): 48,786.43
+  NMB at EUR 25,000 and EUR 50,000: 999.03, -50.97
+direct: arm-mean difference (EUR) -1,614.22
+  ratio at printed effect (EUR/QALY): 38,433.81
+  NMB at EUR 25,000 and EUR 50,000: 564.22, -485.78
+indirect: arm-mean difference (EUR) 172.05
+total societal: arm-mean difference (EUR) -1,442.16
+  ratio at printed effect (EUR/QALY): 34,337.14
+  NMB at EUR 25,000 and EUR 50,000: 392.16, -657.84
+Main cost table displayed direct and indirect differences summed: -1,442.16
+Percentage at EUR 25,000 and EUR 50,000, respectively
+Abstract: statutory 60, 44; societal 67, 50
+Results (statutory) and Discussion (societal): statutory 67, 50; societal 60, 44

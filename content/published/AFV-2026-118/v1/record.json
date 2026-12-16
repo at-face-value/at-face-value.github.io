@@ -1,0 +1,25 @@
+{
+  "title": "The subsidy sign in an employer apprenticeship ROI equation",
+  "work": "Kevin Hollenbeck, The Return on Investment (ROI) to Employers from Registered Apprenticeships, U.S. Department of Labor white paper, equation (1), printed pp. 8, 10 and 16.",
+  "outcome": "method_discrepancy",
+  "claim": "The white paper treats a subsidy received by an employer as an offset to apprenticeship costs.",
+  "reported_result": "Its stated equation subtracts that subsidy from benefits minus costs and retains the displayed cost sum in the denominator.",
+  "reconstruction": "With gross costs and benefits fixed, the published equation reduces ROI as a positive subsidy increases. Including the receipt as a cost offset increases net benefits, with distinct gross-cost and net-investment ratio presentations.",
+  "scope": "The check concerns the conceptual formula and a one-period illustration. The underlying studies use their own empirical models.",
+  "implications": "The direction of the subsidy term can change a break-even interpretation derived from the equation.",
+  "limitations": "No changed estimate for any of the reviewed apprenticeships or a public-sector return is established.",
+  "sources": [
+    {
+      "label": "Official Department of Labor report and summary",
+      "url": "https://www.dol.gov/resource-library/return-investment-roi-employers-registered-apprenticeships"
+    },
+    {
+      "label": "Original formula, report PDF p. 13",
+      "url": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/CEO-library/The_Return_on_Investment_%28ROI%29_to_Employers_from_Registered_Apprenticeships.pdf#page=13"
+    }
+  ],
+  "id": "AFV-2026-118",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-106}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-106/}
+\begin{document}
+\AFVTitle{A shared-cost check on sensitivity ratios for home-based palliative care}
+\AFVAbstract{Kubor et al. report two cost-effectiveness ratios for each cost sensitivity scenario, one for hospital days and one for the percentage of deaths at home. With effects fixed and the same cost shock applied to both calculations, the ratios must imply the same incremental cost. Eight of the ten published scenario pairs imply different costs even after allowing for rounding. The two outpatient scenarios can be reconciled at the reported precision.}
+
+\AFVSection{Shared cost difference}
+The Iranian study compares home-based palliative care with usual care \cite{journal}. Table 3 reports incremental cost of minus US\$4,312, a hospital length-of-stay difference of minus 5.7 days and a home-death difference of plus 21.8 percentage points. The sensitivity analysis varies one cost component at a time by 20\% in either direction. For a common incremental cost in a scenario with fixed effects, multiplying the ratio for hospital days by minus 5.7 and the ratio for home deaths by plus 21.8 must yield the same amount.
+
+For example, in the inpatient plus 20\% scenario, Table 4 gives US\$780 per hospital day and minus US\$243 per home-death percentage point. These imply incremental costs of minus US\$4,446 and minus US\$5,297.40. Allowing either effect difference to vary by up to 0.1 in its own units and either ratio by up to US\$0.50 does not make the intervals overlap. The inpatient, pharmaceutical, home care and para-clinical pairs fail this test in both directions. The two outpatient pairs can overlap.
+
+\AFVSection{Alternative calculation}
+One implementation would apply the same 20\% change to the component in both arms. The inpatient amounts of US\$4,709 and US\$9,690 would then change the base incremental cost by minus US\$996.20 in the plus 20\% scenario, yielding minus US\$5,308.20. Under that implementation both endpoints would use this numerator. A change in just one arm would yield a different numerator that would still be shared. An endpoint-specific sample or separate shocks could give distinct numerators, but these would require separate methods and inputs.
+
+The 2019 conference abstract reports the same group sizes and endpoint differences at a different dollar scale \cite{poster}. Its accompanying poster uses another dollar scale and does not provide scenario pairs. A common currency conversion would preserve the shared-cost identity. The check addresses reproducibility of the published scenario ratios and leaves the base-case point estimates as reported.
+
+\begin{thebibliography}{2}
+\bibitem{journal} Kubor P, Pourghaderi AR, Moeeni M, Rezayatmand R. Cost-effectiveness analysis of home-based palliative care for end-stage cancer patients. \emph{Cost Effectiveness and Resource Allocation}. 2026;24:15. \href{https://doi.org/10.1186/s12962-025-00699-5}{DOI}.
+\bibitem{poster} Kubor P, Pourghaderi AR, Moeeni M, Rezayatmand R. Cost-effectiveness analysis of home-based palliative care for end-stage cancer patients. ISPOR Europe 2019, PCN234. \href{https://www.ispor.org/heor-resources/presentations-database/presentation/euro2019-3119/95970}{Conference abstract and poster}.
+\end{thebibliography}
+\end{document}

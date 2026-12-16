@@ -1,0 +1,21 @@
+{
+  "title": "Reconstructing the deterministic ICER in the PROMISE model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The paper prints an ICER of −US$22,857 per QALY.",
+  "reported_result": "Reported costs are US$102,933 and US$141,971 and reported effectiveness is 20.45 versus 16.87 QALYs.",
+  "reconstruction": "The displayed differences are −US$39,038 and 3.58 QALYs, implying approximately −US$10,904 per QALY. Rounding does not reconcile the printed ratio.",
+  "scope": "The check applies to the displayed cost-utility comparison, preserving any distinct sensitivity or probabilistic estimands.",
+  "implications": "The numerical value of the ICER is inconsistent. The displayed cost and effectiveness differences still imply dominance in that comparison.",
+  "limitations": "The original executable model and provenance of the printed ratio are unavailable. The reported clinical effectiveness estimates are not re-evaluated.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1016/j.dialog.2025.100241"
+    }
+  ],
+  "work": "Proton radiotherapy outperforms medulloblastoma irradiation with photons in economic savings in Brazil (PROMISE). 2025-09-24; Final journal article; 7(); 2025 Dec. Abstract; sections 2.4, 3 first paragraph and 4 first paragraph.",
+  "id": "AFV-2026-104",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,6 @@
+Incremental cost: USD -39,038
+Incremental QALYs: 3.58
+ICER: USD -10,904.47 per QALY
+Input-rounding bounds: USD -10,935.29 to -10,873.82 per QALY
+Effect implied by printed ICER and cost: 1.70792 QALYs
+Cost implied by printed ICER and effect: USD -81,828.06

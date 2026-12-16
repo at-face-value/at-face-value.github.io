@@ -1,0 +1,7 @@
+Accepted/all ROI ratio: 73.147154%
+ROI if only multiplier 73% changes, published all-case ROI basis: 20.388900
+587/878 = 66.856492%; if used for entire benefit multiplier, ROI=18.673018
+587/856 = 68.574766%; if used for entire benefit multiplier, ROI=19.152932
+587/879 = 66.780432%; if used for entire benefit multiplier, ROI=18.651775
+Denominator implied by exactly 73%: 804.109589
+Integer denominators rounding to 73%: 799--809

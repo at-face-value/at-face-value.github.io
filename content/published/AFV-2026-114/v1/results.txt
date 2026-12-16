@@ -1,0 +1,10 @@
+Printed cost increment (GBP): 1,252.39
+Printed QALY increment: 0.48
+ICER implied by printed increments (GBP/QALY): 2,609.15
+ICER range allowing nearest 0.01 rounding in both printed arm QALYs: 2,555.88 to 2,664.68
+QALY increment needed at paper ICER if printed costs apply: 0.037975
+Cost increment needed at paper ICER if printed QALYs apply (GBP): 15,829.92
+NMB from printed inputs at GBP 30,000/QALY (GBP): 13,147.61
+Three-year undiscounted ceiling at full health: 3.00
+Three-year undiscounted ceiling at maximum base utility 0.756: 2.268
+ICER if displayed increments represent unscaled quarter-cycle utility sums: 10,436.58

@@ -1,0 +1,8 @@
+Benefits 90; gross costs 100; subsidy 0
+  Published equation: -10.0%
+  Subsidy offsets gross costs, gross denominator: -10.0%
+  Subsidy offsets gross costs, net denominator: -10.0%
+Benefits 90; gross costs 100; subsidy 20
+  Published equation: -30.0%
+  Subsidy offsets gross costs, gross denominator: 10.0%
+  Subsidy offsets gross costs, net denominator: 12.5%

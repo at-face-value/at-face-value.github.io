@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-105}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-105/}
+\begin{document}
+\AFVTitle{Tariff assignments and the payback horizon in a German radiotherapy model}
+\AFVAbstract{In Löser et al., the annual revenue table reverses two breast-cancer tariffs relative to the supplement and the 10-year turnover table. In the investment example, the text describes a gap of roughly \texteuro16 million as annual, though the cited table presents cumulative turnover over 10 years. The displayed equation gives 1.12 days. The average annual gross-turnover difference from the cited table yields 10.90 days under the same calculation.}
+
+\AFVSection{Tariff assignments}
+The model uses German outpatient reimbursement rates to estimate turnover under different schedules \cite{paper}. Annual Table 3 assigns \texteuro5,371.14 per case to the 28-fraction breast-cancer schedule and \texteuro5,815.24 to the 30-fraction schedule. Table 4 and Supplement Table 7 assign \texteuro5,815.24 to the 28-fraction schedule and \texteuro5,371.14 to the 30-fraction schedule. The break-even and patient-number examples use the supplement's assignments.
+
+Holding Table 3's annual machine capacity fixed, its rates give annual turnover of \texteuro2,152,292.53 for the 28-fraction schedule and \texteuro2,174,899.76 for the 30-fraction schedule. Rates from Table 7 give \texteuro2,330,249.74 and \texteuro2,008,806.36, respectively, reversing the ordering. The 28-fraction row uses unrounded case-equivalents in this comparison. Rounding their count to 401 before multiplication does not reproduce Table 3's reported amount.
+
+\AFVSection{Payback example}
+Page 326 divides a one-time investment of \texteuro50,000 by \texteuro16,264,887 and describes the denominator as an annual revenue gain from Table 4. Table 4 gives \texteuro56,915,418.72 and \texteuro40,168,093.58 for the 20- and 30-fraction scenarios over ten years. Their cumulative difference is \texteuro16,747,325.14, or an average of \texteuro1,674,732.51 per year. At 365 days per year, the printed equation gives 1.12 days, dividing the printed denominator by ten gives 11.22 days, and using the annual average of the two Table 4 totals gives 10.90 days.
+
+The separate 1,200-patient scenario examines how volumes would need to change to keep annual revenue constant. It does not supply the payback denominator. The recovered annual difference remains a capacity-based gross-turnover comparison. An investment payback estimate would require the timing and operating costs of the extra activity and the revenue expected at actual utilisation.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Löser A, Huth M, Juskeviciute A, et al. From fractionation to financials: economic and clinical implications of hypofractionation in German outpatient radiotherapy practice. \emph{Strahlentherapie und Onkologie}. 2026;202:319--329. \href{https://doi.org/10.1007/s00066-025-02484-y}{DOI and publisher supplement}.
+\end{thebibliography}
+\end{document}

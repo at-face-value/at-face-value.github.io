@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-103}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-103/}
+\begin{document}
+\AFVTitle{A bound on standard-therapy costs in a Spanish severe asthma model}
+\AFVAbstract{Villamañan et al. report base-case discounted standard-therapy costs of \texteuro85,564.39 and \texteuro78,835.21 per patient. The published annual inputs imply a maximum below \texteuro21,748 per patient even with perpetual treatment at the higher annual price and no mortality. The source does not identify the cause of the discrepancy or its effect on the incremental cost-effectiveness ratio.}
+
+\AFVSection{Published amounts}
+The Spanish model compares tezepelumab with omalizumab, each in combination with standard therapy \cite{paper}. Table 1 and supplement Table A2 give two annual standard-therapy costs, \texteuro327.33 and \texteuro633.41. The section 2.2 combination weights of 35.4\% and 64.6\% imply \texteuro525.06 per patient-year. The model states a 60-year horizon, 28-day cycles and a 3\% annual cost discount rate. Section 2.3.3 continues standard therapy after biologic discontinuation, including after the 16-year cap on biologic treatment.
+
+\AFVSection{Upper bound}
+Give each arm the higher annual amount, with every patient remaining alive and on therapy through all years. Pay each whole annual amount at the start of the year. The 60-year present value is \texteuro18,055.88. Extending treatment to perpetuity raises the value to
+\[
+633.41\sum_{t=0}^{\infty}(1.03)^{-t}
+=633.41\frac{1.03}{0.03}
+=\text{\texteuro}21,747.08.
+\]
+The Table 3 base-case row reports \texteuro85,564.39 for tezepelumab and \texteuro78,835.21 for omalizumab. These are 3.94 and 3.63 times the perpetual maximum, respectively, before applying the published lower-cost regimen mix or accounting for mortality.
+
+\AFVSection{Interpretation}
+Converting the annual amount to a per-cycle amount leaves total annual spending on the stated scale. Applying the full annual amount once per 28-day cycle could produce a much larger total, but the published inputs cannot establish how the model implemented this row. An expanded scope could also raise the subtotal, although the paper describes the two standard regimens and lists biologic treatment, oral corticosteroids and other cost components separately in Table 3. The bound applies to the published standard-therapy definition. Resolving the incremental effect requires the model's actual costing and survival schedules.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Villamañan E, Quirce S, Torres C, et al. Cost-effectiveness of tezepelumab versus omalizumab in patients with severe uncontrolled allergic asthma in Spain. \emph{PharmacoEconomics -- Open}. 2026;10:859--871. \href{https://doi.org/10.1007/s41669-026-00667-6}{DOI and publisher supplement}.
+\end{thebibliography}
+\end{document}

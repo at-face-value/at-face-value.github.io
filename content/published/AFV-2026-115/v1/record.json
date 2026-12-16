@@ -1,0 +1,21 @@
+{
+  "title": "Societal costs and perspective labels for intensive home treatment",
+  "outcome": "source_discrepancy",
+  "claim": "The article reports €38,434 per QALY for a lower-cost, lower-effectiveness societal comparison and attributes probabilities to society and insurers.",
+  "reported_result": "The stated numerator −€1,614.22 matches the direct-cost difference. The published societal total adds an indirect cost difference of +€172.06.",
+  "reconstruction": "The displayed societal costs yield −€1,442.16 and about €34,337 per QALY on the same reported effect. The abstract swaps the societal and insurance acceptability probabilities relative to the main Results and Discussion.",
+  "scope": "This checks perspective labelling and displayed numerator composition in one evaluation.",
+  "implications": "The societal point estimate depends on using the stated societal cost components. The probability label conflicts affect attribution of uncertainty by perspective.",
+  "limitations": "The original adjusted model and draws are unavailable. A recalculated patient-level ratio or probability is outside the scope.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2834420"
+    }
+  ],
+  "work": "Cost Utility of Intensive Home Treatment Compared With Acute Psychiatric Inpatient Admission. 2025-05-27; JAMA Network Open 8(5):e2512465. Cost Assessment; main annual-cost Table; CUA From Societal Perspective; Abstract Results versus main CUA subsections.",
+  "id": "AFV-2026-115",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

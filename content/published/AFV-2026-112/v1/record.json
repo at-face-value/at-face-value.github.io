@@ -1,0 +1,21 @@
+{
+  "title": "Published Home Medicines Review counts do not support the stated national coverage",
+  "outcome": "conditional_incompatibility",
+  "claim": "The review states that home medicines reviews reached around 13% of all PBS users and labels its figure with that population.",
+  "reported_result": "The published review counts total 478,691 across the displayed multi-year interval. The contemporaneous national PBS-user benchmark is about 17.8 million for one year.",
+  "reconstruction": "Even treating every multi-year claim as a different person gives at most about 2.69% against that national benchmark. The single-year claim comparisons are smaller.",
+  "scope": "This checks the all-PBS-users language using the disclosed counts and a national benchmark. Claims do not establish unique participants.",
+  "implications": "A substantially narrower denominator would be needed to support the published coverage scale.",
+  "limitations": "The intended eligible population and exact beneficiary denominator were not identified. No effect on the adjusted economic modelling is inferred.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.health.gov.au/sites/default/files/2025-12/pharmacy-programs-cost-effectiveness-review-final-report.pdf"
+    }
+  ],
+  "work": "Pharmacy Programs Cost Effectiveness Review: Final Report. Final June2025 report, Health/E24-251563; official posting22Dec2025; retrieved14Dec2026. Printed pp.17-19,25; section4.3; Tables4.3-4.4; AppendixE p.67.",
+  "id": "AFV-2026-112",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

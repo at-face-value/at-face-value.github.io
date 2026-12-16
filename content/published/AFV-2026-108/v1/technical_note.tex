@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-108}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-108/}
+\begin{document}
+\AFVTitle{A COPD economic model reports different adherence and utility equations}
+\AFVAbstract{A Colombian COPD economic evaluation gives different equations for adherence and health utility in its main text and supplement. The main treatment-specific equation makes one adherence probability grow beyond 100\%, while the supplement's decay equation reproduces the published adherence anchors. The utility equations give different baseline coefficients and opposite BMI slopes.}
+
+\AFVSection{Adherence and the adjusted rate ratio}
+The main text prints \(0.74e^{+0.0217t}\) for monthly adherence to FF/UMEC/VI. Its general decay equation and Supplement S1 instead imply \(0.74e^{-0.0217t}\). At months 6 and 12 the latter gives 0.650 and 0.570, matching the reported approximate 0.65 and 0.57 anchors. The positive exponent gives 0.843 and 0.960, and crosses 1 after 13.88 months. A cap would bound the prediction after that point. The differences at months 6 and 12 would remain. In the published adherence adjustment for the exacerbation rate ratio, the two FF expressions give 0.432 and 0.728 at month 12 with the same comparator input. \cite{study}
+
+\AFVSection{Health utility}
+The main text and Supplement S2 report utility regression intercepts of 0.688 and 0.612. The coefficient on BMI is \(-0.003\) in the main text and \(+0.0041\) in S2, and other slopes also differ. Applying the two equations to the same example covariates from S2 gives utility values of 0.740 and 0.837. A five-unit BMI increase at fixed other inputs changes the predictions by \(-0.0150\) and \(+0.0205\), respectively. The opposite slopes cannot be reconciled by rounding or a common additive intercept shift. \cite{study}
+
+\AFVSection{Scope}
+The reported equations do not identify which inputs the implemented model used. The supplement reports that its scenario without adherence adjustment still favored FF/UMEC/VI, with 0.44 additional QALYs and US\$821 in savings. That scenario does not resolve the utility specification. \cite{study} The simulation-region classification is examined separately in \href{https://at-face-value.github.io/records/AFV-2026-092/}{AFV-2026-092}.
+
+\begin{thebibliography}{2}
+\bibitem{study} Buend\'ia, J. A. et al. \emph{Cost-Effectiveness of FF/UMEC/VI vs BUD/GLY/FOR in Moderate-to-Very Severe COPD}. BMC Health Services Research 26, 962 (2026), main equations and Additional file 1, S1--S2. \href{https://doi.org/10.1186/s12913-026-14551-w}{Version of record}.
+\end{thebibliography}
+\end{document}

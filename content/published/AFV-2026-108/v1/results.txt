@@ -1,0 +1,11 @@
+ 0 main displayed FF: FF=0.740000, BGF=0.700000, RR=0.775676
+ 0 Supplement S1 FF: FF=0.740000, BGF=0.700000, RR=0.775676
+ 6 main displayed FF: FF=0.842902, BGF=0.595309, RR=0.579134
+ 6 Supplement S1 FF: FF=0.649661, BGF=0.595309, RR=0.751397
+12 main displayed FF: FF=0.960112, BGF=0.506275, RR=0.432393
+12 Supplement S1 FF: FF=0.570350, BGF=0.506275, RR=0.727879
+60 main displayed FF: FF=2.720716, BGF=0.138529, RR=0.041751
+60 Supplement S1 FF: FF=0.201271, BGF=0.138529, RR=0.564384
+Month where main FF reaches 100%: 13.875811
+main: example utility 0.739990; BMI +5 change -0.015000
+Supplement S2: example utility 0.837296; BMI +5 change +0.020500

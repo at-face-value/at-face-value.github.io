@@ -1,0 +1,21 @@
+{
+  "title": "Mapping the hospice quality-of-life input to a life-satisfaction value",
+  "outcome": "source_discrepancy",
+  "claim": "The report attributes a 24% EQ-5D improvement to a cited heart-failure study and converts it to 2.4 points of life satisfaction.",
+  "reported_result": "The report values about NZ$48.2 million of wellbeing. The cited trial has an approximately 24% within-arm change on a Kansas City Cardiomyopathy Questionnaire subscale and separately reports an EQ-5D self-rated health result.",
+  "reconstruction": "The published endpoints do not identify a validated conversion to a 0–10 life-satisfaction change. An illustrative omission of this one line reduces the gross benefit–cost ratio from about 1.59 to 1.11, with other lines held fixed.",
+  "scope": "The result checks input provenance and cross-instrument interpretation within the displayed hospice appraisal.",
+  "implications": "The cited evidence does not establish the wellbeing increment used to value this material benefit line. The illustrative omission leaves the displayed ratio above one.",
+  "limitations": "The cited study does not provide a conversion from either measure to life satisfaction or a transferable causal hospice effect. Omitting the line is an illustration rather than a recalculated return.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices"
+    }
+  ],
+  "work": "Sustainable funding for hospice services: Health and social impacts of specialist hospice palliative care and an economic case for investment. Final Report 2024-09-05, verified on cover; exact retrieved 74-page PDF hash locked. Report p35; Table1 p39 (PDF44); Table8 p67 (PDF72); Brannstrom and Boman2014 Table2 and KCCQ results.",
+  "id": "AFV-2026-107",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

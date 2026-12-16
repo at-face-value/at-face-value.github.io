@@ -1,0 +1,21 @@
+{
+  "title": "Population accounting in an opioid treatment economic model",
+  "outcome": "methodological_sensitivity",
+  "claim": "The paper identifies relative coverage increases of 1.3% and 2.7% that give dominance under a treated-group calculation.",
+  "reported_result": "The multiplication of QALYs and costs by the enlarged treated group reproduces the reported comparison to displayed precision.",
+  "reconstruction": "Under an explicit common-population accounting assumption using the paper’s no-treatment baseline for new entrants, the same two expansions give lower costs and changes of −0.13752 and −0.27813 QALYs per originally treated person.",
+  "scope": "The fixed-population scenario is a different comparator accounting exercise. It uses published model averages rather than estimates of effects in marginal participants.",
+  "implications": "The two population definitions imply different cost-effectiveness classifications under the specified assumptions.",
+  "limitations": "The original treated-group arithmetic reproduces. Selection and spillovers can differ, and the calculation does not establish a revised policy threshold.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1016/j.drugalcdep.2024.111112"
+    }
+  ],
+  "work": "Estimated effectiveness and cost-effectiveness of opioid use disorder treatment under proposed U.S. regulatory relaxations: A model-based analysis. 2024; Drug Alcohol Dependence 256:111112; final publisher-formatted PDF. Table 2 and section 3.1.2, printed p5; Discussion p7.",
+  "id": "AFV-2026-117",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

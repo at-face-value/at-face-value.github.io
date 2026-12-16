@@ -1,0 +1,15 @@
+Comparator: cost 6652.07/1883.88 -> 6652.0712/1883.8801
+  effect 0.4287/0.1342 -> 0.428702/0.134200, SD bound 0.494890
+  monetary value change at EUR 30000 with fixed cost: 0.05
+2D: cost 2787.00/1518.14 -> 2787.0381/1518.1514
+  effect 0.1394/0.4448 -> 0.138122/0.310433, SD bound 0.346363
+  monetary value change at EUR 30000 with fixed cost: -38.35
+3D-CRT: cost 5365.88/1489.98 -> 5365.8856/1489.9835
+  effect 0.5230/0.7524 -> 0.139500/0.200033, SD bound 0.499471
+  monetary value change at EUR 30000 with fixed cost: -11505.00
+IMRT: cost 5317.05/1941.41 -> 5317.0538/1941.4100
+  effect 0.3820/0.2543 -> 0.382014/0.254251, SD bound 0.485877
+  monetary value change at EUR 30000 with fixed cost: 0.41
+VMAT: cost 9024.23/2330.96 -> 9024.2576/2330.9625
+  effect 0.4956/0.2004 -> 0.495598/0.200390, SD bound 0.499981
+  monetary value change at EUR 30000 with fixed cost: -0.05

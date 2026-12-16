@@ -1,0 +1,14 @@
+Table 11 population p95 minus threshold (AUD/QALY): +3,443
+Table 11 female p95 minus threshold (AUD/QALY): +7,405
+Table 11 male p95 minus threshold (AUD/QALY): -3,640
+Table 10 recurring QALYs: 3,209
+Page 21 prose excess above Table 10 (QALYs): 7,048
+Table 10 value at AUD 50,000 per QALY: 160,450,000
+Recurring QALYs implied by 95% coverage valuation: 3,209
+Recurring QALYs implied by 80% coverage valuation: 3,209
+Five times the rounded catch-up row: 64,120
+Separate age-50 versus age-65 comparison (QALYs): 1,088
+Table 1 gross health value (AUD): 1,142,667,500
+Table 1 net economic cost (AUD): 323,580,000
+Health value per dollar of net cost: 3.53
+Health value less net economic cost (AUD): 819,087,500

@@ -1,0 +1,21 @@
+{
+  "title": "Tariff assignments and the payback horizon in a German radiotherapy model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The paper assigns tariffs to two schedules and reports a worked-equipment payback of about 1.12 days.",
+  "reported_result": "The supplement and turnover table associate €5,371.14 with the 30-visit schedule and €5,815.24 with the 28-visit schedule, opposite the tariff table.",
+  "reconstruction": "The payback example uses approximately €16 million as annual gain. Annualizing the matched ten-year turnover contrast yields a gross-turnover proxy of about 11 days on the same assumptions.",
+  "scope": "These are discrepancies in a tariff mapping and period conversion, using the displayed schedules and simple proxy equation.",
+  "implications": "The two checks affect tariff attribution and the scale of the illustrative calculation. Actual equipment payback cannot be inferred from gross turnover.",
+  "limitations": "Costs, margins, utilization and realized reimbursement needed to estimate actual cash payback were not available.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s00066-025-02484-y"
+    }
+  ],
+  "work": "From fractionation to financials: economic and clinical implications of hypofractionation in German outpatient radiotherapy practice. 2025-11-26; Final journal article; 202(3); 2026 Mar. Printed p325 Table3; p326 Table4; supplement Table7.",
+  "id": "AFV-2026-105",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-118}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-118/}
+\begin{document}
+\AFVTitle{The subsidy sign in an employer apprenticeship ROI equation}
+\AFVAbstract{A U.S. Department of Labor white paper advises analysts to treat apprenticeship subsidies received by employers as cost offsets. Its employer return-on-investment equation subtracts the subsidy from benefits minus costs and retains the displayed cost sum in the denominator. On that equation, a positive employer subsidy decreases measured return with benefits and gross costs fixed. Treating the subsidy as an offset increases net benefits. With positive benefits and positive net investment, it also increases return under gross-cost and net-investment denominator conventions. An illustration shows that the sign can change whether an employer appears to break even. The paper reviews empirical estimates from separate studies, whose results do not follow from the displayed equation alone.}
+
+\AFVSection{What the equation measures}
+Hollenbeck's white paper defines employer return on investment (ROI) as benefits less costs divided by costs and discusses subsidies as offsets to apprenticeship expenses \cite{dol}. Its equation (1) (printed p.~10, PDF p.~13) subtracts the subsidy variable from net benefits while retaining the cost sum in the denominator. The definition below the equation describes the subsidy as received by the employer. The discussion on printed pp.~8 and~16 treats funding received by the employer as reducing the employer's cost or increasing the employer's ROI.
+
+On a separate-component reading, let \(B\), \(C\) and \(S\) be summed benefits, gross costs and a positive subsidy received, respectively. In the paper's undiscounted example framework the equation gives \((B-C-S)/C\). For any \(C>0\), increasing \(S\) by one dollar reduces that ratio by \(1/C\). A negative signed subsidy would reverse this effect, but the source provides no signed-outlay convention for the amount received. If the published cost term already includes the subsidy offset, subtracting that same amount again would also fail to preserve the cash-flow identity.
+
+\AFVSection{Two denominator conventions}
+With costs measured gross, the employer's net benefit after receipt is \(B-C+S\). A gross-cost presentation uses \((B-C+S)/C\), whereas a return on the employer's own positive net investment uses \((B-C+S)/(C-S)\). Both yield the same net benefit. Their ratios differ because their denominators answer different questions.
+
+Consider a single-period illustration with \(B=90\), \(C=100\) and \(S=20\). Without subsidy the return is \(-10\%\). The published equation gives \(-30\%\) with subsidy. Using the offset gives \(+10\%\) of gross cost or \(+12.5\%\) of net employer investment. This isolates the accounting direction of a positive cost offset. The paper synthesises estimates from earlier studies. The formula comparison supplies no revision to those estimates or to a measured public-sector or societal return.
+
+\begin{thebibliography}{1}
+\bibitem{dol} Hollenbeck, K. \emph{The Return on Investment (ROI) to Employers from Registered Apprenticeships}. Summer of Registered Apprenticeship White Paper Series, prepared September 2024 for the U.S. Department of Labor, Chief Evaluation Office, posted 2026, printed pp.~8, 10, 16. \href{https://www.dol.gov/resource-library/return-investment-roi-employers-registered-apprenticeships}{Official report and summary}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,12 @@
+Scenario 1
+  Treated-group totals per original treated person: 11.58872 QALYs, USD 266,115.10
+  Common-population changes per original treated person: -0.13752 QALYs, USD -3,389.40
+  Common-population expansion for QALY parity: 15.625%
+  Common-population expansion for cost parity: 22.222%
+  Common-population NMB at USD 100,000/QALY: USD -10,362.60
+Scenario 2
+  Treated-group totals per original treated person: 11.59483 QALYs, USD 266,198.40
+  Common-population changes per original treated person: -0.27813 QALYs, USD -6,757.10
+  Common-population expansion for QALY parity: 37.037%
+  Common-population expansion for cost parity: 55.906%
+  Common-population NMB at USD 100,000/QALY: USD -21,055.90

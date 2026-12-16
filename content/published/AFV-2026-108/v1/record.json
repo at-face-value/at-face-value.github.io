@@ -1,0 +1,27 @@
+{
+  "title": "A COPD economic model reports different adherence and utility equations",
+  "outcome": "source_discrepancy",
+  "claim": "The article and supplement describe the adherence and utility equations used in the same economic model.",
+  "reported_result": "The main text has a positive decay exponent for one treatment and a different utility intercept and BMI coefficient from its supplement.",
+  "reconstruction": "The literal positive exponent leads to adherence exceeding one after about 13.9 months. The printed utility equations also disagree for identical inputs, with outputs of approximately 0.740 and 0.837 at the cited cohort means.",
+  "scope": "The check concerns differences between disclosed inputs and equations. The published probabilistic classification is addressed separately in AFV-2026-092.",
+  "implications": "The article and supplement do not provide a single reproducible set of disclosed equations. The main text’s utility calculation reproduces the printed reference state more closely.",
+  "limitations": "The implemented simulation and exact intended equations are unavailable. Changes to the cost-effectiveness result are unresolved.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12913-026-14551-w"
+    }
+  ],
+  "work": "Cost-Effectiveness of FF/UMEC/VI vs BUD/GLY/FOR in Moderate-to-Very Severe COPD. 2026; first published 16 May; publisher VoR 13 July; current PDF and DOCX captured 14 December. p4 adherence equations; Supplement S1.3-S1.4.",
+  "evidence": [
+    {
+      "label": "Related AFV note on probabilistic classification",
+      "url": "https://at-face-value.github.io/records/AFV-2026-092/v1/"
+    }
+  ],
+  "id": "AFV-2026-108",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-107}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-107/}
+\begin{document}
+\AFVTitle{Mapping the hospice quality-of-life input to a life-satisfaction value}
+\AFVAbstract{A New Zealand hospice report values quality-of-life gains at NZ\$48.2 million. The 24\% relative change in the cited trial matches a within-group heart failure quality-of-life score. The trial separately reports changes in EQ-5D self-rated health. The sources give no conversion from either health measure to the 2.4-point gain in life satisfaction used in the valuation. Omitting this line from the accounting gives a ratio of 1.11 with other entries fixed, compared with 1.59 including the line.}
+
+\AFVSection{The valuation step}
+MartinJenkins attributes a 24\% quality-of-life improvement to an EQ-5D result in the trial cited on page 35 \cite{report}. Table 8 treats that percentage as an increase of 2.4 points, valued for four months at NZ\$5,539 per point-year across 10,880 patients. That arithmetic gives NZ\$4,431.20 per patient, or approximately NZ\$48.2 million. The Treasury guidance defines the value's unit as a one-point change in life satisfaction on a 0--10 scale sustained for one year \cite{treasury}.
+
+\AFVSection{What the trial measures}
+The cited Swedish heart failure trial reports a within-intervention improvement from 49.5 to 61.3 on the Kansas City Cardiomyopathy Questionnaire quality-of-life subscale, a relative change of 23.84\% \cite{trial}. The paper reports this as 24\% and separately reports EQ-5D self-rated health. Its EQ-5D results describe paired within-group gains of about 28\% at six months and 20\% when earlier follow-up measurements are included. The reported six-month between-arm comparison of changes favours the intervention after age adjustment. Even if the report's 24\% were intended as an average of the two reported EQ-5D percentages, the conversion to an absolute improvement in life satisfaction would still require evidence linking the measures. The four-month duration is a separate report assumption.
+
+\AFVSection{Contribution to the reported return}
+The Table 1 gross benefit-to-funding ratio is 1.58584, including health-system savings of NZ\$108.525 million and additional benefits of NZ\$51.261 million against NZ\$100.758 million of funding. Omitting just the NZ\$48.2 million quality-of-life line gives 1.10747. This calculation shows the line's contribution and does not estimate the underlying value.
+
+\begin{thebibliography}{3}
+\bibitem{report} MartinJenkins. \emph{Sustainable Funding for Hospice Services}. Final report. 5 September 2024, pp. 35, 39 and 67. \href{https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices}{Publisher page}.
+\bibitem{treasury} New Zealand Treasury. \emph{CBAx Tool User Guidance}. December 2023, entry on subjective wellbeing valuations. \href{https://www.treasury.govt.nz/sites/default/files/2023-12/cbax-tool-user-guidance-dec23.pdf#page=31}{Guidance}.
+\bibitem{trial} Brännström M, Boman K. Effects of person-centred and integrated chronic heart failure and palliative home care. PREFER: a randomized controlled study. \emph{European Journal of Heart Failure}. 2014;16:1142--1151. \href{https://doi.org/10.1002/ejhf.151}{DOI}.
+\end{thebibliography}
+\end{document}

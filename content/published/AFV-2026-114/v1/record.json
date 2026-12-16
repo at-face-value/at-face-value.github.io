@@ -1,0 +1,21 @@
+{
+  "title": "QALYs and the base-case ICER in a psychosis model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The societal base case reports approximately £32,979 per QALY from a three-year analysis.",
+  "reported_result": "Displayed costs differ by £1,252.39 and displayed QALYs by 0.48. The arm QALY totals are 6.60 and 6.12.",
+  "reconstruction": "The ratio of displayed differences is approximately £2,609 per QALY. Both arm totals also exceed the maximum three QALYs on the stated per-person horizon, even with full health throughout.",
+  "scope": "The comparison checks printed horizon, costs and effects as labelled. Quarter-cycle rescaling is a sensitivity and does not recover the reported ratio.",
+  "implications": "The displayed ratio and increments imply different classifications at £30,000 per QALY. The intended base-case result is unresolved.",
+  "limitations": "The historical model output and source of the QALY units cannot be recovered from the publication and supplement.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://jheor.org/article/162047.pdf"
+    }
+  ],
+  "work": "Cognitive Behavioral Therapy in Early Intervention for Psychosis: A Cost-Effectiveness Analysis. 2026; VOR PDF JHEOR 13(2):66-76; retrieved 2026-12-14. pp68-71; Table1 p69; Results Base-Case p70; Figure2 p71; supplement S5-S9.",
+  "id": "AFV-2026-114",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

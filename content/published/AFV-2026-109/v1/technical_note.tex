@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-109}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-109/}
+\begin{document}
+\AFVTitle{A Greek radiotherapy analysis reports incompatible means for one probabilistic input}
+\AFVAbstract{The effectiveness parameters listed for 3D conformal radiotherapy imply a mean of 0.1395 QALYs, while the same table gives a mean of 0.5230. Adjusting the standard deviation to fit a beta distribution can resolve an inadmissible variance while retaining the same mean. The published table leaves the mean used in the simulations unclear.}
+
+\AFVSection{Published moments and shape parameters}
+Vardaki et al.\ use gamma distributions for costs and beta distributions for quality-adjusted life-years (QALYs) in their probabilistic sensitivity analysis. For a variable in \([0,1]\) with mean \(m\), the population standard deviation cannot exceed \(\sqrt{m(1-m)}\). In Table~3 the reported standard deviations for 2D and 3D conformal radiotherapy are 0.4448 and 0.7524. Their bounds at the corresponding means are 0.3464 and 0.4995. The paper describes adjusting invalid standard deviations when deriving the beta shapes. \cite{study}
+
+A beta distribution with shapes \(\alpha,\beta\) has mean \(\alpha/(\alpha+\beta)\). The reported 3D shapes of 0.2790 and 1.7210 give 0.1395, versus a reported mean of 0.5230. A variance-only adjustment in the stated parameterization preserves the specified mean. The 2D shapes give 0.1381 versus a reported mean of 0.1394. The reported gamma cost moments reproduce closely from their shape and scale parameters. \cite{study}
+
+\AFVSection{Economic scale and scope}
+At \texteuro30,000 per QALY, moving from 0.5230 to 0.1395 reduces expected monetary value by \texteuro11,505 for 3D conformal radiotherapy at fixed expected cost. The printed entries do not establish which value generated the acceptability curves. This arithmetic does not require comparing the heterogeneous patient groups. \cite{study} The separate IMRT pairwise threshold check is \href{https://at-face-value.github.io/records/AFV-2026-081/}{AFV-2026-081}.
+
+\begin{thebibliography}{2}
+\bibitem{study} Vardaki, E., Tolia, M., Michalakelis, C. and Vozikis, A. \emph{Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life: A Real-World Cost Utility Analysis in Greece}. Current Oncology 33(4), 220 (2026), sections 5 and 7.4, Table~3. \href{https://doi.org/10.3390/curroncol33040220}{Version of record}.
+\end{thebibliography}
+\end{document}

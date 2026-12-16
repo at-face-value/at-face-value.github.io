@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-111}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-111/}
+\begin{document}
+\AFVTitle{The acceptance rate in a virtual pharmacy return model exceeds both published fractions}
+\AFVAbstract{A virtual pharmacy return-on-investment model uses a 73\% rate for interventions accepted and actioned. Its table lists 587 cases out of 878, or 66.86\%. The study supplying those data gives 587 out of 856, or 68.57\%. Applying either fraction as a uniform multiplier reduces the illustrative return, which remains above one.}
+
+\AFVSection{Numerator and denominators}
+Hawthorn et al.\ use an accepted-and-actioned rate of 73\%, with uncertainty of five percentage points in either direction. Their Table~3 lists 587 accepted and actioned and 878 total. The underlying study by Nott et al.\ gives 879 detected, 878 rated and writes 73\% alongside \(587/856\). These denominators give 66.86\% for \(587/878\) and 68.57\% for \(587/856\). At a fixed numerator of 587, denominators between 799 and 809 yield a percentage that rounds to 73\%. A rate conditional on a narrower group could use such a denominator, but neither source identifies one for this figure. \cite{model,source}
+
+\AFVSection{Illustrative effect on return}
+Table~4 reports base-case return ratios of 27.93 for all interventions and 20.43 for accepted and actioned interventions. The second is about 73.15\% of the first. If the benefit of the all-intervention group is multiplied uniformly by \(587/878\) or \(587/856\), with the model's cost held fixed, the ratios are 18.67 and 19.15, respectively. These are proportional illustrations. Severity-specific weights, implementation and uncertainty would require a model replication. The publisher's 4 November 2026 amendment concerns the open access section. \cite{model}
+
+\begin{thebibliography}{2}
+\bibitem{model} Hawthorn, G. et al. \emph{Modelling the return on investment of a virtual clinical pharmacy service in rural and remote Australian hospitals}. Journal of Pharmacy Practice and Research (2026), Methods and Tables~3--4. \href{https://doi.org/10.1002/jppr.70078}{Version of record}.
+\bibitem{source} Nott, S. et al. \emph{A stepped wedge randomised controlled trial assessing the efficacy and patient acceptability of virtual clinical pharmacy in rural and remote Australian hospitals}. BMC Health Services Research 24, 1375 (2024), Results subsection on detection of preventable medication harms. \href{https://doi.org/10.1186/s12913-024-11740-3}{Publisher article}.
+\end{thebibliography}
+\end{document}
