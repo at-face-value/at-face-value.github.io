@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-068}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-068/}
+\begin{document}
+\AFVTitle{The published cash flows for Armenia's transmission project imply a negative net present value at 10 percent}
+\AFVAbstract{The World Bank's completion report for Armenia's Electricity Transmission Network Improvement Project gives an economic net present value of positive US\$10.43 million at 10\% and an economic internal rate of return of 12.30\%. Discounting the 46 annual net benefit figures printed alongside those results, with 2015 as the valuation year, gives negative US\$9.23 million and an internal rate of return of 7.18\%. Subtracting the published annual costs from benefits gives the same results. The Independent Evaluation Group repeats the completion estimates. The discrepancy concerns the published economic figures and the annual streams provided to support them.}
+
+\AFVSection{Published claim}
+The World Bank's completion report for Armenia's Electricity Transmission Network Improvement Project gives an economic net present value (NPV) of US\$10,427,989 and an economic internal rate of return (EIRR) of 12.30\% in Annex~4, Table~4.4. Paragraph~7 states a 10\% discount rate for the completion analysis and directs readers to that table for the calculations. Table~4.4 presents dollar amounts for each year from 2015 to 2060. Tables~4.3 and 4.5 repeat the rounded economic result. \cite{icr}
+
+\AFVSection{Reconstruction from the annual table}
+For each of the 46 years, total economic benefits less total costs equals the printed net economic benefit. Discounting each amount to 2015 at 10\% gives an NPV of negative US\$9,233,863. The annual discount rate that makes NPV zero is approximately 7.1813\%. At the reported EIRR of 12.30\%, the reconstructed NPV is negative US\$12,396,682. Rebuilding the totals from investments, operation and maintenance (O\&M), reductions in energy not served and reduced losses changes the calculated 10\% NPV by US\$0.14 because of rounding in individual rows. \cite{icr}
+
+\begin{center}\small
+\begin{tabular}{p{0.54\linewidth}rr}
+\toprule
+Completion measure & Reported & Reconstructed \\
+\midrule
+Economic NPV at 10\% (US\$ million) & $+10.428$ & $-9.234$ \\
+Economic internal rate of return & 12.30\% & 7.18\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage\AFVSection{Potential reconciliations}
+A change in the common valuation date scales NPV by a positive factor and leaves the EIRR unchanged. Moving all benefits one year earlier and all costs one year later still gives negative US\$3.29 million at 10\% and an EIRR of 8.73\%. At a discount rate of about 5.60\%, the printed stream can reproduce the reported NPV for a 2015 valuation date, but the EIRR remains 7.18\%. Omitting the printed O\&M amounts gives positive US\$1.46 million at 10\% and an EIRR of 10.45\%. Treating those amounts as benefits gives positive US\$12.16 million and 13.84\%. A single unshown payment in 2060 would need to be US\$1.43 billion to match the reported NPV at 10\% and US\$2.29 billion to match the reported EIRR. \cite{icr}
+
+Annex~4 describes avoided O\&M costs as a source of benefits and says the presented runs exclude greenhouse gas benefits, whose effect the authors considered negligible. A different set of model inputs or a mismatch between the spreadsheet and the published annual table could account for the gap. The published document does not establish which inputs generated the reported pair. \cite{icr}
+
+\AFVSection{Subsequent review and scope}
+The Independent Evaluation Group repeats the economic estimates of US\$10.4 million and 12.3\%. Its review discusses a separate issue involving the financial results, then rates project efficiency Modest after considering implementation delays and cost estimation. A search through 16 December 2026 found no public correction for Table~4.4. The reconstructed cash flows fall below the report's 10\% hurdle. Identifying the intended completion estimates or reassessing the project rating would require the underlying model and its inputs. \cite{ieg,icr}
+
+\begin{thebibliography}{2}
+\bibitem{icr} World Bank. \emph{Implementation Completion and Results Report: Electricity Transmission Network Improvement Project (P146199)}. Report ICR00256, 25 June 2025, Annex~4, pp.~32--34, Tables~4.3--4.5, paragraphs~7--8. \href{https://documents1.worldbank.org/curated/en/099092525165510588/pdf/BOSIB-0b369b31-da7d-4aef-83a4-9c00e968afe2.pdf}{Official report PDF}.
+\bibitem{ieg} Independent Evaluation Group. \emph{Implementation Completion Report Review: Power Transmission Improvement Project (P146199)}. Report ICRR0024663, 2025, sec.~5, pp.~12--13. \href{https://documents1.worldbank.org/curated/en/099102925090021788/pdf/P146199-735fc142-49a3-4b30-b04c-beb4faa06caa.pdf}{Official review PDF}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,33 @@
+{
+  "title": "Discounting crash savings and counting capital once in the JAXPORT EXPRESS appraisal",
+  "work": "Jacksonville Port Authority, 2022 PIDP JAXPORT EXPRESS grant narrative Table 5, Appendix B Tables 2, 6, 7 and Appendix A benefit–cost workbook, 7% summary column.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The posted 7% appraisal reports an NPV of about US$99.706 million and a BCR of 3.313.",
+  "reported_result": "The workbook carries undiscounted safety flows into discounted benefits. It also subtracts project capital in the net baseline/project adjustment and again as gross capital.",
+  "reconstruction": "Holding other workbook inputs fixed, discounted safety is US$25.880 million rather than US$50.784 million. Correcting both mechanisms gives NPV US$117.913 million and gross-capital BCR 3.735.",
+  "scope": "The paired reconstruction covers safety and capital placement in the posted project sheet. A net-capital presentation gives the same NPV with an incremental BCR of 6.028.",
+  "implications": "The two adjustments partly offset. The reconstructed NPV and BCR remain above their break-even thresholds.",
+  "limitations": "Results are conditional on the workbook’s remaining benefit and cost streams. This check does not establish a different grant decision or validate the underlying safety forecasts.",
+  "sources": [
+    {
+      "label": "JAXPORT official grants index",
+      "url": "https://www.jaxport.com/corporate/about-jaxport/grants/"
+    },
+    {
+      "label": "Appendix A benefit–cost workbook",
+      "url": "https://www.jaxport.com/wp-content/uploads/2022/05/AppendixAJAXPORTBCABaselineandProject2022.5.15.xlsx"
+    },
+    {
+      "label": "Appendix B benefit–cost report",
+      "url": "https://www.jaxport.com/wp-content/uploads/2022/05/AppendixBJAXPORTBCAReport2022.5.16.docx"
+    },
+    {
+      "label": "Main grant narrative",
+      "url": "https://www.jaxport.com/wp-content/uploads/2022/05/03JAXPORT2022PIDPNarrativeFINAL2022.5.16.docx"
+    }
+  ],
+  "id": "AFV-2026-070",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

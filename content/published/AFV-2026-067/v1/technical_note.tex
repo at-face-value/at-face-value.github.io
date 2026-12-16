@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-067}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-067/}
+\begin{document}
+\AFVTitle{Discounting the Heartland Flyer crossing improvements at the stated rate lowers the benefit--cost ratio below one}
+\AFVAbstract{Oklahoma's 2022 grant analysis for safety improvements at 52 rail crossings reports a benefit--cost ratio of 1.1 and a positive net present value of about US\$1.57 million. The technical memo states that all costs and benefits are discounted at 7\%. The published workbook applies 7\% to capital costs and 3\% to crash reduction benefits. Applying 7\% to both of the workbook's annual streams gives a benefit--cost ratio of 0.572 and a net present value of negative US\$7.39 million in 2020 dollars. The result concerns the monetized crossing improvements in the application.}
+
+\AFVSection{Published analysis}
+The Oklahoma Department of Transportation's 2022 Multimodal Project Discretionary Grant application evaluates safety improvements at 52 crossings associated with the proposed Heartland Flyer Northern Extension. Its technical memo, Appendix B, states a 7\% real discount rate for all costs and benefits, with phased safety benefits during construction and full benefits beginning in 2028. Table~13 reports a ratio of 1.1 and a positive net present value (NPV) of US\$1.57 million. Crash reductions account for all monetized benefits. \cite{odot}
+
+\AFVSection{Workbook calculation}
+The workbook's \verb|BCA| sheet divides capital costs in row~9 by the factors in row~4 and safety benefits in row~14 by the factors in row~5. The two rows refer to \verb|Look Up Data (1)| cells B3 and B4, which contain 7\% and 3\%, respectively. The workbook values both streams at 2020, with capital spending in 2023--2027 and crash reduction benefits in 2023--2053. Cells B19 and B20 divide and subtract the totals, respectively. Independent aggregation of the annual streams reproduces the reported result at the workbook's split rates. Applying the memo's single rate reduces the present value of benefits to US\$9,880,173 to the nearest dollar, the figure in its Table~12. \cite{odot}
+
+\begin{center}\small
+\begin{tabular}{p{0.41\linewidth}rrrr}
+\toprule
+Discount rates for costs / benefits & Costs & Benefits & Ratio & NPV \\
+\midrule
+Workbook (7\% / 3\%) & 17.266 & 18.836 & 1.091 & 1.571 \\
+Memo assumption (7\% / 7\%) & 17.266 & 9.880 & 0.572 & $-7.385$ \\
+Sensitivity (3\% / 3\%) & 20.895 & 18.836 & 0.901 & $-2.059$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Monetary amounts in millions of 2020 US dollars, valued at 2020.}
+\end{center}
+
+\newpage\AFVSection{Timing and interpretation}
+The U.S. Department of Transportation's March 2022 guidance specifies 7\% for both streams, recommends a 2020 valuation base and provides a 3\% exception for monetized carbon dioxide benefits. The application excludes environmental benefits from its monetized analysis. \cite{usdot,odot}
+
+The capital cost present value in memo Table~7 is US\$18.816 million. Its five annual figures are consistent with 7\% and about 1.27 fewer years of discounting in each year than the workbook applies. Using a common valuation date at 7\% rescales both streams by the same factor, preserving the ratio and the sign of NPV. The undiscounted benefit total in Table~12 is higher than the workbook sum by the equivalent of two full-benefit years. Extending the annual stream by two years at the workbook's full benefit level gives a ratio of 0.586 at 7\%. Extending it to 30 full-benefit years gives 0.598. \cite{odot}
+
+At 7\%, the published cash flows need another US\$7.39 million in discounted benefits to break even if costs are held fixed. The memo identifies vehicle delay, environmental and freight effects that it did not monetize. The calculation measures the effect of the discount rate on the stated crossing-safety analysis. The wider rail extension and any funding decision require evidence beyond those streams. \cite{odot}
+
+\begin{thebibliography}{2}
+\bibitem{odot} Oklahoma Department of Transportation. \emph{At-Grade Rail Safety Improvements to Reestablish the Heartland Flyer Northern Extension}. 2022 MPDG application, Appendix B, pp.~28--33, Tables~7, 12 and 13, and accompanying BCA workbook. \href{https://oklahoma.gov/odot/progress-and-performance/federal-grant-awards/mpdg-grants/2022-mpdg/rural/heartland-flyer-northern-extension.html}{Official application page with memo and workbook}.
+\bibitem{usdot} U.S. Department of Transportation. \emph{Benefit-Cost Analysis Guidance for Discretionary Grant Programs}. March 2022 (revised), sec.~3.4, p.~9. \href{https://www.transportation.gov/sites/dot.gov/files/2022-03/Benefit%20Cost%20Analysis%20Guidance%202022%20%28Revised%29.pdf}{Official guidance PDF}.
+\end{thebibliography}
+\end{document}

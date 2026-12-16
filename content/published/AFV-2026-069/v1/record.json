@@ -1,0 +1,29 @@
+{
+  "title": "Annual social return in the Resonance Homelessness Property Funds report",
+  "work": "Alma Economics, Resonance Homelessness Property Funds: Financial and Social Impact, January 2026, executive summary and pp. 8–10, Figures 5–7 and Table 1.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The executive summary states £1.90 in annual social value per £1 invested.",
+  "reported_result": "The detailed figures give about £148 million annual public savings and resident wellbeing against £800 million deployed, and Table 1 reports £1.9 million per £10 million in one year.",
+  "reconstruction": "£148 million divided by £800 million gives about £0.185 per £1 per year. The ten-year amount in the table is £18.5 million per £10 million, or £1.85 per £1.",
+  "scope": "Both publisher-hosted versions carry the annual executive-summary wording. The sponsor’s report page uses the same capital scale as the detailed table.",
+  "implications": "The annual value per pound is overstated roughly tenfold in the executive wording. The stated ten-year estimate and underlying benefit forecasts are outside the correction.",
+  "limitations": "This checks the reported social-value scale using rounded amounts. It does not establish a financial return, a discounted lifetime ratio or realised outcomes.",
+  "sources": [
+    {
+      "label": "Fund manager’s January 2026 report",
+      "url": "https://resonance.ltd.uk/images/uploads/media/Alma_Economics_Report_2025.pdf"
+    },
+    {
+      "label": "Alma Economics copy of the report",
+      "url": "https://almaeconomics.com/wp-content/uploads/2026/05/Final-Report-Resonance-Homelessness-Property-Funds-Financial-and-Social-Impact.pdf"
+    },
+    {
+      "label": "Fund manager’s report summary",
+      "url": "https://resonance.ltd.uk/reports/alma-economics-report-2025"
+    }
+  ],
+  "id": "AFV-2026-069",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

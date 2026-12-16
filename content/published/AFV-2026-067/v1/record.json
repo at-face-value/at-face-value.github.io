@@ -1,0 +1,25 @@
+{
+  "title": "Discounting the Heartland Flyer crossing improvements at the stated rate lowers the benefit–cost ratio below one",
+  "work": "Oklahoma DOT, 2022 MPDG At-Grade Rail Safety Improvements to Reestablish the Heartland Flyer Northern Extension, Appendix B pp. 28–33 and paired BCA workbook.",
+  "outcome": "method_discrepancy",
+  "claim": "The appraisal specifies a 7% real discount rate for benefits and costs and reports a BCR of 1.1 and NPV of about US$1.57 million.",
+  "reported_result": "The posted workbook uses the 3% carbon-rate factor for avoided crashes and the 7% general factor for capital costs. Its mixed-rate BCR is 1.091 and NPV US$1.571 million.",
+  "reconstruction": "Applying 7% to both annual streams gives safety benefits of US$9.880 million, BCR 0.572 and NPV −US$7.385 million, with the workbook’s 2020 base and capital costs. The safety value matches the memo’s Table 12.",
+  "scope": "The sole monetised benefit in the workbook is crash reduction. All scenarios in this check preserve the workbook’s annual investment and safety inputs.",
+  "implications": "The stated-rate reconstruction crosses the BCR 1 and NPV zero thresholds for the displayed appraisal. It does not establish any funding outcome.",
+  "limitations": "The memo has a distinct Table 7 capital PV and its undiscounted benefit total appears to include additional years. The workbook calculation and threshold result are robust to the tested timing alternatives. Unmonetised effects and crash-model assumptions were not audited.",
+  "sources": [
+    {
+      "label": "ODOT grant materials and original workbook",
+      "url": "https://oklahoma.gov/odot/progress-and-performance/federal-grant-awards/mpdg-grants/2022-mpdg/rural/heartland-flyer-northern-extension.html"
+    },
+    {
+      "label": "USDOT historical guidance archive",
+      "url": "https://www.transportation.gov/grants/dot-navigator/benefit-cost-analysis-guidance-discretionary-grant-programs"
+    }
+  ],
+  "id": "AFV-2026-067",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

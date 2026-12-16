@@ -1,0 +1,12 @@
+JAXPORT, 2023–2043; year-zero 2023; USD at workbook conventions
+Baseline CAPEX PV 19,658,953.60; project CAPEX PV 43,110,078.05
+Safety undiscounted 50,784,045.85; safety 7% PV 25,880,200.70
+PM2.5 3,225,482.87; NOx 12,162,674.70
+Scenario                             Benefits           Costs             NPV        BCR
+Published                      142,816,448.02   43,110,078.05   99,706,369.97   3.312832
+Only safety repaired           117,912,602.87   43,110,078.05   74,802,524.82   2.735152
+Only capital repaired/gross    185,926,526.07   43,110,078.05  142,816,448.02   4.312832
+Only capital repaired/net      166,267,572.46   23,451,124.44  142,816,448.02   7.089962
+Both repaired/gross            161,022,680.92   43,110,078.05  117,912,602.87   3.735152
+Both repaired/net              141,363,727.31   23,451,124.44  117,912,602.87   6.028015
+Both, zero baseline CAPEX      141,363,727.31   43,110,078.05   98,253,649.27   3.279134

@@ -1,0 +1,13 @@
+Annual modelled benefits, 2030 and 2035: GBP 148m
+Annual modelled benefits per GBP 1 deployed: GBP 0.185
+Executive figure / implied annual figure: 10.270
+Annual benefit necessary to support the executive figure on the same capital: GBP 1,520m
+Annual public savings only per GBP 1: GBP 0.074
+ 1 years per GBP 10m: GBP 1.850m (Table 1: 1.9m)
+ 5 years per GBP 10m: GBP 9.250m (Table 1: 9.3m)
+10 years per GBP 10m: GBP 18.500m (Table 1: 18.5m)
+20 years per GBP 10m: GBP 37.000m (Table 1: 37.0m)
+Temporary accommodation: GBP 156m through 2030, GBP 346m through 2035 (rounded chart sums); Figure 7: GBP 349m
+Public services: GBP 92m through 2030, GBP 197m through 2035 (rounded chart sums); Figure 7: GBP 196m
+Wellbeing: GBP 368m through 2030, GBP 813m through 2035 (rounded chart sums); Figure 7: GBP 811m
+Figure 7's GBP 1,356m / 2030 capital: GBP 1.695 cumulative per GBP 1, applying the 2030 denominator

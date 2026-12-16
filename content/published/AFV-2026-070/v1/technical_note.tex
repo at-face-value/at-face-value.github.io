@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-070}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-070/}
+\begin{document}
+\AFVTitle{Capital costs and safety benefits in the JAXPORT EXPRESS grant appraisal}
+\AFVAbstract{The 2022 JAXPORT EXPRESS grant appraisal reports a net present value of US\$99.706 million and a benefit--cost ratio of 3.313. Its published workbook deducts the same project capital expenditure twice and includes US\$50.784 million of undiscounted safety savings in a discounted total. Discounting the annual safety savings at the workbook's 7\% rate gives US\$25.880 million, as also shown in the applicant's detailed report. Accounting for project capital once and discounting safety gives a net present value of US\$117.913 million and a benefit--cost ratio of 3.735 using gross project capital. Netting avoided baseline capital against project capital gives the same net present value and a ratio of 6.028. Economic net benefits remain positive under the applicant's other inputs.}
+
+\AFVSection{Reported result and workbook formulas}
+The Jacksonville Port Authority's 2022 Port Infrastructure Development Program application compares JAXPORT EXPRESS with continued operation and replacement of diesel equipment in its base case. Appendix~A is the calculation workbook. Appendix~B, Tables~2 and~7, and the main application narrative, Table~5, report net present value (NPV) of US\$99.706 million and a benefit--cost ratio (BCR) of 3.313. \cite{workbook,report,narrative}
+
+On the workbook's \texttt{0\_MODEL\_BenefitSummary} sheet, the present value of base-case capital is US\$19.659 million (G4) and that of project capital is US\$43.110 million (G13). Row~23 calculates baseline less project capital, giving a US\$23.451 million debit in G23. G32 includes this debit in total benefits of US\$142.816 million. G35 takes the same US\$43.110 million from G13. G39 deducts G35 from G32, and G38 uses G35 as the BCR denominator. The project capital therefore enters twice in the NPV and enters both the numerator and denominator of the ratio. \cite{workbook}
+
+Row~29 sums annual baseline less project safety costs in \texttt{5\_Safety}, rows~30 and~38. Those rows multiply claim counts by unit values for each year. The summary labels safety as discounted at 7\%, but it sums the annual differences before discounting. Using the workbook's 2023 base year and its discount factors through 2043 gives US\$25.880 million in safety benefits, rather than the US\$50.784 million used in the headline results. Appendix~B, Table~6, already distinguishes the discounted and undiscounted safety values. \cite{workbook,report}
+
+\AFVSection{Reconstruction}
+The gross-capital calculation treats avoided baseline capital spending as a benefit and counts the project capital as a cost once. Discounting safety then gives US\$161.023 million in benefits and US\$43.110 million in costs. Both quantities are present values. The reconstructed NPV is US\$117.913 million and the BCR is 3.735. Under an incremental capital presentation, the numerator is US\$141.364 million and the cost denominator is US\$23.451 million, with the same NPV and a BCR of 6.028. The 2022 US Department of Transportation guidance uses upfront project capital in the denominator for discretionary-grant evaluation under constrained funding. \cite{workbook,guidance}
+
+\newpage
+\begin{center}\small
+\begin{tabular}{p{0.37\linewidth}rrrr}
+\toprule
+Calculation & Benefits & Capital costs & NPV & BCR \\
+\midrule
+Published workbook & 142.816 & 43.110 & 99.706 & 3.313 \\
+Safety discounting only & 117.913 & 43.110 & 74.803 & 2.735 \\
+Capital accounting only, gross & 185.927 & 43.110 & 142.816 & 4.313 \\
+Capital and safety, gross & 161.023 & 43.110 & 117.913 & 3.735 \\
+Capital and safety, incremental & 141.364 & 23.451 & 117.913 & 6.028 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.90\linewidth}{Benefits, capital costs and NPV in US\$ million. The calculations retain net operating savings and the workbook's emissions treatment, including CO\textsubscript{2} at 3\%.}
+\end{center}
+
+The capital adjustment increases NPV by US\$43.110 million. Discounting safety reduces it by US\$24.904 million, for a combined increase of US\$18.206 million. Recognising alternative capital presentations changes the ratio and leaves NPV equal when baseline and project outlays each appear once. Removing all avoided baseline capital as a sensitivity gives NPV of US\$98.254 million and a gross BCR of 3.279. The application explicitly includes equipment replacement in the base case, so the primary reconstruction retains that spending. These calculations reproduce accounting and discounting under the published assumptions. They leave the appraisal's positive NPV and BCR above one. \cite{workbook,narrative,guidance}
+
+\AFVSection{Companion tables}
+The main narrative's Table~5 displays US\$23.451 million in net additional capital costs alongside the workbook's US\$142.816 million in benefits and the reported headline values. In the workbook those headline values use US\$43.110 million gross project capital in the final subtraction and ratio. The narrative also describes 3.313 as benefits per federal dollar, while its cover gives a US\$23.518 million federal request and a matching nonfederal contribution. In Appendix~B, Tables~2 and~7 repeat the NO\textsubscript{X} figure on the PM\textsubscript{2.5} line. Workbook G26 and Appendix~B Table~6 give US\$3.225 million for PM\textsubscript{2.5}, which is the figure included in the workbook total. \cite{workbook,report,narrative}
+
+\begin{thebibliography}{4}
+\bibitem{workbook} Jacksonville Port Authority. \emph{JAXPORT EXPRESS Project, 2022 PIDP Grant Application}. Appendix~A, Benefit-Cost Analysis workbook, file dated 15 May 2022. \href{https://www.jaxport.com/wp-content/uploads/2022/05/AppendixAJAXPORTBCABaselineandProject2022.5.15.xlsx}{Official workbook}.
+\bibitem{report} Jacksonville Port Authority. \emph{JAXPORT EXPRESS Project, 2022 PIDP Grant Application}. Appendix~B, Benefit Cost Analysis Report, Tables~2, 6 and~7. \href{https://www.jaxport.com/wp-content/uploads/2022/05/AppendixBJAXPORTBCAReport2022.5.16.docx}{Official report}.
+\bibitem{narrative} Jacksonville Port Authority. \emph{JAXPORT EXPRESS Project, 2022 PIDP Grant Application}. Main narrative, cover, Table~5 and Project Cost-Effectiveness. \href{https://www.jaxport.com/wp-content/uploads/2022/05/03JAXPORT2022PIDPNarrativeFINAL2022.5.16.docx}{Official narrative}.
+\bibitem{guidance} US Department of Transportation. \emph{Benefit-Cost Analysis Guidance for Discretionary Grant Programs}. 2022 revised edition, Section~6. \href{https://www.transportation.gov/sites/dot.gov/files/2022-03/Benefit%20Cost%20Analysis%20Guidance%202022%20%28Revised%29.pdf}{Official guidance}.
+\end{thebibliography}
+\end{document}
