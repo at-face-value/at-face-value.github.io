@@ -1,0 +1,21 @@
+{
+  "title": "The combined hepatitis B care strategy's reported QALY gain",
+  "work": "Cost-Effectiveness of Interventions to Improve Retention in Care for Chronic Hepatitis B in the United States; 2026; Journal of Viral Hepatitis 33(5):e70176; first published 2026-04-12; Table 3 QALYs row, difference row and weighted ICER; Abstract; intervention parameters and reference 14.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 3 reports 21,110 incremental QALYs for the optimal combined strategy.",
+  "reported_result": "The adjacent totals are 1,874,485 QALYs and 1,854,238 QALYs.",
+  "reconstruction": "The displayed totals differ by 20,247 QALYs. The incremental cost of US$186,875,449 divided by 20,247 gives US$9,229.79 per QALY, matching the printed US$9,230.",
+  "scope": "The result checks the same Table 3 comparison and preserves the article’s separate reporting conventions elsewhere.",
+  "implications": "The published ICER supports the increment inferred from the displayed totals. Both printed increment routes give ICERs below the article’s reference threshold.",
+  "limitations": "The unrounded model outcomes and the provenance of the printed 21,110 are unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1111/jvh.70176"
+    }
+  ],
+  "id": "AFV-2026-096",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

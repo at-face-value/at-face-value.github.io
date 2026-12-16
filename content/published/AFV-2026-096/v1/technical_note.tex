@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-096}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-096/}
+
+\begin{document}
+\AFVTitle{The combined hepatitis B care strategy's reported QALY gain}
+\AFVAbstract{A United States economic evaluation of care retention for chronic hepatitis B reports 1,874,485 quality-adjusted life years for its combined strategy and 1,854,238 for current practice. The published Difference row gives 21,110 additional quality-adjusted life years, while the displayed strategy totals differ by 20,247. Dividing the stated incremental cost by 20,247 gives US\$9,229.79 per quality-adjusted life year, consistent with the main comparison's reported US\$9,230. Both possible ratios remain below the paper's benchmark of US\$100,000 per quality-adjusted life year.}
+
+\AFVSection{Published cohort comparison}
+Starinieri and colleagues report model outcomes for a cohort of 100,000. Table~3 compares the combined reminder and patient navigator strategy against current practice. The table gives 1,874,485 and 1,854,238 quality-adjusted life years (QALYs), respectively. Its explicitly labelled Difference row reports 21,110 additional QALYs and a cost increase of US\$186,875,449. \cite{article}
+
+\AFVSection{Reconstruction}
+Subtracting the two total QALY values gives \(1{,}874{,}485-1{,}854{,}238=20{,}247\). The printed Difference row is 863 QALYs higher. Allowing each displayed QALY quantity half a last displayed digit leaves the discrepancy well outside rounding.
+Using the reported incremental cost and the gain implied by the totals gives
+\[
+  \frac{\mathrm{US}\$186{,}875{,}449}{20{,}247}
+  = \mathrm{US}\$9{,}229.79\ \text{per QALY}.
+\]
+This agrees with the reported Table~3 and section~3.1 ratio of US\$9,230 per QALY. Dividing by the Difference row's printed gain of 21,110 instead gives US\$8,852.46 per QALY. \cite{article}
+
+\AFVSection{Scope}
+A weighted average of subgroup ratios may differ from the ratio obtained by dividing the cohort cost difference by the cohort outcome difference. The footnote nevertheless describes the Difference row as the combined strategy versus current practice. Both ratios calculated from the displayed alternatives remain below US\$100,000 per QALY. The check concerns the reported cohort difference and its consistency with the main table. \cite{article}
+
+\begin{thebibliography}{5}
+\bibitem{article} Starinieri I, Chitnis A, Wong RJ, et al. Cost-effectiveness of interventions to improve retention in care for chronic hepatitis B in the United States. \emph{Journal of Viral Hepatitis}. 2026;33(5):e70176. \href{https://doi.org/10.1111/jvh.70176}{doi:10.1111/jvh.70176}.
+\end{thebibliography}
+\end{document}

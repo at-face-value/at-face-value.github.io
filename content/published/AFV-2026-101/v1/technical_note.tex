@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-101}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-101/}
+\begin{document}
+\AFVTitle{Time units in a 30-day tonsillectomy cost-utility analysis}
+\AFVAbstract{Chorney and colleagues report outcomes of approximately 0.93--0.94 quality-adjusted life years per child in a model with a 30-day horizon. Even continuous full health for 30 days yields only 0.0822 quality-adjusted life years. The decision-tree inputs reproduce the reported outcome magnitudes as expected utility scores. Treating them as 30-day average utilities would give roughly 0.077 quality-adjusted life years and multiply the reported cost-per-QALY ratios by 12.17. This common rescaling preserves the direction of the modelled cost and effect differences but changes their comparison with willingness-to-pay thresholds.}
+
+\AFVSection{The unit in the published model}
+Chorney et al.\ describe a 30-day economic horizon in Sections~2.1 and~2.3 and give 30-day branch probabilities in Table~10. Section~3.6 reports the model outcomes around 0.93--0.94 as quality-adjusted life years (QALYs). The separate six-week assessment is a secondary follow-up and the paper specifies no one-year extension of the model's utilities. A full-health maximum within the economic horizon is \(30/365=0.0822\) QALYs, using 365 days per year. \cite{chorney,pmc}
+
+A direct probability-weighted sum of the Table~10 utility scores gives approximately 0.9417 and 0.9348 for the ambulatory groups. Dividing their reported costs by their reported cost-effectiveness ratios implies scores of 0.94170 and 0.93487. Similarly, the observation group denominators implied by reported costs and cost-effectiveness ratios are approximately 0.93988 and 0.93487. These figures are on the scale of the branch-weighted utility scores. \cite{chorney}
+
+\newpage
+\AFVSection{Effect of a 30-day time conversion}
+If each reported utility represents an average over the 30-day horizon, multiplying by \(30/365\) converts the score to QALYs and multiplying the corresponding cost-effectiveness ratio by \(365/30\) puts it on a per-QALY basis. Under that interpretation, ambulatory QALY totals are about 0.07740 and 0.07684. The table compares the study's reported averages with the illustrative conversions. \cite{chorney}
+
+\begin{center}\small
+\begin{tabular}{p{0.45\linewidth}rr}
+\toprule
+Group & Reported (US\$) & Rescaled (US\$/QALY) \\
+\midrule
+Ambulatory, intracapsular & 5,008 & 60,935 \\
+Ambulatory, extracapsular & 5,777 & 70,282 \\
+Observation, intracapsular & 10,067 & 122,480 \\
+Observation, extracapsular & 10,209 & 124,210 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The reported incremental ratios of \(-\)US\$100,140.63 and \(-\)US\$16,452.70 rescale to approximately \(-\)US\$1.218 million and \(-\)US\$0.200 million per QALY. Both point estimates retain lower costs and higher effectiveness for the same arm under uniform rescaling. For a re-expressed acceptability curve using identical simulation draws, US\$100,000 per QALY on the converted scale corresponds to about US\$8,219 per original utility point. The article supplies plotted curves and the reported model inputs. It does not establish the underlying duration-specific utility profiles or the exact simulation probabilities on a corrected axis. \cite{chorney,pmc}
+
+\begin{thebibliography}{2}
+\bibitem{chorney} Chorney SR, Johnson RF and Mitchell RB. \emph{Cost-Utility Analysis of Intracapsular and Extracapsular Techniques for Pediatric Tonsillectomy}. The Laryngoscope. 2026;136(S1):S7--S23. Sections~2.1, 2.3 and~3.6, Table~10 and Figures~1--4. \href{https://doi.org/10.1002/lary.32448}{Version of record}.
+\bibitem{pmc} Chorney SR, Johnson RF and Mitchell RB. \emph{Cost-Utility Analysis of Intracapsular and Extracapsular Techniques for Pediatric Tonsillectomy}. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC12906303/}{PMC text and supplementary materials}.
+\end{thebibliography}
+\end{document}

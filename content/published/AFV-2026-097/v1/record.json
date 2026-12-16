@@ -1,0 +1,21 @@
+{
+  "title": "Five-year savings and comparator labels in a Nigerian carbetocin evaluation",
+  "work": "Cost-effectiveness and Budget Impact of Introducing Heat-stable Carbetocin for Postpartum Hemorrhage Prevention in Nigeria; VOR 2025-12-01; Int J Maternal Child Health AIDS 14:e025; PDF p7 Budget Impact paragraph; p9 Table 14; abstract.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The results prose gives total budget savings of NGN691,917,648 and the base paired table labels costs and DALYs by treatment.",
+  "reported_result": "The annual budget figures support NGN352,798,943. Tables 7 and 8 give disaggregated group costs and DALYs for the named strategies.",
+  "reconstruction": "The larger budget figure results from summing overlapping cumulative savings. Dividing Tables 7 and 8 by their common cohort denominator reproduces the opposite assignment of the two Table 11 base-case treatment rows.",
+  "scope": "The check covers the displayed budget horizon and base-case pairwise table. The underlying individual outcomes and probabilistic treatment assignment are not inferred.",
+  "implications": "The prose budget figure overstates the displayed annual total. The apparent treatment assignment of the pairwise base-case cells conflicts with aggregate strategy rows.",
+  "limitations": "Original PSA draws were unavailable and the intended Table 12 assignment remains unresolved. This is an accounting and reporting check.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://mchandaids.org/index.php/ijma/article/download/4/550?inline=1"
+    }
+  ],
+  "id": "AFV-2026-097",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,9 @@
+Devices: sum 2,683,412
+Purchasing: sum AUD 15,822,000; reported AUD 16,122,000; gap AUD 300,000
+Disposal: sum AUD 1,180,700; reported AUD 1,181,000; gap AUD 300
+Maximum aggregate rounding difference (12 rows plus total): AUD 6,500
+Gap as a fraction of printed purchasing total: 1.861%
+Annual average purchasing totals, 5-year division: AUD 3,164,400 vs AUD 3,224,400
+Replacing only the video-laryngoscope row would require AUD 321,000.
+Figure 3 reads roughly AUD 320,000 on that bar, but has no exact labels and other anaesthesia-category bars also differ.
+The subtotal is not a unique correction or an estimate of net savings.

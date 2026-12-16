@@ -1,0 +1,2 @@
+Published repeated survival weighting: comparator 0.32994, intervention 0.40664, increment 0.07670, ICER EGP 297,783.57/QALY, incremental NMB at EGP 160,000 per QALY = EGP -10,568.00
+Use imported cohort QALYs once (sensitivity): comparator 0.47000, intervention 0.52000, increment 0.05000, ICER EGP 456,800.00/QALY, incremental NMB at EGP 160,000 per QALY = EGP -14,840.00

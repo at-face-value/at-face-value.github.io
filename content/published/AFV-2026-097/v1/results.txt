@@ -1,0 +1,7 @@
+Five-year sum of annual savings: NGN 352,798,943
+Fifth-year cumulative savings: NGN 352,798,943
+Sum of overlapping cumulative balances: NGN 691,917,648
+Difference between past two totals: NGN 339,118,705
+HSC from totals: cost NGN 20,305.600, DALYs 0.056909 per woman
+Oxytocin from totals: cost NGN 21,594.876, DALYs 0.069249 per woman
+HSC versus comparator: cost change NGN -1,289.276, DALYs averted 0.012339

@@ -1,0 +1,4 @@
+Article price basis: CNY 97.60 per listed mg
+Different product's Hubei price and listed strength match both fields: True
+Named product's documented registered vial: 3.5 mg
+Illustrative comparison of posted prices on common unit: 9.074941x

@@ -1,0 +1,29 @@
+{
+  "title": "The EPA's 7 percent annualized compliance costs exceed what the stated present values imply",
+  "work": "U.S. EPA, EPA-452/R-24-011, March 2024, Tables 1-1 and 6-1 and §3.6.1; final-rule preamble 89 FR 24090.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final option has a reported 7% present value of US$773 million and a corresponding 7% equivalent annual cost of US$88 million over 20 years.",
+  "reported_result": "The EPA supplies parallel present values and equivalent annual costs at 3% and 7% for three options.",
+  "reconstruction": "At 7% a 20-payment ordinary annuity for the reported US$773 million is US$72.97 million a year. Beginning payments immediately gives US$68.19 million. Applying 7% annualization to the 3% present values reproduces all three printed 7% annual amounts at display precision.",
+  "scope": "The result compares specified present values and equivalent annual values in the March 2024 assessment. It does not examine emissions or engineering methods.",
+  "implications": "The reported 7% annual comparison is incompatible with the accompanying present value and stated equivalence. No policy decision or present-value correction is established.",
+  "limitations": "The original calculation worksheet is unavailable. Later reconsideration evaluates a different proposal and does not resolve the 2024 annualization.",
+  "sources": [
+    {
+      "label": "EPA regulatory impact analysis",
+      "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2019-0178-1557/content.pdf"
+    },
+    {
+      "label": "2024 Federal Register final rule",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-05/html/2024-05905.htm"
+    },
+    {
+      "label": "2026 reconsideration proposal",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-17/html/2026-05167.htm"
+    }
+  ],
+  "id": "AFV-2026-090",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

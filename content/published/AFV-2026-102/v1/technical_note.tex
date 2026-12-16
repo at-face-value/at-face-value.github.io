@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-102}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-102/}
+\begin{document}
+\AFVTitle{Percentiles and threshold probabilities in a clubfoot economic model}
+\AFVAbstract{Birne and colleagues report a 0.96 probability of a favourable benefit--cost ratio and a 0.96 probability of positive net present value over 20,000 simulations. Both reported 2.5th percentiles are already above their respective thresholds. For the same draws, these percentiles require approximately 97.5\% or more to be favourable, which is incompatible with a probability of 0.96 even allowing for rounding. The published summaries do not establish which probability or percentile should be revised.}
+
+\AFVSection{Reported uncertainty summaries}
+Birne et al.\ model the costs of clubfoot treatment and no treatment from a societal perspective. Table~2 reports the mean, median, 2.5th and 97.5th percentiles, and a threshold probability for both the benefit--cost ratio (BCR) and net present value (NPV). Its footnote attributes the results to 20,000 Monte Carlo simulations in which the costs of both options vary simultaneously. \cite{birne}
+
+\begin{center}\small
+\begin{tabular}{p{0.34\linewidth}rrr}
+\toprule
+Metric & Threshold & 2.5th percentile & Reported probability \\
+\midrule
+BCR & 1 & 2.04 & 0.96 \\
+NPV (US\$, 2022) & 0 & 14,008 & 0.96 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{What the two summaries can imply}
+For any outcome, if its 2.5th percentile is above a threshold, the share at or below that threshold cannot exceed about 2.5\%, allowing for the empirical quantile convention. A BCR percentile of 2.04 is above one, so about 97.5\% or more of the same BCR draws must exceed one. The NPV percentile of US\$14,008 is above zero and yields the same bound for positive NPV. This is a separate check for each row. It does not require the BCR and NPV to cross their thresholds in the same draws. \cite{birne}
+
+In 20,000 draws, the percentile bound allows about 500 unfavourable outcomes, whereas a favourable probability of 0.96 corresponds to about 800. Even allowing the probability to be rounded to two decimal places, a value printed as 0.96 implies roughly 700 or more unfavourable outcomes. Rounding of the percentile values themselves cannot move either below its threshold. \cite{birne}
+
+\AFVSection{Possible differences in the summaries}
+An interval for a mean, a different scenario or a different subset of the simulations could yield these summaries. Table~2 identifies percentile bounds and a common simulation design. It does not describe any difference in the sets used for these summaries. The article's data availability statement says the data are available on request. The printed values therefore identify an inconsistency in the reported uncertainty and do not identify a unique corrected probability or interval. \cite{birne}
+
+\begin{thebibliography}{1}
+\bibitem{birne} Birne RO, Takenami LI, Dias CMCC, Fernandes AS, Goulardins JB and Matos MA. \emph{Cost--Benefit Analysis of Ponseti Treatment for Congenital Clubfoot: A Societal Perspective}. Acta Orthopaedica et Traumatologica Turcica. 2026;60(6):0812. Table~2, p.~5. \href{https://www.aott.org.tr/index.php/pub/article/view/4237}{Journal article}. \href{https://www.aott.org.tr/index.php/pub/article/download/4237/4166/525}{Publisher PDF}.
+\end{thebibliography}
+\end{document}

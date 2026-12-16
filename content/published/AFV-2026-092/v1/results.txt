@@ -1,0 +1,12 @@
+Dominant                                 45.66% = 4566 runs, favorable at USD 5,180: True; favorable at zero: True
+More cost and QALYs, ICER below WTP      19.48% = 1948 runs, favorable at USD 5,180: True; favorable at zero: False
+More cost and QALYs, ICER above WTP       0.04% = 4 runs, favorable at USD 5,180: False; favorable at zero: False
+Dominated                                 0.50% = 50 runs, favorable at USD 5,180: False; favorable at zero: False
+Lower cost and QALYs, ratio above WTP     8.84% = 884 runs, favorable at USD 5,180: True; favorable at zero: True
+Lower cost and QALYs, ratio below WTP    25.48% = 2548 runs, favorable at USD 5,180: False; favorable at zero: True
+At USD 5,180: 73.98% favorable by published proportions
+At zero WTP: 79.98% favorable by published proportions
+25 out of 10,000 equals 0.25%; replacing printed 0.50% with that count leaves 99.75% classified
+Base-case incremental net monetary benefit from reported increments: USD 3679.80
+Mean PSA incremental net monetary benefit from reported means: USD 3498.40
+Probabilities from the printed regions are separate from the incremental net monetary benefit means.

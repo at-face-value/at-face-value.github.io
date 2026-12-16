@@ -1,0 +1,8 @@
+Speech ratio if printed gain is used: EUR 14,497.000
+Speech gain implied by the printed ICER: 4.843675
+Intensive-block neighboring baselines: (Decimal('9.782'), Decimal('9.782'))
+Speech gain at the intensive comparator derived from neighboring rows: 4.844
+Hippotherapy baseline implied by displayed row: 6.094
+Emerging-block baseline implied by other rows: (Decimal('10.274'), Decimal('10.275'), Decimal('10.275'))
+Displayed hippotherapy ICER: EUR 13784; allowed range at reported gain: EUR [13,783.463,13,787.498]
+Illustrative absolute hippotherapy outcome if all other cells held fixed: 13.938-13.939 QALYs

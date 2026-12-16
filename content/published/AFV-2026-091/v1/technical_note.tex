@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-091}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-091/}
+\begin{document}
+\AFVTitle{Published falls prevention outcomes imply a later crossover in expected net benefit}
+\AFVAbstract{A UK falls prevention study reports that recommended care overtakes a combination of reactive and self-referred care in expected net monetary benefit at about \pounds{}28,000 per quality-adjusted life-year. The published mean costs and effects instead put the crossover at \pounds{}34,258 per quality-adjusted life-year, consistent with the study's own incremental ratio. At \pounds{}30,000, reactive plus self-referred care has about \pounds{}27.8 million more expected net monetary benefit for the modeled cohort. The probability of being cost-effective and preferences under inequality aversion are separate outcomes.}
+
+\AFVSection{Published efficiency frontier}
+Kwon and colleagues compare eight community falls prevention strategies. Their cost-effectiveness acceptability frontier (CEAF) selects the strategy with the highest expected net monetary benefit (NMB). Table~1 reports incremental all-cause public-sector costs and societal quality-adjusted life-years (QALYs) relative to usual care, averaged over probabilistic simulations. Societal QALYs already reflect non-public costs converted using a separate \pounds{}60,000-per-QALY threshold. Figure~1 holds that threshold fixed as the public-sector threshold varies. The Results report recommended care (RC) on the CEAF above about \pounds{}28,000 per QALY. \cite{kwon}
+
+\AFVSection{Frontier from the published means}
+At a fixed public-sector threshold, expected incremental NMB equals that threshold multiplied by mean incremental societal QALYs minus mean incremental public-sector costs. This equality follows from linearity and requires no assumption about the relationship between costs and QALYs in the simulation. Applying it to all eight strategies produces three switches, each at the incremental cost-effectiveness ratio printed in Table~1. \cite{kwon}
+
+\begin{center}\small
+\begin{tabular}{p{0.56\linewidth}r}
+\toprule
+Switch to a different strategy & Crossover (pounds per QALY) \\
+\midrule
+Usual care to reactive care (R) & 2,365.36 \\
+R to reactive plus self-referred care (R+SR) & 5,515.58 \\
+R+SR to recommended care (RC) & 34,258.16 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The published CEAF description instead places R first at zero and switches to R+SR around \pounds{}3,500. For the upper switch, RC costs \pounds{}223,407,722 more than R+SR and delivers 6,521.3 additional societal QALYs. At \pounds{}30,000 per QALY, RC's incremental NMB versus R+SR is negative \pounds{}27,768,722. Allowing for display rounding puts the crossover between \pounds{}34,257.63 and \pounds{}34,258.68. \cite{kwon}
+
+\newpage
+\AFVSection{Probability and equity}
+The study also reports a cost-effectiveness acceptability curve, which measures how often a strategy has the highest NMB in an individual simulation. This probability can favor a different strategy than the average NMB because it depends on how often a strategy wins and does not weight the size of a gain or loss. Thus the reported probability crossover near \pounds{}30,000 can coexist with a different expected-NMB crossover. The observed inconsistency is between the study's stated CEAF and its mean results. \cite{kwon}
+
+The distributional analysis uses a decision rule that can favor a strategy with lower unweighted net benefit when it reduces relative health inequality. At \pounds{}30,000 per QALY, the authors report that R+SR is preferred at zero or low relative inequality aversion, and that RC is preferred at higher aversion, including the level estimated for the English public. The mean-NMB reconstruction does not test those equity weights or the separate probability results. The publication does not identify alternative CEAF inputs that account for the discrepancy. A search through 16 December 2026 found no applicable public correction. \cite{kwon}
+
+\begin{thebibliography}{1}
+\bibitem{kwon} Kwon, J., Squires, H. and Young, T. \emph{Efficiency and equity of community-based falls prevention pathways: a model-based health economic evaluation}. Age and Ageing 54(8), afaf212 (2025), pp.~3--6, Tables~1 and 2, Figure~1 and Supplementary Appendix~5. \href{https://doi.org/10.1093/ageing/afaf212}{Publisher article and supplement}.
+\end{thebibliography}
+\end{document}

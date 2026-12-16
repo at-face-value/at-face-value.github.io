@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-098}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-098/}
+\begin{document}
+\AFVTitle{Two quality-adjusted life-year entries in a paediatric rehabilitation evaluation}
+\AFVAbstract{Two rows in Nova-D\'iaz and colleagues' long-term rehabilitation analysis contain inconsistent quality-adjusted life-year quantities. The speech-therapy row gives an incremental 6.833 quality-adjusted life years and EUR~99,058 in incremental cost, which imply EUR~14,497 per quality-adjusted life year. The published EUR~20,451 ratio and the other rows in the intensive-therapy block instead support a gain near 4.844. The hippotherapy row's absolute and incremental outcomes do not reconcile with the common standard-treatment comparator used in the emerging-therapy block. Its incremental cost and outcome do support the reported ratio within rounding.}
+
+\AFVSection{Speech therapy in the intensive-therapy block}
+Table~4 reports 30-year cost-effectiveness results for individual rehabilitation therapies from the Spanish public-payer perspective. The speech-therapy row gives EUR~99,058 in incremental cost, 6.833 incremental quality-adjusted life years (QALYs), and EUR~20,451 per QALY. The ratio of the first two values is about EUR~14,497 per QALY, well outside display rounding around the published ratio. \cite{article}
+
+The occupational-therapy and physiotherapy rows each imply 9.782 QALYs for the block's standard-treatment comparator. Subtracting that comparator from the 14.626 speech-therapy total gives approximately 4.844 QALYs. The reported ratio independently implies 4.8437 QALYs when divided into the published cost difference. These checks show how the reported ratio can agree with the neighboring rows despite the 6.833 incremental entry. \cite{article}
+
+\AFVSection{Hippotherapy in the emerging-therapy block}
+Hippotherapy is in a different block, whose other rows imply a standard-treatment total of 10.274 to 10.275 QALYs. The hippotherapy row's total of 9.758 QALYs and gain of 3.664 would imply a different comparator of 6.094. The authors' public code uses one standard-treatment comparator within this block. The EUR~50,510 cost increment and the printed 3.664 QALY gain support the reported EUR~13,784 per QALY within rounding. The comparison with the shared baseline concerns the absolute outcome in the published row. The printed cost and gain support a distinct internal check of the reported ratio. \cite{article,code}
+
+\begin{thebibliography}{2}
+\bibitem{article} Nova-D\'iaz DM, Aguilera-Albesa S, S\'anchez-Iriso E. Cost-effectiveness analysis of intensive and emerging rehabilitation therapies in children with cerebral palsy: an observational cohort study using real-world evidence and microsimulation modelling. \emph{Health Economics Review}. 2026;16:62. \href{https://doi.org/10.1186/s13561-026-00768-2}{doi:10.1186/s13561-026-00768-2}.
+\bibitem{code} Nova-D\'iaz DM, et al. \href{https://github.com/Diana-MND1996/microsimulation-cerebralpalsy/tree/f9d1942caa610a9020bbb943b79ea243c00e7c56}{Published microsimulation code}, fixed repository revision.
+\end{thebibliography}
+\end{document}

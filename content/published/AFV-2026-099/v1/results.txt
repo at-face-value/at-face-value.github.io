@@ -1,0 +1,4 @@
+First combined arm: reported combined specificity 80.00%, OR upper bound 60.00%, excess 20.00% of noncases
+  Whole-cohort false-positive weight 14.00%; OR lower bound 28.00%; gap 14.00% of total
+Second combined arm: reported combined specificity 87.00%, OR upper bound 60.00%, excess 27.00% of noncases
+  Whole-cohort false-positive weight 9.10%; OR lower bound 28.00%; gap 18.90% of total

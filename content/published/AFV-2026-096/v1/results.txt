@@ -1,0 +1,6 @@
+QALY change derived from published strategy totals: 20,247
+Change printed in Difference row: 21,110; excess 863
+Ratio using published incremental cost and subtraction of QALY totals: 9,229.785
+Ratio using published incremental cost and Difference row gain: 8,852.461
+Net monetary benefit at $100,000 using the derived gain: 1,837,824,551
+Net monetary benefit at $100,000 using the printed Difference row gain: 1,924,124,551

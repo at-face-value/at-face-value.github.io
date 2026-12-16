@@ -1,0 +1,6 @@
+Base all-in programme cost per 26 weeks: EUR 21,597.16
+Implied non-medicine cost per 26 weeks (base): EUR 508.61
+Full programme threshold per modeled week: EUR 29.590769
+Conditional medicine-only ceiling at the same fixed non-medicine cost: EUR 260.75
+Percentage reduction from published list to conditional medicine price: 98.764%
+Conditional ICER if all-in ceiling is paid for medicine alone: EUR 529,345.90 per QALY

@@ -1,0 +1,21 @@
+{
+  "title": "The purchasing-cost rows in an Australian operating-theatre audit fall A\\$300,000 short of their total",
+  "work": "Davies et al., choosing reusable operating theatre devices, DOI 10.1177/0310057X261428146, Table 2, Figure 3 and aggregate results.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 2 gives A$16.122 million as total purchasing costs for the listed product groups.",
+  "reported_result": "The twelve displayed purchasing cost cells describe the same category subtotal. The article uses about A$16.1 million in its aggregate discussion.",
+  "reconstruction": "Adding the twelve cells gives A$15.822 million, a A$300,000 difference. Whole-thousand rounding permits at most A$6,500 of a sum-versus-total gap.",
+  "scope": "This checks reconciliation of the printed purchasing-cost table. Figure 3 gives different approximate category values and cannot identify the intended table correction.",
+  "implications": "The displayed input costs do not reconcile to their printed total. The resulting change in overall savings is unresolved.",
+  "limitations": "The original purchase records were unavailable. The discrepancy may lie in a row, an unlisted category, the total or more than one element.",
+  "sources": [
+    {
+      "label": "Publisher article",
+      "url": "https://doi.org/10.1177/0310057X261428146"
+    }
+  ],
+  "id": "AFV-2026-093",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

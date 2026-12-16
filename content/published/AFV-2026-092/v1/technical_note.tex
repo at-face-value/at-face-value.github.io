@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-092}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-092/}
+\begin{document}
+\AFVTitle{A COPD economic evaluation reports different probabilities of cost-effectiveness in its text and figures}
+\AFVAbstract{A Colombian COPD economic evaluation reports probabilities of 65.1\% and greater than 95\% for the favored option at US\$5,180 per quality-adjusted life-year. Applying the monetary decision rule to the study's published simulation-region percentages gives 73.98\%, close to the approximately 74\% shown by the published acceptability curve. The difference arises in part from how the text classifies runs with lower costs and fewer quality-adjusted life-years. The deterministic base case still favors the same option.}
+
+\AFVSection{Published uncertainty results}
+Buend\'ia and colleagues report a probabilistic sensitivity analysis of two triple therapies in Colombia. The text gives six percentages for regions in the cost-effectiveness plane of Figure~3, based on 10,000 stated simulation runs. It says 65.1\% are dominant or cost-effective at a willingness to pay of US\$5,180 per quality-adjusted life-year (QALY). Its discussion of the acceptability curve in Figure~4 then gives a probability greater than 95\% at the same threshold. \cite{study}
+
+\AFVSection{Classifying the reported simulation regions}
+A run favors the evaluated option when incremental net monetary benefit, \(\lambda\Delta Q-\Delta C\), is positive, where \(\lambda\) is the value assigned to a QALY. When both costs and QALYs fall, the positive incremental cost-effectiveness ratio measures savings per QALY forgone. The run favors the evaluated option when that ratio exceeds the threshold. Applying this rule gives the following reconstruction from the reported percentages. \cite{study}
+
+\begin{center}\small
+\begin{tabular}{p{0.67\linewidth}r}
+\toprule
+Favorable simulation region at US\$5,180 per QALY & Share \\
+\midrule
+Lower costs and greater effectiveness & 45.66\% \\
+Higher costs and greater effectiveness, ratio below threshold & 19.48\% \\
+Lower costs and lower effectiveness, ratio above threshold & 8.84\% \\
+\midrule
+Total favored by incremental net monetary benefit & 73.98\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Count and curve checks}
+Summing the first two groups yields 65.14\%, while including the favorable group with lower effectiveness yields 73.98\%. The separate 25.48\% group with lower costs and lower QALYs and a ratio below threshold is unfavorable at US\$5,180 per QALY. The text also gives 25 simulations as 0.50\% in the dominated region. Twenty-five of 10,000 is 0.25\%, and the six percentages sum to 100\% only using the published 0.50\% for this group. The figures do not identify the underlying count. The Figure~3 plot labels QALYs on the horizontal axis and costs on the vertical axis, in reverse order to its caption. \cite{study}
+
+The Figure~4 curve is near 74\% at the stated threshold and near 80\% at zero willingness to pay. At zero, all three lower-cost regions are favorable and total 79.98\% from the reported percentages. The curve rises to roughly 95\% near US\$1,000 per QALY and subsequently falls. These agreements support the approximate reading at US\$5,180. They do not establish the exact counts for each region. \cite{study}
+
+\AFVSection{Expected net benefit and scope}
+The base-case point estimates of 0.51 additional QALY and US\$1,038 saved yield positive incremental net monetary benefit of about US\$3,680 at the stated threshold. The reported probabilistic mean increments give positive mean net monetary benefit of about US\$3,498 at the same threshold. Expected net benefit uses the size of gains and losses. The probability uses their frequency. The discrepancies concern the reporting of the simulated probability, while the deterministic and mean economic comparisons favor the same option. A search through 16 December 2026 found no applicable public correction. \cite{study}
+
+\begin{thebibliography}{1}
+\bibitem{study} Buend\'ia, J. A., Mu\~noz-Mej\'ia, O., Manrique Acevedo, L. F. and Celis-Preciado, C. A. \emph{Cost-Effectiveness of FF/UMEC/VI vs BUD/GLY/FOR in Moderate-to-Very Severe COPD}. BMC Health Services Research 26, 962 (2026), Table~2, probabilistic sensitivity analysis, Figures~3 and 4. \href{https://doi.org/10.1186/s12913-026-14551-w}{Publisher version of record}.
+\end{thebibliography}
+\end{document}

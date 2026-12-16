@@ -1,0 +1,25 @@
+{
+  "title": "Published falls prevention outcomes imply a later crossover in expected net benefit",
+  "work": "Kwon et al., Age and Ageing (2025), DOI 10.1093/ageing/afaf212, Table 1, Figure 1 and Results.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The reported frontier assigns RC the highest expected net monetary benefit above about £28,000/QALY.",
+  "reported_result": "The reported PSA means imply incremental cost of £223,407,722 and gains of 6,521.3 QALYs for RC versus R+SR.",
+  "reconstruction": "On common simulation means, the crossover is £34,258/QALY and RC trails R+SR by £27,768,722 at £30,000 per QALY. The printed ICER agrees with the higher crossover.",
+  "scope": "The check compares the published expected-value frontier with the displayed cost-utility inputs, holding costs, populations and outcomes fixed.",
+  "implications": "The published CEAF and Table 1 give different expected-NMB rankings over a material threshold range. Probability and distributional equity comparisons remain separate.",
+  "limitations": "The raw PSA simulations and figure-generation code were unavailable. A different cost scope or aggregation in the figure remains possible.",
+  "sources": [
+    {
+      "label": "Publisher article",
+      "url": "https://doi.org/10.1093/ageing/afaf212"
+    },
+    {
+      "label": "Deposited journal version",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/230019/1/afaf212.pdf"
+    }
+  ],
+  "id": "AFV-2026-091",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

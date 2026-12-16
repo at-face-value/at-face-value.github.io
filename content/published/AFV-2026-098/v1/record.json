@@ -1,0 +1,21 @@
+{
+  "title": "Two quality-adjusted life-year entries in a paediatric rehabilitation evaluation",
+  "work": "Cost-effectiveness analysis of intensive and emerging rehabilitation therapies in children with cerebral palsy: an observational cohort study using real-world evidence and microsimulation modelling; 2026; Published 1 May 2026; publisher version of record 14 May 2026; Health Economics Review 16:62; Table 4, individual IRT speech-therapy row.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The paper gives incremental cost and effectiveness entries and a speech-therapy ICER of 20,451.",
+  "reported_result": "The cited speech scenario displays an incremental cost of 99,058 and a gain of 6.833 QALYs. The hippotherapy row’s absolute totals also conflict with the shared comparator.",
+  "reconstruction": "The displayed speech inputs imply about 14,497 per QALY. A gain near 4.844 would reproduce the reported speech ICER, consistent with the separately corroborated economic outputs.",
+  "scope": "The discrepancy concerns final table cells and the identity relation among the displayed ratios, gains and comparator totals.",
+  "implications": "The printed cells cannot all represent the same comparison, while separate model outputs can support a narrower reconciliation.",
+  "limitations": "The intended historical table export and exact transcription history are unresolved. This check does not infer clinical effects or intervention choice.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s13561-026-00768-2"
+    }
+  ],
+  "id": "AFV-2026-098",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

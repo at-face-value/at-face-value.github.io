@@ -1,0 +1,21 @@
+{
+  "title": "Programme costs and the lenacapavir price threshold in Spain",
+  "work": "Cost-effectiveness of lenacapavir versus tenofovir disoproxil fumarate plus emtricitabine for pre-exposure prophylaxis to prevent HIV-1 transmission in gay, bisexual, and other men who have sex with men in Spain; 2026; Lancet Regional Health Europe 69:101807; online 2026-08-11; public code commit acc8fb6926161f19de26fb6b3699a532fea82123 (2026-07-11); VOR Table 1 and Table 2 p5; Results price threshold and Figure 3 p7; Analysis/PrEP_CEA_LHS.Rmd lines 400-415 and 475-499.",
+  "outcome": "source_discrepancy",
+  "claim": "The article describes a break-even drug price per six-month interval using a converted weekly parameter.",
+  "reported_result": "The published weekly parameter is described as an all-in cost covering the programme and associated costs.",
+  "reconstruction": "Solving the stated economic formula yields a ceiling for the whole weekly programme. Multiplying it by 26 gives a programme ceiling per interval. A drug-only ceiling must account for non-drug programme expenses.",
+  "scope": "The check distinguishes units and included costs, keeping the stated prevention model and comparator fixed.",
+  "implications": "The threshold figure is interpretable as a programme price ceiling under the stated formula. A distinct drug-only ceiling is not identified from that conversion.",
+  "limitations": "The relevant non-drug expenditure per interval and historical price parameters cannot be uniquely separated from the published aggregate. The base decision is unchanged in this scoped check.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1016/j.lanepe.2026.101807"
+    }
+  ],
+  "id": "AFV-2026-095",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

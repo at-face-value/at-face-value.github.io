@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-090}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-090/}
+\begin{document}
+\AFVTitle{The EPA's 7 percent annualized compliance costs exceed what the stated present values imply}
+\AFVAbstract{A March 2024 U.S. Environmental Protection Agency regulatory impact analysis gives a 20-year present value of US\$773 million and an equivalent annualized value of US\$88 million for its final option at 7\%. Converting the present value into 20 end-of-year payments yields US\$72.97 million per year. A first payment on the valuation date yields US\$68.19 million. The other two regulatory options show the same discrepancy at 7\%, while the 3\% annualized values are compatible with end-of-year timing and rounding. This check concerns the conversion of compliance costs into an annual equivalent.}
+
+\AFVSection{Published method and estimates}
+The U.S. Environmental Protection Agency's March 2024 regulatory impact analysis compares compliance costs under three options for commercial sterilization and fumigation facilities. It discounts the 2025--2044 costs to 2025 at 3\% and 7\%. Section~3.6.1 defines the equivalent annualized value (EAV) as the constant annual payment over those 20 years with the same present value (PV) as the original cost stream. Tables~1-1 and 6-1 report a PV of US\$773 million and an EAV of US\$88 million for the final option at 7\%. Section~IV.C of the final-rule notice repeats the pair. The 20 rounded yearly discounted costs in Table~3-7 add to the same US\$773 million. \cite{epa,final}
+
+\AFVSection{Annuity calculation}
+For 20 end-of-year payments at a discount rate \(r\), the EAV is the PV divided by the factor \(\sum_{t=1}^{20}(1+r)^{-t}\). At 7\%, that factor is 10.5940. With the first payment on the valuation date the factor is 11.3356. Both give lower annual figures than the reported 7\% EAVs. Rounding the reported present values to the nearest million would change any reconstructed 7\% end-of-year equivalent by less than US\$0.05 million. \cite{epa}
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Regulatory option & Reported PV & Reported EAV & End of year & First payment now \\
+\midrule
+Option 1 & 446 & 51 & 42.10 & 39.35 \\
+Option 2 (final) & 773 & 88 & 72.97 & 68.19 \\
+Option 3 & 861 & 97 & 81.27 & 75.96 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{All figures at 7\%, in millions of 2021 US dollars.}
+\end{center}
+
+\newpage
+\AFVSection{Timing and scope}
+At 3\%, the published EAVs of US\$37 million, US\$63 million and US\$69 million are compatible with the end-of-year convention after allowing for rounding of both the present value and the annual amount. At 7\%, the reported annual values imply about 14 years of ordinary payments, depending on the option. The report specifies a 20-year horizon. It also gives a separate engineering annualized cost of US\$74 million for the final option, calculated using equipment-life and interest assumptions for capital costs alongside other annual costs. The agency describes that measure and the equivalent annualized value separately. \cite{epa}
+
+The March 2026 proposed reconsideration reports the savings from changing the rule, relative to the 2024 final rule, over 2026--2045 in 2024 dollars. Its 7\% present value of US\$510 million corresponds to an ordinary annual equivalent of US\$48.14 million, consistent with its reported US\$48 million. It evaluates a different proposal and does not correct the 2024 cost figures. The recalculation preserves the ranking of the three 2024 cost options and does not value the rule's benefits. \cite{epa,proposal}
+
+\begin{thebibliography}{3}
+\bibitem{epa} U.S. Environmental Protection Agency. \emph{Regulatory Impact Analysis for the Final National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Commercial Sterilization and Fumigation Operations}. March 2024, EPA-HQ-OAR-2019-0178-1557, Tables~1-1, 3-6--3-8 and 6-1, section~3.6.1. \href{https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P1019ZN2.PDF}{Official EPA report}.
+\bibitem{final} U.S. Environmental Protection Agency. \emph{National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Emissions Standards for Sterilization Facilities Residual Risk and Technology Review}. Final rule, 89 FR 24090, 5 April 2024, section~IV.C. \href{https://www.federalregister.gov/d/2024-05905}{Federal Register notice}.
+\bibitem{proposal} U.S. Environmental Protection Agency. \emph{National Emission Standards for Hazardous Air Pollutants: Ethylene Oxide Emissions Standards for Sterilization Facilities Residual Risk and Technology Review Reconsideration}. Proposed rule, 91 FR 12700, 17 March 2026, section~V.D. \href{https://www.federalregister.gov/d/2026-05167}{Federal Register notice}.
+\end{thebibliography}
+\end{document}

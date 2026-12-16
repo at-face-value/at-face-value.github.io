@@ -1,0 +1,21 @@
+{
+  "title": "Time units in a 30-day tonsillectomy cost-utility analysis",
+  "outcome": "method_discrepancy",
+  "claim": "The report describes outcomes near 0.94 as QALYs in a 30-day per-patient economic analysis.",
+  "reported_result": "The printed weighted calculation reproduces those values directly from utility weights and branch probabilities, without a time conversion.",
+  "reconstruction": "One person at full health for 30 days can accumulate only 0.08219 QALY. If the printed values represent average utility over that period, multiplying by 30/365 gives values near 0.077 and increases the per-QALY ratios by 365/30.",
+  "scope": "This checks the time unit in the published outcome and the implications of a common conversion.",
+  "implications": "Uniform rescaling preserves the deterministic dominance comparison and changes the interpretation of threshold and ratio axes.",
+  "limitations": "Actual time spent in each utility state is unavailable. The uniform conversion is conditional and does not recover the study’s exact acceptability probabilities.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1002/lary.32448"
+    }
+  ],
+  "work": "Cost-Utility Analysis of Intracapsular and Extracapsular Techniques for Pediatric Tonsillectomy; 2026; Online 23 July 2025; final issue March 2026, Laryngoscope 136 Suppl 1:S7-S23; Sections 2.1/2.3/3.6; Table 10; Figures 1-4.",
+  "id": "AFV-2026-101",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

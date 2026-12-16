@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-100}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-100/}
+\begin{document}
+\AFVTitle{Survival weighting of imported QALYs in an Egyptian economic model}
+\AFVAbstract{Mosly and colleagues use 0.47 and 0.52 as one-year utility inputs in an Egyptian cost-effectiveness model. The cited Dutch study reports these values as mean quality-adjusted life years per patient, already accounting for mortality. The Egyptian model's published outputs reproduce when both values are multiplied by survival again. Using those imported cohort values once, with the published costs held fixed, reduces the incremental gain from 0.07670 to 0.05000 QALYs and increases the incremental cost-effectiveness ratio from EGP 297,784 to EGP 456,800 per QALY. Both estimates exceed the study's threshold of EGP 160,000 per QALY.}
+
+\AFVSection{Published inputs and their source}
+Mosly et al.\ compare two alternatives in an Egyptian economic model with one-year quality-adjusted outcomes. Their Table~1 presents values of 0.47 and 0.52 under a one-year utility heading, and the Outcome Data section cites an economic study by Kip et al.\ for the valuation. The estimates and their bounds match the mean QALYs per patient in Kip et al.'s Table~2. The Dutch study combines quality of life estimates among survivors with mortality follow-up when calculating those per-patient QALYs. The values used by Mosly et al.\ therefore already reflect mortality in the source cohorts. \cite{mosly,kip}
+
+\AFVSection{Reconstructing the second survival weight}
+The Egyptian model's Table~1 also gives in-hospital mortality probabilities of 0.298 and 0.218. Multiplying the imported outcomes by the respective survival probabilities reproduces Table~2 exactly:
+\[
+ 0.47(1-0.298)=0.32994,\qquad 0.52(1-0.218)=0.40664.
+\]
+The mortality probabilities also match Kip et al.'s in-hospital results. A survival multiplier can be appropriate when its input measures QALYs conditional on survival in the relevant branch. Kip et al.'s 0.47 and 0.52 are already averages over the respective patient groups. The documented inputs do not indicate a conversion from per-patient outcomes to survivor-conditional outcomes before applying the extra weight. \cite{mosly,kip}
+
+\newpage
+\AFVSection{Effect under the published cost assumptions}
+The published incremental cost is EGP~22,840. The extra weighting produces a gain of 0.07670 QALYs and an incremental cost-effectiveness ratio of EGP~297,783.57 per QALY. Using the imported QALYs directly yields 0.05000 incremental QALYs and EGP~456,800 per QALY. At the paper's EGP~160,000 per QALY threshold, the incremental net monetary benefit is negative in both calculations, changing from EGP~\(-10{,}568\) to EGP~\(-14{,}840\). \cite{mosly,kip}
+
+This is a sensitivity check on the published input accounting. Direct use of Dutch cohort outcomes does not establish their transferability to Egypt. A local estimate would require an explicit model linking the relevant local survival probabilities to compatible utility over time. The reported cost and threshold assumptions are retained here. \cite{mosly,kip}
+
+\begin{thebibliography}{2}
+\bibitem{mosly} Mosly MM, Mousli HM, Ahmed IMM and Abdou MIA. \emph{Cost-effectiveness of Procalcitonin (PCT) guidance for antibiotics management of adult sepsis patients in the Egyptian context}. BMC Health Services Research. 2024;24:1249. Outcome Data, Tables~1--2. \href{https://doi.org/10.1186/s12913-024-11675-9}{Version of record}.
+\bibitem{kip} Kip MMA, van Oers JA, Shajiei A, et al. \emph{Cost-effectiveness of procalcitonin testing to guide antibiotic treatment duration in critically ill patients: results from a randomised controlled multicentre trial in the Netherlands}. Critical Care. 2018;22:293. Abstract, Methods and Table~2. \href{https://doi.org/10.1186/s13054-018-2234-3}{Version of record}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "title": "Percentiles and threshold probabilities in a clubfoot economic model",
+  "outcome": "conditional_incompatibility",
+  "claim": "The study reports modelled probabilities of 0.96 for a break-even test on both BCR and NPV.",
+  "reported_result": "For the same reported simulation outputs, the lower 2.5th percentiles are 2.04 for the BCR and US$14,008 for NPV, both above their break-even thresholds.",
+  "reconstruction": "On the same unfiltered draws, lower 2.5th percentiles above the thresholds require a favourable fraction of at least approximately 97.5%, rather than 96%.",
+  "scope": "The check concerns the simultaneous interpretation of summary probability and lower quantile in the printed economic results.",
+  "implications": "The two types of uncertainty summary cannot both apply to the same draw sets as displayed.",
+  "limitations": "Filtered draws or a different definition of the reported interval could resolve the difference. Raw simulation outputs were not available.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.5152/j.aott.2026.25812"
+    }
+  ],
+  "work": "Cost-Benefit Analysis of Ponseti Treatment for Congenital Clubfoot: A Societal Perspective; 2026; 24 November 2026; Acta Orthop Traumatol Turc 60(6), 0812, six-page VOR PDF; Table 2 p.5, probability and 2.5th percentile columns/footnote.",
+  "id": "AFV-2026-102",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

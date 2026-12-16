@@ -1,0 +1,21 @@
+{
+  "title": "Survival weighting of imported QALYs in an Egyptian economic model",
+  "outcome": "method_discrepancy",
+  "claim": "The published model applies a survival factor to QALY inputs of 0.47 and 0.52 attributed to an earlier comparison.",
+  "reported_result": "The earlier source defines those two values as per-patient means incorporating mortality. The later model outputs 0.32994 and 0.40664, exactly matching additional survival weighting.",
+  "reconstruction": "Retaining the source cohort QALYs and holding displayed costs fixed reduces the incremental gain from 0.07670 to 0.05000 and raises the illustrative ICER from about EGP297,784 to EGP456,800.",
+  "scope": "The result concerns the interpretation and arithmetic treatment of imported cohort quantities. It does not recalibrate the Egypt model.",
+  "implications": "The additional survival factor changes the incremental health gain and ICER. Both checked estimates exceed the reported benchmark.",
+  "limitations": "Conditional survivor outcomes and a transferable local survival model would be needed for a unique model correction.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12913-024-11675-9"
+    }
+  ],
+  "work": "Cost-effectiveness of Procalcitonin (PCT) guidance for antibiotics management of adult sepsis patients in the Egyptian context; 2024; VoR 17 October 2024; BMC Health Serv Res 24:1249; Table 1 PDF p4, Outcome data p5, Table 2 p6; Kip 2018 DOI 10.1186/s13054-018-2234-3 Methods and results.",
+  "id": "AFV-2026-100",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

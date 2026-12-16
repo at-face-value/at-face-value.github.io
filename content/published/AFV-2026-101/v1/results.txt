@@ -1,0 +1,8 @@
+Maximum QALY at full health for 30 days: 0.08219178
+Ambulatory first: probability sum 1.000, weighted utility 0.94170, implied utility 0.941698, 30-day QALY 0.077400, conditional US$ 60,935.29/QALY
+Ambulatory comparator: probability sum 1.000, weighted utility 0.93480, implied utility 0.934867, 30-day QALY 0.076838, conditional US$ 70,282.33/QALY
+Observation first: probability sum 0.999, weighted utility 0.93910, implied utility 0.939885, 30-day QALY 0.077251, conditional US$ 122,479.52/QALY
+Observation comparator: probability sum 1.000, weighted utility 0.93490, implied utility 0.934870, 30-day QALY 0.076839, conditional US$ 124,210.23/QALY
+Ambulatory scaled reported incremental ratio US$ -1,218,377.66/QALY
+Observation scaled reported incremental ratio US$ -200,174.52/QALY
+US$100,000/QALY corresponds to US$ 8,219.18 on original utility axis

@@ -1,0 +1,21 @@
+{
+  "title": "The enzyme price listed in a Chinese Fabry disease cost-effectiveness analysis",
+  "work": "Cost-effectiveness analysis of enzyme replacement therapy for the treatment of Chinese patients with fabry disease: a Markov model; VOR 2025-03-11, Front Pharmacol 16:1546018; Methods 2.3 and 2.5; Table 1, physical PDF p 3; Hunan goods 13178 and 3657; NHSA 2023 application p 2; Hubei 2024 procurement row 481, PDF p 46.",
+  "outcome": "source_discrepancy",
+  "claim": "The article pairs the named agalsidase alfa strategy with a CNY4,880 per 50 mg price-strength input.",
+  "reported_result": "The cited Hunan service and official national records identify the named product in a 3.5 mg vial. The exact price-strength pair appears for a different product in an official Ezhou record.",
+  "reconstruction": "The exact pairing of CNY4,880 with 50 mg is source-consistent for alglucosidase alfa. The available records do not substantiate that pairing for the named Fabry comparator.",
+  "scope": "The check identifies a product-source discrepancy in the cost input and keeps the identification distinct from clinical treatment efficacy.",
+  "implications": "The price evidence used to interpret the economic strategy needs clarification. No replacement ICER follows from the public records alone.",
+  "limitations": "Official listed or service prices do not establish the historical acquisition cost or model inputs. The original executable model was not obtained.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.3389/fphar.2025.1546018"
+    }
+  ],
+  "id": "AFV-2026-094",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

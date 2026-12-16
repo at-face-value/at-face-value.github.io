@@ -1,0 +1,21 @@
+{
+  "title": "A COPD economic evaluation reports different probabilities of cost-effectiveness in its text and figures",
+  "work": "Cost-Effectiveness of FF/UMEC/VI vs BUD/GLY/FOR in Moderate-to-Very Severe COPD, DOI 10.1186/s12913-026-14551-w, Figures 3–4 and probabilistic Results.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article describes a probability above 95% at US$5,180 per QALY, while the nearby prose reports 65.1% of simulations as dominant or cost-effective.",
+  "reported_result": "Figure 3 identifies 45.66% dominant, 19.48% more costly and effective below the threshold, and 8.84% less costly and effective with savings per QALY forgone above the threshold.",
+  "reconstruction": "The three regions favourable on incremental net monetary benefit sum to 73.98%, consistent with the displayed Figure 4 near that threshold. The 65.1% prose omits the favourable southwest region.",
+  "scope": "This checks the published region arithmetic and the direction of the threshold in the lower-cost, lower-QALY quadrant.",
+  "implications": "The displayed figures and stated probabilities do not agree. This does not revise the paper’s deterministic base-case comparison.",
+  "limitations": "Underlying simulation draws were unavailable, and the original probability denominator is not established by the prose alone.",
+  "sources": [
+    {
+      "label": "Publisher article and figures",
+      "url": "https://doi.org/10.1186/s12913-026-14551-w"
+    }
+  ],
+  "id": "AFV-2026-092",
+  "version": 1,
+  "release_date": "2026-12-16",
+  "author_response": "No substantive author response verified for this release."
+}

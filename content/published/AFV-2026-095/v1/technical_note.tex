@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-095}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-095/}
+
+\begin{document}
+\AFVTitle{Programme costs and the lenacapavir price threshold in Spain}
+\AFVAbstract{A Spanish economic evaluation reports EUR~769.36 as the cost-effective lenacapavir medicine price per six months. The published analysis code computes a threshold for the full programme cost, which includes medicine and monitoring. At baseline the published model uses EUR~830.66 per person-week and a medicine list price of EUR~21,088.55 for the corresponding 26-week period. Their difference implies EUR~508.61 in non-medicine costs per period. If that component stays fixed, EUR~769.36 of programme spending leaves about EUR~260.75 for medicine. The scope distinction does not change the published conclusion at the current modelled price.}
+
+\AFVSection{Published cost inputs}
+Table~1 in Wikman-Jorgensen and colleagues' Spanish economic evaluation reports a base programme cost of EUR~830.66 per person-week for lenacapavir. The table defines that parameter as medicine plus monitoring. It reports EUR~21,088.55 as the medicine list price for a six-month period. The abstract and Figure~3B label EUR~769.36 as a threshold for the medicine price. \cite{article}
+
+\AFVSection{Programme-to-medicine conversion}
+The authors' publicly linked economic calculation solves for the maximum weekly cost in the same full programme parameter used at baseline. Its output multiplies that weekly limit by 26 to express a six-month amount. The calculation contains no subtraction for the non-medicine share in converting the resulting programme cost to the stated price. With the paper's displayed base inputs, the implied non-medicine amount is
+\[
+    26(830.66)-21{,}088.55=\mathrm{EUR}\ 508.61.
+\]
+If that amount remains fixed when the medicine price changes, the price compatible with the same programme threshold is EUR~769.36 minus EUR~508.61, or roughly EUR~260.75. Interpreting EUR~769.36 as the medicine price while keeping the same non-medicine costs gives a programme cost of EUR~1,277.97. \cite{article,code}
+
+\AFVSection{Interpretation}
+The published threshold can be read as a price for a programme bundle covering medicine and monitoring. A medicine-only price depends on how the non-medicine services are funded and costed. The conditional arithmetic holds the published model structure and non-medicine costs fixed. It concerns the scope of the threshold and does not alter the published finding at the current modelled price.
+
+\begin{thebibliography}{5}
+\bibitem{article} Wikman-Jorgensen PE, Iniesta C, Ruiz-Alguer\'o M, et al. Cost-effectiveness of lenacapavir versus tenofovir disoproxil fumarate plus emtricitabine for pre-exposure prophylaxis to prevent HIV-1 transmission in gay, bisexual, and other men who have sex with men in Spain. \emph{Lancet Regional Health -- Europe}. 2026;69:101807. \href{https://doi.org/10.1016/j.lanepe.2026.101807}{doi:10.1016/j.lanepe.2026.101807}.
+\bibitem{code} Wikman-Jorgensen PE, et al. \href{https://github.com/pwjpwj/Lenaca-PrEP/blob/acc8fb6926161f19de26fb6b3699a532fea82123/Analysis/PrEP_CEA_LHS.Rmd}{Public economic analysis}, fixed repository revision.
+\end{thebibliography}
+\end{document}

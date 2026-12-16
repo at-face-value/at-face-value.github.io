@@ -1,0 +1,16 @@
+UC to R: GBP 2,365.35588 per QALY
+R to R+SR: GBP 5,515.57691 per QALY
+R+SR to RC: GBP 34,258.15742 per QALY
+GBP      0/QALY: UC   highest expected NMB GBP            0.0; RC minus R+SR GBP -223,407,722.0
+GBP  2,000/QALY: UC   highest expected NMB GBP            0.0; RC minus R+SR GBP -210,365,122.0
+GBP  3,500/QALY: R    highest expected NMB GBP    2,690,922.0; RC minus R+SR GBP -200,583,172.0
+GBP  5,500/QALY: R    highest expected NMB GBP    7,434,122.0; RC minus R+SR GBP -187,540,572.0
+GBP  6,000/QALY: R+SR highest expected NMB GBP   13,484,208.0; RC minus R+SR GBP -184,279,922.0
+GBP 20,000/QALY: R+SR highest expected NMB GBP  187,266,208.0; RC minus R+SR GBP -92,981,722.0
+GBP 28,000/QALY: R+SR highest expected NMB GBP  286,570,208.0; RC minus R+SR GBP -40,811,322.0
+GBP 30,000/QALY: R+SR highest expected NMB GBP  311,396,208.0; RC minus R+SR GBP -27,768,722.0
+GBP 34,000/QALY: R+SR highest expected NMB GBP  361,048,208.0; RC minus R+SR GBP -1,683,522.0
+GBP 34,500/QALY: RC   highest expected NMB GBP  368,831,836.0; RC minus R+SR GBP +1,577,128.0
+GBP 40,000/QALY: RC   highest expected NMB GBP  472,970,486.0; RC minus R+SR GBP +37,444,278.0
+Rounding bound on RC vs R+SR crossover: GBP 34257.63 to 34258.68
+For crossover exactly at GBP 28,000, cost difference at same effects would be GBP 182,596,400, or QALY gain at same costs 7,978.85

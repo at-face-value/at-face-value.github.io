@@ -1,0 +1,4 @@
+BCR: threshold 1, 2.5th percentile 2.04; at most about 500 of 20,000 draws can be unfavorable (favorable >= 97.5%).
+  Reported probability 0.96: 800 unfavorable if exact; at least about 700 even allowing rounding.
+NPV: threshold 0, 2.5th percentile 14008; at most about 500 of 20,000 draws can be unfavorable (favorable >= 97.5%).
+  Reported probability 0.96: 800 unfavorable if exact; at least about 700 even allowing rounding.

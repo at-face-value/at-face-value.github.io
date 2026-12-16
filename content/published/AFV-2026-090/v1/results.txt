@@ -1,0 +1,35 @@
+Option 1
+  3%: published PV 543, EAV 37; displayed discounted rows sum to 544
+  Factors ordinary 14.87747486, first payment now 15.32379911
+  Recalculated EAV ordinary 36.49813, first payment now 35.43508
+  Ordinary EAV rounding interval: [36.4645, 36.5317]; matches reported EAV rounding: True
+  Implied horizon at stated rate if printed values are exact: 19.6321 years
+  7%: published PV 446, EAV 51; displayed discounted rows sum to 445
+  Factors ordinary 10.59401425, first payment now 11.33559524
+  Recalculated EAV ordinary 42.09924, first payment now 39.34509
+  Ordinary EAV rounding interval: [42.0520, 42.1464]; matches reported EAV rounding: False
+  Implied horizon at stated rate if printed values are exact: 13.9990 years
+Option 2 (final)
+  3%: published PV 932, EAV 63; displayed discounted rows sum to 932
+  Factors ordinary 14.87747486, first payment now 15.32379911
+  Recalculated EAV ordinary 62.64504, first payment now 60.82043
+  Ordinary EAV rounding interval: [62.6114, 62.6786]; matches reported EAV rounding: True
+  Implied horizon at stated rate if printed values are exact: 19.8467 years
+  7%: published PV 773, EAV 88; displayed discounted rows sum to 773
+  Factors ordinary 10.59401425, first payment now 11.33559524
+  Recalculated EAV ordinary 72.96573, first payment now 68.19227
+  Ordinary EAV rounding interval: [72.9185, 73.0129]; matches reported EAV rounding: False
+  Implied horizon at stated rate if printed values are exact: 14.1034 years
+Option 3
+  3%: published PV 1025, EAV 69; displayed discounted rows sum to 1028
+  Factors ordinary 14.87747486, first payment now 15.32379911
+  Recalculated EAV ordinary 68.89610, first payment now 66.88942
+  Ordinary EAV rounding interval: [68.8625, 68.9297]; matches reported EAV rounding: True
+  Implied horizon at stated rate if printed values are exact: 19.9590 years
+  7%: published PV 861, EAV 97; displayed discounted rows sum to 860
+  Factors ordinary 10.59401425, first payment now 11.33559524
+  Recalculated EAV ordinary 81.27231, first payment now 75.95543
+  Ordinary EAV rounding interval: [81.2251, 81.3195]; matches reported EAV rounding: False
+  Implied horizon at stated rate if printed values are exact: 14.3532 years
+2026 proposal 3% annualized saving: 42.3459; published 43
+2026 proposal 7% annualized saving: 48.1404; published 48

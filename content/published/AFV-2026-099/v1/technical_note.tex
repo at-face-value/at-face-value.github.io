@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-099}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-099/}
+\begin{document}
+\AFVTitle{Joint probabilities and comparator evidence in a diagnostic economic model}
+\AFVAbstract{Plata-Menchaca and colleagues use a positive-if-either-positive rule in a diagnostic cost-effectiveness model. Under that rule, the combined specificity cannot exceed the specificity of the existing component in the same population. The model instead uses 80\% and 87\% for its two combined strategies against a comparator input of 60\%. The decision-branch weights use those values. Separately, the comparator citation supplies estimates for predicting mortality in patients with infection, rather than for detecting the modelled condition at presentation. The published evidence does not determine revised costs or cost-effectiveness.}
+
+\AFVSection{Probability consistency}
+Section~2.1 of Plata-Menchaca et al.\ defines a combined positive classification when either component is positive. For model noncases, let \(A^-\) and \(B^-\) mean negative classifications by the existing component and the additional component. A combined negative under the stated rule requires both events. Because \(A^-\cap B^-\) is a subset of \(A^-\),
+\[
+ \Pr(A^-\cap B^-\mid\text{noncase}) \leq \Pr(A^-\mid\text{noncase}).
+\]
+This bound holds regardless of dependence between the two classifications. \cite{model}
+
+Table~2 uses specificity of 60\% for the comparator and 80\% and 87\% for the two combined strategies. Those combined values exceed the stated rule's bound by 20 and 27 percentage points. Table~3 lists overall model false-positive weights of 14.0\% and 9.1\% for the combined strategies. Given the model's 70\% population share without the target condition, these correspond to the two input specificities and fall below the minimum 28.0\% implied by the stated rule and comparator value. The inconsistency therefore extends from the stated inputs to the reported weights. \cite{model,supp}
+
+A separately calibrated strategy with additional reclassification, a different population, or a different definition of the negative outcome could show improved specificity. The model as described instead compares positive-if-either-positive classifications in the same model population. Its supplement discusses varying marginal inputs independently in the uncertainty analysis. This does not change the logical bound on joint probabilities. \cite{model,supp}
+
+\newpage
+\AFVSection{Comparator endpoint}
+Table~2 cites a meta-analysis by Zhang et al.\ for the comparator's sensitivity and specificity. Zhang et al.\ give the corresponding overall estimates for predicting mortality among patients with infection outside intensive care. The review pools several settings and versions of the score. Its subgroup analysis at the threshold cited in the model still concerns mortality prediction. This differs from the model's classification of the target condition at presentation. Evidence linking the two endpoints would be needed to transport the comparator estimates to that model purpose. \cite{model,zhang}
+
+The authors report that the economic workbook and supporting data are not publicly available. The discrepancies identify where the stated rule and input provenance need clarification. They do not provide validated replacement weights or determine the size or direction of a revised economic result. \cite{model}
+
+\begin{thebibliography}{3}
+\bibitem{model} Plata-Menchaca EP, Hern\'andez-Jim\'enez E, Caus-Capdevila Q, et al. \emph{Cost-Effectiveness of a Host-Response Point-of-Care Assay for Early Sepsis Diagnosis in UK Emergency Departments}. Molecular Diagnosis \& Therapy. 2026;30:979--992. Section~2.1, Tables~2--3. \href{https://doi.org/10.1007/s40291-026-00860-7}{Version of record}.
+\bibitem{supp} Plata-Menchaca EP, et al. \emph{Electronic supplementary material to the diagnostic economic model}. 2026. \href{https://static-content.springer.com/esm/art%3A10.1007%2Fs40291-026-00860-7/MediaObjects/40291_2026_860_MOESM1_ESM.pdf}{Publisher supplement}.
+\bibitem{zhang} Zhang K, Zhang X, Ding W, et al. \emph{National Early Warning Score Does Not Accurately Predict Mortality for Patients With Infection Outside the Intensive Care Unit: A Systematic Review and Meta-Analysis}. Frontiers in Medicine. 2021;8:704358. \href{https://doi.org/10.3389/fmed.2021.704358}{Version of record}.
+\end{thebibliography}
+\end{document}
