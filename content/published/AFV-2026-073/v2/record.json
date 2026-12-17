@@ -1,0 +1,25 @@
+{
+  "title": "The sign of the societal net present value in a Korean varicella cost-benefit analysis",
+  "work": "Lee and Choe, Vaccine: X 19 (2024), 100521, DOI 10.1016/j.jvacx.2024.100521, Table 4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 4 gives positive US$2,815,934 as total societal NPV for two-dose varicella vaccination versus no vaccination in the base case.",
+  "reported_result": "The same row reports US$15,082,726.8 in disease costs avoided and US$17,898,660.8 in vaccination costs, with a BCR of about 0.84.",
+  "reconstruction": "Disease costs avoided minus vaccination costs equal −US$2,815,934. The sum of the two adjacent strategy contrasts independently reproduces the negative value.",
+  "scope": "The issue is the sign of one societal NPV for one comparator and perspective. The direct-cost perspective is separately reported.",
+  "implications": "The reported NPV sign reverses, aligning it with the published sub-one societal BCR. The study's sensitivity and health model are outside this check.",
+  "limitations": "This is a consistency check on printed economic inputs. The full model was unavailable for the original check. The technical note and verification materials are carried forward unchanged from version 1.",
+  "sources": [
+    {
+      "label": "Published article",
+      "url": "https://doi.org/10.1016/j.jvacx.2024.100521"
+    },
+    {
+      "label": "Archived version of record",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11277761/"
+    }
+  ],
+  "id": "AFV-2026-073",
+  "version": 2,
+  "release_date": "2026-12-17",
+  "author_response": "Substantive author response received on 17 December 2026. The scientific assessment is unchanged."
+}

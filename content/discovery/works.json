@@ -2874,6 +2874,53 @@
         "edition": "Final implementation completion and results report, 24 January 2025",
         "locator": "Paragraphs 26–28 and Table 3, printed p. 9 (PDF p. 17); Annex 6 Table 5, printed p. 38 (PDF p. 46)"
       }
+    ],
+    "AFV-2026-054/v2": [
+      {
+        "url": "https://doi.org/10.1136/bmjopen-2025-112006",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1136-bmjopen-2025-112006"
+      },
+      {
+        "url": "https://bmjopen.bmj.com/content/bmjopen/16/5/e112006.full.pdf",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "doi-10-1136-bmjopen-2025-112006",
+        "locator": "Results p.4 and Table 1 p.5"
+      }
+    ],
+    "AFV-2026-079/v2": [
+      {
+        "url": "https://doi.org/10.1007/s41669-026-00643-0",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1007-s41669-026-00643-0"
+      }
+    ],
+    "AFV-2026-073/v2": [
+      {
+        "url": "https://doi.org/10.1016/j.jvacx.2024.100521",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-jvacx-2024-100521"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11277761/",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-jvacx-2024-100521"
+      }
     ]
   },
   "works": {

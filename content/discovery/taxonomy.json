@@ -3135,6 +3135,50 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-054/v2": {
+      "topic": [
+        "screening",
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-079/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-073/v2": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }
