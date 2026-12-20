@@ -1,0 +1,21 @@
+{
+  "title": "The published transition probabilities in a faricimab cost-utility model lose probability mass",
+  "work": "Baljoon et al., US faricimab versus aflibercept cost–utility analysis, DOI 10.1007/s41669-026-00643-0, Table 1 and publisher supplement Table S6.",
+  "outcome": "method_discrepancy",
+  "claim": "The rows for the published living-state transition probabilities are presented as inputs to a cohort state-transition model.",
+  "reported_result": "Every main-table living-origin row totals 0.9685 even with the death probability included. Six probabilities printed to four decimals permit a rounding gap of only 0.0003.",
+  "reconstruction": "A literal multiplication leaks probability mass. Adding the residual to the stay cell restores conservation and reproduces approximately the endpoint distribution visible in the figure.",
+  "scope": "This checks disclosure of a probability matrix used in the economic model. It considers alternatives for the missing mass and the different supplement vintage.",
+  "implications": "The published main table cannot reproduce the modeled state distributions as a probability transition matrix. The most plausible reconciliations examined preserve the reported direction of the QALY comparison.",
+  "limitations": "The underlying model was unavailable and graphical agreement does not identify the implemented matrix. No error in the comparative clinical effect or adoption decision was demonstrated.",
+  "sources": [
+    {
+      "label": "Version of record and supplement",
+      "url": "https://doi.org/10.1007/s41669-026-00643-0"
+    }
+  ],
+  "id": "AFV-2026-079",
+  "version": 3,
+  "release_date": "2026-12-21",
+  "author_response": "An author confirmed transcription errors in the probabilities of remaining in the same state in Table 1."
+}

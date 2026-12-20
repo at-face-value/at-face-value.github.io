@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-001",
+  "version": 3,
+  "release_date": "2026-12-21",
+  "title": "MATES rate-ratio uncertainty reaches unity under a Poisson count model",
+  "work": "Doran et al. (2016) and Kinchin and Doran (2017), MATES suicide-prevention economic evaluations.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The Queensland before-after rate ratio and its reported confidence endpoints inform effect-only benefit-cost sensitivity projections in two evaluations.",
+  "reported_result": "The rate ratio is 0.904, with printed endpoints 0.909 and 0.900. Central benefit-cost ratios are 4.57 for the NSW construction scenario and 1.50 for the national workforce scenario; the national effect-only range is 1.41–1.55.",
+  "reconstruction": "The point estimate (222/841425)/(207/708950) is 0.903614. Corresponding marginal-rate limit divisions give 0.908512 and 0.899890, matching the printed endpoints to three decimals. Under independent Poisson counts and fixed exposures, an exact 95% interval is 0.744335–1.097349; both published central benefit-cost ratios reproduce.",
+  "scope": "The narrow printed endpoints do not represent the uncertainty from two independent Poisson counts under this specified model. Their numerical match to marginal-limit division does not establish which algorithm the authors used. This is one shared uncertainty issue across two works.",
+  "implications": "Holding other model inputs fixed, the wider interval puts unity within the rate ratio and materially widens the effect-only benefit-cost projections. The central ratios do not change. This does not identify a causal intervention effect or an economic decision reversal.",
+  "limitations": "The Poisson model assumes independent counts and fixed exposures; time trends, overdispersion, population changes, attribution and transfer across workforces remain separate uncertainties. No pertinent correction was verified for the original release.",
+  "sources": [
+    {
+      "label": "Doran et al. 2016, Table 2 and Tables 5–6",
+      "url": "https://doi.org/10.1027/0227-5910/a000362"
+    },
+    {
+      "label": "Kinchin and Doran 2017, Tables 7–8",
+      "url": "https://doi.org/10.3390/ijerph14040347"
+    }
+  ],
+  "author_response": "An author acknowledged the concern about the confidence intervals. The original calculation remains unresolved."
+}

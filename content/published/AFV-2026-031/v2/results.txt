@@ -1,0 +1,6 @@
+Formula PV cost (CNY): 6355641.44
+Printed PV cost (CNY): 69526831.19
+Printed / formula cost: 10.939389
+BCR, conditional on formula cost and printed benefit: 6.179200
+BCR, conditional on printed PV cost and printed benefit: 0.564858
+Net benefit, conditional on printed PV cost and benefit (CNY): -30254049.60

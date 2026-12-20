@@ -329,7 +329,7 @@ try {
   if(hasFacets) console.log("Topic aliases, literal mode, facet combinations, agency CBA, QALY uncertainty and static classifications passed");
   if(hasWorks) console.log("Audited-source search and exact-version work links passed");
   await go(base+"records/AFV-2026-001/");
-  assert(await js("document.body.textContent.includes('Substantive author response received on 14 December 2026') && !document.querySelector('.history-notice')"));
+  assert(await js("document.getElementById('author-response').nextElementSibling.textContent.includes('An author acknowledged the concern') && document.querySelector('.versions').textContent.includes('Original assessment.') && !document.querySelector('.history-notice')"));
   await go(base+"records/AFV-2026-001/v1.html");
   assert(await js("!!document.querySelector('.history-notice') && document.querySelector('.history-notice a').getAttribute('href')==='index.html'"));
   for(const mode of ["light","dark"]){

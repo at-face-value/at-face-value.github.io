@@ -245,12 +245,13 @@ def record_body(r,versions,*,version_page=False,report=None,related=(),classific
         if version_page and number==r["version"]:
             parts.append(' <span class="version-note">Viewing</span>')
         event=(timeline or {}).get(discovery.case_key(release))
-        if event and number>1:
-            parts.append(f'<p class="small">{esc(event["summary"])}')
-            if "report_path" in event:
+        if number==1:
+            parts.append(' · Original assessment.')
+        elif event:
+            parts.append(f' · {esc(event["summary"])}')
+            if event["kind"]=="report_revision" and "report_path" in event:
                 report_href=event["report_path"].split("/")[-2]+"/index.html"
-                parts.append(f' · <a href="{report_href}">Technical report edition {esc(event["report_edition"])}</a>')
-            parts.append('</p>')
+                parts.append(f' <a href="{report_href}">Report edition {esc(event["report_edition"])}</a>')
         parts.append('</li>')
     parts.append('</ul></section></div>')
     return "".join(parts)
@@ -483,7 +484,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
           '<h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections. Distinguish incremental costs and effects, uncertainty, assumptions, and relevant decision criteria.</p>'
           '<h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. AI can overstate the consequences of a discrepancy. We check whether the revised estimate changes the decision under the stated assumptions and threshold. If the available evidence cannot answer that question, we say so. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p>'
           '<h2>Scientific and formal checking</h2><p>AI-assisted investigation and independent scientific review help test source fidelity, calculations and objections. Human confirmation is distinct from AI-supported checking. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p>'
-          '<h2 id="release">Publication and corrections</h2><p>Publish scoped conclusions with their evidence, limitations and reviewed supporting materials. Preserve immutable prior releases and publish explicit revisions where warranted. Our approach is constructive and non-confrontational. We raise findings directly with authors and leave any decision to pursue a formal correction to them. We never contact journals or editors about our findings or ask them to take action. For institutional reports, we may contact the responsible project team. We assess replies on their merits. Silence does not imply agreement. Private correspondence is not published without authorization.</p>'
+          '<h2 id="release">Publication and corrections</h2><p>Publish scoped conclusions with their evidence, limitations and reviewed supporting materials. Preserve immutable prior releases and publish explicit revisions where warranted. Our approach is constructive and non-confrontational. We raise findings directly with authors and leave any decision to pursue a formal correction to them. We never contact journals or editors about our findings or ask them to take action. For institutional reports, we may contact the responsible project team. We assess replies on their merits. A record may briefly state whether an author agrees with a specific finding. One reply speaks only for its respondent unless explicitly made on behalf of others. Silence does not imply agreement. We respect confidentiality requests and keep correspondence and attachments private unless their release is authorised.</p>'
           '<p><a href="about.html#contact">Contact us about a verification or correction.</a></p>',
           active="methodology",canonical_path="methodology.html",page_class="prose")
     write("about.html","About",'<h1>About At Face Value</h1><p class="lead">Independent verification of economic evaluations.</p>'

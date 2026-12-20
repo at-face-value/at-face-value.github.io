@@ -1,0 +1,5 @@
+52% savings: disposable equals 208.33% of reusable, or 108.33% higher
+53% savings: disposable equals 212.77% of reusable, or 112.77% higher
+52% of disposable: disposable equals 192.31% of reusable, or 92.31% higher
+200% higher requires saving 66.67% relative to disposable.
+Hospital-count-weighted mean of displayed group percentages 53.05%; highest displayed group 64%.

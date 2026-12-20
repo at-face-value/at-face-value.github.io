@@ -1,0 +1,26 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-086}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-086/}
+
+\begin{document}
+\AFVTitle{Etrasimod acceptability at EUR 30,000 per QALY}
+\AFVAbstract{A Spanish economic evaluation reports cost-effectiveness probabilities for etrasimod versus intravenous vedolizumab in previously treated patients. Table~5 shows 93.8\%, 64.4\%, and 95.1\% at EUR~27,000, EUR~30,000, and EUR~34,000 per quality-adjusted life year. For the same 1,000 paired draws, linearity of net monetary benefit requires the probability at EUR~30,000 to be at least 88.9\%. The corresponding supplementary figure shows a probability above 90\% around that threshold. The discrepancy concerns the reported probability. The published summaries do not identify the exact probability at EUR~30,000.}
+
+\AFVSection{Published comparison}
+Rodr\'iguez-Lago and colleagues report 1,000 Monte Carlo draws in a Spanish healthcare payer evaluation. Table~5 (p.~135), for patients previously treated with an advanced therapy, gives 938, 644 and 951 successful draws if the reported percentages are read on that 1,000-draw scale. Figure~S23 is the cost-effectiveness acceptability curve for the same pairwise comparison. \cite{article}
+
+\AFVSection{A bound from the same draws}
+On one draw, define incremental net monetary benefit as \(N(\lambda)=\lambda\Delta Q-\Delta C\). At EUR~30,000 per quality-adjusted life year, this equals
+\[
+   N(30{,}000)=\frac{4}{7}N(27{,}000)+\frac{3}{7}N(34{,}000).
+\]
+Every draw with positive net monetary benefit at both endpoints therefore also has positive net monetary benefit at EUR~30,000. At least \(938+951-1{,}000=889\) draws meet both endpoint criteria, implying a probability of at least 88.9\%. The reported 64.4\% is at least 245 draws below this bound. Allowing half a last displayed digit in each reported percentage still leaves a gap of at least 24.35 percentage points.
+
+\AFVSection{Interpretation}
+Incremental health gains can be negative in some draws. The bound accommodates draws with either sign of incremental health effect and does not require a monotone acceptability curve. It uses the same paired simulated costs and outcomes at each threshold, consistent with the single probabilistic analysis described. Figure~S23 shows an acceptability probability above 90\% near EUR~30,000. The plot does not establish its exact value. The inconsistency concerns the published uncertainty result rather than a new estimate of the expected costs or health effects. \cite{article}
+
+\begin{thebibliography}{1}
+\bibitem{article} Rodr\'iguez-Lago I, Mu\~noz N\'u\~nez F, Lucendo AJ, et al. Cost-effectiveness analysis of etrasimod compared with biologic therapies for the treatment of patients with moderately-to-severely active ulcerative colitis in Spain. \emph{PharmacoEconomics - Open}. 2026;10:121--142. \href{https://doi.org/10.1007/s41669-025-00619-6}{doi:10.1007/s41669-025-00619-6}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-006",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "Hospitalisation assumptions in a needle and syringe programme evaluation",
+  "work": "Kwon et al. (2026), Return on Investment 3 evaluation of Australian needle and syringe programmes.",
+  "outcome": "methodological_sensitivity",
+  "claim": "Appendix 1 uses about 11% for its upper estimate and assumes 3.1% for its median estimate of the hospitalised share of episodes.",
+  "reported_result": "The appendix reports A$912 per episode. Its public workbook gives a supplementary benefit-cost ratio of 2.33 with injection-related injury and disease included; the HIV/HCV-only base ratio is 2.02.",
+  "reconstruction": "The stated rate quotient is 0.031/0.29 = 10.69%, not 3.1%. With the report's A$14,361 hospital and A$482 non-hospital costs, the 3.1% weighting gives about A$912 while the 10.69% weighting gives A$1,965.62. Holding the workbook's other supplementary inputs fixed gives a conditional ratio about 2.68.",
+  "scope": "The appendix labels these as separate estimates. The median cost reproduces with its stated assumption. Applying the upper estimate’s rate quotient to the median calculation is a sensitivity check.",
+  "implications": "The supplementary IRID valuation is sensitive to the denominator. The report's HIV/HCV-only base return of 2.02 is unaffected by this check, and no policy reversal is established.",
+  "limitations": "The two rates may describe different populations. The rate quotient alone cannot establish the appropriate median share.",
+  "sources": [
+    {
+      "label": "Kwon et al. 2026 ROI3 report, Appendix 1",
+      "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf"
+    },
+    {
+      "label": "Public NSP ROI model repository",
+      "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model"
+    }
+  ],
+  "author_response": "An author disagreed that the median estimate uses the wrong denominator."
+}

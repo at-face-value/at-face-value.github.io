@@ -1,0 +1,36 @@
+\documentclass[10pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-039}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-039/}
+\begin{document}
+\AFVTitle{Fracture counts change sign in a Japanese osteoporosis-screening sensitivity analysis}
+\AFVAbstract{A Japanese cost-effectiveness evaluation reports that AI-assisted osteoporosis screening prevents 2.9 fractures per 1,000 women under a lower-incidence scenario. Yet its screening and no-screening arms show 0.4314 and 0.4285 lifetime fractures per woman: 2.9 \emph{additional} fractures per 1,000. Rounding cannot reconcile the sign. The correct model output is unknown. Cost and QALY results remain favorable, so this conflict does not establish a change in cost-effectiveness.}
+
+\AFVSection{Economic evaluation and reported claim}
+Reginster and colleagues modelled AI-assisted chest-radiograph osteoporosis screening and treatment against no screening or treatment among Japanese women aged 50 or older \cite{reginster}. Lifetime Table 2 reports nationwide, Kure City and 25\%-lower-fracture-incidence scenarios with the same strategies and headings. Costs are in 2024 yen; the willingness-to-pay threshold is \textyen5 million per quality-adjusted life-year (QALY).
+
+For lower incidence, Table 2 prints $-0.0029$ incremental fractures per woman, or 2.9 prevented per 1,000. It also reports +\textyen2,271 cost, about +0.0021 QALY and an incremental cost-effectiveness ratio (ICER) of \textyen1,055,095/QALY.
+
+\AFVSection{Reconstruction of the fracture row}
+The table's arm-specific fracture counts and their intervention-minus-control differences are:
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Scenario & Screening & No screening & Arm difference & Printed increment\\
+\midrule
+Nationwide & 0.5817 & 0.5856 & $-0.0039$ & $-0.0039$\\
+Kure City & 1.1842 & 1.1922 & $-0.0080$ & $-0.0080$\\
+Lower incidence & 0.4314 & 0.4285 & $\mathbf{+0.0029}$ & $\mathbf{-0.0029}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two rows reproduce the intervention-minus-control convention. The lower-incidence arms give $0.4314-0.4285=+0.0029$ per woman. Four-decimal rounding confines this difference between $+0.0028$ and $+0.0030$. The arms imply 2.9 \emph{additional} fractures per 1,000, whereas the incremental and prevention columns assert 2.9 \emph{prevented}.
+
+\AFVSection{Economic significance and limits}
+The inconsistency reverses the displayed fracture-prevention direction. An arm value or the incremental/prevented entries may have been transcribed incorrectly. No public numeric model output identified here determines which is right. A comparator switch for this row is not stated and conflicts with neighboring rows. The table does not establish that screening actually increases fractures.
+
+The cost and QALY increments remain positive. Dividing their \emph{rounded} values gives about \textyen1.08 million/QALY, compatible with the published \textyen1.06 million/QALY under hidden precision. The ICER remains below the stated threshold. No model error, changed classification or policy reversal is established. A targeted search found no applicable correction notice as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{reginster} Reginster J-Y and colleagues. Cost-effectiveness of opportunistic osteoporosis screening using artificial-intelligence assisted chest radiographs in Japan. \emph{Osteoporosis and Sarcopenia}. 2025;11(4):127--136. \href{https://doi.org/10.1016/j.afos.2025.10.003}{doi:10.1016/j.afos.2025.10.003}. Table 2, printed p.~131. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC12766595/pdf/}{Final article PDF}.
+\end{thebibliography}
+\end{document}

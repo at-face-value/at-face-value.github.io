@@ -1,0 +1,21 @@
+{
+  "title": "Physiotherapy workload and unit cost in a budget impact model",
+  "outcome": "numerical_discrepancy",
+  "claim": "A pathway budget impact model prices physiotherapy using annual salary and activity.",
+  "reported_result": "The table uses 520 patients for activity described as 10 per day, Monday to Friday.",
+  "reconstruction": "A 52-week application of that schedule gives 2,600 patients and reduces the illustrative per-patient figure from about 202 to 40.",
+  "scope": "The check concerns the salary allocation for early mobilisation in supplementary eTable 8. Outpatient service prices do not enter this calculation.",
+  "implications": "The per-patient cost depends materially on the time denominator.",
+  "limitations": "At 10 reviews per day, 520 reviews would require 52 working days. The staffing allocation and actual volume are unknown. The 52-week illustration does not establish a replacement price.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12913-024-11871-7"
+    }
+  ],
+  "work": "Implementing an enhanced recovery from surgery pathway to reduce hospital length of stay for primary hip or knee arthroplasty: a budget impact analysis. 2024-12-04; BMC Health Services Research 24:1540; VOR + original supplement. Supplement eTable 8, notes on early mobilisation physiotherapist costing; main Scenarios8/11.",
+  "id": "AFV-2026-151",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "author_response": "An author disputed the reporting issue. The annual number of reviews remains unresolved."
+}

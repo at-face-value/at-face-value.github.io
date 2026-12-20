@@ -3,23 +3,127 @@
   "cases": {
     "AFV-2026-001/v2": {
       "kind": "author_response",
-      "summary": "The case records a substantive response received on 14 December 2026. The scientific assessment, report edition and verification materials were carried forward."
+      "summary": "Author response recorded."
     },
     "AFV-2026-088/v2": {
       "kind": "report_revision",
-      "summary": "The check was expanded from deterministic scenario CS5 to CS3 and CS5 in Table 3 of the same NICE supporting document. The revised report is a separate edition."
+      "summary": "Report revised to cover scenarios CS3 and CS5."
     },
     "AFV-2026-054/v2": {
       "kind": "author_response",
-      "summary": "The case records a substantive response received on 17 December 2026. The scientific assessment, report edition and verification materials were carried forward."
+      "summary": "Author response recorded."
     },
     "AFV-2026-079/v2": {
       "kind": "author_response",
-      "summary": "The case records a substantive response received on 17 December 2026. The scientific assessment, report edition and verification materials were carried forward."
+      "summary": "Author response recorded."
     },
     "AFV-2026-073/v2": {
       "kind": "author_response",
-      "summary": "The case records a substantive response received on 17 December 2026. The scientific assessment, report edition and verification materials were carried forward."
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-001/v3": {
+      "kind": "author_response",
+      "summary": "Author position clarified."
+    },
+    "AFV-2026-006/v2": {
+      "kind": "author_response",
+      "summary": "Assessment narrowed to a sensitivity check."
+    },
+    "AFV-2026-009/v2": {
+      "kind": "author_response",
+      "summary": "Published ratio reconciled."
+    },
+    "AFV-2026-011/v2": {
+      "kind": "author_response",
+      "summary": "Response from the responsible team recorded."
+    },
+    "AFV-2026-031/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-039/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-046/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-050/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-054/v3": {
+      "kind": "author_response",
+      "summary": "Author position clarified."
+    },
+    "AFV-2026-056/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-071/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-073/v3": {
+      "kind": "author_response",
+      "summary": "Author position clarified."
+    },
+    "AFV-2026-079/v3": {
+      "kind": "author_response",
+      "summary": "Author position clarified."
+    },
+    "AFV-2026-086/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-087/v2": {
+      "kind": "author_response",
+      "summary": "Sign convention clarified."
+    },
+    "AFV-2026-101/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-137/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-140/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-145/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-146/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-151/v2": {
+      "kind": "author_response",
+      "summary": "Workload calculation clarified."
+    },
+    "AFV-2026-153/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-166/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-199/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-214/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-230/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
     }
   }
 }

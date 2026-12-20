@@ -1,0 +1,8 @@
+Displayed-input ratio: 12601.250000 EUR/QALY
+Ratio range at reported cost/QALY rounding: 12219.090909 to 13008.064516
+Effect at displayed cost and ratio: 1.052955922 QALY
+Cost at displayed effect and ratio: 30636.80 EUR
+Displayed-input cost per QALY differs from displayed ratio by -34.1903%
+MONITOR-HF mortality: printed ICER 21777; rounding range 21497.802 to 21983.146
+No mortality effect: printed ICER 23470; rounding range 22649.254 to 23349.231
+Incremental NMB at EUR 50000 with displayed inputs: 59838.00 EUR

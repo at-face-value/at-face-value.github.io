@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-006}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-006/}
+\begin{document}
+\AFVTitle{A denominator switch in a needle and syringe programme return}
+\AFVAbstract{An Australian evaluation estimates that roughly 11\% of injection-related injury or disease episodes involve hospitalisation, using rates of 0.031 hospitalisations and 0.29 episodes per person-year. It then prices the median episode assuming only 3.1\% involve hospitalisation. The printed A\$912 unit cost reproduces under the second assumption; the report's own rate ratio gives A\$1,965.62 if the definitions align. Holding the public workbook's other supplementary inputs fixed would raise its benefit--cost ratio from 2.33 to about 2.68. This conditional scenario does not change the report's HIV/HCV-only base estimate of 2.02.}
+
+\AFVSection{Original economic calculation}
+Kwon and colleagues' \emph{Return on Investment 3} estimates the 2024 Australian economic return to needle and syringe programmes (NSPs) through HIV and hepatitis C infections averted \cite{kwon}. Appendix 1 explores adding injection-related injury or disease (IRID) outcomes. Its p.~31 cost section gives a hospitalisation incidence of 3.1 per 100 person-years (0.031 per person-year), an overall IRID incidence of 0.29 episodes per person-year, a 2024 hospital cost of A\$14,361, and a non-hospital cost of A\$482 per episode. The appendix first states that approximately 11\% of IRID episodes are hospitalised, explicitly calculating \(0.031/0.29\). The subsequent ``median estimate'' instead assumes 3.1\% hospitalised and reports A\$912 per episode. Figure A1 reports benefit--cost ratios of 2.02 in the base case without IRID and 2.33 when IRID is included.
+
+\AFVSection{Denominator and cost reconstruction}
+The two rates have the same person-year denominator. If they refer to compatible episode definitions and populations, their ratio is a hospital share among episodes:
+\[
+ h=\frac{0.031\ \mathrm{hospitalisations/person\!\cdot\!year}}
+         {0.29\ \mathrm{episodes/person\!\cdot\!year}}
+   =0.1068966.
+\]
+The report's median instead uses 0.031 directly as that share. Both weighting calculations can be reconstructed from its cost inputs.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Episode-cost calculation & Hospital share & Weighted cost (A\$)\\
+\midrule
+Published median assumption & 0.031000 & 912.25 (reported 912)\\
+Share from stated rates & 0.106897 & 1,965.62\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the second row is \(h(14{,}361)+(1-h)(482)\). The two unrounded weighted costs differ by A\$1,053.37 per modelled episode. The difference arises because 3.1 hospitalisations per 100 \emph{person-years} is not 3.1 hospitalisations per 100 \emph{IRID episodes} unless the overall episode rate were one per person-year.
+
+\newpage
+\AFVSection{Conditional supplementary return}
+The available public ROI3 workbook has a cached A\$912 IRID cost input. Under its fixed 2024 IRID quantity, effect and programme-cost inputs, the supplementary calculation reproduces a ratio of 2.326, reported as 2.33. Replacing only that cost with A\$1,965.62 gives 2.684. This is an isolated unit-cost sensitivity, not a rerun of the full epidemiological model. The workbook was inspected without executing macros, and an exact tag tying it to report production was not established. Its HIV/HCV-only ratio of 2.017 (reported 2.02) is unchanged by this IRID unit cost.
+
+Different clinical definitions or populations for the two incidence rates could invalidate their division as a hospital share. That possibility limits the conditional A\$1,965.62 value, although it does not reconcile the report's own explicit 11\% calculation with its later 3.1\% median assumption. The reported uncertainty range and upper IRID cost would also require re-estimation under a consistent denominator. IRID effectiveness is an indirect proxy; neither this arithmetic check nor the workbook scenario identifies a corrected causal return or a change to the primary NSP conclusion.
+
+\begin{thebibliography}{1}
+\bibitem{kwon} Kwon JA, Gray RT, Scott N, et al. \emph{Return on Investment 3: Evaluating the Cost-Effectiveness of Needle and Syringe Programs in Australia 2026}. Kirby Institute, UNSW Sydney; 2026. Appendix 1, p.~31 and Figure A1. \href{https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf}{Report PDF}; public \href{https://github.com/The-Kirby-Institute/NSP-ROI-model}{ROI model repository}.
+\end{thebibliography}
+\end{document}

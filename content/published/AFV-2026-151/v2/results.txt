@@ -1,0 +1,5 @@
+Published count and allocated cost per review: 520, AUD 202.27
+Stated daily throughput over a five-day 52-week year: 2600, AUD 40.45
+Change using exact quotient of the published annual salary: AUD 161.81
+Difference versus the displayed AUD 202 amount: AUD 161.55
+At 10 reviews per day, 520 reviews correspond to 52 working days.

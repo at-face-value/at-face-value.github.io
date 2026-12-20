@@ -1,0 +1,6 @@
+Table_4_printed_row 18146.44
+Table_4_displayed_factor_product 27221.393400
+row_gap 9074.953400
+printed_total_and_SROI 20298.77 1.290859777424483306836248013
+conditional_total_and_SROI 29373.723400 1.867963332273449920508744038
+alternative_80_percent_other_attribution_row 18147.595600

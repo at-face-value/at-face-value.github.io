@@ -1,0 +1,21 @@
+{
+  "title": "A macular oedema sensitivity table reverses the two highest list-price rankings",
+  "outcome": "source_discrepancy",
+  "claim": "The strategies are ranked by net monetary benefit in a list-price analysis.",
+  "reported_result": "A table places subthreshold laser first and bevacizumab second.",
+  "reconstruction": "The displayed means reverse these ranks, with bevacizumab GBP 502 higher. The primary results and historical NICE table agree.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "One table reverses the first and second places in a close comparison.",
+  "limitations": "The check does not change the source study’s main reported ordering or the NICE decision.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1038/s41433-025-04015-6"
+    }
+  ],
+  "work": "Cost-effectiveness of anti-vascular endothelial growth factor and macular laser treatments for people with centre-involving diabetic macular oedema and central retinal thickness of at least 400 micrometres. Final published VOR; 2025-09-19. Table4 p2969 base-case row and footnote; compare Table3 and Results.",
+  "id": "AFV-2026-145",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "author_response": "An author confirmed a typographical error in the ranking in Table 4."
+}

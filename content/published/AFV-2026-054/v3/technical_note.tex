@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-054}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-054/}
+\begin{document}
+\AFVTitle{Four-month rifampicin lies on the screening frontier}
+\AFVAbstract{A 2026 cost-effectiveness analysis of tuberculosis screening among migrants to Japan labels interferon-gamma release assay (IGRA) with four months of rifampicin (4R) ``extendedly dominated'' in Table 1. Reconstructing the frontier from all eleven displayed cost and quality-adjusted life-year (QALY) pairs instead places 4R between current chest X-ray screening and IGRA with three months of weekly isoniazid--rifapentine under direct observation (3HP DOT). The article's Results and Figure 2 already depict this frontier. A second Results value of US\$537 per QALY for 4R versus current screening is incompatible with the displayed arms, which imply US\$858 per QALY. These are reporting inconsistencies within one decision-analysis family; the preferred 3HP DOT strategy at US\$50,000 per QALY is unchanged on the displayed deterministic results.}
+
+\AFVSection{Economic claim and source}
+Kowada evaluated eleven latent-tuberculosis-infection screening strategies for migrants to Japan using a lifetime Markov model from a public healthcare payer perspective \cite{article}. Table 1 presents cost per screened person in US dollars and discounted QALYs. It describes IGRA with 4R as ``Extended dominance (higher ICER than IGRA with 6H)'', next to a US\$371-per-QALY incremental cost-effectiveness ratio (ICER). The Results instead call 4R the next-best option and compare the preferred 3HP DOT strategy with 4R. Figure 2 likewise places 4R on the efficiency frontier. The Results state a US\$537-per-QALY ICER for 4R relative to current pre-entry chest X-ray (CXR) screening.
+
+\begin{center}\small
+\begin{tabular}{lrrl}
+\toprule
+Strategy & Cost (US\$) & QALYs & Table 1 status \\
+\midrule
+Current pre-entry CXR & 124.0 & 25.0742 & Dominant \\
+IGRA with 6H & 147.6 & 25.1009 & Dominant \\
+IGRA with 4R & 148.2 & 25.1024 & Extended dominance \\
+IGRA with 3HP DOT & 200.1 & 25.1042 & Dominant \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Reconstructed efficiency frontier}
+Strong dominance removes strategies with no more QALYs at at least as much cost. Comparing the remaining points on the lower convex cost--QALY envelope gives
+\[
+\boxed{\text{Current pre-entry CXR}\ \longrightarrow\ \text{IGRA 4R}\ \longrightarrow\ \text{IGRA 3HP DOT}.}
+\]
+At the 6H QALY value, the straight line between current CXR and 4R costs
+\[
+124.0+(148.2-124.0)\frac{25.1009-25.0742}{25.1024-25.0742}
+=\text{US\$}146.913.
+\]
+This is US\$0.687 less than 6H's US\$147.6. Even at the displayed rounding limits, 6H costs at least US\$0.501 more than that line. Thus 6H, rather than 4R, is extendedly dominated on the displayed deterministic outcomes. The US\$371 table value is a local adjacent-row 4R-versus-6H ratio; it does not establish the efficient frontier. The calculation uses all eleven Table 1 points, including strategies omitted from the compact table above.
+
+\newpage
+\AFVSection{The 4R incremental ratio}
+The Table 1 arms give current CXR to 4R as
+\[
+\frac{148.2-124.0}{25.1024-25.0742}=\text{US\$}858.16\text{ per QALY},
+\]
+rather than the US\$537 per QALY stated in the Results. Allowing each displayed cost to vary by US\$0.05 and each QALY by 0.00005 gives a conservative ratio interval of US\$851.59--864.77 per QALY; US\$537 is outside it. A different unpublished comparison or model run could have produced that prose figure, but the final article does not identify one. The displayed 4R-to-3HP DOT ratio is US\$28,833 per QALY; undisplayed precision could plausibly reconcile the article's US\$29,182, which is not challenged here.
+
+\AFVSection{Economic significance and limits}
+The 4R label would cause a reader relying on Table 1 alone to discard an efficient intermediate strategy. The prose and Figure 2 already show the correct displayed frontier. At a US\$50,000-per-QALY threshold, 3HP DOT remains the deterministic preferred strategy on these cells; this check does not re-estimate the Markov model, probabilistic analysis or a policy decision. The discrepancy in the 4R label exceeds displayed rounding, as does the prose ICER mismatch. No applicable correction was located in targeted DOI/title searches as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{article} Kowada A. Cost-effectiveness of latent tuberculosis infection screening using interferon-gamma release assays among migrants to Japan: a Markov modelling study incorporating social vulnerability and access barriers. \emph{BMJ Open}. 2026;16:e112006. \href{https://doi.org/10.1136/bmjopen-2025-112006}{doi:10.1136/bmjopen-2025-112006}. Results and Figure 2, p.~4; Table 1, p.~5. \href{https://bmjopen.bmj.com/content/bmjopen/16/5/e112006.full.pdf}{Final publisher PDF}.
+\end{thebibliography}
+\end{document}

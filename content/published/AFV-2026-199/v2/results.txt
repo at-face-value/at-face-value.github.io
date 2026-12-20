@@ -1,0 +1,7 @@
+Stated annuity factor: 12.56110203
+Stated survivor formula: 10.04888162 QALYs
+Formula minus printed total: 0.21888162 QALYs
+Implied utility at the stated term and rate: 0.782575
+Implied horizon at the stated utility and rate: 15.55730 years
+Annuity due: 10.35035 QALYs
+Payments delayed one full year: 9.75620 QALYs

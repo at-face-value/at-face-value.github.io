@@ -1,0 +1,5 @@
+Weight on upper-threshold net benefit: 0.428571
+Minimum count with positive net monetary benefit at EUR 30,000: 889/1000
+Published count at that threshold: 644/1000
+Minimum difference on the 1,000-draw scale: 245 draws
+Minimum percentage-point difference allowing half-unit display rounding: 24.35

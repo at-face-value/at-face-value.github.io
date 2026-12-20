@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-039",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "Fracture counts change sign in a Japanese osteoporosis-screening sensitivity analysis",
+  "work": "Reginster et al., Osteoporosis and Sarcopenia 11(4):127–136 (2025), Table 2 lower-incidence scenario.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 2 reports −0.0029 incremental fractures per woman, or 2.9 prevented per 1,000, under 25% lower fracture incidence.",
+  "reported_result": "The same row prints 0.4314 fractures per screened woman and 0.4285 per unscreened woman.",
+  "reconstruction": "Screening minus no screening is +0.0029 fractures per woman, or 2.9 additional per 1,000 from displayed arms. Four-decimal rounding confines the sign to positive. National and Kure rows reproduce the stated intervention-minus-control convention.",
+  "scope": "The fracture row has an internal sign conflict. It does not establish that screening actually increases fractures; either an arm value or the increment/prevention entries could be misreported.",
+  "implications": "The printed lower-incidence fracture-prevention claim is unsupported by its arm values. The cost and QALY increments and favorable ICER classification are not overturned, and no policy reversal is inferred.",
+  "limitations": "The underlying numeric model output was not available to identify a unique correction. The article is cited but not redistributed.",
+  "sources": [
+    {
+      "label": "Reginster et al., 2025, Table 2, printed p. 131",
+      "url": "https://doi.org/10.1016/j.afos.2025.10.003"
+    },
+    {
+      "label": "Final article PDF at PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12766595/pdf/"
+    }
+  ],
+  "author_response": "A response was received. The correct fracture counts remain unresolved."
+}

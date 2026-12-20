@@ -1,0 +1,21 @@
+{
+  "title": "The hospitalization input in an anemia management economic model",
+  "outcome": "method_discrepancy",
+  "claim": "The economic model transforms a published hospitalisation odds ratio to adjust its cost inputs.",
+  "reported_result": "The transformation treats a converted measure of the association as an independent exposure contrast.",
+  "reconstruction": "With the displayed constants the original odds ratio cancels, giving about 0.6963.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The published transformation cannot retain differences in the source association.",
+  "limitations": "The report does not establish a replacement hospitalisation cost or cost-effectiveness result.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.nature.com/articles/s41746-025-02209-6"
+    }
+  ],
+  "work": "Health-economic evaluation of a novel personalized digital avatar-based anemia management software in hemodialysis patients. 2026-01-03; npj Digital Medicine 9:36; final VOR, not 2025 article-in-press alias. VOR pp6-7 Table2 and Eqs2-5; Chinn2000 p3128 section2.",
+  "id": "AFV-2026-137",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "author_response": "An author agreed that the original odds ratio cancels in the calculation."
+}

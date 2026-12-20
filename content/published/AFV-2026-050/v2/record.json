@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-050",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "Two per-patient cost bases are unbridged in a Chilean prehabilitation appraisal",
+  "work": "Berríos-Arvey et al., Cost Effectiveness and Resource Allocation 24:57 (2026), DOI 10.1186/s12962-026-00745-w, Tables 2–4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 2 reports CLP 435,500 as the cost per patient of the trimodal programme; Table 3 and the abstract use CLP 243,158 per patient and CLP 92.4 million annual cost for 380 treated patients.",
+  "reported_result": "Table 3 reports CLP 109.06 million annual savings and CLP 16.66 million annual net benefit; Table 4 reports CLP 38.383 million five-year NPV.",
+  "reconstruction": "Table 2's 15×18,500 + 6×16,000 + 3×14,000 + 20,000 = CLP 435,500. Table 3's 92.4m/380 = CLP 243,158 rounded, leaving an unexplained CLP 192,342 per-patient gap. Its net benefit 109.06m−92.4m=16.66m reproduces. If the full Table 2 bundle applied to all 380 with savings fixed, annual net would be −CLP 56.43m and flat-flow five-year NPV about −CLP 238.69m, conditionally.",
+  "scope": "The final article presents two incompatible labelled per-patient programme cost bases without an accounting bridge. A narrower incremental hospital budget or different session/overhead scope might explain them. The conditional full-bundle calculation is not a uniquely corrected model output.",
+  "implications": "The unbridged cost basis is material to the paper's financial-viability narrative. The actual incremental hospital cost and financial conclusion remain unresolved; no policy reversal is established.",
+  "limitations": "The final Europe PMC article XML was source-checked; direct publisher PDF delivery was blocked. The linked earlier thesis uses a distinct uptake/cash-flow structure. Source files and thesis are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Berríos-Arvey et al. 2026, final article, Tables 2–4",
+      "url": "https://doi.org/10.1186/s12962-026-00745-w"
+    },
+    {
+      "label": "Europe PMC final full-text XML",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML"
+    }
+  ],
+  "author_response": "An author confirmed the discrepancy between the per-patient costs in Tables 2 and 3."
+}

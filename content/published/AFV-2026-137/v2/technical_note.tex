@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-137}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-137/}
+\begin{document}
+\AFVTitle{The hospitalization input in an anemia management economic model}
+\AFVAbstract{Gandjour et al. scale a published hospitalization odds ratio using an exposure change and a standardized effect derived from that same odds ratio. Substitution shows that the adjusted value is approximately 0.696 regardless of the original odds ratio below one. The source does not establish a replacement estimate. The paper's modelled hospitalization reduction and unit cost imply a gross saving of US\$2,239.38 per patient-year.}
+
+\AFVSection{The calculation in the paper}
+Gandjour et al. report an economic evaluation of anemia management software \cite{paper}. Equations 2--5 convert an aggregate hospitalization odds ratio $R=0.53$ to a standardized change by dividing $\log(R)$ by 1.81. They take the magnitude of that standardized change as the comparison exposure difference, divide a new exposure change of 0.2 by this amount, and raise the starting odds ratio to the resulting power. Table 2 expresses the exposure change in physical units. The paper reports an adjusted odds ratio of approximately 0.70.
+
+\AFVSection{Why the source effect cancels}
+For any $0<R<1$, performing the same calculation without intermediate rounding gives
+\[
+R^{\,0.2/|\log(R)/1.81|}
+=\exp(-0.2\times1.81)
+\approx 0.696.
+\]
+The calculation therefore returns the same answer when the cited odds ratio is replaced by another below one. Chinn's conversion is a conversion from the odds ratio to a standardized outcome effect \cite{chinn}. Identifying that effect with an absolute difference in exposure would require evidence connecting the two scales. Proportional rescaling on the log-odds scale could instead use an independently observed exposure contrast in comparable units, if supported by a suitable statistical model.
+
+\AFVSection{Economic scale}
+The paper reports 0.13 fewer admissions per patient-year and Table 2 lists US\$17,226 per admission. Multiplying gives US\$2,239.38 per patient-year in gross hospitalization savings at those inputs. This identifies one contribution to the economic result. Revising that contribution and the net monetary benefit requires a supported hospitalization effect and access to the model.
+
+\begin{thebibliography}{2}
+\bibitem{paper} Gandjour A, Kendzia D, Ho K, et al. Health-economic evaluation of a novel personalized digital avatar-based anemia management software in hemodialysis patients. \emph{npj Digital Medicine}. 2026;9:36. \href{https://doi.org/10.1038/s41746-025-02209-6}{DOI}.
+\bibitem{chinn} Chinn S. A simple method for converting an odds ratio to effect size for use in meta-analysis. \emph{Statistics in Medicine}. 2000;19:3127--3131, section 2. \href{https://pubmed.ncbi.nlm.nih.gov/11113947/}{PubMed record}.
+\end{thebibliography}
+\end{document}

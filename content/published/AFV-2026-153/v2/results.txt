@@ -1,0 +1,6 @@
+Unilateral: absolute cost difference USD 1,029.68
+  Staged premium relative to concurrent: 51.4444%
+  Concurrent savings relative to staged: 33.9692%
+Bilateral: absolute cost difference USD 1,029.68
+  Staged premium relative to concurrent: 34.8692%
+  Concurrent savings relative to staged: 25.8541%

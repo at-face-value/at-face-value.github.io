@@ -1,0 +1,62 @@
+Faricimab
+  Table 1 sums ['0.9685', '0.9685', '0.9685', '0.9685', '0.9685']
+  Table 1 diagonal-plus-residual ['0.9811', '0.9638', '0.9314', '0.9193', '0.9377']
+  S6 sums ['1.0009', '1.0000', '1.0000', '1.0000', '1.0000']
+  Literal 20-cycle undiscounted QALY upper bound (highest utility, most favorable start-cycle bookkeeping) 2.703703
+Aflibercept
+  Table 1 sums ['0.9685', '0.9685', '0.9685', '0.9685', '0.9685']
+  Table 1 diagonal-plus-residual ['0.9576', '0.9408', '0.9111', '0.9608', '0.9793']
+  S6 sums ['1.0000', '1.0000', '1.0000', '1.0000', '1.0000']
+  Literal 20-cycle undiscounted QALY upper bound (highest utility, most favorable start-cycle bookkeeping) 2.703703
+Initial illustrative S2 split ['0.068750', '0.356500', '0.383417', '0.095667', '0.095667', '0.000000']
+printed
+  Faricimab    stage-20 total 0.557576 VA + death 0.084508 0.198535 0.101218 0.041407 0.023760 0.108148
+  Aflibercept  stage-20 total 0.557576 VA + death 0.053932 0.145019 0.094908 0.096749 0.058819 0.108148
+  discount 0%, reward start: QALY 2.261320 vs 2.197099; delta +0.064221; fixed-cost INMB +15992.11
+  discount 3%, reward start: QALY 2.181645 vs 2.121117; delta +0.060529; fixed-cost INMB +15622.86
+  discount 3%, reward mid: QALY 2.141805 vs 2.078915; delta +0.062890; fixed-cost INMB +15859.03
+  discount 3%, reward end: QALY 2.101965 vs 2.036713; delta +0.065252; fixed-cost INMB +16095.20
+  discount 6%, reward mid: QALY 2.071038 vs 2.011509; delta +0.059528; fixed-cost INMB +15522.84
+remain residual
+  Faricimab    stage-20 total 1.000000 VA + death 0.157930 0.377950 0.195211 0.079667 0.046004 0.143239
+  Aflibercept  stage-20 total 1.000000 VA + death 0.102030 0.277967 0.182879 0.183035 0.110851 0.143239
+  discount 0%, reward start: QALY 3.001436 vs 2.908568; delta +0.092868; fixed-cost INMB +18856.76
+  discount 3%, reward start: QALY 2.876440 vs 2.789368; delta +0.087072; fixed-cost INMB +18277.25
+  discount 3%, reward mid: QALY 2.869126 vs 2.777757; delta +0.091369; fixed-cost INMB +18706.89
+  discount 3%, reward end: QALY 2.861811 vs 2.766146; delta +0.095665; fixed-cost INMB +19136.53
+  discount 6%, reward mid: QALY 2.756691 vs 2.670666; delta +0.086025; fixed-cost INMB +18172.54
+  common starting state QALY differences +0.065154 +0.071567 +0.082508 +0.120021 +0.145950
+conditional survival
+  Faricimab    stage-20 total 1.000000 VA + death 0.161100 0.378475 0.192955 0.078936 0.045296 0.143239
+  Aflibercept  stage-20 total 1.000000 VA + death 0.102813 0.276456 0.180926 0.184436 0.112130 0.143239
+  discount 0%, reward start: QALY 3.003635 vs 2.907907; delta +0.095728; fixed-cost INMB +19142.81
+  discount 3%, reward start: QALY 2.878509 vs 2.788752; delta +0.089757; fixed-cost INMB +18545.71
+  discount 3%, reward mid: QALY 2.871283 vs 2.777103; delta +0.094180; fixed-cost INMB +18987.97
+  discount 3%, reward end: QALY 2.864057 vs 2.765455; delta +0.098602; fixed-cost INMB +19430.23
+  discount 6%, reward mid: QALY 2.758729 vs 2.670055; delta +0.088675; fixed-cost INMB +18437.46
+normalize every entry
+  Faricimab    stage-20 total 1.000000 VA + death 0.160289 0.376569 0.191984 0.078538 0.045067 0.147553
+  Aflibercept  stage-20 total 1.000000 VA + death 0.102295 0.275064 0.180015 0.183507 0.111565 0.147553
+  discount 0%, reward start: QALY 2.996571 vs 2.901150; delta +0.095421; fixed-cost INMB +19112.10
+  discount 3%, reward start: QALY 2.871893 vs 2.782421; delta +0.089473; fixed-cost INMB +18517.27
+  discount 3%, reward mid: QALY 2.864324 vs 2.770451; delta +0.093874; fixed-cost INMB +18957.36
+  discount 3%, reward end: QALY 2.856755 vs 2.758481; delta +0.098274; fixed-cost INMB +19397.45
+  discount 6%, reward mid: QALY 2.752185 vs 2.663795; delta +0.088390; fixed-cost INMB +18408.99
+assign residual to death
+  Faricimab    stage-20 total 1.000000 VA + death 0.084508 0.198535 0.101218 0.041407 0.023760 0.550572
+  Aflibercept  stage-20 total 1.000000 VA + death 0.053932 0.145019 0.094908 0.096749 0.058819 0.550572
+  discount 0%, reward start: QALY 2.261320 vs 2.197099; delta +0.064221; fixed-cost INMB +15992.11
+  discount 3%, reward start: QALY 2.181645 vs 2.121117; delta +0.060529; fixed-cost INMB +15622.86
+  discount 3%, reward mid: QALY 2.141805 vs 2.078915; delta +0.062890; fixed-cost INMB +15859.03
+  discount 3%, reward end: QALY 2.101965 vs 2.036713; delta +0.065252; fixed-cost INMB +16095.20
+  discount 6%, reward mid: QALY 2.071038 vs 2.011509; delta +0.059528; fixed-cost INMB +15522.84
+supplement S6
+  Faricimab    stage-20 total 1.002008 VA + death 0.152988 0.361711 0.186594 0.076161 0.043960 0.180594
+  Aflibercept  stage-20 total 1.000000 VA + death 0.097652 0.265799 0.174809 0.175180 0.106120 0.180439
+  discount 0%, reward start: QALY 2.943300 vs 2.849833; delta +0.093467; fixed-cost INMB +18916.75
+  discount 3%, reward start: QALY 2.821973 vs 2.734322; delta +0.087651; fixed-cost INMB +18335.11
+  discount 3%, reward mid: QALY 2.811878 vs 2.719936; delta +0.091942; fixed-cost INMB +18764.19
+  discount 3%, reward end: QALY 2.801782 vs 2.705549; delta +0.096233; fixed-cost INMB +19193.27
+  discount 6%, reward mid: QALY 2.702832 vs 2.616251; delta +0.086581; fixed-cost INMB +18228.11
+Given the published cost difference, maximum QALY gain for aflibercept at parity: 0.0957
+At the reported incremental NMB, implied incremental QALY: 0.08411

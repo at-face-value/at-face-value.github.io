@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-056",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "Hearing-aid recipient counts differ tenfold from the reported budget",
+  "work": "Sahoo et al., Frontiers in Medical Technology 2026;8:1800134, DOI 10.3389/fmedt.2026.1800134, Methods §2.7, Results §3.4, Tables 1 and 3.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 3 reports 1.49 crore older adults with hearing impairment and 4.7% (70,030) in need of hearing aids, split into 24,510 unilateral and 45,520 bilateral fittings. It reports an INR 1,230 crore three-year budget.",
+  "reported_result": "Per-person three-year costs are INR 12,368/20,368 for unilateral/bilateral fitting. The table reports INR 303/927 crore component costs and INR 410 crore annually.",
+  "reconstruction": "4.7% of 1.49 crore is 700,300 people, ten times the printed need count. The printed fitting counts at stated unit costs imply INR 30.314/92.715 crore, INR 123.029 crore total. A 35%/65% split of 700,300 implies INR 303.146/927.141 crore, matching the printed INR 1,230 crore budget to rounding.",
+  "scope": "The final article's recipient counts, need percentage and budget cells have incompatible population scales. The published budget itself may be model-consistent; the underlying model was not corrected.",
+  "implications": "The inconsistency changes the number of recipients represented by the national three-year funding figure by a factor of ten. It does not establish a changed cost-effectiveness ratio, allocation decision or funding recommendation.",
+  "limitations": "An unstated 10% uptake could explain 70,030 recipients but would imply about INR 123 crore at the stated unit costs. The linked supplement was not byte-verified; no alternate national denominator is specified in accessible article text. Article source is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Sahoo et al. 2026 final article",
+      "url": "https://doi.org/10.3389/fmedt.2026.1800134"
+    },
+    {
+      "label": "Publisher article, Methods §2.7 and Tables 1 and 3",
+      "url": "https://www.frontiersin.org/journals/medical-technology/articles/10.3389/fmedt.2026.1800134/full"
+    }
+  ],
+  "author_response": "An author confirmed a numerical inconsistency in Table 3."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-031",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "A Jinan education appraisal's stated cost is incompatible with its annual inputs and benefit-cost ratio",
+  "work": "Xie et al. (2026), educational resource allocation efficiency and a hypothetical Jinan primary-education cost-benefit illustration.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study specifies annual incremental cost of CNY300, 200 and 150 per student over three years, 10,000 students and a 3% discount rate, but prints present-value cost CNY69,526,831.19 and BCR 6.18.",
+  "reported_result": "Printed present-value benefit is CNY39,272,781.59. The printed cost would imply BCR 0.565, not the reported 6.18.",
+  "reconstruction": "The study's equation (10) gives 10,000 × [300 + 200/1.03 + 150/1.03²] = CNY6,355,641.44. Dividing its printed benefit by this formula-consistent cost gives 6.1792, reproducing 6.18.",
+  "scope": "The cost figure in the Jinan illustration conflicts with the printed formula, annual inputs and BCR. This does not establish that the underlying model used the wrong cost; the BCR supports the formula-consistent value.",
+  "implications": "The two printed interpretations place the illustrative BCR on opposite sides of one, but no actual policy reversal or observed programme return is established.",
+  "limitations": "The cost discrepancy is a reporting error. The hypothetical benefit assumptions and the full supplementary model have not been independently verified.",
+  "sources": [
+    {
+      "label": "Xie et al. 2026, equations (9)–(10) and Jinan paragraph",
+      "url": "https://doi.org/10.1057/s41599-026-06994-7"
+    }
+  ],
+  "author_response": "The authors confirmed the present value of costs calculated from equation (10) and the reporting error in the text."
+}

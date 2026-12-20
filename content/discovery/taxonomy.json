@@ -3179,6 +3179,374 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-001/v3": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "statistical"
+      ]
+    },
+    "AFV-2026-006/v2": {
+      "topic": [
+        "mental",
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-009/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-011/v2": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "unknown"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-031/v2": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-039/v2": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-046/v2": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-050/v2": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-054/v3": {
+      "topic": [
+        "screening",
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-056/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-071/v2": {
+      "topic": [
+        "environment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-073/v3": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-079/v3": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-086/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-087/v2": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-101/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-137/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "model"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-140/v2": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-145/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-146/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-151/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-153/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-166/v2": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-199/v2": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-214/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-230/v2": {
+      "topic": [
+        "social",
+        "mental"
+      ],
+      "evaluation": [
+        "cea"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

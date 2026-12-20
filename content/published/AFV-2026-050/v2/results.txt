@@ -1,0 +1,10 @@
+Table 2 cost per patient (CLP): 435500
+Table 3 cost per patient as printed (CLP): 243158
+Table 3 cost per patient from annual cost (CLP): 243157.895
+Per-patient gap, using printed Table 3 value (CLP): 192342
+Annual saving on 380-patient basis (CLP): 109060000
+Table 3 annual cost and net (CLP): 92400000 16660000
+Table 4 displayed discounted values sum (CLP): 38382700
+Flat-flow NPV on Table 3 basis (CLP): 38380958.58
+Conditional full-bundle annual cost and net (CLP): 165490000 -56430000
+Conditional full-bundle flat-flow NPV (CLP): -238687646.40

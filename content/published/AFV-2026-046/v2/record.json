@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-046",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "title": "A Victorian school dental evaluation gives incompatible five-year budget-impact estimates",
+  "work": "Brooks and Nguyen, Value in Health Regional Issues 2026;56:101614, issue-assigned abstract and publisher-linked Appendix File 2 budget-impact worksheet.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The November 2026 issue-assigned abstract reports AUD$96.9 million additional government spending and financial protection for 121,284 additional children over five years.",
+  "reported_result": "The publisher-linked Appendix File 2 workbook calculates a five-year base-case increment of AUD$30.513852 million and 101,856.549 additional children. Its three disclosed sensitivity scenarios do not give the abstract pair.",
+  "reconstruction": "Re-evaluating workbook inputs and formulas reproduces the base-case AUD$30.514 million/101,857 children, higher-uptake AUD$61.365 million/174,276, upper-cost AUD$65.397 million/101,857 and combined AUD$119.231 million/174,276. The abstract exceeds the base by AUD$66.386 million and about 19,427 children.",
+  "scope": "The finding compares the issue-assigned abstract with the publisher-linked budget-impact workbook. The abstract pair may reflect an unreported scenario or other model version; no unique corrected result or model error follows.",
+  "implications": "The difference materially affects the five-year spending scale used for planning. Every disclosed workbook scenario increases spending, and the separate cost-effectiveness conclusion is not reassessed.",
+  "limitations": "The final-issue main-text Table 4 could not be directly retrieved in this runtime; publisher-indexed text agrees with the workbook but is not treated as a byte-verified final version. Financial protection is a modeled access measure, not observed impact. The third-party workbook is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Brooks and Nguyen 2026 article DOI and publisher page",
+      "url": "https://doi.org/10.1016/j.vhri.2026.101614"
+    },
+    {
+      "label": "Issue-assigned abstract, PubMed PMID 41842877",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41842877/"
+    },
+    {
+      "label": "Publisher Appendix File 2 budget-impact worksheet",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2212109926000282-mmc3.xlsx"
+    }
+  ],
+  "author_response": "A substantive response was received."
+}

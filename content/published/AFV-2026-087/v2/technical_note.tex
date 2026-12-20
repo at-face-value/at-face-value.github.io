@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-087}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-087/}
+
+\begin{document}
+\AFVTitle{The reported worst-case PlGF reagent price in a Catalan screening appraisal}
+\AFVAbstract{Bonacina and colleagues report that a price of EUR~4.31 per placental growth factor reagent would make the test cost-neutral in a comparison of worst-case screening with the reagent against baseline screening without it. The reported net savings are EUR~3,141,681.60 for screening with the test before paying for the reagent and EUR~3,384,782.70 for the comparator. These savings imply a deficit of EUR~243,101.10 at zero reagent price and EUR~485,943.74 at EUR~4.31 per reagent. A separate baseline-to-baseline calculation reproduces the paper's EUR~14.00 reagent threshold. The two thresholds refer to different comparisons.}
+
+\AFVSection{The reported comparison}
+Bonacina and colleagues compare two screening strategies from the Catalan public healthcare perspective for 56,344 pregnancies. The Results threshold paragraph states that the version including placental growth factor (PlGF) has worst-case net savings of EUR~3,141,681.60 when the reagent cost is excluded. It compares that value with EUR~3,384,782.70 for the strategy without PlGF under baseline conditions. The article reports EUR~243,101.10 of headroom, corresponding to EUR~4.31 per reagent. \cite{article}
+
+\AFVSection{Signed savings at the threshold}
+If \(p\) is the price of the reagent actually paid per pregnancy in this scenario, the relative net saving in euros is
+\[
+  (3{,}141{,}681.60-56{,}344p)-3{,}384{,}782.70
+  =-243{,}101.10-56{,}344p.
+\]
+The comparator has higher savings even when \(p=0\). At EUR~4.31 per test the deficit is EUR~485,943.74. The displayed EUR~4.31 follows from the magnitude of the difference with its sign removed. The reported worst-case savings including reagent are EUR~2,079,484.51, consistent with subtracting the cohort's reagent costs at the 20\% higher worst-case reagent price. \cite{article}
+
+\AFVSection{Other comparisons}
+At baseline for both strategies, the version including PlGF gives EUR~3,288,356.26 in net savings. Under a price-only change, recovering its EUR~96,426.44 shortfall requires a reduction of about EUR~1.71 per pregnancy from the EUR~15.71 reagent price. This reproduces the separate baseline threshold of about EUR~14.00. The worst-case comparison against no screening still has positive net savings at EUR~4.31. Cost-neutrality depends on which comparator and scenario are chosen. This result concerns the reported reagent-price calculation. \cite{article}
+
+\begin{thebibliography}{1}
+\bibitem{article} Bonacina E, Armengol-Alsina M, Dalmau M, et al. Cost--benefit analysis of first-trimester pre-eclampsia screening: comparison of multivariable Gaussian algorithm with and without placental growth factor. \emph{Ultrasound in Obstetrics \& Gynecology}. 2026;67:162--167. \href{https://doi.org/10.1002/uog.70155}{doi:10.1002/uog.70155}.
+\end{thebibliography}
+\end{document}

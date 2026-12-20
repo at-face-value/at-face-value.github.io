@@ -1,0 +1,21 @@
+{
+  "title": "Payer cost per child in a parenting programme trial",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation describes the total per-participant programme cost under payer and societal perspectives.",
+  "reported_result": "The article gives EUR 99 for the payer total.",
+  "reconstruction": "The current supplement gives EUR 118 for the fully loaded payer cost and identifies EUR 99 as societal-perspective delivery. The reported incremental payer ratio matches EUR 118.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The narrative figure alters the cost assigned to the payer perspective.",
+  "limitations": "The reproduction uses the published model totals and does not re-estimate the programme outcome.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s10935-026-00963-1"
+    }
+  ],
+  "work": "Multi-country RCT of a Systematically-Optimised, Remotely-Delivered Five-Session Parenting Intervention with Parents of Young Children with Conduct Problems. 2026-11-16 VOR; publisher supplement update2026-11-24; current accessed2026-12-14. Current Cost-Effectiveness Results paragraph versus MOESM4 Table4.",
+  "id": "AFV-2026-230",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "author_response": "An author confirmed the distinction between the fully loaded payer cost and the societal delivery cost."
+}
