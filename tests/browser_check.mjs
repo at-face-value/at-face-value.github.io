@@ -156,7 +156,8 @@ try {
   await go(bookmarked);
   assert.equal(await js("document.getElementById('record-search').value"),"MATES");
   assert.equal(await js("document.getElementById('record-outcome').value"),"methodological_sensitivity");
-  assert.equal((await visibleIds()).length,2);
+  // Substring search also matches "estimates" in the sensitivity records.
+  assert.deepEqual((await visibleIds()).sort(),["AFV-2026-001","AFV-2026-006","AFV-2026-117"]);
   await js("document.getElementById('clear-filters').focus()");
   await cdp("Input.dispatchKeyEvent",{type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32});
   await cdp("Input.dispatchKeyEvent",{type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32});
