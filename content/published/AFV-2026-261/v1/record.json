@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-261",
+  "version": 1,
+  "title": "Cost sensitivity in the Rodrigues Airport appraisal",
+  "work": "World Bank, Rodrigues Airport Project, P180266, 2023 Project Appraisal Document, Annex 2 paragraphs 3, 8 and 10 and Table 2-1.",
+  "release_date": "2026-12-20",
+  "outcome": "source_discrepancy",
+  "claim": "Paragraph 10 discusses whether the project remains economically justified under separate downside shocks.",
+  "reported_result": "The prose says a 20% cost increase or a 20% benefits reduction makes the project economically unjustified.",
+  "reconstruction": "The table reports a 7.21% return and USD 31,622,231 NPV for the cost increase, against a 6% discount benchmark. The benefit-only NPV is negative USD 15,132,796. The two isolated NPVs less the base USD 75,331,272 give negative USD 58,841,837, exactly matching the joint shock.",
+  "scope": "Displayed one-way and combined sensitivity results in the 2023 appraisal.",
+  "implications": "The cost-only table result clears the published benchmark. The other two downside results do not. Reading the prose as referring to the combined case reconciles its adverse direction.",
+  "limitations": "The appraisal model and its forecasts were not rerun. The check concerns the table and narrative of this source version.",
+  "sources": [
+    {
+      "url": "https://documents1.worldbank.org/curated/en/099091223121522595/pdf/BOSIB042f9ad630750bffc0dabab61ff0df.pdf",
+      "label": "World Bank appraisal, Annex 2 and Table 2-1"
+    }
+  ]
+}

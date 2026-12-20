@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-258",
+  "version": 1,
+  "title": "A present value in the US liquid-immersed transformer standard",
+  "work": "Energy conservation standards for distribution transformers, final rule, 89 FR 29834, 22 April 2024. Tables I.5, V.54 and V.55 and the trial standard level 3 decision discussion.",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The rule reports the 3% social net present value for the adopted liquid-immersed transformer trial standard level 3.",
+  "reported_result": "Table V.55 and the decision discussion give USD 9.97 billion. Tables I.5 and V.54 give USD 8.97 billion.",
+  "reconstruction": "USD 11.63 billion in total benefits less USD 2.66 billion in product costs gives USD 8.97 billion on the displayed 3% basis. At the displayed 7% basis the compatible components net to USD 3.52 billion.",
+  "scope": "Liquid-immersed units shipped in 2029–2058, adopted trial standard level 3 and the rule's published discount conventions.",
+  "implications": "The difference is USD 1.00 billion at the stated precision. Both figures are positive, and the rule describes consumer net present value as its primary economic criterion.",
+  "limitations": "The 2025 correction notice addresses regulatory text in the transformer definitions. The audit checks displayed totals and does not independently rerun the underlying model.",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-22/pdf/2024-07480.pdf",
+      "label": "Federal Register final rule and economic tables"
+    },
+    {
+      "url": "https://www.federalregister.gov/d/2025-00987",
+      "label": "Federal Register correction notice, distribution transformers section"
+    }
+  ]
+}

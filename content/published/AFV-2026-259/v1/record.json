@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-259",
+  "version": 1,
+  "title": "Cost per additional premises in the UK broadband evaluation",
+  "work": "Ipsos, Superfast Broadband Programme evaluation, final Synthesis Report, Table 5.2 and accompanying prose.",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The report gives a lower net cost per additional premises passed after clawback.",
+  "reported_result": "Table 5.2 prints GBP 12,255 at the low end. The adjacent prose gives GBP 1,225 to 1,276.",
+  "reconstruction": "Dividing GBP 236.0 million and GBP 245.8 million by 192,700 additional premises gives GBP 1,224.70 and GBP 1,275.56.",
+  "scope": "Net programme cost after clawback on the incremental coverage denominator in Table 5.2.",
+  "implications": "The tenfold difference is localized to the low-end table cell. The surrounding account and the upper endpoint support the scale in the prose.",
+  "limitations": "This check uses the published coverage and two clawback estimates. It does not re-estimate coverage, spending or programme returns.",
+  "sources": [
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/67ceed9b54faabbadf916088/SF_Synthesis_Report_final.pdf",
+      "label": "Final synthesis report, Table 5.2 and adjacent text"
+    }
+  ]
+}
