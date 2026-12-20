@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-282",
+  "version": 1,
+  "title": "Break-even benefit in the UK deferred-payment credit consultation",
+  "work": "Financial Conduct Authority. Deferred-payment credit consultation, paragraph 297 and Table 9.",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "Consultation paragraph 297 supplies the figures. Table 9 gives the ten-year quantified benefits of GBP2,412 million and costs of GBP2,743 million. The final policy statement preserves those table totals .",
+  "reported_result": "The FCA consultation gives a GBP331 million quantified net cost and 10.9 million consumers, and quotes a break-even benefit of GBP30.65 per consumer. The displayed operands yield GBP30.37.",
+  "reconstruction": "Dividing GBP331 million by 10.9 million gives GBP30.37. With both printed values rounded at their displayed precision the upper compatible result is GBP30.55. A GBP30.65 result at the stated deficit implies about 10.80 million consumers.",
+  "scope": "Financial Conduct Authority. Deferred-payment credit consultation, paragraph 297 and Table 9.",
+  "implications": "A narrow reporting discrepancy in the consultation break-even amount. No revision to the final quantified balance.",
+  "limitations": "A slightly different unreported consumer perimeter could reconcile the figure. This discrepancy is in the consultation's allocation of the quantified gap and does not establish whether unquantified benefits close it.",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/publication/consultation/cp25-23.pdf",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

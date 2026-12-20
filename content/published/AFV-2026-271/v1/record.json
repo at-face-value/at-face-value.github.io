@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-271",
+  "version": 1,
+  "title": "Electricity basis for a Bulgarian lighting retrofit",
+  "work": "Energy-efficient light-emitting diode retrofit and advanced control in municipal street lighting: A case study from Bulgaria (DOI 10.36922/ajwep025310242)",
+  "release_date": "2026-12-20",
+  "outcome": "conditional_incompatibility",
+  "claim": "Tables 7–9 and Equation XI report grid emissions intensity, primary energy conversion, final electricity savings and monetary cost. Equation XI names final electricity as the input .",
+  "reported_result": "Final energy savings of 549,082 kWh per year at the study's 819 g/kWh imply 449.70 tonnes of carbon dioxide. The reported 1,349 tonnes agree with a calculation using three times the final energy.",
+  "reconstruction": "Multiplying 549,082 by 819 and dividing by one million gives 449.698 tonnes. Using the primary energy factor of three as an extra multiplier gives 1,349.094 tonnes. Dividing the published investment of BGN680,015 by these alternatives gives about BGN1,512 and BGN504 per annual tonne respectively.",
+  "scope": "Municipal street lighting retrofit in Bulgaria. Asian Journal of Water, Environment and Pollution. 2025;22(6).",
+  "implications": "Electricity final-basis calculation reduces modeled emission savings by about two-thirds if the stated factor applies. Payback is independent of the carbon metric.",
+  "limitations": "An explicitly primary-energy convention could explain the reported values. The paper supplies no compatible explanation of how the Table 7 emissions factor relates to that basis. The electricity-cost payback reproduces separately. A correction to the emissions convention has not been determined.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.36922/ajwep025310242",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://doi.org/10.36922/AJWEP025310242",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

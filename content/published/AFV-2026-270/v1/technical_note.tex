@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-270}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-270/}
+\begin{document}
+\AFVTitle{Prevalence scale and cost proportions in Brazilian fortification estimates}
+\AFVAbstract{The economic evaluation labels baseline prevalence as a percentage. Its underlying primary study explicitly reports the equivalent values per thousand births.}
+\AFVSection{Original claim and source}
+The evaluation's Table 4 gives 0.21 and a baseline case count of 6,123 using 29,157,184 live births. Santos and colleagues name cases per thousand births in their primary epidemiological table cite{audited}.
+\AFVSection{Independent reconstruction}
+The cited unit yields $29157184\times0.21/1000 = 6123.01$. The literal printed heading would imply 61,230.09. The live-birth spina bifida savings match 23.1 percent of reported costs rather than the displayed 23.6 percent.
+\AFVSection{Economic interpretation and limits}
+The count agrees with the source rate. Correcting the heading does not scale down the counts or the computed savings. The modeled program attribution and the costing basis remain separate questions.
+\begin{thebibliography}{1}
+\bibitem{audited} Prevented cases and economic burden of neural tube defects after folic acid fortification of flour in Brazil. PLOS ONE Table 4. \url{https://europepmc.org/articles/PMC9946232?pdf=render}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-272",
+  "version": 1,
+  "title": "Replicate-level bounds in a Bangladesh cage aquaculture comparison",
+  "work": "Comparative growth performance and economic viability of three catfish species in cage culture in the Gurukchi River of Bangladesh: a feasibility study (DOI 10.1007/s44338-025-00116-4)",
+  "release_date": "2026-12-20",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table 3 compares three cage-based fish culture treatments and gives revenue, expenditure and benefit–cost ratios for three replicates . The check concerns the economic accounting identity only.",
+  "reported_result": "The displayed treatment-three mean revenue and cost imply a 1.3177 cost-weighted benefit–cost ratio. The reported mean of 1.20 and standard deviation of 0.06 across three replicates would cap every individual ratio below 1.297 even after accommodating display rounding.",
+  "reconstruction": "For the third treatment, dividing BDT45,415.88 by BDT34,466.67 gives 1.317675. With three observations, the maximum deviation above the mean is at most the population standard deviation times the square root of two. This follows because the other two deviations must sum to the negative of the largest deviation. Taking generous rounding bounds gives a maximum near 1.296924. A ratio of summed revenues to summed positive costs cannot exceed every individual revenue-to-cost ratio.",
+  "scope": "Kunda M et al. Comparative growth performance and economic viability of three catfish species in cage culture in the Gurukchi River of Bangladesh: a feasibility study. Discover Animals. 2025;2:73.",
+  "implications": "reported aggregate and replicate summaries cannot share the stated scope",
+  "limitations": "A ratio of means and arithmetic mean of ratios can differ ordinarily. The bound applies only to the same positive cost and revenue pairs and scope. A distinct expense definition, cohort or weighting in the reported summaries could explain the findings. Without replicate data no unique correction follows. Both reported ratio choices leave treatment three ahead of the other two displayed means.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1007/s44338-025-00116-4",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

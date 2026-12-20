@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-275}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-275/}
+\begin{document}
+\AFVTitle{Reported QALYs in a Chilean anticoagulant evaluation}
+\AFVAbstract{The abstract quotes 8.53 quality-adjusted life-years for dabigatran. The publisher's base-case Table 3 gives 8.41, against 7.99 for acenocoumarol.}
+\AFVSection{Original claim and source}
+The comparison uses the publisher's detailed base-case Table 3, which prints discounted incremental costs of USD4,669, incremental QALYs of 0.42 and a ratio of USD11,042.22 per QALY \cite{audited}.
+\AFVSection{Independent reconstruction}
+USD4,669 divided by USD11,042.22 implies 0.42283 QALYs. Both this result and the reported incremental QALYs support the table's displayed levels. The abstract's 8.53 would instead imply 0.54 QALYs holding the table comparator fixed.
+\AFVSection{Economic interpretation and limits}
+The article includes a separate scenario involving a reversal agent, which might explain a displaced QALY value. The exact alternate scenario has not been identified. With the unchanged comparator and costs this difference does not flip the threshold sign.
+\begin{thebibliography}{1}
+\bibitem{audited} Chilean economic evaluation of oral anticoagulants. Publisher Table 3. \url{https://link.springer.com/article/10.1186/s12962-025-00642-8/tables/3}
+\end{thebibliography}
+\end{document}

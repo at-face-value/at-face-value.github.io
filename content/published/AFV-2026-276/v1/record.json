@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-276",
+  "version": 1,
+  "title": "Gross and net savings in a Croatian retinal screening model",
+  "work": "Proliferative Diabetic Retinopathy in Young-Onset Type 1 Diabetes in Croatia: Risk Factors and a Predictive Economic Model for National Screening (DOI 10.3390/medicina61122168)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 3 models 3,000, 6,000 or 9,000 people screened in a hypothetical Croatian cohort with young-onset type 1 diabetes . Section 2.1 gives €7,207.45 as the annual treatment cost per case. Table 3 gives standalone screening costs.",
+  "reported_result": "An economic model for diabetic retinal screening reports net annual savings of about €14.22 million at 60% modeled uptake. The amount equals the number of prevented cases multiplied by treatment cost. Subtracting the screening costs shown in the same table gives about €13.76 million. All three annual scenarios remain positive conditional on the authors' other assumptions.",
+  "reconstruction": "The middle scenario values 1,973 cases prevented. Multiplying by €7,207.45 produces €14,220,298.85, exactly the reported value. The listed screening cost is €461,220, so this arithmetic yields a net €13,759,078.85. Gross avoided treatment cost similarly reproduces both other annual scenarios within €0.09. The printed footnote instead multiplies cases by two separate prices and has monetary units squared.",
+  "scope": "Borjan et al. Proliferative Diabetic Retinopathy in Young-Onset Type 1 Diabetes in Croatia: Risk Factors and a Predictive Economic Model for National Screening. Medicina. 2025;61:2168.",
+  "implications": "The modeled annual savings remain positive on the reconstructed scope and on the illustrated cost of additional visits.",
+  "limitations": "The reconstruction uses the stated cost basis and holds the estimated prevented cases fixed. If the four annual visits mentioned in the methods each incur the full stated screening cost, the middle result would instead be €12.38 million. The model uses an assumed prevention effect from observational evidence. The arithmetic corrects the gross-to-net bridge and does not establish actual realised savings.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3390/medicina61122168",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Shanghai savings per blindness-free year forgone, and imputed divisor | 2655.876568246767393282329271 | 3246.601831290950461934917893
+Shanghai savings per QALY forgone, and implied unrounded QALYs | 15216.85937442637394911707478 | 544.7763975196096986520303661
+Shanghai incremental NMB at published threshold | -4022187.35

@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-300}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-300/}
+\begin{document}
+\AFVTitle{Incremental results in a Swedish alcohol-treatment model}
+\AFVAbstract{The base-case table reports 3.434 and 3.494 QALYs per patient, with 60 in the incremental cell. The underlying mean difference is 0.060 QALYs, as used in the paper's sensitivity table.}
+\AFVSection{Original claim and source}
+The publisher's Table 7 contains both arm means and incremental costs and outcomes. The societal and healthcare perspectives are separate output rows \cite{audited}.
+\AFVSection{Independent reconstruction}
+Reported healthcare totals give USD3,981.98 minus USD4,100.16, or $-118.18$. The printed incremental cell gives USD$-114.10$, compatible with adding two displayed incremental components, while the MET component means similarly do not add to the displayed arm total.
+\AFVSection{Economic interpretation and limits}
+An unlabelled milli-QALY convention could explain the utility cell. Different weighting or aggregation could explain the cost differences; a common paired mean alone cannot do so under the same sample and weights. The modeled point outcome remains cost-saving with incremental QALYs.
+\begin{thebibliography}{1}
+\bibitem{audited} Swedish behavioral self-control training model. Table 7. \url{https://link.springer.com/article/10.1186/s12962-025-00633-9/tables/7}
+\end{thebibliography}
+\end{document}

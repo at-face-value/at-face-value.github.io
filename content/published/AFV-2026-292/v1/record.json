@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-292",
+  "version": 1,
+  "title": "Cohort denominators in post-treatment migraine cost balances",
+  "work": "Early and annual projected savings from anti-CGRP monoclonal antibodies in migraine prevention: a cost-benefit analysis in the working-age population (DOI 10.1186/s10194-024-01727-0)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "Publisher Table 3 gives the baseline-to-three-month M0–M3 paid and work-cost data. Supplementary Table 3 separately describes the additional comparison through month six for people with all three observations .",
+  "reported_result": "The published three-month EUR159.80 balance reproduces for 148 employed patients. The six-month supplement reports an extra EUR154.90 per patient for 83 continuing participants. The published EUR314.70 combines averages for these different cohorts.",
+  "reconstruction": "The six signed main components sum to EUR159.80 and EUR23,650.40 for 148. The selected later components in the supplement give EUR74.70 direct and about EUR80.20 indirect per participant, or EUR154.90 and EUR12,856.70 for 83. Summing EUR154.90 and the full-sample EUR159.80 yields exactly EUR314.70; using the prose claim of EUR159.90 additional saving does not.",
+  "scope": "Lázaro C, Caronna E et al. Early and annual projected savings from anti-CGRP monoclonal antibodies in migraine prevention: a cost-benefit analysis in the working-age population. Journal of Headache and Pain. 2024;25.",
+  "implications": "incompatible cohort denominators; annual saving remains a projection",
+  "limitations": "The incremental later result is supported for the study's own 83-person subset. To report a six-month total for that subset requires the same people's baseline-to-first-quarter balance, not the mean of the complete first-quarter cohort. The EUR639.20 annual estimate is an extrapolation of the first-quarter value. This note does not infer payer savings or causal changes in employment.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s10194-024-01727-0",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

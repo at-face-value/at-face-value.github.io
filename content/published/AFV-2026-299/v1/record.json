@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-299",
+  "version": 1,
+  "title": "Standard errors in a Spanish apprenticeship evaluation",
+  "work": "The Apprenticeship Contract: An Evaluation (DOI 10.7866/hpe-rpe.19.4.1)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The printed Tables 5 and 6 give treatment effects and standard errors from matched comparisons of training and other contracts . The primary-education wage row and the longer-duration permanent-contract row were verified from the rendered publisher pages.",
+  "reported_result": "Two published standard errors disagree with their corresponding significance marks in a Spanish apprenticeship evaluation. Plausible transcription hypotheses leave the intended inference uncertain.",
+  "reconstruction": "Table 5 prints an effect of EUR-150.0, a standard error of 847.2 and three stars, implying a conventional two-sided normal check of p=0.859. An illustrative SE of 47.2 gives p=0.00148. Table 6 prints 0.110 and 0.010 with one star, while their literal quotient is 11 and the report describes 10% significance. An SE of 0.100 gives p=0.271.",
+  "scope": "Cueto Iglesias B, Lopez Rodriguez F. The Apprenticeship Contract: An Evaluation. Hacienda Publica Espanola. Tables 5–6.",
+  "implications": "Intended inferential thresholds are unresolved. No policy conclusion is assigned.",
+  "limitations": "The printed cells support a reporting discrepancy. Neither alternative digit reading is verified. A different inference procedure could affect the interpretation; the notes supply no matching basis for these differences. The standard errors and permanent-contract significance remain open pending the original output.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.7866/hpe-rpe.19.4.1",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Tunisia leader EWUE reconstructed and reported {'wheat': (0.9982758620689656, 1.0), 'onion': (1.5690140845070422, 1.57), 'oat': (0.8980555555555556, 0.96), 'maize': (0.41782437745740497, 0.42), 'pistachio': (5.575, 4.31), 'olive': (0.5593333333333333, 0.56), 'almond': (0.9832432432432432, 0.98)}
+Pistachio leader and oat implied water 2845.7076566125293 3367.7083333333335
+Pistachio reported vs reconstructed leader-average contrast using aggregate water 0.14323607427055696 0.47251228501228515

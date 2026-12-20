@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-291",
+  "version": 1,
+  "title": "Pupil denominator in an English maths programme evaluation",
+  "work": "Education Endowment Foundation, Maths-for-Life Evaluation Report, Table 41.",
+  "release_date": "2026-12-20",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table 41 gives item costs per setting and per student-year. The footnote specifies 42 students per year, the mean among settings providing data .",
+  "reported_result": "The reported three-year setting cost gives GBP31.29 per student-year on the denominator stated in the report. The published GBP33.63 is the sum of component ratios that are incompatible with a common denominator of 42 students per year.",
+  "reconstruction": "The line totals give GBP3,942.67 across three years. Dividing by 126 student-years yields GBP31.29. Dividing the line total by GBP33.63 and by three yields about 39.08 students per year. The published components in the unit cost column add directly to GBP33.63.",
+  "scope": "Education Endowment Foundation, Maths-for-Life Evaluation Report, Table 41.",
+  "implications": "The two interpretations change reported unit cost. No independent programme decision reversal shown.",
+  "limitations": "Site-level or item-specific weighting could produce the component averages. The stated footnote does not explain such weighting. A reconciled per-student cost requires the site denominators and their aggregation, and the point difference does not establish any decision reversal.",
+  "sources": [
+    {
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/maths-for-life_evaluation-report_v.2.0.0.pdf?v=1797536263",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

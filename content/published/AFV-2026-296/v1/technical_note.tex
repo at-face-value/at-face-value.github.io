@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-296}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-296/}
+\begin{document}
+\AFVTitle{Symptom subgroup attribution in a Spanish minor ailment trial}
+\AFVAbstract{The trial abstract gives an incremental cost-utility ratio of \texteuro24,733 per QALY and a 47.4\% probability for symptom consultations. These values match the pooled complete-case analysis. Table 3 instead gives \texteuro42,322 or \texteuro48,126 per QALY for the symptom subgroup. Both are above the stated \texteuro25,000 threshold.}
+\AFVSection{Original claim and source}
+A 10-day cluster-randomised economic evaluation compared the minor ailment service with usual pharmacy care in Spain. The abstract, Table 3 and the cost-utility results describe alternative population and missing-data scenarios \cite{audited}.
+\AFVSection{Independent reconstruction}
+The pooled complete-case row pairs \texteuro24,733 per QALY with 47.40\% at \texteuro25,000 per QALY. The symptom presentation rows give \texteuro42,322 and 23.92\% after imputation and \texteuro48,126 and 17.39\% with complete cases. The direct product request analysis gives \texteuro523 per QALY and 97.32\% for imputation, and dominance with 93.69\% for complete cases. The text later links dominance to the imputed probability, whereas the abstract correctly gives 93.69\%.
+\AFVSection{Economic interpretation and limits}
+The subgroup result crosses the stated threshold relative to the abstract figure. Neither switching between missing-data analyses nor rounded QALY display explains copying the pooled pair. The reported adjusted cost differences and ICURs imply subgroup QALY increments of about 0.000216 and 0.000217, both consistent with the rounded 0.0002. The analysis does not rerun the patient-level bootstrap or alter the pooled result.
+\begin{thebibliography}{1}
+\bibitem{audited} Amador-Fern\'andez et al. A cost utility analysis alongside a cluster-randomised trial evaluating a minor ailment service compared to usual care in community pharmacy. \emph{BMC Health Services Research}. 2021;21:1253. \url{https://doi.org/10.1186/s12913-021-07188-4}
+\end{thebibliography}
+\end{document}

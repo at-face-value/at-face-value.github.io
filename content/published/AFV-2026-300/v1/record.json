@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-300",
+  "version": 1,
+  "title": "Incremental results in a Swedish alcohol-treatment model",
+  "work": "A cost-effectiveness analysis of two psychological treatments for controlled drinking in individuals with alcohol use disorder (DOI 10.1186/s12962-025-00633-9)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "The publisher's Table 7 contains both arm means and incremental costs and outcomes. The societal and healthcare perspectives are separate output rows .",
+  "reported_result": "The base-case table reports 3.434 and 3.494 QALYs per patient, with 60 in the incremental cell. The underlying mean difference is 0.060 QALYs, as used in the paper's sensitivity table.",
+  "reconstruction": "Reported healthcare totals give USD3,981.98 minus USD4,100.16, or -118.18. The printed incremental cell gives USD-114.10, compatible with adding two displayed incremental components, while the MET component means similarly do not add to the displayed arm total.",
+  "scope": "Swedish behavioral self-control training model. Table 7.",
+  "implications": "The published scales and accounting scope need clarification. The point comparison direction is preserved.",
+  "limitations": "An unlabelled milli-QALY convention could explain the utility cell. Different weighting or aggregation could explain the cost differences; a common paired mean alone cannot do so under the same sample and weights. The modeled point outcome remains cost-saving with incremental QALYs.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s12962-025-00633-9",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12962-025-00633-9/tables/7",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-265",
+  "version": 1,
+  "title": "Provider-only costs of conservative kidney care in Nigeria",
+  "work": "Cost-benefit analysis of haemodialysis in patients with end-stage kidney disease in Abuja, Nigeria (DOI 10.1186/s13561-024-00529-z)",
+  "release_date": "2026-12-20",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table 1 prints USD1,898.99 in annual provider costs. Table 3's provider-only scenario prints USD2,877.64 and USD2,343.68 willingness to pay .",
+  "reported_result": "Two publisher tables give different annual provider costs for comprehensive conservative care. At the same reported willingness to pay the alternatives place the provider-only benefit-cost ratio on different sides of one.",
+  "reconstruction": "The corresponding scoped ratios are 2343.68/1898.99=1.234 and 2343.68/2877.64=0.814. The larger provider amount leaves USD663.23 as patient cost from the USD3,540.87 total, while Table 1's division leaves USD1,641.88.",
+  "scope": "Nigerian economic evaluation of dialysis and conservative care. Tables 1 and 3.",
+  "implications": "Provider-perspective BCR crosses one conditionally. This does not establish the intended model inputs or a clinical decision.",
+  "limitations": "Different case weights, definitions or annual service rates could produce both numbers. The tables do not show the reconciliation. The all-cost calculation remains below one for conservative care on the reported base case.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s13561-024-00529-z",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-284",
+  "version": 1,
+  "title": "Life-cycle cost units in a Greek heat-pump analysis",
+  "work": "Feasibility Analysis of Industrial High-Temperature Heat Pumps in Greece (DOI 10.3390/app15095171)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "The focused case uses a 75 degree Celsius waste-heat inlet and 150 degree Celsius process temperature. Table 3 and Equation 18 set the annual utilization, lifetime and formula; Tables A2 and A3 print the underlying cost and levelized result .",
+  "reported_result": "A configured Greek high-temperature heat pump has a reported levelized cost of EUR0.0603 per kWh. This result is independently reproduced when the life-cycle cost input is EUR3.960 million. The life-cycle-cost table labels its corresponding entry EUR/kWh.",
+  "reconstruction": "At 300 kW, 8,760 hours per year and 25 years, total output is 65.7 million kWh. Dividing EUR3.960 million by that total gives EUR0.060274/kWh. The displayed Equation 18 uses undiscounted output. Applying the stated 3% rate to output as a separate sensitivity gives EUR0.08654/kWh.",
+  "scope": "Feasibility Analysis of Industrial High-Temperature Heat Pumps in Greece. Applied Sciences. 2025;15:5171.",
+  "implications": "Focal displayed levelized cost reproduces with million euros as the numerator. The output discount sensitivity is a separate definition.",
+  "limitations": "The calculation reconciles the focal cost under the published formula and makes the needed unit of the cost input explicit. It does not resolve details of the other heat-pump configurations or select a preferred discounting convention.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3390/app15095171",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

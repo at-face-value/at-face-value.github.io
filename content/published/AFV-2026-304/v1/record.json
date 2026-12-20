@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-304",
+  "version": 1,
+  "title": "Total and incremental costs in a Welsh myopia evaluation",
+  "work": "Cost-effectiveness of myopia-control spectacles and contact lenses for children and adolescents in Wales (DOI 10.1186/s12962-025-00632-w)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 2 gives the total and incremental costs and effects for both interventions, with GBP1,718 as the common single-vision comparator .",
+  "reported_result": "The abstract calls GBP3,732 and GBP4,040 additional costs for two childhood myopia interventions. The primary table identifies those as total costs. The corresponding incremental costs against single-vision correction are GBP2,014 and GBP2,322.",
+  "reconstruction": "The abstract's orthokeratology total of GBP3,732 divided by its displayed 0.50 QALYs gives GBP7,464, while the source ratio is GBP3,995. The table's GBP2,014 incremental cost implies 0.50413 QALYs on that source ratio, consistent with the printed outcome precision. The parallel comparison yields an implied 0.27752 QALYs from GBP2,322 and the published GBP8,367.",
+  "scope": "Cost-effectiveness of optical interventions for myopia in Wales. Publisher Table 2.",
+  "implications": "The abstract overstates incremental costs by the common lens comparator cost. The table's base-case point decision is reproduced.",
+  "limitations": "A distinct abstract scenario would require both quoted amounts to coincide with base-case total costs, while retaining the base-case ratios. Table 2 supports a reporting difference. Both interpretations keep the individual point ratios below GBP20,000 per QALY and no modeled strategy ordering change is established.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s12962-025-00632-w",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12962-025-00632-w/tables/2",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

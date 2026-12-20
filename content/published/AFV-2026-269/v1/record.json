@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-269",
+  "version": 1,
+  "title": "Hospital cost direction in an Australian caseload midwifery model",
+  "work": "Continuity of care by a primary midwife (caseload midwifery): a cost analysis using results from the COSMOS randomised controlled trial (DOI 10.1136/gocm-2024-000008)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 3 reports AUD12,363 for caseload and AUD12,323 for standard care. Table 4 gives a separate public funder perspective and Table 5 extrapolates both effects citeaudited.",
+  "reported_result": "The hospital cost table gives higher expenditure per enrolled woman for caseload midwifery and prints a negative difference in the same row.",
+  "reconstruction": "The displayed hospital cost means differ by AUD40 higher for caseload, compatible with a magnitude of 41 if the inputs were rounded. The source's hospital cost difference column says minus AUD41. The payer cost is AUD1,307 lower and the modeled 2023 hospital differential is AUD4.17 million higher.",
+  "scope": "Callander et al. Gynecology and Obstetrics Clinical Medicine, 2024. Tables 3–5.",
+  "implications": "Corrects the sign on one hospital-accounting row while preserving the separate national public-payer and hospital estimates.",
+  "limitations": "The national model uses the sign supported by the arm means. The conflicting row does not change reported national budget direction or establish a statistically significant difference in hospital costs.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1136/gocm-2024-000008",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://opus.lib.uts.edu.au/bitstream/10453/181074/2/e000008.full.pdf",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

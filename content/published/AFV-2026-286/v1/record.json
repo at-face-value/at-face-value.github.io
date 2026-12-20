@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-286",
+  "version": 1,
+  "title": "Payer cost direction in a Korean three-year back pain appraisal",
+  "work": "Model-based economic evaluation of pharmacopuncture for chronic low back pain: a 3-year Markov analysis (DOI 10.3389/fpubh.2025.1710425)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The healthcare system perspective in the published three-year Markov model defines the difference as pharmacopuncture minus physiotherapy. Table 3 provides both payer cost totals and the direction of the outcome citeaudited.",
+  "reported_result": "The Results describes an incremental cost of USD80.19. The displayed intervention and comparator totals imply a saving of USD80.19. Table 3 applies the supported sign.",
+  "reconstruction": "Subtracting USD1,384.52 from USD1,304.33 gives a payer cost reduction of USD80.19. Dividing by the displayed 0.07 additional QALYs gives approximately minus USD1,145.57 per QALY, consistent with the original table.",
+  "scope": "Published Korean three-year chronic low back pain model, PMC12850513. Results, Table 3.",
+  "implications": "The payer saving direction clarifies the sentence. The reported model decision remains unchanged.",
+  "limitations": "The prose immediately says the intervention is less costly and gives a negative ICER. It may use the magnitude without specifying that it is a saving. The supported change is to the sentence's labeling. The model's existing dominance conclusion retains the direction supported by the table. The separately published trial estimates a different time horizon.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3389/fpubh.2025.1710425",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12850513/",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-270",
+  "version": 1,
+  "title": "Prevalence scale and cost proportions in Brazilian fortification estimates",
+  "work": "Prevented cases of neural tube defects and cost savings after folic acid fortification of flour in Brazil (DOI 10.1371/journal.pone.0281077)",
+  "release_date": "2026-12-20",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation's Table 4 gives 0.21 and a baseline case count of 6,123 using 29,157,184 live births. Santos and colleagues name cases per thousand births in their primary epidemiological table citeaudited.",
+  "reported_result": "The economic evaluation labels baseline prevalence as a percentage. Its underlying primary study explicitly reports the equivalent values per thousand births.",
+  "reconstruction": "The cited unit yields 29157184×0.21/1000 = 6123.01. The literal printed heading would imply 61,230.09. The live-birth spina bifida savings match 23.1 percent of reported costs rather than the displayed 23.6 percent.",
+  "scope": "Prevented cases and economic burden of neural tube defects after folic acid fortification of flour in Brazil. PLOS ONE Table 4.",
+  "implications": "Supports a prevalence unit correction and a separate change-column correction. Published case and cost estimates reconcile under the cited source inputs.",
+  "limitations": "The count agrees with the source rate. Correcting the heading does not scale down the counts or the computed savings. The modeled program attribution and the costing basis remain separate questions.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0281077",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://europepmc.org/articles/PMC9946232?pdf=render",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

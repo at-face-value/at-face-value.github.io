@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-263",
+  "version": 1,
+  "title": "Seven-year viability of a Nakuru produce cold store",
+  "work": "Effectiveness of solar-powered cold storage for fresh produce preservation in remote areas (DOI 10.33545/2664844x.2025.v7.i9a.1480)",
+  "release_date": "2026-12-20",
+  "outcome": "conditional_incompatibility",
+  "claim": "The economic appraisal gives KES1.240 million in establishment cost, KES228,000 annually in operation and maintenance, and KES340,000 annually in incremental revenue. The abstract and economic discussion give an appraisal horizon of seven years .",
+  "reported_result": "A solar cold-storage case reports a benefit–cost ratio of 1.84 and a payback of 3.6 years. With the published capital, operating costs and revenue, the ratio is 0.729 at 8% over seven years. Net cash flows take about 11.1 years to recover capital without discounting.",
+  "reconstruction": "Under seven end-of-year flows with no separately identified terminal value, discounting the revenue and costs at 8% yields a net present value near minus KES657,000. The source's short payback is consistent with dividing establishment cost by gross receipts. Using the annual net contribution of KES112,000 gives 11.07 years. At 12%, the ratio falls further.",
+  "scope": "Odhiambo JO, Muthoni GW, Kosgei PK. Effectiveness of solar-powered cold storage for fresh produce preservation in remote areas. International Journal of Agriculture and Food Science. 2025;7(9):60–63.",
+  "implications": "negative NPV conditional on the stated seven-year cash flows",
+  "limitations": "A residual, operating subsidy, or another receipt could support a different cash flow. Holding all stated inputs fixed, a year-seven residual exceeding KES1.1 million would be required to break even at 8%. The reconstructed sign is conditional on the disclosed inputs. It says nothing about a differently financed store or about produce quality in the trial.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.33545/2664844x.2025.v7.i9a.1480",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://doi.org/10.33545/2664844X.2025.v7.i9a.1480",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-283",
+  "version": 1,
+  "title": "Quality-of-life domain cost gaps in a German dialysis evaluation",
+  "work": "Center Hemodialysis Versus Peritoneal Dialysis: A Cost-Utility Analysis (DOI 10.7759/cureus.55667)",
+  "release_date": "2026-12-20",
+  "outcome": "source_discrepancy",
+  "claim": "The analyst-reported ratios in Table 2 supply separate means for the two dialysis groups, plus a difference, for each SF-36 category .",
+  "reported_result": "The Results identifies emotional role functioning as the largest individual-domain cost-per-QALY difference. Table 2's largest listed individual difference is general health.",
+  "reconstruction": "Subtracting the general health means gives EUR11,793.07 per QALY versus EUR8,461.39 for emotional role functioning. Vitality is EUR9,265.58 on the same convention. The largest prose cost-per-QALY contrast may have carried over the separate ordering of QALY effects from Table 1.",
+  "scope": "German economic comparison of dialysis approaches. Tables 1 and 2.",
+  "implications": "The description of the largest domain difference changes, while the scoped direction of the average ratio comparison does not.",
+  "limitations": "An emotional-domain-only perimeter would reconcile the quoted domain. The Results describe the cost-utility dimensions without this qualification. The within-domain preference direction remains consistent across these individual rows.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.7759/cureus.55667",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10997359/",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

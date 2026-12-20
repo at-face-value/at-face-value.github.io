@@ -1,0 +1,4 @@
+Cage model T1 | 1.116111019146940352038845666
+Cage model T2 | 0.9851546462296428082660462570
+Cage model T3 | 1.317675307768345476949180179
+Cage model upper ratio from three replicates with generous population SD rounding | 1.296923881554251178172109767

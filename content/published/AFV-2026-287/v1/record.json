@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-287",
+  "version": 1,
+  "title": "Total expenditure percentages in a Lima transit completion report",
+  "work": "World Bank Lima Metropolitano BRT North Extension completion report. Annex 3.",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "Annex 3 shows two components, BRT infrastructure and equipment, and project management and safeguards. Their approval amounts are USD117 million and USD6 million .",
+  "reported_result": "The completion report says actual total project cost was 301.29 percent of approval. Applying the displayed total amounts instead gives 100.08 percent.",
+  "reconstruction": "The published 94.62 and 206.67 percent sum to 301.29 percent. The correct share of approval from the two actual outlays is (110.70+12.40)/(117+6)=1.00081. The published component percentages have unequal denominators.",
+  "scope": "World Bank Lima Metropolitano BRT North Extension completion report. Annex 3.",
+  "implications": "Administrative reporting total corrected from displayed costs. No change established to the economic verdict.",
+  "limitations": "A common-denominator weighted mean recovers the total percentage. The line amounts remain as published. Annex 4's discounted economic appraisal has a different perimeter and is not corrected by this result.",
+  "sources": [
+    {
+      "url": "https://documents.worldbank.org/curated/en/099102924050072411/pdf/BOSIB17049b9bd0d41a3cd1a6e3889c9197.pdf",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

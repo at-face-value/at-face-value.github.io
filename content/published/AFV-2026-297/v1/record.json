@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-297",
+  "version": 1,
+  "title": "Savings per blindness-free year in a Shanghai screening model",
+  "work": "Artificial Intelligence in Community-Based Diabetic Retinopathy Telemedicine Screening in Urban China: Cost-effectiveness and Cost-Utility Analyses With Real-world Data (DOI 10.2196/41624)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 2 compares AI-supported screening with manual grading for 100,000 people screened. Both costs and modeled health fall under AI . The denominators concern blindness-free years and quality-adjusted life-years (QALYs) separately.",
+  "reported_result": "The Shanghai model reports savings of US$2,553.39 for every blindness-free year lost when moving from manual to automated grading. Dividing its published incremental totals gives US$2,655.88. The independent quality-adjusted-life-year ratio is compatible with the table' s reported rounding. The discrepancy does not change the model' s utility-based conclusion at the stated threshold.",
+  "reconstruction": "Dividing the higher cost of manual grading, US$8,289,840.65, by its 3,121.32 additional years without blindness gives US$2,655.88. To generate the printed US$2,553.39 at the same cost would require approximately 3,246.60 years. This denominator difference exceeds rounding.",
+  "scope": "Lin et al. Artificial Intelligence in Community-Based Diabetic Retinopathy Telemedicine Screening in Urban China: Cost-effectiveness and Cost-Utility Analyses With Real-world Data. JMIR Public Health and Surveillance. 2023;9:e41624.",
+  "implications": "The reconstructed ratio changes the quoted savings per blindness-free year forgone. The separate QALY-based comparison remains consistent with the published precision.",
+  "limitations": "The reported US$15,216.96 saving per QALY forgone implies 544.7764 QALYs, compatible with the displayed 544.78. Valuing the stated QALYs at US$22,600 each leaves incremental net monetary benefit from the switch of about minus US$4.02 million per 100,000 screened. No estimand or decision about all telemedicine programmes follows from a scoped arithmetic check.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.2196/41624",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

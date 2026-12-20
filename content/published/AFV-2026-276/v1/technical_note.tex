@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-276}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-276/}
+\begin{document}
+\AFVTitle{Gross and net savings in a Croatian retinal screening model}
+\AFVAbstract{An economic model for diabetic retinal screening reports net annual savings of about \texteuro14.22 million at 60\% modeled uptake. The amount equals the number of prevented cases multiplied by treatment cost. Subtracting the screening costs shown in the same table gives about \texteuro13.76 million. All three annual scenarios remain positive conditional on the authors'\ other assumptions.}
+\AFVSection{Original claim and source}
+Table 3 models 3,000, 6,000 or 9,000 people screened in a hypothetical Croatian cohort with young-onset type 1 diabetes \cite{audited}. Section 2.1 gives \texteuro7,207.45 as the annual treatment cost per case. Table 3 gives standalone screening costs.
+\AFVSection{Independent reconstruction}
+The middle scenario values 1,973 cases prevented. Multiplying by \texteuro7,207.45 produces \texteuro14,220,298.85, exactly the reported value. The listed screening cost is \texteuro461,220, so this arithmetic yields a net \texteuro13,759,078.85. Gross avoided treatment cost similarly reproduces both other annual scenarios within \texteuro0.09. The printed footnote instead multiplies cases by two separate prices and has monetary units squared.
+\AFVSection{Economic interpretation and limits}
+The reconstruction uses the stated cost basis and holds the estimated prevented cases fixed. If the four annual visits mentioned in the methods each incur the full stated screening cost, the middle result would instead be \texteuro12.38 million. The model uses an assumed prevention effect from observational evidence. The arithmetic corrects the gross-to-net bridge and does not establish actual realised savings.
+\begin{thebibliography}{1}
+\bibitem{audited} Borjan et al. Proliferative Diabetic Retinopathy in Young-Onset Type 1 Diabetes in Croatia: Risk Factors and a Predictive Economic Model for National Screening. \emph{Medicina}. 2025;61:2168. \url{https://doi.org/10.3390/medicina61122168}
+\end{thebibliography}
+\end{document}

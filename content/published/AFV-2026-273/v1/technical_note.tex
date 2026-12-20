@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-273}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-273/}
+\begin{document}
+\AFVTitle{Screening and treatment counts in the Canadian SAVE citation}
+\AFVAbstract{The economic paper quotes 270 atrial fibrillation detections among 7,585 screened, alongside 6.2 percent. The cited primary SAVE study reports that 471 were detected and 270 began anticoagulation.}
+\AFVSection{Original claim and source}
+The original SAVE abstract identifies all three counts in the same results paragraph \cite{audited}. The later economic model presents a screening-rate summary of that study.
+\AFVSection{Independent reconstruction}
+The primary counts yield $471/7585=6.21$ percent detected and $270/471=57.32$ percent starting anticoagulation among those detected. Taking the economic paper's 270 as detections instead would give 3.56 percent, thereby conflating separate endpoints.
+\AFVSection{Economic interpretation and limits}
+The original trial denominator reconciles 6.2 percent. No correction is inferred for the simulation or its decision outcome without verification of the model inputs.
+\begin{thebibliography}{1}
+\bibitem{audited} Godin and colleagues. Screening for atrial fibrillation in Canadian primary care, primary abstract. \url{https://europepmc.org/article/MED/31292082}
+\end{thebibliography}
+\end{document}

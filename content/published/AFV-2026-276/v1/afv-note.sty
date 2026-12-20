@@ -1,0 +1,41 @@
+\ProvidesFile{afv-note.sty}[2026/12/12 At Face Value technical notes]
+\RequirePackage[a4paper,top=25mm,bottom=25mm,left=27mm,right=27mm,headheight=14pt]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{mathpazo}
+\RequirePackage{amsmath,amssymb,booktabs,microtype,xcolor,fancyhdr}
+\RequirePackage[unicode,colorlinks=true]{hyperref}
+\definecolor{afvink}{HTML}{193447}
+\definecolor{afvmuted}{HTML}{526777}
+\definecolor{afvrule}{HTML}{B7C9CF}
+\hypersetup{urlcolor=afvink,linkcolor=afvink,citecolor=afvink,pdfauthor={At Face Value}}
+\AtBeginDocument{\color{afvink}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.42em plus 0.08em minus 0.03em}
+\setlength{\emergencystretch}{1em}
+\linespread{1.045}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{afvmuted}AT FACE VALUE}
+\fancyhead[R]{\sffamily\footnotesize\color{afvmuted}TECHNICAL NOTE}
+\fancyfoot[L]{\sffamily\footnotesize\color{afvmuted}\afvnumber\enspace\textperiodcentered\enspace v\afvversion\enspace\textperiodcentered\enspace\afvdate}
+\fancyfoot[R]{\sffamily\footnotesize\color{afvmuted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\pagestyle{fancy}
+\newcommand{\afvnumber}{AFV-2026-000}
+\newcommand{\afvversion}{1}
+\newcommand{\afvdate}{12 December 2026}
+\newcommand{\afvurl}{https://at-face-value.github.io/}
+\newcommand{\AFVMeta}[4]{%
+  \renewcommand{\afvnumber}{#1}%
+  \renewcommand{\afvversion}{#2}%
+  \renewcommand{\afvdate}{#3}%
+  \renewcommand{\afvurl}{#4}%
+}
+\newcommand{\AFVTitle}[1]{%
+  \hypersetup{pdftitle={#1}}%
+  {\Large\bfseries #1\par}\vspace{0.3em}%
+  {\small\sffamily\color{afvmuted}At Face Value\enspace\textperiodcentered\enspace
+    \href{\afvurl}{\afvnumber}\enspace\textperiodcentered\enspace Version \afvversion
+    \enspace\textperiodcentered\enspace\afvdate\par}%
+  \vspace{0.5em}{\color{afvrule}\hrule height 0.35pt}\vspace{0.45em}}
+\newcommand{\AFVAbstract}[1]{\par\noindent\textbf{Abstract.}\enspace #1\par}
+\newcommand{\AFVSection}[1]{\par\addvspace{0.7em}\noindent{\normalsize\bfseries #1}\par\nobreak\vspace{-0.15em}}

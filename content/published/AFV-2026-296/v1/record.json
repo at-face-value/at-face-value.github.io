@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-296",
+  "version": 1,
+  "title": "Symptom subgroup attribution in a Spanish minor ailment trial",
+  "work": "A cost utility analysis alongside a cluster-randomised trial evaluating a minor ailment service compared to usual care in community pharmacy (DOI 10.1186/s12913-021-07188-4)",
+  "release_date": "2026-12-20",
+  "outcome": "source_discrepancy",
+  "claim": "A 10-day cluster-randomised economic evaluation compared the minor ailment service with usual pharmacy care in Spain. The abstract, Table 3 and the cost-utility results describe alternative population and missing-data scenarios .",
+  "reported_result": "The trial abstract gives an incremental cost-utility ratio of €24,733 per QALY and a 47.4% probability for symptom consultations. These values match the pooled complete-case analysis. Table 3 instead gives €42,322 or €48,126 per QALY for the symptom subgroup. Both are above the stated €25,000 threshold.",
+  "reconstruction": "The pooled complete-case row pairs €24,733 per QALY with 47.40% at €25,000 per QALY. The symptom presentation rows give €42,322 and 23.92% after imputation and €48,126 and 17.39% with complete cases. The direct product request analysis gives €523 per QALY and 97.32% for imputation, and dominance with 93.69% for complete cases. The text later links dominance to the imputed probability, whereas the abstract correctly gives 93.69%.",
+  "scope": "Amador-Fernández et al. A cost utility analysis alongside a cluster-randomised trial evaluating a minor ailment service compared to usual care in community pharmacy. BMC Health Services Research. 2021;21:1253.",
+  "implications": "The displayed estimate for symptom consultations lies above the stated cost-effectiveness threshold. The pooled complete-case estimate answers a different question.",
+  "limitations": "The subgroup result crosses the stated threshold relative to the abstract figure. Neither switching between missing-data analyses nor rounded QALY display explains copying the pooled pair. The reported adjusted cost differences and ICURs imply subgroup QALY increments of about 0.000216 and 0.000217, both consistent with the rounded 0.0002. The analysis does not rerun the patient-level bootstrap or alter the pooled result.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s12913-021-07188-4",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

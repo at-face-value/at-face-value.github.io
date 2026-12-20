@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-293",
+  "version": 1,
+  "title": "Healthcare and societal costs in a Mongolian beverage tax model",
+  "work": "Evaluating Mongolia’s Sugar-Sweetened Beverage Tax: A Cost-Effectiveness Analysis (DOI 10.1007/s40258-026-01070-2)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "Tables 3 and 4 model a 20% tax with 20% reformulation, full price pass-through and a 20-year horizon. Table 3 shows implementation costs and separates the insurance and household expense components .",
+  "reported_result": "The published totals are internally distinguishable. In the matched 20-year scenario, incremental cost is minus US$9.38 million from the healthcare perspective and minus US$21.92 million including household savings. The Table 4 perspective label attached to the latter amount matters for interpretation.",
+  "reconstruction": "Subtracting US$17.81 million in insurance savings from US$8.43 million of implementation costs gives minus US$9.38 million. Adding US$12.54 million of household savings gives minus US$21.92 million. Table 3 reports both under different headings. The Table 4 note labels the broader number as healthcare cost.",
+  "scope": "Byambadorj N et al. Evaluating Mongolia's Sugar-Sweetened Beverage Tax: A Cost-Effectiveness Analysis. Applied Health Economics and Health Policy. 2026.",
+  "implications": "perspective attribution; both modeled costs remain negative",
+  "limitations": "Government revenue concerns a further perspective and is not needed for either matched sum. Both calculations retain positive modeled health effects and cost savings within their separate accounting boundaries. This note does not re-estimate tax incidence, future beverage purchases or realized outcomes.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1007/s40258-026-01070-2",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

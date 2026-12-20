@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-294",
+  "version": 1,
+  "title": "Air-ingress assumptions in US cement capture cost estimates",
+  "work": "The Impact of Cement Plant Air Ingress on Membrane-Based CO2 Capture Retrofit Cost (DOI 10.2172/2452750)",
+  "release_date": "2026-12-20",
+  "outcome": "reproduced",
+  "claim": "The matched December 2022 dollar-per-tonne bars denote no false air, intermediate ingress and highest ingress. Within a column the membrane parameters remain fixed .",
+  "reported_result": "Slide 7 describes a 66–112 percent cost increase from false air ingress. These bounds reproduce for the highest-flow series. The same slide also plots lower increases for intermediate-flow cases.",
+  "reconstruction": "Highest-flow endpoint comparisons give 162.6/98.2-1=65.58 percent and 260.1/122.6-1=112.15 percent. Intermediate-flow points at selectivity 25 give approximately 38–40 percent for the same baseline bars.",
+  "scope": "National Energy Technology Laboratory cost and performance results. Slide 7.",
+  "implications": "The reported range describes the highest-flow scenario. The published intermediate-flow cases have smaller modeled cost increases.",
+  "limitations": "Reading the stated range only as the highest-flow series fully reconciles it. The published slide leaves that qualification implicit. Capital estimates and transport or storage costs outside the chart are outside this comparison.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.2172/2452750",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2452750",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

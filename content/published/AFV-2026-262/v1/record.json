@@ -1,0 +1,28 @@
+{
+  "id": "AFV-2026-262",
+  "version": 1,
+  "title": "An implementation cost in an Alaska produce prescription appraisal",
+  "work": "Health and Economic Impact and Cost-effectiveness of Produce Prescriptions for Diabetes in 50 U.S. States: A Microsimulation Study (DOI 10.2337/dc25-0144)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "The economic Results cite Supplementary Table S5 for the 10-year state figures. The table gives USD25.3 million in health care costs averted and USD4.94 million in net costs for Alaska .",
+  "reported_result": "The article reports an Alaska implementation cost of USD25.2 million. The nominally matched supplemental table reports USD30.3 million, which supports the table's reported positive incremental cost from the health care perspective.",
+  "reconstruction": "The Results' USD25.2 million implementation estimate less USD25.3 million averted implies USD0.1 million in net savings. The table's USD30.3 million estimate gives USD5.0 million in net costs at the displayed precision. Its unrounded published net point is compatible with rounding.",
+  "scope": "Diabetes Care. 2025;48(10). Supplementary Table S5. Companion DOI 10.2337/figshare.29564642.",
+  "implications": "The two published implementation values change the sign of the scoped arithmetic reconstruction. No modeled or policy decision reversal established.",
+  "limitations": "An alternate scenario could explain the gap if it used a different implementation perimeter. The Results give no distinct scenario for the cited estimate. The interval for the table's net costs spans zero. National labels and gross amounts remain a separate, unresolved claim.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.2337/dc25-0144",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12451850/",
+      "label": "PubMed Central full article"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/56269193",
+      "label": "Publisher supplement, Tables S5 and S8"
+    }
+  ]
+}

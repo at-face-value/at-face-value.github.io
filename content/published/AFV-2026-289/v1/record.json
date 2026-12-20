@@ -1,0 +1,20 @@
+{
+  "id": "AFV-2026-289",
+  "version": 1,
+  "title": "Certification premiums in a Malaysian compost choice experiment",
+  "work": "Assessing Household Willingness to Pay for Compost Attributes from Food Waste (DOI 10.36877/mjae.a0000606)",
+  "release_date": "2026-12-20",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 6 gives the common certification coefficient 0.9984, the female interaction 0.5671 and the price coefficient -0.2322. The Table 7 amounts use the common certification term plus the interaction .",
+  "reported_result": "The article describes RM6.74 as women's additional willingness to pay relative to men. The reported number is the conditional certification value for women under the published interaction model. The corresponding interaction increment is RM2.44.",
+  "reconstruction": "The female marginal value is (0.9984+0.5671)/0.2322=RM 6.74 at reference values of other moderators. The female increment relative to the reference group is 0.5671/0.2322=RM 2.44. Income interactions likewise give increments of RM3.12 and RM5.18.",
+  "scope": "Malaysian compost choice experiment. Tables 6 and 7.",
+  "implications": "The willingness-to-pay differential changes in magnitude; the scoped result does not establish a price or uptake consequence.",
+  "limitations": "The common coefficients reproduce Table 7 when read as subgroup totals. The increment stays positive. This arithmetic does not measure real uptake, sales or realised welfare.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.36877/mjae.a0000606",
+      "label": "Published source and checked locator"
+    }
+  ]
+}

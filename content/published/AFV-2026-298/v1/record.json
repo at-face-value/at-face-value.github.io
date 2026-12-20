@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-298",
+  "version": 1,
+  "title": "Sign of modeled pollutant costs in a Slovak rail evaluation",
+  "work": "Comparison of External Monetary Environmental Impacts of Regional Railway and Road Passenger Transport in the Context of the Potential Discontinuation of Regional Railway Services in Slovakia (DOI 10.3390/app16021123)",
+  "release_date": "2026-12-20",
+  "outcome": "source_discrepancy",
+  "claim": "For the Kralovany–Trstena comparison, Table 22 reports the road and rail monetary estimates for 2025 through 2035. Table 23 gives the individual pollutant components citeaudited.",
+  "reported_result": "The passage following Table 22 describes modeled road pollutant costs as lower than rail costs. Tables 22 and 23 show the reverse for the modeled totals.",
+  "reconstruction": "In 2025 the five printed road components total EUR351,915.84 and the corresponding rail components EUR222,901.87. The rail-minus-road difference is therefore negative EUR129,013.97, and the sign stays negative in later published years.",
+  "scope": "Applied Sciences 2026, 16, 1123. Tables 22–23.",
+  "implications": "Corrects the sign in the narrative while retaining the model-specific scope of pollutant prices and traffic assumptions.",
+  "limitations": "The sign correction concerns the selected modeled pollutants and does not cover all transport benefits or costs. It supports neither a measured exposure change nor a new project recommendation.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3390/app16021123",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-16-01123/article_deploy/applsci-16-01123.pdf",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

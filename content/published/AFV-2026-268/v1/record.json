@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-268",
+  "version": 1,
+  "title": "Simulation probabilities for anticoagulation management",
+  "work": "Cost‐Effectiveness Analysis of Patient Self‐Management of Warfarin Among Patients With Non‐Valvular Atrial Fibrillation (DOI 10.1002/phar.70154)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The paragraph accompanying Figure S1B reports 1,000 simulations and describes the cost and QALY signs of the three percentages .",
+  "reported_result": "Three disjoint quadrants for anticoagulation management service versus usual care are described as containing 77.2, 6, and 22.2 percent of draws. Their total exceeds 100 percent.",
+  "reconstruction": "The displayed percentages sum to 105.4 percent. Assigning generous rounding of one half percentage point to the whole-number entry and 0.05 percentage points to each rounded decimal entry still leaves 104.8 percent.",
+  "scope": "Anticoagulation management economic evaluation. Figure S1B discussion.",
+  "implications": "Inconsistent reported probabilistic partition. Corrected shares and decision uncertainty are unresolved.",
+  "limitations": "An incorrectly assigned comparator, denominator or category could explain the excess. The individual reported chances of achieving both lower costs and higher QALYs remain provisional. The base case does not depend on this sum and the corrected quadrant shares have not been identified.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1002/phar.70154",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13176797/",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}

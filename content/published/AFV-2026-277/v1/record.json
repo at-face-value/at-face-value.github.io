@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-277",
+  "version": 1,
+  "title": "A financial cost subtotal in a Croatian bus appraisal",
+  "work": "Cost-Benefit Analysis of Diesel vs. Electric Buses in Low-Density Areas: A Case Study City of Jastrebarsko (DOI 10.3390/wevj16080431)",
+  "release_date": "2026-12-20",
+  "outcome": "numerical_discrepancy",
+  "claim": "The primary article lists positive capital and operating costs as financial outflows, plus maintenance and unforeseen costs at the 4 percent discount rate. Table 4 uses a separate 5 percent economic analysis citeaudited.",
+  "reported_result": "Table 2 gives four diesel financial cost components and a total with a difference of EUR55,787. The corresponding electric components and total agree to EUR2.",
+  "reconstruction": "Summing the magnitudes of the four diesel components gives EUR14,438,488 against EUR14,494,275 printed. Applying the reported fare PV of EUR6,909,166 gives an independently reconstructed financial net of EUR-7,529,322; the printed financial net follows the published aggregate.",
+  "scope": "World Electric Vehicle Journal 2025, 16, 431. Financial Table 2 and economic Table 4.",
+  "implications": "The reported financial cost difference between vehicle cases depends in part on the unreconciled diesel subtotal. The independently recalculated values retain negative financial net present value.",
+  "limitations": "No separated line for the gap is displayed. A different omitted category or revision is possible. Both cost bases imply negative financial net value. The published economic appraisal does not change on this evidence.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3390/wevj16080431",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://mdpi-res.com/d_attachment/wevj/wevj-16-00431/article_deploy/wevj-16-00431.pdf",
+      "label": "Linked primary evidence 2"
+    }
+  ]
+}
