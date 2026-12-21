@@ -25,6 +25,14 @@
     ]
   },
   {
+    "label": "Health-led Employment Trial economic evaluation · DWP RR1036",
+    "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf",
+    "cases": [
+      {"id": "AFV-2026-121", "version": 2, "locator": "Official July 2023 PDF, section 4.6 p. 55 and Tables 4.6–4.8 pp. 56–57"},
+      {"id": "AFV-2026-169", "version": 2, "locator": "Official HTML (added 8 April 2024), Table 4.4 optimistic WMCA and Figure 4.4, compared with the July 2023 PDF pp. 48 and 51"}
+    ]
+  },
+  {
     "label": "Ukrainian dialysis and transplantation study · DOI 10.36740/WLek202404123",
     "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf",
     "cases": [
