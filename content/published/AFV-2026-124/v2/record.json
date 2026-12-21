@@ -1,0 +1,21 @@
+{
+  "title": "QALY contrasts in the secondary homeless discharge analysis",
+  "outcome": "source_discrepancy",
+  "claim": "The secondary analysis reports pairwise QALY gains for service configurations.",
+  "reported_result": "The prose reverses the gains assigned to configurations 2 and 3.",
+  "reconstruction": "The original supplement chart cache assigns 0.170 and 0.285 QALYs and implies the third contrast of 0.115.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The ordering of the two reported gains changes.",
+  "limitations": "The verification does not reconstruct all costs or a full comparative analysis.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12913-025-12704-x"
+    }
+  ],
+  "work": "The cost-effectiveness of specialist hospital discharge and intermediate care services for patients who are homeless. Version of record 3 June 2025; BMC Health Services Research 25:794. Original MOESM1 DOCX Appendix1 QALY results; FigureS1 caption; word/charts/chart1.xml.",
+  "id": "AFV-2026-124",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "author_response": "An author confirmed that Appendix 1 transposed the two QALY gains."
+}

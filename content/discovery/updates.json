@@ -132,6 +132,50 @@
     "AFV-2026-085/v2": {
       "kind": "report_revision",
       "summary": "Adds case-to-child conversion thresholds and checks robustness to rounding."
+    },
+    "AFV-2026-030/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-033/v2": {
+      "kind": "author_response",
+      "summary": "Five-year population clarified."
+    },
+    "AFV-2026-036/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-042/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-065/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-089/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-116/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-121/v2": {
+      "kind": "author_response",
+      "summary": "Interpretation of the intervals clarified."
+    },
+    "AFV-2026-124/v2": {
+      "kind": "author_response",
+      "summary": "Author response recorded."
+    },
+    "AFV-2026-125/v2": {
+      "kind": "author_response",
+      "summary": "Authors acknowledged the calculation issue."
+    },
+    "AFV-2026-169/v2": {
+      "kind": "author_response",
+      "summary": "Table 4.4 sign error confirmed."
     }
   }
 }

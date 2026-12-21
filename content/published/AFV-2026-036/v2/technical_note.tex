@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-036}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-036/}
+\begin{document}
+\AFVTitle{Discussion outcomes conflict with cohort results in an NHS weight-management evaluation}
+\AFVAbstract{An evaluation of England's NHS Digital Weight Management Programme reports 1.06 quality-adjusted life-years (QALYs) gained per completer and additional NHS and social-care costs of \pounds234 million and \pounds281 million in its Discussion. Its sex-specific lifetime estimates imply about 0.105 QALYs per completer and \pounds4.20 million and \pounds5.25 million across the reported completer cohort; the latter costs reproduce the Results. The discrepancy concerns one Discussion passage. The article's \pounds4,202-per-QALY estimate is not recalculated or overturned here.}
+
+\AFVSection{Economic claim and source}
+Amies-Cull and colleagues evaluated the National Weight Management Enhanced Service and NHS Digital Weight Management Programme in England using programme records and lifetime simulation \cite{amies}. Their Table 1 identifies 31,753 completers: 11,374 males and 20,379 females. Table 2 reports health gains and NHS and domiciliary social-care costs \emph{per person over 100 years}. Results on p.~5 report total additional NHS costs of \pounds4.20 million and social-care costs of \pounds5.25 million for completers over their remaining lifetime.
+
+The Discussion on pp.~5--6 describes the same programme over participants' remaining lifetime but states that it saved 1.06 QALYs \emph{per completer}, with \pounds234 million net NHS cost and a further \pounds281 million in social care. It immediately repeats the article's overall cost-effectiveness estimate of \pounds4,202 per QALY.
+
+\AFVSection{Independent reconstruction}
+Table 2 gives QALY gains of 0.0958 per male and 0.110 per female; the corresponding NHS costs are \pounds65.0 and \pounds170, and social-care costs are \pounds50.9 and \pounds229. Applying the Table 1 completer counts gives
+\[
+\overline{\Delta Q}=\frac{11{,}374(0.0958)+20{,}379(0.110)}{31{,}753}
+=0.104914\ \mathrm{QALYs\ per\ completer}.
+\]
+The same multiplication gives NHS cost $11{,}374(\pounds65.0)+20{,}379(\pounds170)=\pounds4{,}203{,}740$ and social-care cost $11{,}374(\pounds50.9)+20{,}379(\pounds229)=\pounds5{,}245{,}727.60$ for all completers. These round to the Results' \pounds4.20 million and \pounds5.25 million.
+
+\begin{center}\footnotesize
+\begin{tabular}{p{0.44\linewidth}rr}
+\toprule
+Same lifetime completer cohort & Discussion & Table 1--2 reconstruction\\
+\midrule
+QALYs gained per completer & 1.06 & 0.1049\\
+Additional NHS cost, cohort & \pounds234m & \pounds4.204m\\
+Additional social-care cost, cohort & \pounds281m & \pounds5.246m\\
+\bottomrule
+\end{tabular}\end{center}
+
+\newpage
+\AFVSection{Economic interpretation and limits}
+The Discussion's QALY figure is about ten times the sex-weighted value. Its two cost figures are respectively about 56 and 54 times the Table 2 totals, so a single alternative population scaling cannot reconcile the passage. Table 2's separate 30-year disease-case section does not change its explicitly 100-year QALY and cost entries. A broader, unstated national projection might yield different totals, but the Discussion gives no such denominator and calls its health outcome a gain \emph{per completer}. The source's own per-person table and cohort Results support the reconstructed scale.
+
+If all three Discussion quantities were read literally for the 31,753 completers, their \pounds515 million combined NHS and social-care costs divided by $31{,}753\times1.06$ QALYs would equal approximately \pounds15,301 per QALY \emph{before} adding programme delivery costs. This conditional ratio also differs from the immediately following \pounds4,202-per-QALY statement. It does not identify the model's actual numerator or denominator.
+
+This discrepancy materially changes the quantities a reader would take from the Discussion, while the reported \pounds4,202-per-QALY conclusion remains in the abstract and Results. That model ratio cannot be fully reconstructed from rounded sex-specific outcomes and was not independently rerun. The evidence identifies conflicting reporting, not a corrected model estimate, a changed policy decision, or a demonstrated change in the intervention's effectiveness. No relevant correction was found as of 13 December 2026.
+
+\begin{thebibliography}{1}
+\bibitem{amies} Amies-Cull B, Haffner S, Scarborough P, Mounsey S, Aveyard P, Jebb S. Estimating the cost-effectiveness of the National Weight Management Enhanced Service and NHS Digital Weight Management Programme in England: a modelling study. \emph{BMJ Open}. 2026;16:e117143. \href{https://doi.org/10.1136/bmjopen-2026-117143}{doi:10.1136/bmjopen-2026-117143}. Tables 1--2; Results and Discussion, pp.~4--6.
+\end{thebibliography}
+\end{document}

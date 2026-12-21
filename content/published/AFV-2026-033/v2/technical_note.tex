@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-033}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-033/}
+\begin{document}
+\AFVTitle{A national CVRM-Box budget analysis gives incompatible five-year population totals}
+\AFVAbstract{A 2026 Dutch budget impact analysis describes 2,177,350 people as nationally eligible for CVRM-Box over five years, including 1,917,812 in year one. Its accompanying cohort table instead lists 2,360,620 modelled entrants across the five years: 183,270 more, or 8.42\% of the Methods total. The Results' 1,917,812 can describe initial rollout scale and is not a separate discrepancy. The mismatch concerns the reported population boundary; the available evidence does not establish a correction to the article's \texteuro662.2 million five-year budget estimate.}
+
+\AFVSection{Claim and source}
+Heijdra Suasnabar and colleagues evaluated the CVRM-Box remote cardiovascular management pathway against care as usual in Dutch primary care \cite{article}. Their budget impact analysis (BIA) considers regional and national rollouts over five years from a health care budget perspective. The final article's Methods, ``BIA,'' states that the national eligible population is 2,177,350, with 1,917,812 in the first year. Its Results, ``Budget Impact,'' reports \texteuro662.2 million nationally over five years and uses 1,917,812 patients in parentheses. The authors direct readers to Multimedia Appendix 2 for the BIA cohorts and calculation method \cite{appendix}.
+
+\AFVSection{Entrants specified in the appendix}
+Multimedia Appendix 2's ``Budget impact analyses'' table labels years 2--5 ``New eligible N.'' It describes costs for the initial cohort over five cycles, for subsequent entrant cohorts over fewer cycles, and then aggregates the cohorts. The national entrants are:
+\begin{center}
+\begin{tabular}{lrrrrr r}
+\toprule
+Entry year & 1 & 2 & 3 & 4 & 5 & Total\\
+\midrule
+National entrants & 1,917,812 & 113,493 & 125,002 & 90,140 & 114,173 & 2,360,620\\
+\bottomrule
+\end{tabular}
+\end{center}
+Hence
+\[
+2{,}360{,}620-2{,}177{,}350=183{,}270,
+\qquad \frac{183{,}270}{2{,}177{,}350}\times100=8.42\%.
+\]
+The 442,808 entrants after year one explain why the first-year 1,917,812 cannot itself be the complete five-year entrant count. The analogous regional appendix cohorts total 10,257, one above the Methods' 10,256; that one-person difference is compatible with rounding of cohort sizes. Whole-person rounding cannot reconcile the national 183,270-person difference.
+
+\newpage
+\AFVSection{Interpretation and economic significance}
+The appendix's ``new eligible'' counts are entrant cohorts, not annual prevalent stocks or patient-years. Attrition after entry may change future exposure and costs, but does not remove an entry from the stated cohort sum. An alternative definition of ``eligible population,'' a different source-data version or re-enrolment could in principle explain the Methods total; the final article and appendix do not identify an adjustment that bridges the two reported national figures. The Results' 1,917,812 exactly equals the first-year cohort and may simply convey initial rollout scale, despite its proximity to the five-year budget figure.
+
+The population definition matters when interpreting the scale and transferability of the reported \texteuro662.2 million national budget impact. The 8.42\% gap is a \emph{count discrepancy}, not an estimate of a budget error. Entrants accrue different numbers of cost cycles and may have different risk profiles; the BIA cannot be rescaled by 8.42\% from these published counts. This check neither reproduces the monetary model nor changes the paper's cost-effectiveness results or rollout recommendation.
+
+\begin{thebibliography}{2}
+\bibitem{article} Heijdra Suasnabar J, Rakers M, van Hattem N, et al. A cardiovascular care pathway supported by remote patient management in Dutch primary care: cost-effectiveness, budget impact, and workload analysis. \emph{JMIR mHealth and uHealth}. 2026;14:e79512. \href{https://doi.org/10.2196/79512}{doi:10.2196/79512}. Methods, ``BIA,'' and Results, ``Budget Impact.''
+\bibitem{appendix} Heijdra Suasnabar J, et al. \href{https://jmir.org/api/download?alt_name=mhealth_v14i1e79512_app2.docx\&filename=6880ad71-bb4f-11f1-b458-dbf9a9b11424.docx}{Multimedia Appendix 2} to the above article. ``Budget impact analyses,'' entrant-cohort table and calculation description.
+\end{thebibliography}
+\end{document}

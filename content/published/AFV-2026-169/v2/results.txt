@@ -1,0 +1,4 @@
+4.4 reference: component benefits +14,582; net from components -6,786,028; PDF -6,786,028; HTML +6,786,028; component BCR 0.002144
+E.7 optimistic: component benefits +1,384,800; net from components -5,415,810; PDF -5,415,810; HTML +5,415,810; component BCR 0.203629
+E.8 pessimistic: component benefits -22,413; net from components -6,823,023; PDF -6,818,541; HTML +6,818,541; component BCR -0.003296
+Under NPV=C(BCR-1), Table 4.4 optimistic BCR 0.20 and figure costs imply -5,440,488.00

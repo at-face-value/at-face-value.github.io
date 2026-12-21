@@ -1,0 +1,7 @@
+Slob et al. 2026, Table 3; five-year EUR costs
+row | current | optimized | saving | printed % | saving/current % | saving/optimized %
+T2DM very high CVD risk, excluding HF/CKD | 982477088 | 967428307 | 15048781 | 1.56 | 1.53 | 1.56
+HF regardless of T2DM | 3401463969 | 2902546925 | 498917044 | 17.19 | 14.67 | 17.19
+CKD regardless of T2DM | 14327263258 | 13290310259 | 1036952999 | 7.80 | 7.24 | 7.80
+Total | 18711204315 | 17160285491 | 1550918824 | 9.04 | 8.29 | 9.04
+Absolute net saving and row sum: EUR 1,550,918,824, unchanged by percentage denominator.

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-036",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "title": "Discussion outcomes conflict with cohort results in an NHS weight-management evaluation",
+  "work": "Amies-Cull et al. (2026), NHS National Weight Management Enhanced Service and Digital Weight Management Programme cost-effectiveness model.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Discussion reports 1.06 QALYs gained per completer, £234 million additional NHS cost and £281 million social-care cost for the programme over participants' remaining lifetime.",
+  "reported_result": "Table 2 instead gives male/female per-completer QALYs 0.0958/0.110 and NHS/social-care costs that aggregate to £4.20 million/£5.25 million across Table 1's 31,753 completers, agreeing with Results.",
+  "reconstruction": "Using 11,374 male and 20,379 female completers gives 0.104914 QALY per completer, NHS cost £4.20374 million and social-care cost £5.24573 million. Discussion scales are about 10.1, 55.7 and 53.6 times the same-cohort values, respectively.",
+  "scope": "One Discussion reporting inconsistency; the article supplies no alternative population or time horizon that reconciles its three figures with Table 1–2 and the Results. A literal Discussion-only cost/QALY ratio is conditional, not an actual model estimate.",
+  "implications": "The passage materially misstates health gain and cohort cost magnitudes. The article's £4,202/QALY estimate remains its reported model conclusion; no policy reversal is established.",
+  "limitations": "The complete model, clinical inputs and uncertainty were not rerun. Rounded sex-specific outcomes do not uniquely reconstruct the reported overall ICER.",
+  "sources": [
+    {
+      "label": "Amies-Cull et al. 2026, Tables 1–2, Results and Discussion",
+      "url": "https://doi.org/10.1136/bmjopen-2026-117143"
+    }
+  ],
+  "author_response": "An author provisionally identified the Discussion as the likely source of the discrepancy."
+}

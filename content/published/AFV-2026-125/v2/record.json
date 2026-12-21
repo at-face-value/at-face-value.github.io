@@ -1,0 +1,21 @@
+{
+  "title": "Relative and absolute effects in the NSW Family Group Conferencing benefit calculation",
+  "outcome": "method_discrepancy",
+  "claim": "The evaluation values avoided child protection events from the observed effect of conferencing.",
+  "reported_result": "The valuation equation uses the proportional reduction directly as if it were an absolute event reduction.",
+  "reconstruction": "With one eligible outcome per conference, A$91,032 × 0.155 ÷ A$7,914 gives a benefit–cost ratio of 1.78, compared with the reported 7.2.",
+  "scope": "Table 8 reports a 15.5 percentage point reduction from a baseline of 25.5%. Table 17 uses the relative reduction of 60.8% to count events avoided.",
+  "implications": "The illustrative ratio remains above one. The estimated benefit per dollar is substantially lower.",
+  "limitations": "The number of eligible child outcomes per conference is unresolved, so 1.78 is illustrative.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://dcj.nsw.gov.au/documents/about-us/facsiar/evidence-hub/evaluation-repository/Family-Group-Conferencing-Evaluation-Report-2018-2021.pdf"
+    }
+  ],
+  "work": "Family Group Conferencing Evaluation: Final Report. 2022-11-04; version 10; FACS RFT.18.234. Equation1 pp28-29; Table8G pp83-84; Table17 p94.",
+  "id": "AFV-2026-125",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "author_response": "The authors are aware of the error and are addressing it in the paper they are preparing."
+}

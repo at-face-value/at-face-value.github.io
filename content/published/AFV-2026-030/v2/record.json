@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-030",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "title": "Positive incremental costs contradict a vaccine evaluation's cost-saving classification",
+  "work": "Yehoshua et al. (2026), economic evaluation of LP.8.1-adapted Pfizer-BioNTech COVID-19 vaccination in US adults at high risk.",
+  "outcome": "source_discrepancy",
+  "claim": "The abstract and final conclusion call vaccination socially cost-saving, and Results prose calls the adults-65-plus base-case comparison dominant.",
+  "reported_result": "National Table 3 instead reports +$1,711,291,854 incremental societal cost for the combined eligible group and +$567,875,933 for adults 65+, with QALY gains and positive societal ICERs of $6,807 and $3,137 per QALY.",
+  "reconstruction": "The 65+ direct-cost increase $1,459,722,636 less indirect-cost saving $891,846,703 equals +$567,875,933 net cost. The combined group likewise has positive net cost. Positive incremental net costs cannot be cost-saving or dominant in these same comparisons.",
+  "scope": "This is a classification conflict between narrative claims and the article's own national base-case Table 3, not evidence that the tabulated model outputs are wrong. Table 4's all-adult scenario is also positive-cost; Table 5's tiny plan-scale 65+ saving is a separate budget model.",
+  "implications": "The base case is cost-increasing and health-improving, with low positive ICERs below the article's $50,000/QALY reference threshold. The cost-effectiveness conclusion remains supported; no policy reversal is established.",
+  "limitations": "This check does not independently validate vaccine effectiveness, model structure, cost inputs, uncertainty or actual population outcomes.",
+  "sources": [
+    {
+      "label": "Yehoshua et al. 2026, Abstract, Tables 3–5 and Conclusion",
+      "url": "https://doi.org/10.1080/13696998.2026.2644761"
+    }
+  ],
+  "author_response": "An author confirmed that the cost-saving classification was reported in error."
+}

@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-125}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-125/}
+\begin{document}
+\AFVTitle{Relative and absolute effects in the NSW Family Group Conferencing benefit calculation}
+\AFVAbstract{The 2022 NSW Family Group Conferencing evaluation uses a 60.8\% relative reduction in substantiations as the number of events avoided per conference. Table 8 gives an absolute reduction of 15.5 percentage points on the modelled outcome. In the same one-client-per-conference calculation, the absolute effect gives an illustrative benefit-cost ratio of 1.78 instead of the reported 7.2. A family-level ratio requires mapping the modelled child-contact outcome to the number of eligible events per conference.}
+
+\AFVSection{Where the rate enters}
+Table 8, Panel G of the Family Group Conferencing evaluation reports a pooled treatment effect of $-0.155$ on the probability of substantiation and a pre-conference mean of $0.255$ \cite{evaluation}. Dividing the effect by the mean gives the reported relative reduction of 60.8\%. The absolute reduction is 15.5 percentage points. Using the relative reduction as events avoided per treated unit implicitly puts the starting risk at 100\%.
+
+Table 17 converts 60.8\% into approximately 1.6 conferences to avoid one event, multiplies that number by the reported average cost of A\$7,914 per conference, and divides the A\$91,032 value per avoided event by the resulting cost. The reported rounded amounts yield a benefit-cost ratio of 7.2. With one eligible client outcome per conference, holding both unit values fixed and using the absolute effect gives $1/0.155=6.45$ conferences per avoided event and
+\[
+\frac{91{,}032 \times 0.155}{7{,}914}=1.78.
+\]
+Using the reported absolute effects and costs in the same illustration gives 1.46 and 2.08 for the two published strata, compared with 5.5 and 8.0 in Table 17.
+
+\AFVSection{Unit of analysis}
+The observational effect is estimated on child protection contacts. The cost is per conference, convened for a family. Multiple eligible child outcomes per conference could increase the implied benefit, and repeated contacts could refer to the same child or event. At the pooled inputs, the headline ratio would require roughly four eligible outcome units per conference if each had the same estimated effect and corresponded to a distinct monetised event. Table 17 does not derive such a factor. The one-client calculation isolates the percentage conversion and leaves open the actual benefit per conference.
+
+\begin{thebibliography}{1}
+\bibitem{evaluation} Research Centre for Children and Families, University of Sydney. \emph{Family Group Conferencing Evaluation}. Final report for the NSW Department of Communities and Justice. Version 10, 4 November 2022, Tables 8, 16 and 17. \href{https://dcj.nsw.gov.au/documents/about-us/facsiar/evidence-hub/evaluation-repository/Family-Group-Conferencing-Evaluation-Report-2018-2021.pdf}{Official report}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,5 @@
+ABCT + TAU: sum with programme 947.6; displayed direct total 822.7; sum minus total +124.9; residual after services +125.1 EUR
+MBSR + TAU: sum with programme 1005.1; displayed direct total 880.1; sum minus total +125.0; residual after services +125.0 EUR
+TAU: sum with programme 786.2; displayed direct total 786.1; sum minus total +0.1; residual after services -0.1 EUR
+Adjusted between-programme cost contrast (EUR): 53.69
+Adjusted between-programme ICUR (EUR/QALY): 13,422.50

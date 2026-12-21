@@ -3603,6 +3603,162 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-030/v2": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-033/v2": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-036/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-042/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-065/v2": {
+      "topic": [
+        "cardio",
+        "health-other"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-089/v2": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-116/v2": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-121/v2": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "uncertainty"
+      ],
+      "context": [
+        "probabilistic"
+      ]
+    },
+    "AFV-2026-124/v2": {
+      "topic": [
+        "social",
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-125/v2": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-169/v2": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

@@ -3359,6 +3359,141 @@
         "status": "matched",
         "work_key": "wsipp-programme-summaries"
       }
+    ],
+    "AFV-2026-030/v2": [
+      {
+        "url": "https://doi.org/10.1080/13696998.2026.2644761",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1080-13696998-2026-2644761"
+      }
+    ],
+    "AFV-2026-033/v2": [
+      {
+        "url": "https://doi.org/10.2196/79512",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-2196-79512",
+        "locator": "Methods BIA and Results Budget Impact"
+      },
+      {
+        "url": "https://jmir.org/api/download?alt_name=mhealth_v14i1e79512_app2.docx&filename=6880ad71-bb4f-11f1-b458-dbf9a9b11424.docx",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "docx",
+        "status": "matched",
+        "work_key": "doi-10-2196-79512"
+      }
+    ],
+    "AFV-2026-036/v2": [
+      {
+        "url": "https://doi.org/10.1136/bmjopen-2026-117143",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1136-bmjopen-2026-117143",
+        "locator": "Tables 1–2"
+      }
+    ],
+    "AFV-2026-042/v2": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s11657-026-01752-3",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1007-s11657-026-01752-3"
+      },
+      {
+        "url": "https://doi.org/10.1007/s11657-026-01752-3",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1007-s11657-026-01752-3"
+      }
+    ],
+    "AFV-2026-065/v2": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40258-026-01091-x",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1007-s40258-026-01091-x"
+      }
+    ],
+    "AFV-2026-089/v2": [
+      {
+        "url": "https://doi.org/10.1371/journal.pmed.1004604",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1371-journal-pmed-1004604"
+      }
+    ],
+    "AFV-2026-116/v2": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12671-024-02319-4.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "doi-10-1007-s12671-024-02319-4"
+      }
+    ],
+    "AFV-2026-121/v2": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "dwp-rr1036",
+        "edition": "Official July 2023 PDF",
+        "locator": "Section 4.6 p. 55 and Tables 4.6–4.8 pp. 56–57"
+      }
+    ],
+    "AFV-2026-124/v2": [
+      {
+        "url": "https://doi.org/10.1186/s12913-025-12704-x",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12913-025-12704-x",
+        "edition": "Journal version of record"
+      }
+    ],
+    "AFV-2026-125/v2": [
+      {
+        "url": "https://dcj.nsw.gov.au/documents/about-us/facsiar/evidence-hub/evaluation-repository/Family-Group-Conferencing-Evaluation-Report-2018-2021.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nsw-family-group-conferencing-evaluation-v10",
+        "edition": "Final report version 10, 4 November 2022",
+        "locator": "Equation 1 pp. 28–29, Table 8G pp. 83–84 and Table 17 p. 94"
+      }
+    ],
+    "AFV-2026-169/v2": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "dwp-rr1036",
+        "edition": "July 2023 PDF and official HTML added 8 April 2024",
+        "locator": "HTML Table 4.4 optimistic WMCA and Figure 4.4, compared with the July 2023 PDF pp. 48 and 51"
+      }
     ]
   },
   "works": {

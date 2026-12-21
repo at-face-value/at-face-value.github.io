@@ -1,0 +1,6 @@
+2 minus 1: 0.170 QALYs; GBP 4,600 service-delivery cost
+3 minus 1: 0.285 QALYs; GBP 1,200 service-delivery cost
+3 minus 2: 0.115 QALYs; GBP -3,400 service-delivery cost
+Prose implies -0.12 for 3 minus 2; prose prints +0.12
+Configuration 2 versus 1: GBP 27,058.82 per QALY from service delivery costs alone
+Configuration 3 versus 1: GBP 4,210.53 per QALY from service delivery costs alone

@@ -1,0 +1,21 @@
+{
+  "title": "GDP denominators in a Pacific vaccination cost-effectiveness analysis",
+  "work": "PLOS Medicine, Evaluation of rotavirus, pneumococcal conjugate and human papillomavirus vaccination in four Pacific island countries, DOI 10.1371/journal.pmed.1004604, Methods and Table 5.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The paper expresses country cost-effectiveness ratios as percentages of GDP per capita and provides the denominators in Methods.",
+  "reported_result": "The combined ratios are printed as 42%, 58%, 73% and 60%. The Methods section gives GDP per capita of US$4,030, US$3,749, US$3,084 and US$2,861 for those rows.",
+  "reconstruction": "Dividing the displayed ratios by the Methods denominators gives 44.89%, 67.51%, 96.37% and 64.17%. Denominator ranges compatible with the printed scenario percentages exclude the stated GDP amounts.",
+  "scope": "The check concerns reproducibility of the GDP-normalised thresholds. Different denominators can rationalise the displayed percentages.",
+  "implications": "The discrepancies concern the reported denominators. The Samoa comparison exceeds 0.61 times GDP only in the calculation using the printed Methods denominator. No change in the decision is established.",
+  "limitations": "The Methods figures came from an earlier analysis. The original workbooks were unavailable for an independent check of the updated inputs.",
+  "sources": [
+    {
+      "label": "Primary publisher article and supplements",
+      "url": "https://doi.org/10.1371/journal.pmed.1004604"
+    }
+  ],
+  "id": "AFV-2026-089",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "author_response": "An author confirmed that the GDP figures in the Methods differ from those used in the analysis."
+}

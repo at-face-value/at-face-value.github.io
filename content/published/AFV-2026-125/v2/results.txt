@@ -1,0 +1,4 @@
+All: 60.8% relative, 15.5% absolute; 6.45 eligible units per event; displayed BCR 7.19; one-client illustration BCR 1.78
+Aboriginal: 51.0% relative, 13.2% absolute; 7.58 eligible units per event; displayed BCR 5.51; one-client illustration BCR 1.46
+Non-Aboriginal: 68.8% relative, 17.4% absolute; 5.75 eligible units per event; displayed BCR 7.98; one-client illustration BCR 2.08
+Pooled independently affected client units per conference to match 7.2: 4.04

@@ -1,0 +1,5 @@
+Samoa: bundle 44.888% vs printed 42%; societal 44.144%; costs-only 10.000%; common implied GDP range USD [4,285.54, 4,360.24]; bundle using December 2026 WDI snapshot 41.568%
+Tonga: bundle 67.511% vs printed 58%; societal 66.684%; costs-only 16.138%; common implied GDP range USD [4,346.96, 4,402.61]; bundle using December 2026 WDI snapshot 52.852%
+Tuvalu: bundle 96.368% vs printed 73%; societal 95.655%; costs-only 23.800%; common implied GDP range USD [4,042.86, 4,069.66]; bundle using December 2026 WDI snapshot 58.748%
+Vanuatu: bundle 64.173% vs printed 60%; societal 62.950%; costs-only 14.540%; common implied GDP range USD [3,033.88, 3,079.49]; bundle using December 2026 WDI snapshot 50.500%
+Samoa rotavirus: 0.630769x GDP vs. printed 0.59x; USD 83.70 above the stated lower threshold USD 2458.30

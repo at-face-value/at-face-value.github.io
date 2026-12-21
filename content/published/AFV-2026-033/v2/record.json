@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-033",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "title": "A national CVRM-Box budget analysis gives incompatible five-year population totals",
+  "work": "Heijdra Suasnabar et al. (2026), Dutch CVRM-Box cost-effectiveness and budget-impact analysis.",
+  "outcome": "source_discrepancy",
+  "claim": "Methods describe 2,177,350 people as eligible nationally over five years, including 1,917,812 in year one, while Appendix 2 defines successive new eligible entrant cohorts.",
+  "reported_result": "The appendix's five national entry cohorts total 2,360,620 modeled entrants, 183,270 or 8.42% above the Methods' five-year eligible count.",
+  "reconstruction": "1,917,812 + 113,493 + 125,002 + 90,140 + 114,173 = 2,360,620. Appendix 2 calls years 2–5 new eligible and describes their subsequent cost cycles; the Results' 1,917,812 equals the first-year cohort.",
+  "scope": "The Methods count differs from the five entry cohorts in Appendix 2. The 1,917,812 people in the Results are the first-year cohort.",
+  "implications": "The 8.42% difference in population counts does not imply an adjustment to the €662.2 million budget estimate.",
+  "limitations": "The cohort sum was checked independently. The historical model run was not reproduced.",
+  "sources": [
+    {
+      "label": "Heijdra Suasnabar et al. 2026, Methods BIA and Results Budget Impact",
+      "url": "https://doi.org/10.2196/79512"
+    },
+    {
+      "label": "Publisher Multimedia Appendix 2, Budget impact analyses",
+      "url": "https://jmir.org/api/download?alt_name=mhealth_v14i1e79512_app2.docx&filename=6880ad71-bb4f-11f1-b458-dbf9a9b11424.docx"
+    }
+  ],
+  "author_response": "An author confirmed that the €662.2 million estimate covers 2,360,620 entrants over five years. The discrepancy is in the Methods text."
+}

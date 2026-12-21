@@ -11,6 +11,7 @@ ROOT=Path(__file__).resolve().parent
 REQUIRED={"id","version","title","work","release_date","outcome","claim","reported_result","reconstruction","scope","implications","limitations","sources"}
 OPTIONAL={"evidence","author_response","formal_check"}
 OUTCOMES={
+    "clarified":"Clarified",
     "reproduced":"Reproduced within scope",
     "numerical_discrepancy":"Numerical discrepancy",
     "accounting_discrepancy":"Accounting discrepancy",

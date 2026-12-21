@@ -1,0 +1,21 @@
+{
+  "title": "Break-even probabilities and benefit-cost ratio intervals",
+  "outcome": "clarified",
+  "claim": "What do the 95% confidence intervals for the benefit–cost ratios describe?",
+  "reported_result": "In the pessimistic Sheffield City Region scenario in Table 4.8, the interval is 1.02 to 1.04 and 47.02% of simulated ratios fall below one.",
+  "reconstruction": "The mean can be estimated precisely even when individual results vary widely. The interval describes uncertainty in the estimated mean. The 47.02% refers to individual simulations.",
+  "scope": "The original check asked whether the intervals could contain 95% of individual simulated values. The authors used a different definition.",
+  "implications": "The two figures are compatible. A table note identifying the intervals as confidence intervals for the simulation means would make this clear.",
+  "limitations": "The original simulations were unavailable for independent recalculation.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf"
+    }
+  ],
+  "work": "Health-led Employment Trial Evaluation: 12-month outcomes report, Economic evaluation. Official July 2023 PDF, RR1036; cover bears First draft March 2022; HTML added 8 April 2024. Official PDF section 4.6 p 55; Tables 4.6-4.8 pp 56-57.",
+  "id": "AFV-2026-121",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "author_response": "An author clarified that the confidence intervals describe the precision of the simulation means. This resolves the apparent conflict."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-042",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "title": "Three reported base-case savings scales in a denosumab biosimilar budget-impact analysis",
+  "work": "Siachalinga et al., Archives of Osteoporosis 21:117 (2026), Tables 2–3, Figure 2, Discussion and Conclusions.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The five-year payer budget-impact tables, sensitivity figure and narrative report different base-case savings from biosimilar denosumab in Malaysia and Thailand.",
+  "reported_result": "Tables 2–3 and Abstract/Results give about MYR 216m and THB 44.8–44.9bn; Figure 2 labels MYR 198,014,840 and THB 36,914,953,460 as base case; Discussion/Conclusions state about MYR 198m and THB 35.5bn.",
+  "reconstruction": "Reference-minus-biosimilar five-year drug costs reproduce table savings exactly: MYR 215,993,088 and THB 44,879,102,759. The table-to-narrative gaps are about 8.3% and 20.9% of table savings, respectively; Figure 2 adds an intermediate Thai base-case value.",
+  "scope": "One report/model family contains incompatible base-case savings scales without a stated scenario distinction. Different internal model runs, assumptions or unlabelled sensitivity outputs could account for the pattern; the published article does not identify which.",
+  "implications": "The magnitude of potential payer savings, particularly in Thailand, is uncertain across the paper's reported routes. All routes imply savings; no unique corrected model run, actual savings or changed budget/adoption decision is established.",
+  "limitations": "The underlying workbook was not publicly available in the article. The modeled 25% biosimilar price reduction and fixed treatment uptake are assumptions. The source article is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Siachalinga et al., publisher version of record",
+      "url": "https://link.springer.com/article/10.1007/s11657-026-01752-3"
+    },
+    {
+      "label": "Final article DOI",
+      "url": "https://doi.org/10.1007/s11657-026-01752-3"
+    }
+  ],
+  "author_response": "An author acknowledged the reporting discrepancies. The correct savings figures remain unverified."
+}

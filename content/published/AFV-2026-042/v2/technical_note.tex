@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-042}{1}{13 December 2026}{https://at-face-value.github.io/records/AFV-2026-042/}
+\begin{document}
+\AFVTitle{Three reported base-case savings scales in a denosumab biosimilar budget-impact analysis}
+\AFVAbstract{A five-year budget-impact analysis of biosimilar denosumab in Malaysia and Thailand reports savings of MYR 215,993,088 and THB 44,879,102,759 in its cost tables. Subtraction reproduces both values, which agree with the Abstract and Results approximately. Figure 2 labels smaller amounts---MYR 198,014,840 and THB 36,914,953,460---as the base case; the Discussion and Conclusions instead state approximately MYR 198 million and THB 35.5 billion. The article does not assign these three scales to distinct model scenarios. All imply savings, but the published report does not identify one definitive base-case magnitude.}
+
+\AFVSection{The economic claim}
+Siachalinga and colleagues compare the drug costs of treating women aged at least 50 years with osteoporosis using reference or biosimilar denosumab from healthcare-payer perspectives in Malaysia and Thailand over five years \cite{sia}. The biosimilar drug price is assumed to be 25\% lower; treatment uptake and condition-related and administration costs are held the same across arms. The model defines budget impact as the difference between the two treatment-cost scenarios. It is a forecast under these assumptions, not an estimate of realised savings or the effect of expanding access.
+
+Tables 2--3 present annual and cumulative costs, while Figure 2 presents one-way sensitivity analyses. The Abstract and Results summarise savings of approximately MYR 216 million and THB 44.8--44.9 billion. In contrast, the Discussion and Conclusions summarise approximately MYR 198 million and THB 35.5 billion, without identifying a changed price, uptake, perspective or horizon.
+
+\AFVSection{Independent reconstruction}
+Subtracting the published five-year arm totals reproduces the tables' budget impacts exactly:
+\begin{equation*}
+\begin{aligned}
+\text{Malaysia:}\quad &863{,}972{,}353-647{,}979{,}265=215{,}993{,}088\ \text{MYR},\\
+\text{Thailand:}\quad &179{,}516{,}411{,}035-134{,}637{,}308{,}276=44{,}879{,}102{,}759\ \text{THB}.
+\end{aligned}
+\end{equation*}
+The five printed annual impact entries also sum to these totals exactly for Malaysia and within THB 1 for Thailand, consistent with displayed-unit rounding.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Published route & Malaysia (MYR million) & Thailand (THB billion)\\
+\midrule
+Tables 2--3: arm-cost difference & 215.993 & 44.879\\
+Figure 2 caption: ``Base case'' & 198.015 & 36.915\\
+Discussion and Conclusions & about 198 & 35.5\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table-to-narrative gaps are about MYR 18.0 million (8.3\% of the table saving) and THB 9.38 billion (20.9\%). The Discussion's rounded Malaysian value closely matches Figure 2's MYR 198,014,840, but Figure 2's Thai base case exceeds the Discussion's THB 35.5 billion by about THB 1.415 billion. Rounding cannot explain the Thai difference or the table-to-figure differences.
+
+\newpage
+\AFVSection{Interpretation and economic significance}
+Figure 2 supplies the strongest alternative to treating the narrative amounts as simple transcription mistakes: at least one of them appears elsewhere as a labelled base case. Yet neither the figure caption nor the narrative identifies an alternative scenario that would reconcile all three routes. The sensitivity ranges include several of these magnitudes, but their inclusion does not establish that the Discussion or Figure 2 uses a specified sensitivity setting. Different internal model runs or an undisclosed change in inputs could explain the pattern. The model workbook was not publicly available in the article, and the published record cannot select a uniquely corrected result.
+
+The discrepancy materially changes the stated scale of potential payer savings, particularly in Thailand, while leaving their direction positive in each published route. It does not show an error in the underlying model, a reversal of a budget decision, or savings from additional treatment uptake. The 25\% biosimilar price reduction and fixed-uptake comparison remain assumptions. A targeted DOI/title search found no applicable published correction as of this note's date.
+
+\begin{thebibliography}{1}
+\bibitem{sia} Siachalinga L, Jones A, Kim K, et al. \href{https://link.springer.com/article/10.1007/s11657-026-01752-3}{Osteoporosis treatment with biosimilars in Malaysia and Thailand: a budget impact analysis}. \emph{Archives of Osteoporosis}. 2026;21:117. DOI: \href{https://doi.org/10.1007/s11657-026-01752-3}{10.1007/s11657-026-01752-3}. Abstract, Methods, Results, Tables 2--3, Figure 2 caption, Discussion and Conclusions.
+\end{thebibliography}
+\end{document}
