@@ -1,0 +1,21 @@
+{
+  "title": "From child outcomes to case costs in the NSW Family Connect and Support evaluation",
+  "work": "NSW Department of Communities and Justice, Family Connect and Support Evaluation, October 2024, Tables 6 and 8 and Appendix Table 5.",
+  "outcome": "method_discrepancy",
+  "claim": "The published BCR treats the reciprocal of a relative risk reduction as the number of children per expected event avoided.",
+  "reported_result": "The underlying tables report relative reductions of 17.2%, 12.8% and 23.0% and corresponding absolute reductions of 2.5, 1.9 and 3.7 percentage points.",
+  "reconstruction": "One comparable child per incrementally costed case gives mean-cost ratios of 0.531, 0.404 and 0.786 from the displayed absolute effects. With two comparable children, the benchmark and least conservative mean-cost comparisons clear one. The other four remain below one.",
+  "scope": "Table 8 and the underlying child-level estimates. The threshold ranges use selected rounded fields and hold valuation and service cost conventions fixed. The case-to-child conversion is a scenario assumption.",
+  "implications": "The benchmark mean-cost result depends on whether the effective number of comparable child outcomes per additional case clears a threshold around 1.85 to 1.87. The qualitative conclusion is sensitive to this mapping even at a precisely known risk reduction.",
+  "limitations": "The cost unit differs from the outcome unit and may require a service-case-to-child conversion. The adjustment does not validate causal identification or the empirical cost of an avoided event.",
+  "sources": [
+    {
+      "label": "Official evaluation report",
+      "url": "https://dcj.nsw.gov.au/documents/service-providers/deliver-services-to-children-and-families/community-and-family-support-program/evaluations/fcs-evaluation-report.pdf"
+    }
+  ],
+  "id": "AFV-2026-085",
+  "version": 2,
+  "release_date": "2026-12-21",
+  "author_response": "No substantive author response verified for this release."
+}

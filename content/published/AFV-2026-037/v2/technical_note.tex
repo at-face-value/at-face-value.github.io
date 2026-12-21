@@ -1,0 +1,120 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-037}{2}{21 December 2026}{https://at-face-value.github.io/records/AFV-2026-037/}
+\begin{document}
+\AFVTitle{Discounting and the evidence for positive returns in the Bangladesh education appraisal}
+\AFVAbstract{At 6\%, the Bangladesh NextGen Primary Education Program feasibility study reports net benefits of US\$84.76 million. Discounting both published annual streams gives US\$5.21 million. The investment still passes at 6\%. At 12\% the same streams give a loss of US\$1.31 million. Three cumulative balances establish the positive sign at 6\% given the dates and the pattern of early net costs and later net gains. Nine establish both signs. These are minimum counts among the published balances under explicit restrictions. The annual amounts used in the original sensitivity model are unknown.}
+
+\AFVSection{Source and reported appraisal}
+The Ministry of Primary and Mass Education posted the 154-page \emph{Feasibility Study for NextGen Primary Education Program} under a notice dated 21 April 2026 \cite{notice,report}. Its cover is dated April 2025 and the PDF's embedded document title retains ``FINAL DRAFT 26.4.2025.'' Official posting establishes the report's public status, not approval of a final investment decision. The study values an education programme over 2025--2049 in US dollars. Section 6.2 Table 11 (printed pp.~110--111), repeated in Annex 7 (pp.~146--148), identifies annual \emph{undiscounted} economic costs and benefits and their purported present values. The assumptions specify a 6\% discount rate, constant currency and no inflation adjustment (printed p.~112).
+
+Annex 8 (printed p.~150) reports benefit PV US\$99,927,986, cost PV US\$15,164,424, ENPV US\$84,763,562, BCR 6.59 and economic internal rate of return (EIRR) 10.25\% \cite{report}. The reported ENPV and BCR follow arithmetically from the two reported PV totals. Their validity therefore depends on the annual PV transformation.
+
+\AFVSection{Opposite discount directions in Table 11}
+For 2025, dividing the reported US\$5,200,286 cost by 1.06 reproduces its US\$4,905,930 PV. Multiplying the US\$883,885 benefit by 1.06 reproduces its US\$936,918 purported PV. The same pattern appears in 2026 and 2049, with the exponent increasing from two to 25. With \(t=1\) for 2025, the printed figures are consistent with
+\[
+  \mathrm{PV}^{\mathrm{table}}(C_t)\simeq\frac{C_t}{1.06^t},
+  \qquad
+  \mathrm{PV}^{\mathrm{table}}(B_t)\simeq B_t(1.06)^t.
+\]
+The second expression compounds future benefits rather than discounts them. A nominal benefit-growth explanation would conflict with the paired ``undiscounted''/``PV'' headings and the report's explicit constant-currency assumption.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Year & Cost & Cost PV & Benefit & Reported benefit PV\\
+\midrule
+2025 & \$5,200,286 & \$4,905,930 & \$883,885 & \$936,918\\
+2026 & \$5,200,286 & \$4,628,236 & \$1,171,950 & \$1,316,802\\
+2049 & \$268,577 & \$62,578 & \$1,573,418 & \$6,752,908\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Reconstruction and economic significance}
+Applying \(\sum_{t=1}^{25} X_t/(1.06)^t\) to each of the 25 annual \emph{undiscounted} streams in Table 11 gives:
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Measure at 6\% & Reported & From annual streams\\
+\midrule
+PV of benefits & \$99,927,986 & \$20,374,260\\
+PV of costs & \$15,164,424 & \$15,164,425\\
+ENPV & \$84,763,562 & \$5,209,835\\
+BCR & 6.59 & 1.344\\
+\bottomrule
+\end{tabular}
+\end{center}
+Differences of a few dollars are compatible with rounding of annual entries. Moving every cash flow from \(t=1\) to \(t=0\) multiplies both present values by 1.06 and leaves the BCR at 1.344; a common timing convention cannot explain 6.59. The undiscounted annual net-flow stream yields an EIRR of 10.2478\%, reproducing the study's 10.25\%. This cross-check supports the extracted streams and a positive 6\% ENPV, while the benefit PV and resulting magnitude of value for money differ substantially from the report.
+
+The sensitivity table (printed pp.~151--152) reports BCR 13.17 and ENPV US\$159.49 million at a 12\% discount rate and its SD=0.1 setting. If only the discount rate changes while the printed annual cost and benefit streams remain fixed, consistent 12\% discounting gives cost PV US\$13.105 million, benefit PV US\$11.796 million, ENPV \emph{negative} US\$1.309 million and BCR 0.900. This is a conditional fixed-stream result, not a uniquely corrected sensitivity-model output: the underlying workbook is unavailable, and the table also changes its reported EIRR when the discount-rate label changes, without explaining any altered annual cash flows.
+
+\AFVSection{What changes in the sensitivity table?}
+In all 25 annual rows, the printed PV of net benefits equals the printed PV of benefits. The smallest PV cost is US\$34,674. Rounding to dollars cannot reconcile these row entries with subtraction. Annex 8 does subtract total PV costs in its summary. Subtracting them again would double count costs.
+
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule
+Rate & Reported, SD 0.1 & Discount both & Compound benefits only\\
+\midrule
+5\% & 78.25 & 7.07 & 70.29\\
+6\% & 84.76 & 5.21 & 84.76\\
+12\% & 159.49 & $-1.31$ & 244.38\\
+\bottomrule
+\end{tabular}
+
+Economic net present value in millions of US dollars. Both reconstructions discount costs.
+\end{center}
+The mixed calculation fits the central result within rounding but fails to reproduce the other two rows. The reported 12\% scenarios give internal rates of return of 6.33\% to 7.55\%, all below 12\%. The report's description of resilience therefore needs a clearer account of what changed between scenarios \cite{report}.
+
+\newpage
+\small\AFVSection{How much evidence establishes the sign?}
+This edition adds a check that deliberately sets the annual amounts aside. Begin at zero and retain the 25 dates, with 2025 at year one. Assume net flows are nonpositive for the first three years and nonnegative afterwards, as in Table 11. Retain only selected undiscounted cumulative balances, each within half a dollar of its printed amount. Use no other limits on annual amounts and no reported internal rate of return. The same underlying flows are evaluated at both rates.
+
+\begin{center}\small
+\begin{tabular}{lr}
+\toprule
+Year & Cumulative cash flow (US dollars)\\
+\midrule
+2027 & $-11,979,255$\\
+2038 & $5,490,296$\\
+2049 & $23,257,405$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At 6\%, the least favourable timing places the initial losses in 2025 and delays each subsequent block of gains until its final year. Taking the lower end of each balance interval still leaves a surplus of about US\$565,327. No pair of the 25 balances guarantees a positive result.
+
+Adding 2025, 2026, 2029, 2032, 2035 and 2042 to these three years gives the following ranges. Every compatible stream passes at 6\% and fails at 12\%.
+
+\begin{center}\small
+\begin{tabular}{rrr}
+\toprule
+Rate & Lowest net PV (US\$) & Highest net PV (US\$)\\
+\midrule
+6\% & 3,950,822 & 6,522,806\\
+12\% & $-2,369,619$ & $-142,316$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Why nine balances are necessary for both signs}
+For cumulative balances \(S_t\) and weights \(w_t=(1+r)^{-t}\), net present value equals
+\[
+w_{25}S_{25}+\sum_{t=1}^{24}(w_t-w_{t+1})S_t.
+\]
+All coefficients are positive. Between selected balances the sign restrictions allow the running total to move immediately or at the last possible date. These two choices attain the extremes, with the order reversed between losses and gains.
+
+Without 2027 the trough can fall arbitrarily far before a recovery. Without 2049 the final gain is unbounded. Of the 100,947 sets of eight including both years, even the smallest upper bound at 12\% is positive, about US\$125,528. A smaller sufficient set could be extended to eight and would remain sufficient. The nine-year example therefore attains the minimum for this question.
+
+\AFVSection{Scope of the result}
+These counts depend on the observed values, the known sign pattern and the choice of available fields. Other restrictions could change them. This exercise assesses the stated flows. It cannot identify the sensitivity workbook, causal effects, expenditure or an actual funding decision.
+
+\begin{thebibliography}{2}
+\bibitem{report} Ministry of Primary and Mass Education, Government of Bangladesh. \emph{Feasibility Study for NextGen Primary Education Program}. April 2025. \href{https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf}{Official PDF}. Section 6.2, Table 11, printed pp.~110--112; Annexes 7--8, printed pp.~146--152.
+\bibitem{notice} Ministry of Primary and Mass Education. \href{https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6}{Feasibility Study for NextGen Primary Education Program (NPEP)}. Official notice, 21 April 2026.
+\end{thebibliography}
+\end{document}

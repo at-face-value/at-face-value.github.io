@@ -124,6 +124,14 @@
     "AFV-2026-230/v2": {
       "kind": "author_response",
       "summary": "Author response recorded."
+    },
+    "AFV-2026-037/v2": {
+      "kind": "report_revision",
+      "summary": "Adds tests of the sensitivity rows and the minimum annual disclosures needed to establish the sign of net benefits."
+    },
+    "AFV-2026-085/v2": {
+      "kind": "report_revision",
+      "summary": "Adds case-to-child conversion thresholds and checks robustness to rounding."
     }
   }
 }

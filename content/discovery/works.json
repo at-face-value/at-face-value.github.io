@@ -3296,6 +3296,69 @@
         "edition": "Journal version of record",
         "locator": "Cost-Effectiveness Results paragraph and MOESM4 Table 4"
       }
+    ],
+    "AFV-2026-037/v2": [
+      {
+        "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "bangladesh-npep-feasibility",
+        "locator": "Table 11 and Annexes 7–8"
+      },
+      {
+        "url": "https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6",
+        "label": "Source listing",
+        "role": "index",
+        "format": "html",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-085/v2": [
+      {
+        "url": "https://dcj.nsw.gov.au/documents/service-providers/deliver-services-to-children-and-families/community-and-family-support-program/evaluations/fcs-evaluation-report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nsw-family-connect-support-evaluation"
+      }
+    ],
+    "AFV-2026-305/v1": [
+      {
+        "label": "Article and supplement",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106045/",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "friesen-food-fortification"
+      },
+      {
+        "label": "Global results CSV",
+        "url": "https://raw.githubusercontent.com/cfree14/fortification/2814499b9decb177a7ca3cdee0036e3929733ce2/tables/TableSX_global_results.csv",
+        "role": "supplement",
+        "format": "csv",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-306/v1": [
+      {
+        "label": "Benefit-cost index",
+        "url": "https://www.wsipp.wa.gov/BenefitCost",
+        "role": "index",
+        "format": "html",
+        "status": "matched",
+        "work_key": "wsipp-programme-summaries"
+      },
+      {
+        "label": "Programme 1005",
+        "url": "https://www.wsipp.wa.gov/BenefitCost/Program/1005",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "wsipp-programme-summaries"
+      }
     ]
   },
   "works": {
@@ -9491,6 +9554,40 @@
           "match": "The issuer cover identifies the final dated report for P163452. The main and annex tables independently identify the same investment category."
         }
       ]
+    },
+    "friesen-food-fortification": {
+      "title": "Friesen et al. (2026). Impact of large-scale food fortification programmes on micronutrient inadequacies and their implementation costs: a modelling analysis.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106045/",
+      "identifiers": [
+        {
+          "type": "doi",
+          "value": "10.1016/S2214-109X(26)00023-9"
+        }
+      ],
+      "provenance": [
+        {
+          "provider": "PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106045/",
+          "retrieved_on": "2026-12-21",
+          "match": "Article title, DOI and Table S6."
+        }
+      ],
+      "year": 2026,
+      "venue": "The Lancet Global Health"
+    },
+    "wsipp-programme-summaries": {
+      "title": "Washington State Institute for Public Policy. Benefit-cost results, 12 programme summaries, 18 December 2026.",
+      "url": "https://www.wsipp.wa.gov/BenefitCost",
+      "identifiers": [],
+      "provenance": [
+        {
+          "provider": "Washington State Institute for Public Policy",
+          "url": "https://www.wsipp.wa.gov/BenefitCost",
+          "retrieved_on": "2026-12-18",
+          "match": "Twelve programme IDs and benefit-cost summaries."
+        }
+      ],
+      "organization": "Washington State Institute for Public Policy"
     }
   }
 }

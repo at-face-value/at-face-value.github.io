@@ -1,0 +1,25 @@
+{
+  "title": "Can rounding explain the numbers in 12 Washington benefit–cost summaries?",
+  "work": "Washington State Institute for Public Policy. Benefit-cost results, 12 programme summaries, 18 December 2026.",
+  "outcome": "reproduced",
+  "claim": "Can the printed accounts, total benefits, costs, net benefits and ratios all hold simultaneously after rounding?",
+  "reported_result": "Programme 1005 reports $1,432 in benefits, $9 in costs and a ratio of 167.50.",
+  "reconstruction": "Six net benefits differ by $1, eight account sums differ by $1 or $2 and seven ratios differ using displayed inputs. All 12 summaries admit jointly consistent unrounded values.",
+  "scope": "Twelve programme pages drawn from 336 URLs. The check uses whole dollars and ratios displayed to two decimals.",
+  "implications": "Rounding can explain all observed differences. None changes the sign of net benefits.",
+  "limitations": "Possible unrounded values need not be the actual inputs. Model assumptions, simulations and programme ratings were not validated.",
+  "sources": [
+    {
+      "label": "Benefit-cost index",
+      "url": "https://www.wsipp.wa.gov/BenefitCost"
+    },
+    {
+      "label": "Programme 1005",
+      "url": "https://www.wsipp.wa.gov/BenefitCost/Program/1005"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "id": "AFV-2026-306",
+  "release_date": "2026-12-21",
+  "version": 1
+}

@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-306}{1}{21 December 2026}{https://at-face-value.github.io/records/AFV-2026-306/}
+\begin{document}
+\AFVTitle{Can rounding explain the numbers in 12 Washington benefit--cost summaries?}
+\AFVAbstract{Dividing the displayed benefits by the cost gives a different ratio in seven summaries. All 12 admit a single set of unrounded amounts per programme that fits every account, the total, the net benefit and the ratio together.}
+
+\AFVSection{Why a large gap can be harmless}
+Programme 1005 shows benefits of \$1,432 and a cost of \$9 per participant \cite{program}. Dividing gives 159.11, well below the published 167.50. But a cost of $1432/167.50$ dollars (about \$8.55) displays as \$9 and gives net benefits that round to \$1,423. This is one possible explanation. The actual unrounded cost is unknown.
+
+\AFVSection{Checking all the figures together}
+We used 12 programme pages from the Washington State Institute for Public Policy index \cite{index} on 18 December 2026. We ranked 336 programme URLs by the SHA-256 digest of the string PCA-v04-20261218 immediately followed by the full URL, taking the first 12 in ascending order. The accompanying code lists each programme ID and the displayed inputs in 2023 dollars per participant.
+
+In six summaries, benefits less costs differ from printed net benefits by a dollar. The four accounts differ from total benefits by one dollar in seven summaries and two dollars in one. In seven the ratio calculated from the displayed amounts differs at two decimals. To test both at once, let $T$ be total benefits and $D>0$ the magnitude of cost. Allow less than half a dollar of rounding on each amount and less than 0.005 on the ratio. For a printed ratio $R$, require
+\[
+(R-0.005)D<T<(R+0.005)D.
+\]
+We also require $T-D$ to round to the printed net and $T$ to equal the sum of the four underlying accounts. The code finds an interior solution using rational arithmetic and checks it directly for each row. The accompanying results give the adjustment to add to each of the four printed accounts. No rounding tie is needed.
+
+\AFVSection{Which decision is being checked?}
+Nine programmes show positive net benefits and three show negative net benefits. Rounding cannot reverse any of these signs. A separate exploratory calculation assigns all net costs to taxpayers. Eight then have a positive taxpayer balance. Programme 70 illustrates the distinction. Overall net benefits are \$5,978, but the conditional taxpayer balance is about $-\$1,575$. Only four of the 12 reach an illustrative 75\% cutoff on the displayed chance that benefits exceed costs. These are different questions. The exercise neither assigns an official policy rating nor validates the underlying simulations.
+
+\begin{thebibliography}{2}
+\bibitem{program} WSIPP. \href{https://www.wsipp.wa.gov/BenefitCost/Program/1005}{Programme 1005}, benefit--cost summary.
+\bibitem{index} WSIPP. \href{https://www.wsipp.wa.gov/BenefitCost}{Benefit--cost results}. Programme IDs 195, 591, 240, 1005, 966, 1041, 202, 773, 1047, 70, 574 and 241.
+\end{thebibliography}
+\end{document}

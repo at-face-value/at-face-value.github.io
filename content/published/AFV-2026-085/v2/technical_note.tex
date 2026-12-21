@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-085}{2}{21 December 2026}{https://at-face-value.github.io/records/AFV-2026-085/}
+\begin{document}
+\AFVTitle{From child outcomes to case costs in the NSW Family Connect and Support evaluation}
+\AFVAbstract{The NSW Family Connect and Support evaluation reports benefit--cost ratios of 1.1 to 4.9. A relative reduction of 17.2\% at a baseline risk of about 14.7\% corresponds to an absolute reduction of about 2.5 percentage points. The outcome is measured per child and the cost per case. With one comparable child per additional case, all six reconstructed ratios fall below one. With two, two of the six exceed one. The number of comparable child outcomes attributable to an additional costed case remains uncertain. These scenarios concern one benefit in a comparison within the programme.}
+
+\AFVSection{Relative and absolute reductions}
+The October 2024 evaluation compares later substantiated maltreatment among clients who exited Family Connect and Support with their needs met or unmet. Table~6, Panel~D, gives an estimated benchmark absolute reduction of 2.5 percentage points. The pre-program control risk is 14.7\%. The report expresses the reduction relative to that risk as 17.2\% using its underlying estimates. Table~8 then treats 17.2\% as an absolute probability reduction and calculates 5.8 cases per avoided outcome from \(1/0.172\). A reduction of 0.025 in the probability for each eligible child instead corresponds to \(1/0.025=40\) children per avoided outcome. \cite{fcs}
+
+The same distinction applies to the other scenarios. Appendix Table~5 gives absolute model coefficients of 0.019 and 0.037 in magnitude for the most and least conservative scenarios, respectively. These imply about 52.6 and 27.0 children per avoided outcome. Table~8 instead gives 7.8 and 4.3 using relative reductions of 12.8\% and 23.0\%. Multiplying the respective relative reductions by their own baseline risks of 14.7\%, 14.8\% and 16.2\% gives nearly the same absolute reductions as the reported rounded coefficients. \cite{fcs}
+
+\AFVSection{Effect on the published ratios}
+Table~8 assigns A\$66,761 of monetised lifetime benefit to one avoided substantiation, and uses incremental costs of A\$3,143 or A\$7,481 per case. With one comparable child per incrementally costed case, an absolute reduction of \(d\) assigns \(d\) times the benefit per avoided outcome to each case. This first calculation keeps the printed costs and counts one child per case. \cite{fcs}
+
+\begin{center}\small
+\begin{tabular}{p{0.28\linewidth}rrrr}
+\toprule
+& \multicolumn{2}{c}{Published BCR} & \multicolumn{2}{c}{Using absolute reductions} \\
+Estimate & Mean cost & Max cost & Mean cost & Max cost\\
+\midrule
+Benchmark & 3.7 & 1.5 & 0.531 & 0.223 \\
+Most conservative & 2.7 & 1.1 & 0.404 & 0.170 \\
+Least conservative & 4.9 & 2.1 & 0.786 & 0.330 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Which unit determines the decision?}
+Edition 1 held the case conversion fixed. A second question is how many comparable child outcomes the additional expenditure buys. Call that number \(k\). It may be fractional. For a value \(v\) per avoided event, absolute risk reduction \(d\) and incremental cost \(C\) per case, the margin is \(kvd-C\). We ask whether it is strictly positive.
+
+For example, at the displayed benchmark \(d=0.025\) and mean cost, one child gives an expected benefit of A\$1,669 and a shortfall of A\$1,474. Two give an expected benefit of A\$3,338 and a surplus of A\$195, rounded to dollars. This illustration uses the displayed absolute reduction alone. The next calculation uses the information in the underlying risk and relative reduction as well.
+
+\AFVSection{How precise does the conversion need to be?}
+Let \(p\) denote the pre-programme control risk and \(r\) the proportional reduction. Assume \(d=pr\). Use the three-decimal fields for \(p,r,d\) in the selected specifications, allowing 0.0005 either way, and half a dollar either way for \(C,v\). The lower and upper products are inside the respective displayed absolute-effect bins. With subscripts denoting interval endpoints, the critical number of comparable children lies between
+\[
+ k_-=\frac{C_-}{v_+p_+r_+}\qquad\text{and}\qquad k_+=\frac{C_+}{v_-p_-r_-}.
+\]
+At or below \(k_-\) no compatible combination clears the strict test. Above \(k_+\) all clear it. In between, including the upper boundary, the answer depends on the precise values.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Specification & Mean cost & Maximum cost\\
+\midrule
+Benchmark & 1.850--1.874 & 4.404--4.460\\
+Most conservative & 2.467--2.504 & 5.872--5.959\\
+Least conservative & 1.257--1.270 & 2.991--3.024\\
+\bottomrule
+\end{tabular}
+
+Approximate endpoints, conditional on the selected fields. See Appendix Table 5, columns 1, 3 and 9 \cite{fcs}.
+\end{center}
+At two comparable children per case the benchmark and least conservative mean-cost comparisons pass. All four others fail. Appendix Table 4 also displays 0.1475. If it describes the same benchmark control risk, intersecting its rounding interval with that for 0.147 narrows the mean-cost band to approximately 1.850--1.862. Neither illustration changes classification.
+
+\AFVSection{What would resolve the question?}
+The relevant quantity is the number of child outcomes to which the estimated effect applies for the same incremental case cost. A descriptive family size alone cannot establish that link. The evaluation compares recipients with different exit outcomes. The causal interpretation, lifetime valuation, other benefits and the value of the whole programme against no service remain separate questions.
+
+\begin{thebibliography}{2}
+\bibitem{fcs} Witbreuk N and Kendall Z. \emph{Family Connect and Support Program Evaluation: Final Report}. Version~3, October 2024. Research Centre for Children and Families, The University of Sydney, and Curijo Pty Ltd, for NSW Department of Communities and Justice. Table~6, Panel~D, Table~8 and Appendix Table~5. \href{https://dcj.nsw.gov.au/documents/service-providers/deliver-services-to-children-and-families/community-and-family-support-program/evaluations/fcs-evaluation-report.pdf}{Official evaluation PDF}.
+\end{thebibliography}
+\end{document}

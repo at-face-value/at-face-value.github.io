@@ -3547,6 +3547,62 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-037/v2": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-085/v2": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-305/v1": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-306/v1": {
+      "topic": [
+        "other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }
