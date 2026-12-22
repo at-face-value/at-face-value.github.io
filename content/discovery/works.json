@@ -3169,6 +3169,16 @@
         "work_key": "doi-10-1002-uog-70155"
       }
     ],
+    "AFV-2026-087/v3": [
+      {
+        "url": "https://doi.org/10.1002/uog.70155",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1002-uog-70155"
+      }
+    ],
     "AFV-2026-101/v2": [
       {
         "url": "https://doi.org/10.1002/lary.32448",

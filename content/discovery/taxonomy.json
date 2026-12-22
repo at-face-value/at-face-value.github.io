@@ -3393,6 +3393,20 @@
         "scenario"
       ]
     },
+    "AFV-2026-087/v3": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
     "AFV-2026-101/v2": {
       "topic": [
         "health-other"

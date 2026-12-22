@@ -81,6 +81,10 @@
       "kind": "author_response",
       "summary": "Sign convention clarified."
     },
+    "AFV-2026-087/v3": {
+      "kind": "author_response",
+      "summary": "Author confirmed the worst-case threshold discrepancy."
+    },
     "AFV-2026-101/v2": {
       "kind": "author_response",
       "summary": "Author response recorded."

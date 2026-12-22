@@ -1,0 +1,21 @@
+{
+  "title": "The reported worst-case PlGF reagent price in a Catalan screening appraisal",
+  "work": "Bonacina et al., first-trimester screening economic analysis, DOI 10.1002/uog.70155, Results and Tables 2–4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation reports a €4.31 cost-neutral reagent threshold for the stated worst-case comparison.",
+  "reported_result": "The stated worst-case savings excluding reagent cost are €3,141,681.60. Comparator baseline savings are €3,384,782.70.",
+  "reconstruction": "Expressed as incremental costs, the difference at a zero reagent price is +€243,101.10. Adding 56,344 tests at €4.31 gives +€485,943.74. Reversing the sign convention reverses both amounts and leaves the break-even price unchanged.",
+  "scope": "The result concerns a cross-scenario worst-case price comparison. The separately reported baseline threshold of about €14 is arithmetically reproducible.",
+  "implications": "No nonnegative price makes the reported worst-case comparison cost-neutral under the stated inputs.",
+  "limitations": "The exact intended comparator and original model worksheet are unavailable. The finding does not establish a change in the baseline result or clinical outcomes.",
+  "sources": [
+    {
+      "label": "Published primary article",
+      "url": "https://doi.org/10.1002/uog.70155"
+    }
+  ],
+  "id": "AFV-2026-087",
+  "version": 3,
+  "release_date": "2026-12-22",
+  "author_response": "An author confirmed that the reported €4.31 worst-case reagent price is inconsistent with the stated comparison."
+}
