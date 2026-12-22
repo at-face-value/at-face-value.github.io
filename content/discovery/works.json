@@ -3494,6 +3494,18 @@
         "edition": "July 2023 PDF and official HTML added 8 April 2024",
         "locator": "HTML Table 4.4 optimistic WMCA and Figure 4.4, compared with the July 2023 PDF pp. 48 and 51"
       }
+    ],
+    "AFV-2026-148/v2": [
+      {
+        "url": "https://doi.org/10.1007/s11701-026-03658-1",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1007-s11701-026-03658-1",
+        "edition": "Journal version of record",
+        "locator": "Table 3, PDF p5, total mean costs and difference column; abstract/results pp1,3,5"
+      }
     ]
   },
   "works": {

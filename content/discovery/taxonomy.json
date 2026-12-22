@@ -3759,6 +3759,20 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-148/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

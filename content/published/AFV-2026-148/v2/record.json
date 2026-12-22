@@ -1,0 +1,21 @@
+{
+  "title": "Total cost differences in a robotic knee surgery study",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports total mean costs for robotic and conventional knee surgery.",
+  "reported_result": "Table 3 reports mean in-hospital costs of £6,517 for robotic surgery and £6,204 for conventional surgery. The mean difference column shows £62.",
+  "reconstruction": "The two means differ by £313. The aggregate costs give a difference of £312.58 per patient, which rounds to £313.",
+  "scope": "The check covers the mean cost difference in Table 3 and the incremental cost used in the primary analysis.",
+  "implications": "The primary analysis used £313. Dividing by the reported gain of 0.052 QALYs gives £6,019 per QALY, so the discrepancy in Table 3 does not change the reported cost-effectiveness result.",
+  "limitations": "The published totals do not establish how the confidence interval in Table 3 was calculated.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s11701-026-03658-1"
+    }
+  ],
+  "work": "Cost-utility analysis of robotic and conventional total knee arthroplasty: A 200-patient micro-costing study in a public sector institution. 2026-07-20; Journal of Robotic Surgery 20:684; VOR. Table 3, PDF p5, total mean costs and difference column; abstract/results pp1,3,5.",
+  "id": "AFV-2026-148",
+  "version": 2,
+  "release_date": "2026-12-22",
+  "author_response": "An author confirmed the discrepancy in Table 3 and the use of £313 in the primary analysis."
+}

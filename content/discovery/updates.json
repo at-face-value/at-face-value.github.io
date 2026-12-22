@@ -176,6 +176,10 @@
     "AFV-2026-169/v2": {
       "kind": "author_response",
       "summary": "Table 4.4 sign error confirmed."
+    },
+    "AFV-2026-148/v2": {
+      "kind": "author_response",
+      "summary": "Table 3 discrepancy confirmed. Primary result unchanged."
     }
   }
 }
