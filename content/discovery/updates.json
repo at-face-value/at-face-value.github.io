@@ -204,6 +204,10 @@
     "AFV-2026-305/v2": {
       "kind": "author_response",
       "summary": "Scale error acknowledged."
+    },
+    "AFV-2026-286/v2": {
+      "kind": "author_response",
+      "summary": "Cost saving direction confirmed."
     }
   }
 }
