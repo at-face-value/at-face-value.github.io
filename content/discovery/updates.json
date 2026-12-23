@@ -184,6 +184,26 @@
     "AFV-2026-148/v2": {
       "kind": "author_response",
       "summary": "Table 3 discrepancy confirmed. Primary result unchanged."
+    },
+    "AFV-2026-208/v2": {
+      "kind": "author_response",
+      "summary": "Discussion label swap confirmed."
+    },
+    "AFV-2026-268/v2": {
+      "kind": "author_response",
+      "summary": "Inconsistent probabilities acknowledged."
+    },
+    "AFV-2026-284/v2": {
+      "kind": "author_response",
+      "summary": "Cost unit confirmed and method clarified."
+    },
+    "AFV-2026-303/v2": {
+      "kind": "author_response",
+      "summary": "Cost total row label confirmed."
+    },
+    "AFV-2026-305/v2": {
+      "kind": "author_response",
+      "summary": "Scale error acknowledged."
     }
   }
 }

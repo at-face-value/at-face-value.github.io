@@ -1,0 +1,2 @@
+Inpatient: base 2.770073, Results 6.83 (+146.56%), Discussion 19.51 (+604.31%)
+Day therapy: base 11.847436, Results 19.51 (+64.68%), Discussion 6.83 (-42.35%)

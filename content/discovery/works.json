@@ -3516,6 +3516,35 @@
         "edition": "Journal version of record",
         "locator": "Table 3, PDF p5, total mean costs and difference column; abstract/results pp1,3,5"
       }
+    ],
+    "AFV-2026-208/v2": [
+      {
+        "url": "https://doi.org/10.1016/j.jval.2025.01.004",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-jval-2025-01-004",
+        "edition": "Journal version of record",
+        "locator": "Results base ratios p427; abstract"
+      }
+    ],
+    "AFV-2026-305/v2": [
+      {
+        "label": "Article and supplement",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106045/",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "friesen-food-fortification"
+      },
+      {
+        "label": "Global results CSV",
+        "url": "https://raw.githubusercontent.com/cfree14/fortification/2814499b9decb177a7ca3cdee0036e3929733ce2/tables/TableSX_global_results.csv",
+        "role": "supplement",
+        "format": "csv",
+        "status": "cited"
+      }
     ]
   },
   "works": {

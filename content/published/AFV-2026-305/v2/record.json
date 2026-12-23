@@ -1,0 +1,25 @@
+{
+  "title": "Vitamin B6 in the global food fortification study",
+  "work": "Friesen et al. (2026). Impact of large-scale food fortification programmes on micronutrient inadequacies and their implementation costs: a modelling analysis.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Additional inadequate vitamin B6 intakes prevented under expanded versus current fortification.",
+  "reported_result": "The Results text accompanying Figure 3C gives 2.0 million.",
+  "reconstruction": "Table S6 gives 1.987 billion. The data give 1.986903 billion, or 2.0 billion at the stated precision.",
+  "scope": "Results text, appendix 1 Table S6 and the current and expanded columns for 13 nutrients.",
+  "implications": "The text understates the B6 count. The overall reduction still rounds to 17.7 billion.",
+  "limitations": "Counts refer to person–nutrient intakes. The underlying model and costs were not re-estimated.",
+  "sources": [
+    {
+      "label": "Article and supplement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106045/"
+    },
+    {
+      "label": "Global results CSV",
+      "url": "https://raw.githubusercontent.com/cfree14/fortification/2814499b9decb177a7ca3cdee0036e3929733ce2/tables/TableSX_global_results.csv"
+    }
+  ],
+  "author_response": "An author acknowledged the million-versus-billion error in the Results; a response from the corresponding authors is pending.",
+  "id": "AFV-2026-305",
+  "release_date": "2026-12-23",
+  "version": 2
+}

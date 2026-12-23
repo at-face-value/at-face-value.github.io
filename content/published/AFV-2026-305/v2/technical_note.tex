@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-305}{1}{21 December 2026}{https://at-face-value.github.io/records/AFV-2026-305/}
+\begin{document}
+\AFVTitle{Vitamin B6 in the global food fortification study}
+\AFVAbstract{The article reports 2.0 million additional inadequate vitamin B6 intakes prevented. Its own supplement gives 1.987 billion. The published data reproduce the larger figure and the headline total of 17.7 billion across 13 nutrients.}
+
+\AFVSection{Which comparison?}
+Friesen and colleagues model how expanding fortification would change the number of inadequate nutrient intakes relative to current programmes \cite{study}. In the Results paragraph accompanying Figure 3C, the vitamin B6 figure uses millions. Appendix 1, page 18, Table S6 gives the same comparison in billions. One person can have inadequate intakes of several nutrients.
+
+\AFVSection{Two ways to check the unit}
+Table S6 gives 3.731 billion inadequate vitamin B6 intakes under current programmes and 1.744 billion under expansion. Subtraction gives the displayed difference of 1.987 billion. Using the current and expanded columns in the accompanying data \cite{data} gives, in billions,
+\[
+  3.73120874974771-1.74430543828602=1.98690331146169.
+\]
+At the precision used in the text, this is 2.0 billion. A literal reading of 2.0 million gives 0.002 billion.
+
+\AFVSection{Does this affect the headline?}
+Summing the same differences across all 13 nutrient rows gives 17.7192 billion, rounded to 17.7 billion. The larger B6 figure is already accounted for in this reconstruction. Adding a further two billion to the headline would double count it. This check addresses the unit in the prose. It does not re-estimate dietary exposure, health effects or implementation costs.
+
+\begin{thebibliography}{2}
+\bibitem{study} Friesen VM, Free CM, Adams KP, et al. Impact of large-scale food fortification programmes on micronutrient inadequacies and their implementation costs: a modelling analysis. \emph{Lancet Global Health} 2026;14:e762--71. \href{https://doi.org/10.1016/S2214-109X(26)00023-9}{Article and appendix}.
+\bibitem{data} Free CM et al. \href{https://github.com/cfree14/fortification/blob/2814499b9decb177a7ca3cdee0036e3929733ce2/tables/TableSX_global_results.csv}{Global results table}, revision 2814499.
+\end{thebibliography}
+\end{document}
