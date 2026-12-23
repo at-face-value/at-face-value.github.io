@@ -3815,6 +3815,21 @@
       "context": [
         "scenario"
       ]
+    },
+    "AFV-2026-006/v3": {
+      "topic": [
+        "mental",
+        "infection"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

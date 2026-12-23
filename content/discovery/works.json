@@ -3545,6 +3545,25 @@
         "format": "csv",
         "status": "cited"
       }
+    ],
+    "AFV-2026-006/v3": [
+      {
+        "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "kirby-roi3",
+        "locator": "Appendix 1, section A.3, p. 31"
+      },
+      {
+        "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "repository",
+        "status": "matched",
+        "work_key": "kirby-roi3"
+      }
     ]
   },
   "works": {

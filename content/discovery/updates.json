@@ -208,6 +208,10 @@
     "AFV-2026-286/v2": {
       "kind": "author_response",
       "summary": "Cost saving direction confirmed."
+    },
+    "AFV-2026-006/v3": {
+      "kind": "report_revision",
+      "summary": "Upper cost calculation checked. The stated estimate reproduces in 2024 prices."
     }
   }
 }

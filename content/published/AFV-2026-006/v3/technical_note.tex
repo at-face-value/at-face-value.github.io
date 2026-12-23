@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-006}{3}{24 December 2026}{https://at-face-value.github.io/records/AFV-2026-006/}
+\begin{document}
+\AFVTitle{Hospitalisation costs in an Australian needle and syringe programme evaluation}
+\AFVAbstract{An Australian evaluation reports an upper cost of A\$1,580 per episode of injection-related injury or disease. The accompanying multiplication gives A\$1,867, although the printed inputs yield A\$1,518.99. Using the inflation-adjusted cost and the displayed 11\% share reproduces A\$1,580 after rounding. The separate median estimate of A\$912 also reproduces. The arithmetic discrepancy has no established effect on the reported returns.}
+
+\AFVSection{Which cost reproduces the upper estimate?}
+Kwon and colleagues evaluate Australian needle and syringe programmes \cite{kwon}. Appendix 1, section A.3 (p.~31), gives a hospitalisation cost of A\$13,809 in 2023 and A\$14,361 in 2024 prices. The authors divide 0.031 hospitalisations by 0.29 episodes per person-year and round the resulting share to 11\%. The upper estimate in the text and the calculation in parentheses can be checked separately.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Cost basis & Calculation & Product (A\$)\\
+\midrule
+2023 (printed inputs) & \(13{,}809 \times 0.11\) & 1,518.99\\
+2024 (inflation-adjusted) & \(14{,}361 \times 0.11\) & 1,579.71\\
+\bottomrule
+\end{tabular}
+\end{center}
+Neither calculation yields the printed A\$1,867. The second row explains the A\$1,580 in the text. Rounding matters here. Using the full quotient \(0.031/0.29\) with the 2024 cost gives A\$1,535.14. The printed inconsistency alone cannot establish which value entered the uncertainty analysis.
+
+\AFVSection{The median uses a separate assumption}
+The appendix assumes hospitalisation for 3.1\% of episodes in its median scenario. Its calculation is \(0.031(14{,}361)+0.969(482)=912.249\) Australian dollars per episode. The separate upper estimate does not determine this weight. The two incidence rates may also describe different populations.
+
+\AFVSection{Implications for the return}
+The public workbook uses A\$912 per episode. Holding its other inputs fixed reproduces the supplementary benefit--cost ratio of 2.33. Applying the full rate quotient as the weight in the median formula gives A\$1,965.62 and a conditional ratio of 2.68. This sensitivity exercise changes the assumption. Correcting the printed multiplication alone establishes no change to 2.33 or its uncertainty interval. The HIV and hepatitis C base case excludes these injuries and diseases and retains its ratio of 2.02.
+
+\begin{thebibliography}{1}
+\bibitem{kwon} Kwon JA, Gray RT, Scott N, et al. \emph{Return on Investment 3: Evaluating the Cost-Effectiveness of Needle and Syringe Programs in Australia 2026}. Kirby Institute, UNSW Sydney; 2026. Appendix 1, p.~31 and Figure A1. \href{https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf}{Report PDF}; public \href{https://github.com/The-Kirby-Institute/NSP-ROI-model}{ROI model repository}.
+\end{thebibliography}
+\end{document}

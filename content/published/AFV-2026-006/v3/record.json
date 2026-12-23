@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-006",
+  "version": 3,
+  "release_date": "2026-12-24",
+  "title": "Hospitalisation costs in an Australian needle and syringe programme evaluation",
+  "work": "Kwon et al. (2026), Return on Investment 3 evaluation of Australian needle and syringe programmes.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Appendix 1, section A.3 (p. 31) calculates the upper cost per episode of injection-related injury or disease.",
+  "reported_result": "The text gives A$1,580 per episode. The calculation in parentheses reads A$13,809 x 0.11 = A$1,867.",
+  "reconstruction": "A$13,809 x 0.11 gives A$1,518.99. Using the 2024 cost of A$14,361 gives A$1,579.71, which rounds to the stated A$1,580. The separate median of A$912 reproduces using 3.1%.",
+  "scope": "The multiplication error is confined to the displayed calculation. The choice of hospitalisation share for the median remains a methodological sensitivity.",
+  "implications": "The HIV/HCV base ratio of 2.02 excludes these costs. The displayed error alone establishes no change to the supplementary ratio of 2.33 or its uncertainty interval.",
+  "limitations": "The calculation uses the rounded 11% share. The two underlying rates may describe different populations. The intended model input cannot be inferred from the parenthesis alone.",
+  "sources": [
+    {
+      "label": "Kwon et al. 2026 ROI3 report, Appendix 1",
+      "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf"
+    },
+    {
+      "label": "Public NSP ROI model repository",
+      "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model"
+    }
+  ],
+  "author_response": "An author disagreed with the earlier concern about the median denominator. That response concerned the median assumption only."
+}
