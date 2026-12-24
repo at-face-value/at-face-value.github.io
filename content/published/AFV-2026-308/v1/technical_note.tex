@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-308}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-308/}
+\begin{document}
+\AFVTitle{Photocatalyst replacement timing changes the sign of modeled recycling profit}
+\AFVAbstract{A published techno-economic model for solar-driven battery recycling yields a ten-year surplus of about \$54,600. The supplementary calculations and source workbook reproduce this figure at six calendar months between dispersion replacements. The published peer-review response describes a three-month operational baseline. Applied as three calendar months, that interval gives a loss of about \$2,200. Interpreting the three months as 90 operating days reproduces the six-month baseline, but using the same conversion for the twelve-month sensitivity fails to reproduce the reported profit increase. The outdoor trial does not establish a replacement lifetime.}
+
+\AFVSection{Published baseline and reproduction}
+Yu et al.\ model a 200-litre solar-driven leaching system with 15 effective irradiation days per calendar month \cite{article,si}. Supplementary pp.~S43--S45 give \$2,645.70 for the photocatalyst and \$196 for octanol per dispersion, allocated over six monthly periods. Other operating costs are \$118.50, \$33.80 and \$37.20 per month. Revenue is \$1,124.60 monthly, and facilities cost \$762 upfront. Dividing the two dispersion components by six gives \$440.95 and \$32.67, consistent with \$441 and \$32.70 in workbook sheet Fig.~5a, cells B2 and B7. Workbook sheet Fig.~5b, B2--B4, reports \$669.50 in monthly cost, \$1,124.60 in revenue and \$455.10 in profit \cite{workbook}.
+
+With $m$ calendar months between dispersion purchases, the ten-year undiscounted result from the published subtotals is
+\[
+ P(m)=120(1124.60-118.50-33.80-37.20)-762-120(2841.70)/m.
+\]
+The 3-, 6-, 12- and 24-month scenarios all divide the 120-month horizon evenly. At six months the result is \$54,616. Supplementary p.~S45 uses the rounded expression $461.5t-762$ for $t$ months, giving \$54,618 at month~120 and matching the workbook Fig.~5c terminal value (B11, \$54.62 thousand). Fig.~5c labels this NPV. The displayed expression is an undiscounted cumulative balance \cite{si,workbook}.
+
+\AFVSection{Testing the operating-time interpretation}
+The published response to reviewer comment~3 identifies three operational months as the economic baseline and discusses extension to twelve months \cite[PDF pp.~19--20]{review}. At 15 operating days per calendar month, defining an operational month as 30 operating days converts three operational months into six calendar months. This reproduces the baseline cash flow. Consistently converting twelve operational months gives 24 calendar months and a 78.0\% profit increase. A change from six to twelve \emph{calendar} months gives 52.0\%, close to the stated increase of about 50\%. This alternative therefore fits the baseline but cannot reproduce both ends of the stated sensitivity with a single conversion. Supplementary pp.~S44--S45 also describe the six months as cumulative irradiation duration \cite{si}.
+
+\begin{center}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Calendar months per purchase & Effective irradiation days & Ten-year balance\\
+\midrule
+3 & 45 & $-\$2{,}218$\\
+6 & 90 & $+\$54{,}616$\\
+12 & 180 & $+\$83{,}033$\\
+24 & 360 & $+\$97{,}242$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Economic meaning and limits}
+With the other modeled costs and revenues fixed, the prorated-cost break-even interval is about 3.06 calendar months or 46 effective irradiation days. The workbook Fig.~4d logs 30 outdoor operating days from 5 January to 28 April 2025, a span of 114 calendar days inclusive. At modeled utilization, that operating exposure represents two calendar months. The trial did not report a failure endpoint that establishes the long-term replacement interval. The profit signs are scenario results. The published information leaves the intended conversion and the achievable replacement lifetime unresolved. The publisher's 27 October 2026 source-data correction concerns Supplementary Fig.~9b \cite{article}. The accompanying Python script reproduces the workbook values and the timing comparisons from the cited inputs.
+
+\begin{thebibliography}{4}
+\bibitem{article} Yu X, Fu Y, Shao J, et al. Continuous solar-driven recycling of lithium-ion battery cathode materials enabled by a stable benzobisthiazole-linked polymeric photocatalyst. \emph{Nature Communications}. 2026. Figs.~4d and 5, Technoeconomic analysis and Change history. \href{https://doi.org/10.1038/s41467-026-74524-9}{doi:10.1038/s41467-026-74524-9}.
+\bibitem{si} Yu X, et al. Supplementary Information to the same article, pp.~S42--S46. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM1_ESM.pdf}{Supplement}.
+\bibitem{workbook} Yu X, et al. Source Data to the same article, sheets Fig.~4d and Fig.~5a--c. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM3_ESM.xlsx}{Workbook}.
+\bibitem{review} Yu X, et al. Published Peer Review File to the same article, PDF pp.~19--20 and 22--23. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM2_ESM.pdf}{Peer review file}.
+\end{thebibliography}
+\end{document}
+

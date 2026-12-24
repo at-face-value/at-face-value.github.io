@@ -1,0 +1,8 @@
+ 3 calendar months |  45 operating days | USD -2,218.00
+ 6 calendar months |  90 operating days | USD 54,616.00
+12 calendar months | 180 operating days | USD 83,033.00
+24 calendar months | 360 operating days | USD 97,241.50
+6 to 12 calendar months: 52.03%
+6 to 24 calendar months: 78.05%
+Prorated-cost break-even: 3.0597 calendar months; 45.90 operating days
+Fig. 4d: 30 operating days across 114 calendar days inclusive

@@ -1,0 +1,33 @@
+{
+  "id": "AFV-2026-308",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Photocatalyst replacement timing changes the sign of modeled recycling profit",
+  "work": "Yu X, Fu Y, Shao J, et al. Continuous solar-driven recycling of lithium-ion battery cathode materials enabled by a stable benzobisthiazole-linked polymeric photocatalyst. Nature Communications (2026), doi:10.1038/s41467-026-74524-9.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The published peer-review response describes a three-month operational dispersion life as the economic baseline, while the published calculation and plotted costs divide dispersion costs over six monthly periods.",
+  "reported_result": "Figure 5c displays US$54.62 thousand at ten years. Its supplementary formula is an undiscounted cumulative balance.",
+  "reconstruction": "Using published costs and revenue, the six-calendar-month interval gives an undiscounted surplus of US$54,616. A three-calendar-month interval gives a loss of US$2,218. Extending six months to twelve or twenty-four months increases profit by 52.03% or 78.05%, respectively.",
+  "scope": "Checks the published baseline, operating-time reconciliation and conditional profit sensitivity. Costs and revenue are held at published values.",
+  "implications": "The modeled profitability sign depends on the assumed replacement interval. Equating three operational months to 90 operating days reproduces the six-calendar-month baseline, but applying the same conversion to the sensitivity up to twelve operational months does not reproduce the stated gain of about 50%.",
+  "limitations": "The source does not establish the intended conversion or long-term replacement life. The outdoor trial logs 30 operating days without a failure endpoint.",
+  "sources": [
+    {
+      "label": "Version of record and change history",
+      "url": "https://doi.org/10.1038/s41467-026-74524-9"
+    },
+    {
+      "label": "Supplementary Information, pp. S42 to S46",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM1_ESM.pdf"
+    },
+    {
+      "label": "Published peer-review file, comment 3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM2_ESM.pdf"
+    },
+    {
+      "label": "Source workbook, Figures 4d and 5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13438545.1/41467_2026_74524_MOESM3_ESM.xlsx"
+    }
+  ],
+  "author_response": "The note cites the published peer-review response accompanying the article. No AFV outreach was made."
+}

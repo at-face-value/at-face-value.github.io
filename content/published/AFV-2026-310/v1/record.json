@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-310",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two sets of break-even lithium prices for the same Salton Sea scenarios",
+  "work": "Wesselkaemper J, Renaud T, Araya N, et al. Pathways to cost competitive and viable lithium production from Salton Sea geothermal brines. Nature Communications (2026). DOI 10.1038/s41467-026-75389-8.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Results and Supplementary Table 6 report break-even prices for matched JJ Elmore cases with and without by-product sales.",
+  "reported_result": "Three matched price pairs differ by US$56.50 to US$269.50 per tonne lithium carbonate equivalent.",
+  "reconstruction": "Differences exceed combined rounding tolerance. Reported percentage reductions from by-product sales align with Table 6. A graphical check favors different series in different panels.",
+  "scope": "Matched source-level check for property JJ Elmore LP, operating case 006, brine case P90, carbonation and electrolysis, with and without by-product sales.",
+  "implications": "Prices between the conflicting thresholds produce opposite modeled viability classifications. Both series retain the process order and fail the US$10,000 price test for the matched cases.",
+  "limitations": "The public model outputs do not identify which threshold series was intended. The figure has finite graphical resolution.",
+  "sources": [
+    {
+      "label": "Version of record, Results and Figure 4",
+      "url": "https://doi.org/10.1038/s41467-026-75389-8"
+    },
+    {
+      "label": "Supplementary Table 6",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13478165.1/41467_2026_75389_MOESM1_ESM.pdf#page=7"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

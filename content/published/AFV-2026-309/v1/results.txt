@@ -1,0 +1,7 @@
+Annual at displayed monthly revenue: 38220; rounding interval [38214.00, 38226.00)
+Candidate monthly equivalent: 3185.035
+Printed annual amount covers 2.5810 months of receipts
+TPS17: balance at printed -22,932.88; at candidate +7,067.12
+TPS18: balance at printed -26,739.68; at candidate +3,260.32
+TPST18: balance at printed -29,501.58; at candidate +498.42
+TPS19: balance at printed -37,045.88; at candidate -7,045.88

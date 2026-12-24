@@ -1,0 +1,5 @@
+Results minus table: 0.0, 213.1, -269.5, 56.5
+Results reductions: 19.4051%, 14.8442%
+Table 6 reductions: 20.4258%, 15.9549%
+16,700: clears Table 6 only (carbonation with sales)
+25,600: clears Results only (electrolysis without sales)

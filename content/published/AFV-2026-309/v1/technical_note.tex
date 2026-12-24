@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-309}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-309/}
+\begin{document}
+\AFVTitle{Annual tariff receipts and operating-cost coverage in a Colombian wastewater appraisal}
+\AFVAbstract{A wastewater appraisal reports US\$3,185 in monthly tariff receipts and US\$8,220.42 annually. Applying its stated annualization rule gives about US\$38,220. That amount covers the annual operating costs of three of the four options in Table 6, matching the appraisal's description, while the printed annual figure covers none. The model's actual revenue input and the effect on its simulated net present values remain unknown.}
+
+\AFVSection{Reproducing the operating-cost comparison}
+Alvarez-Trujillo et al.\ compare four decentralized wastewater treatment alternatives for three informal settlements in Bucaramanga, Colombia \cite{article}. Equations~22--23 first adjust eligible users for payment probability and combine that number with monthly willingness to pay. Equation~24 multiplies the resulting monthly income by 12. The economic prefeasibility section states \$3,185 monthly and \$8,220.42 annually. On the stated rule,
+\[
+ 12\times\$3{,}185=\$38{,}220.
+\]
+If the monthly figure was rounded to the nearest dollar, annual receipts would be between \$38,214 and \$38,226. A missing leading 3 in the annual figure would give \$38,220.42, equivalent to \$3,185.035 monthly. This restores the relationship at the published precision. The four cost comparisons below use the exact candidate annual figure and the Table~6 operating costs.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Annual operating & \multicolumn{2}{c}{Annual receipts less operating costs (US\$)}\\
+\cmidrule(l){3-4}
+Alternative & costs (US\$) & At \$8,220.42 & At \$38,220.42\\
+\midrule
+TPS17 & 31,153.30 & $-22{,}932.88$ & $+7{,}067.12$\\
+TPS18 & 34,960.10 & $-26{,}739.68$ & $+3{,}260.32$\\
+TPST18 & 37,722.00 & $-29{,}501.58$ & $+498.42$\\
+TPS19 & 45,266.30 & $-37{,}045.88$ & $-7{,}045.88$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{Alternative reconciliation and scope}
+The strongest numerical reconciliation is the omitted leading digit. It preserves the monthly amount, the equation and the stated coverage of all options except TPS19. A partial-year reading would require about 2.58 months of receipts. Equation~24 specifies twelve. A net-receipts reading would require roughly \$30,000 in deductions, below the annual operating cost of every listed option. The article describes the amounts as income available for operation and maintenance and excludes by-product sales \cite[Equation 24 and Economic Prefeasibility]{article}.
+
+The reported positive project NPVs for TPS17 and TPS18, the Monte Carlo results in Figure~4 and the participatory selection are distinct from this annual coverage comparison. TPST18 can cover operating costs at about \$38,220 in annual receipts while retaining a negative reported NPV. The released inputs do not identify the revenue series used in the model. This check therefore establishes the mismatch and its implication for the stated operating-cost test. It leaves the simulated NPVs and community ranking unresolved. The accompanying code reproduces the rounding bounds, alternative interpretations and coverage results.
+
+\begin{thebibliography}{1}
+\bibitem{article} Alvarez-Trujillo J, Soto-Paz J, Aceros JC, Domínguez-Rivera IC, Sepulveda A, Oviedo-Ocaña ER. Participative Selection of Wastewater Treatment Systems in Informal Settlements: An Innovative Tool to Address Uncertainty. \emph{Circular Economy and Sustainability}. 2026;6:222. PDF pp.~11, 17--18, Equations 22--24, Table 6 and Figure 4. \href{https://doi.org/10.1007/s43615-026-00930-2}{doi:10.1007/s43615-026-00930-2}.
+\end{thebibliography}
+\end{document}
+
+
