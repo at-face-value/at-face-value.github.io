@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-330",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Lovrenc heat-cooperative appraisals reproduce at 4 percent despite a 7 percent label",
+  "work": "Business Models and Financial Viability of Heat Cooperatives for District Heating Decarbonisation. Energies 19:4011 (2026) and December 2024 Lovrenc municipal investment appraisal.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Positive NPVs at 35% subsidy are presented with a 7% discount rate.",
+  "reported_result": "The municipal appraisal gives EUR 53,222 and EUR 65,360 for the two 35% cases.",
+  "reconstruction": "The disclosed annual streams reproduce all eight subsidy-and-variant NPVs at 4% with first column at year one. At 7%, the 35% results are negative under either first-column convention.",
+  "scope": "Operator cash flows for two Lovrenc variants and four grant levels, consultant Tables 12–13 and 18–19 and Appendices 1–2.",
+  "implications": "Both 35% variants fail the modeled 7% test even with residual value. Interpolated break-even subsidy rates are around 41.9% and 43.6%.",
+  "limitations": "The actual spreadsheet implementation and concession compensation remain unresolved.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/en19174011"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

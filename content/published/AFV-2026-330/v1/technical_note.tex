@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-330}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-330/}
+\begin{document}
+\AFVTitle{The Lovrenc heat-cooperative appraisals reproduce at 4 percent despite a 7 percent label}
+\AFVAbstract{The Lovrenc consultant appraisal and subsequent journal analysis report positive net present values at a 35\% subsidy and a stated 7\% rate. The disclosed cash flows reproduce all eight consultant net present values at 4\% with the first column discounted one period. At 7\%, both 35\% variants have negative net present values under either first-column timing. The original spreadsheet and actual concession terms remain unavailable.}
+
+\AFVSection{Reconstructing the consultant schedule}
+The December 2024 Lovrenc investment document reports four subsidy cases for each of two heating variants. It combines the initial net investment and first operating result in the first column. The 14 later columns use the pre-debt operating margin and the last adds residual asset value. Discounting these cash flows at 4\% with the first column at year one reproduces all eight consultant NPVs to the nearest euro and reproduces their internal returns to one decimal place \cite{diip}. The journal repeats the 35\% positive results while identifying 7\% as the discount rate \cite{paper}.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+35\% variant & Published NPV & 7\%, first at year zero & 7\%, first at year one\\
+\midrule
+V1 & 53,222 & $-45{,}975$ & $-42{,}967$\\
+V2 & 65,360 & $-92{,}915$ & $-86{,}837$\\
+\bottomrule
+\end{tabular}
+\end{center}
+All amounts are euros and include the scheduled residual asset value.
+
+\AFVSection{Alternative timing and decision}
+At 7\%, moving the first column changes magnitude but not the negative sign. Interpolation between corrected 35\% and 45\% cases gives subsidy thresholds of about 41.9\% and 43.6\%, consistent with the journal's separate discussion of an approximately 40--44\% threshold. The available evidence fits a discounting discrepancy rather than a mere valuation-date shift. At 55\%, removing the assumed terminal receipt also changes both results to negative. That is a separate conditional sensitivity because the consultant leaves residual payment to the concession process. Neither the timing reconstruction nor the terminal test establishes an actual concession decision.
+
+\begin{thebibliography}{2}
+\bibitem{diip} Municipality of Lovrenc na Pohorju. Investment identification document, district heating, version 2.0, December 2024. Tables 12--13 and 18--19 and Appendices 1--2. \href{https://www.lex-localis.info/files/2ffde416-78d3-4c20-943c-db1b6f083ac3/1277448952616460000_DOLB_Lovrenc_DIIP_v2.0_koncna.pdf}{Municipal appraisal}.
+\bibitem{paper} Business Models and Financial Viability of Heat Cooperatives for District Heating Decarbonisation: A Financial Feasibility Case Study from the HeatCOOP Project. \emph{Energies}. 2026;19:4011. Sections 2.4 and 3.2, Table 3 and Figure 1. \href{https://doi.org/10.3390/en19174011}{doi:10.3390/en19174011}.
+\end{thebibliography}
+\end{document}
+

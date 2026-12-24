@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-332",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "A full capital-cost increase switches the published Polish retrofit NPV below zero",
+  "work": "Towards Net-Zero Coastal Homes: Techno-Economic Optimization of a Hybrid Heat Pump, PV, and Battery Storage System in a Deeply Retrofitted Building in Poland. Sustainability 18:3618 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The capital sensitivity states +15% preserves positive NPV.",
+  "reported_result": "Table 21 gives EUR 1,421 with a +15% capital shock.",
+  "reconstruction": "The static baseline reproduces EUR 3,194.27. Applying +15% to the full capital base gives minus EUR 325.78. The paired result implies EUR 11,820 of exposed capital.",
+  "scope": "25-year static cash flow at the stated 4% rate, Equation 14 and Tables 15–17 and 21.",
+  "implications": "The modeled static NPV changes sign under the full adverse capital shock.",
+  "limitations": "The narrower exposure or compensating cash flows in the original workbook are not identified.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/su18073618"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

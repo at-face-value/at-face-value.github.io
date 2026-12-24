@@ -1,0 +1,2 @@
+VT 3.437255; FT 2.690217; VT rounding interval 3.432909 to 3.441609
+Cost implied by 2.69: USD 651.67; relative advantage 27.77%

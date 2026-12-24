@@ -1,0 +1,10 @@
+V1 0%: 4% EUR -171219.48; 7% at years 0/1 EUR -279393.66/-261115.57; IRR 0.440%; 7% without residual EUR -367254.04
+V1 35%: 4% EUR 53221.71; 7% at years 0/1 EUR -45974.82/-42967.12; IRR 5.510%; 7% without residual EUR -133835.20
+V1 45%: 4% EUR 117347.35; 7% at years 0/1 EUR 20715.85/19360.60; IRR 7.762%; 7% without residual EUR -67144.53
+V1 55%: 4% EUR 181473.34; 7% at years 0/1 EUR 87406.88/81688.67; IRR 10.758%; 7% without residual EUR -453.50
+Interpolated 7% subsidy threshold: 41.89%
+V2 0%: 4% EUR -298408.59; 7% at years 0/1 EUR -471234.78/-440406.34; IRR 0.168%; 7% without residual EUR -613578.71
+V2 35%: 4% EUR 65360.23; 7% at years 0/1 EUR -92915.21/-86836.65; IRR 5.143%; 7% without residual EUR -235259.14
+V2 45%: 4% EUR 169294.32; 7% at years 0/1 EUR 15176.24/14183.40; IRR 7.344%; 7% without residual EUR -127167.69
+V2 55%: 4% EUR 273228.20; 7% at years 0/1 EUR 123267.48/115203.25; IRR 10.260%; 7% without residual EUR -19076.45
+Interpolated 7% subsidy threshold: 43.60%

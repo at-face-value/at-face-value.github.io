@@ -1,0 +1,12 @@
+10 years, DEWATS: BCR 2.18486, NPV 2737.726 USD thousand; OPEX-only 10.29032
+10 years, CAS: BCR 2.35166, NPV 2901.613 USD thousand; OPEX-only 5.40678
+10 years, Johkasou: BCR 0.26404, NPV -14070.908 USD thousand; OPEX-only 0.53659
+CAS advantage: 163.888 USD thousand
+15 years, DEWATS: BCR 2.75633, NPV 4365.978 USD thousand; OPEX-only 10.29032
+15 years, CAS: BCR 2.76254, NPV 4371.564 USD thousand; OPEX-only 5.40678
+15 years, Johkasou: BCR 0.30479, NPV -15628.490 USD thousand; OPEX-only 0.53659
+CAS advantage: 5.585 USD thousand
+16 years, DEWATS: BCR 2.84811, NPV 4650.793 USD thousand; OPEX-only 10.29032
+16 years, CAS: BCR 2.82331, NPV 4628.688 USD thousand; OPEX-only 5.40678
+16 years, Johkasou: BCR 0.31070, NPV -15900.942 USD thousand; OPEX-only 0.53659
+CAS advantage: -22.105 USD thousand

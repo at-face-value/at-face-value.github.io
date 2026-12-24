@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-331",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "A Hungarian agrivoltaic appraisal uses a rate that its stated discount equation does not reproduce",
+  "work": "Chalgynbayeva A, et al. The Economic Potential of Agrivoltaic Systems in Apple Cultivation—A Hungarian Case Study. Sustainability 16:2325 (2024).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The printed discount equation is said to give 6.83%.",
+  "reported_result": "Risk-free 3%, beta 0.88 and equity risk premium 2.95% are the disclosed inputs.",
+  "reconstruction": "The published formula gives 5.596%. All six displayed denominators reproduce 6.83%. Final-year present value differs by about EUR 0.717m.",
+  "scope": "Deterministic cost-of-equity calculation and displayed denominators, Equations 10–11 and Table 5.",
+  "implications": "The alternatives change the discounting of disclosed cash flows. No new full-project NPV or investment conclusion is determined.",
+  "limitations": "The source model and complete intervening cash flows remain unavailable.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/su16062325"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

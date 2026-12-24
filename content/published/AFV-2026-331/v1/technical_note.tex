@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-331}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-331/}
+\begin{document}
+\AFVTitle{A Hungarian agrivoltaic appraisal uses a rate that its stated discount equation does not reproduce}
+\AFVAbstract{A Hungarian agrivoltaic appraisal states that 3\% plus a beta of 0.88 times a 2.95\% premium gives 6.83\%. The stated inputs give 5.596\%, while all six displayed discount denominators reproduce 6.83\%. Applying the stated formula changes the final-year discounted cash flow by about EUR 0.717 million. The annual model and full project revaluation are unavailable.}
+
+\AFVSection{The calculation and its use}
+Chalgynbayeva et al.\ specify an equity-only nominal discount-rate equation. Substituting the stated inputs gives $3+0.88(2.95)=5.596$ percent, whereas Equation~11 prints 6.83\%. Even allowing half of each displayed unit of rounding, including 0.5 percentage points for the risk-free input, the upper bound is approximately 6.115\%. The displayed 2024, 2026, 2038, 2039, 2046 and 2053 discount denominators independently reproduce powers of 1.0683 for years 1, 3, 15, 16, 23 and 30 \cite[Equations 10--11 and Table 5]{paper}.
+
+\AFVSection{Strongest reconciliation and materiality}
+Adding the three displayed operands gives 6.83 numerically. The related dissertation displays an additive expression before writing the multiplicative calculation with the same result. This supports an addition-versus-multiplication explanation, but direct addition of a dimensionless beta to rates is incompatible with the stated model. A separate stochastic specification has a 6.8\% mode, which could motivate a rate near 6.83\%. It does not make Equation~11 evaluate to that value.
+
+Using the two discount rates for the published 2053 after-tax cash flow of EUR~12.481 million gives present values of about EUR~1.720 million and EUR~2.437 million respectively. The difference is about EUR~0.717 million for that year. The calculation audits disclosed arithmetic and the denominators actually used. It leaves the input calibration, intervening annual figures, aggregate NPV and investment decision unresolved.
+
+\begin{thebibliography}{2}
+\bibitem{paper} Chalgynbayeva A, et al. The Economic Potential of Agrivoltaic Systems in Apple Cultivation---A Hungarian Case Study. \emph{Sustainability}. 2024;16:2325. Equations 10--11 and Table 5. \href{https://doi.org/10.3390/su16062325}{doi:10.3390/su16062325}.
+\bibitem{thesis} Related University of Debrecen dissertation, equations 10--11. \href{https://dea.lib.unideb.hu/server/api/core/bitstreams/c73c73c1-824b-4864-b004-7b3a42b1d9b3/content#page=63}{University repository}.
+\end{thebibliography}
+\end{document}
+

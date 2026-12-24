@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-333",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Uganda training evaluation assigns the firm-training ratio to vocational compliers",
+  "work": "Alfonsi L, et al. Tackling Youth Unemployment: Evidence From a Labor Market Experiment in Uganda. Econometrica 88:2369–2414 (2020).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The prose assigns 2.69 to vocational-training compliers.",
+  "reported_result": "Table IX reports 2.69 for firm-training compliers and 3.44 for vocational-training compliers.",
+  "reconstruction": "The stated benefits and costs give 990/368 = 2.69 and 1753/510 = 3.44, respectively.",
+  "scope": "Complier benefit-cost ratios in Table IX and adjacent prose.",
+  "implications": "Vocational training changes from apparent parity to a higher point estimate. Both ratios remain above one.",
+  "limitations": "The arithmetic correction establishes no statistical significance or change to the underlying experimental estimates.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3982/ecta15959"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

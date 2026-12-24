@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-333}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-333/}
+\begin{document}
+\AFVTitle{The Uganda training evaluation assigns the firm-training ratio to vocational compliers}
+\AFVAbstract{An Uganda training evaluation reports 2.69 in prose for vocational training compliers. Its table and stated inputs give 3.44. The 2.69 figure instead reproduces for firm-trained compliers. The corrected reading changes the size of the comparison while preserving above-one ratios for both groups.}
+
+\AFVSection{The complier comparisons}
+Alfonsi et al.\ report earnings benefit present values and costs under a 5\% social discount rate and 15 productive years. In Table~IX, the vocational complier column gives US\$1,753 in earnings benefits and US\$510 in costs. The ratio is $1753/510=3.4373$, matching the printed 3.44. The adjacent firm-training complier column gives $990/368=2.6902$, matching 2.69. The prose identifies the vocational complier column but repeats 2.69 while correctly rounding its return of 32.7\% to 33\% \cite[pp.~2409--2410]{paper}.
+
+\AFVSection{Alternative cost basis and implications}
+Dollar rounding bounds the vocational ratio at 3.433--3.442. A ratio of 2.69 with US\$1,753 in benefits would require cost of US\$651.67. Footnote~36 explicitly keeps training-specific costs fixed when restricting to compliers. The table's vocational break-even cost independently matches its US\$1,753 benefit amount. The best-supported account is reuse of the adjacent firm-training value in the sentence, though the editorial origin is unverified.
+
+The point estimate for vocational compliers is about 28\% higher than for firm-training compliers. Both exceed one. The correction applies to the prose about this subgroup and does not establish statistical significance or alter the underlying experiment. The accompanying script checks the arithmetic and rounding.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Alfonsi L, et al. Tackling Youth Unemployment: Evidence From a Labor Market Experiment in Uganda. \emph{Econometrica}. 2020;88:2369--2414. Table IX, accompanying discussion and footnote 36. \href{https://doi.org/10.3982/ECTA15959}{doi:10.3982/ECTA15959}.
+\end{thebibliography}
+\end{document}
+

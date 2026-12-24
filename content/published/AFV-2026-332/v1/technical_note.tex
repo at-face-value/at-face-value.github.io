@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-332}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-332/}
+\begin{document}
+\AFVTitle{A full capital-cost increase switches the published Polish retrofit NPV below zero}
+\AFVAbstract{A Polish retrofit analysis states that a 15\% capital cost increase leaves a positive net present value of EUR 1,421. Rebuilding its static baseline reproduces EUR 3,194, but a full 15\% capital increase gives minus EUR 326. The sensitivity rows imply that only about half the stated capital cost was exposed. No exact subset or simultaneous change is disclosed.}
+
+\AFVSection{Reproducing the baseline and shock}
+The Ko{\l}obrzeg retrofit study states initial capital of EUR~23,467, static annual savings of EUR~1,706.64, a 25-year horizon and a 4\% discount rate. Applying Equation~14 gives an annuity factor of 15.62208 and a baseline net present value (NPV) of EUR~3,194.27, matching the paper. A full 15\% increase in initial capital gives minus EUR~325.78 and a full 15\% decrease gives EUR~6,714.32. Table~21 prints EUR~1,421 and EUR~4,967 respectively \cite[Equation 14 and Tables 15--17, 21]{paper}.
+
+\AFVSection{Could the shock apply to part of the investment?}
+The spread between the two published results implies exposed capital of $(4967-1421)/0.30=11{,}820$ euros. Whole-euro rounding permits roughly EUR~11,817 to EUR~11,823. Of the subsets of the four reported component midpoints, heat pump plus inverter and controls is closest at EUR~11,803. It remains outside that interval. The paper does not identify that subset as the sensitivity base. A simultaneous change in annual savings could also reconcile the results. With full capital exposure, the reported adverse case needs annual savings about EUR~112 higher than baseline. No such offset is stated. Table~18 uses a lifecycle presentation distinct from the static calculation that reproduces the baseline.
+
+The full-shock reconstruction crosses zero, with break-even at roughly a 13.6\% rise in capital when annual savings are fixed. This result is conditional on the stated static model and leaves the actual sensitivity spreadsheet and realized profitability unverified.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Towards Net-Zero Coastal Homes: Techno-Economic Optimization of a Hybrid Heat Pump, PV, and Battery Storage System in a Deeply Retrofitted Building in Poland. \emph{Sustainability}. 2026;18:3618. Equation 14 and Tables 15--18 and 21. \href{https://doi.org/10.3390/su18073618}{doi:10.3390/su18073618}.
+\end{thebibliography}
+\end{document}
+

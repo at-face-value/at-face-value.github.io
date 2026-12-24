@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-334",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Including capital costs changes the Luangprabang wastewater ranking",
+  "work": "Sidlakone S, Ichiki A. Evaluation of Domestic Wastewater Management and the Future Potential for Diverse Technologies in Luangprabang City. American Journal of Medical Science and Innovation 4:9–18 (2025).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The narrative prefers decentralized wastewater treatment using ratios close to operating-cost-only comparisons.",
+  "reported_result": "The printed ratios for decentralized treatment and activated sludge are 10.25 and 5.39.",
+  "reconstruction": "At the stated ten years and 4.5% rate with capital included, the ratios are about 2.19 and 2.35. Activated sludge is ahead by about US$164,000 in modeled net value.",
+  "scope": "Common tariff benefits and published capital and operating costs, Methods and Tables 7–8.",
+  "implications": "The modeled capital-inclusive financial ranking reverses; both options remain above one.",
+  "limitations": "The financing perspective and full cost or service scope behind the original ratios remain unresolved.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.54536/ajmsi.v4i2.5229"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

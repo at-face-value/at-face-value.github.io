@@ -1,0 +1,5 @@
+CAPEX shift +0%: NPV EUR 3,194.27
+CAPEX shift +15%: NPV EUR -325.78
+CAPEX shift -15%: NPV EUR 6,714.32
+Implied exposure EUR 11820.00; closest component subset EUR 11803; break-even uplift 13.6117%
+Required annual offset adverse case EUR 111.82

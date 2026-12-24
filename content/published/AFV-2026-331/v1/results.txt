@@ -1,0 +1,8 @@
+Year 1: printed 1.068, at 6.83% 1.068, at 5.596% 1.056
+Year 3: printed 1.219, at 6.83% 1.219, at 5.596% 1.177
+Year 15: printed 2.694, at 6.83% 2.694, at 5.596% 2.263
+Year 16: printed 2.878, at 6.83% 2.878, at 5.596% 2.390
+Year 23: printed 4.570, at 6.83% 4.570, at 5.596% 3.499
+Year 30: printed 7.258, at 6.83% 7.258, at 5.596% 5.122
+Final-year PV at 6.830%: EUR 1,719,699.37
+Final-year PV at 5.596%: EUR 2,436,830.73
