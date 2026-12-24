@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-311}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-311/}
+\begin{document}
+\AFVTitle{The Canada Gazette's \$6.1 million immigration-program cost is a ten-year present value}
+\AFVAbstract{The English and French regulatory analyses for Canada's Rural Community Immigration Program describe about CAD \$6.1 million in costs to economic development organizations as annual. The same analyses report CAD \$811,360 as the recurring annual cost. Applying their ten-year horizon and 7\% rate reproduces CAD \$6,097,559 as the total present value and CAD \$868,155 as the annual equivalent. The published aggregate net cost is consistent with the ten-year interpretation.}
+
+\AFVSection{Published figures and independent check}
+The final Regulatory Impact Analysis Statement for SOR/2026-217 describes the cost to economic development organizations as roughly CAD \$6.1 million in present value annually. The French version also attaches an annual qualifier. The cost-benefit statement gives a ten-period horizon (2026--2035), a 7\% discount rate and 2026 as the price and present-value base year. Table~1 reports a recurring CAD \$811,360, total present value of CAD \$6,097,559, and an equivalent annual cost of CAD \$868,155 \cite{gazette,french}.
+
+Let $D_{a:b}=\sum_{t=a}^{b}1.07^{-t}$. Treating the first twelve-month period as time zero gives $D_{0:9}=7.515232249$. The resulting present value is $\$811{,}360 D_{0:9}=\$6{,}097{,}558.84$. Dividing by the ordinary ten-period annuity factor $D_{1:10}=7.023581541$ gives the published annual equivalent of \$868,155.20. Both calculations round to the displayed values. Both annual figures are far outside the \$50,000 rounding interval around \$6.1 million.
+
+\AFVSection{Reconciliation and decision significance}
+The activities and their costs recur annually. The \$6.1 million figure is the sum of those discounted costs across ten periods. This interpretation fits both languages' tables and the policy-wide aggregate. Table~3 gives total monetized present-value costs of \$60,777,104 and benefits of \$50,324,116, a net monetized cost of \$10,452,988. Substituting \$6.1 million as a recurring cost instead would create a \$45.84 million ten-period present value for this category alone. That is inconsistent with the published category and aggregate tables \cite[Tables 1 and 3]{gazette}.
+
+The error concerns the prose's time unit. The underlying cost-benefit workbook and activity-level estimates were unavailable in the public materials checked. The arithmetic supports the published sign of the monetized result and leaves qualitative benefits and the broader policy decision outside this check. The accompanying Python script reproduces the factors, totals and annual equivalent.
+
+\begin{thebibliography}{2}
+\bibitem{gazette} Government of Canada. Regulations Amending the Immigration and Refugee Protection Regulations (Rural Community Immigration), SOR/2026-217. \emph{Canada Gazette}, Part II, 160(22), 4 November 2026, pp.~3457, 3462, 3464. \href{https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-eng.html}{English statement and tables}.
+\bibitem{french} Government of Canada. French version of SOR/DORS/2026-217. \emph{Gazette du Canada}, Partie II, 160(22), 4 November 2026. \href{https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-fra.html}{French statement and tables}.
+\end{thebibliography}
+\end{document}
+
+

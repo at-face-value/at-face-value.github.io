@@ -1,0 +1,4 @@
+Return 1: adjusted BCR at 3% 7.67658, at 11% 0.85792; adjusted IRR 10.36597%
+  Without schooling costs at 11%: 1.05273
+Return 2: adjusted BCR at 3% 8.01609, at 11% 0.94166; adjusted IRR 10.74412%
+  Without schooling costs at 11%: 1.15547

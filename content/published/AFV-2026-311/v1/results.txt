@@ -1,0 +1,5 @@
+PV factor 7.515232249; annualization factor 7.023581541
+Ten-year cost PV: CAD 6,097,558.84
+Equivalent annual cost: CAD 868,155.20
+Aggregate net monetized cost: CAD 10,452,988
+PV if CAD 6.1m recurred annually: CAD 45,842,916.72

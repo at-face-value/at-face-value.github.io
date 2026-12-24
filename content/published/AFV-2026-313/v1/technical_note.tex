@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-313}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-313/}
+\begin{document}
+\AFVTitle{The Ghana Heart Initiative evaluation confuses cost remaining with cost reduced}
+\AFVAbstract{The 2023 Ghana Heart Initiative evaluation reports a 53.5\% reduction when comparing its service-delivery option with comprehensive implementation at full national coverage. The costs in Table 37 imply that 53.47\% remains and 46.53\% is saved. The report's absolute saving of about EUR 9.4 million reproduces. The later journal analysis uses the correct direction for this comparison with its own figures.}
+
+\AFVSection{The comparison in the 2023 report}
+The Ghana Heart Initiative final scientific report compares first-year financial costs of three national scale-up scenarios from a health-system perspective. At 100\% coverage, Table~37 gives EUR~20,120,192 for the comprehensive approach (scenario~1), EUR~10,757,946 for service-delivery focus (scenario~2), and EUR~26,731,359 for design and expansion (scenario~3). The preceding paragraph describes scenario~2 as 53.5\% less costly than scenario~1 and gives EUR~9.4 million as the saving \cite[pp.~129--130]{report}.
+
+Using the displayed totals,
+\[
+\frac{10{,}757{,}946}{20{,}120{,}192}=53.4684\%,
+\qquad
+\frac{20{,}120{,}192-10{,}757{,}946}{20{,}120{,}192}=46.5316\%.
+\]
+The difference is EUR~9,362,246. Its rounding to EUR~9.4 million supports 46.53\% saved. Reading 53.5\% as the remaining share reconciles the numbers without changing either cost. A comparator change also fails to produce a 53.5\% reduction. Relative to scenario~3, scenario~2 costs 59.76\% less, consistent with the source's separate 59.8\% comparison.
+
+\AFVSection{Consequence and scope}
+The correction changes the stated relative saving by about seven percentage points and leaves the absolute saving and the budget ordering of the three scenarios intact. The later journal article's Section~3.2 uses the corresponding reduction against comprehensive implementation with its own totals. The finding here concerns the 2023 report's specific sentence \cite{article}. The accompanying code recomputes both comparisons. This check does not re-estimate resource use, effectiveness or value for money.
+
+\begin{thebibliography}{2}
+\bibitem{report} Shah-Rohlfs R, Singh K, Otchi E, et al. \emph{Implementation Research to Evaluate the Ghana Heart Initiative (Pilot Phase)}. Final Scientific Report, December 2023. Budget impact paragraph and Table~37, pp.~129--130. \href{https://www.ghanaheartinitiative.com/media/assets/library/pdfs/IREGHI-Evaluation_Report-Full-Final-for_GIZ.pdf#page=130}{Issuer report}.
+\bibitem{article} Singh K, Kallson E, Otchi EH, et al. Costs and Budget Impact of a Health System Strengthening Intervention for Hypertension and Cardiovascular Disease Care in Ghana. \emph{Applied Health Economics and Health Policy}. 2026;24:751--762. Section~3.2 and Table~4. \href{https://doi.org/10.1007/s40258-026-01043-5}{doi:10.1007/s40258-026-01043-5}.
+\end{thebibliography}
+\end{document}
+
+

@@ -1,0 +1,3 @@
+Remaining against scenario 1: 53.4684%
+Reduction against scenario 1: 46.5316%; EUR 9,362,246
+Reduction against scenario 3: 59.7553%; EUR 15,973,413

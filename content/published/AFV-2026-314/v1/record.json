@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-314",
+  "title": "Schooling costs put two Jamaica early-childhood benefit-cost ratios below one at 11%",
+  "work": "Lopez Boo F, García Balus NA. Estimating the Internal Rate of Return of the Influential Jamaica Early Childhood Intervention. Journal of Benefit-Cost Analysis, 2026, pp. 52–71. DOI 10.1017/bca.2026.10055.",
+  "claim": "The paper reports schooling-adjusted benefit-cost ratios of 1.00 and 1.09 at 11%.",
+  "reported_result": "Table D1 reports 1.00 and 1.09. The same appendix gives 10.37% and 10.74% adjusted internal rates of return.",
+  "reconstruction": "Reconstructing both disclosed cash flows gives BCRs of 0.858 and 0.942 at 11%. The published adjusted returns are reproduced, and the preferred 3% BCRs closely match.",
+  "scope": "Schooling-adjusted earnings scenarios, Table 2 and Appendices C–D. This audit covers central point estimates at 11% and their cross-checks.",
+  "implications": "Return 2 changes from above one to below one at 11%. Return 1's printed ratio is at rounding precision around the threshold. The preferred 3% comparison remains above one.",
+  "limitations": "The reported model workbook was unavailable. No underlying causal effect or uncertainty distribution was re-estimated.",
+  "sources": [
+    {
+      "label": "Cambridge version of record",
+      "url": "https://doi.org/10.1017/bca.2026.10055"
+    }
+  ]
+}

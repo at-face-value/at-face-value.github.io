@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-313",
+  "title": "The Ghana Heart Initiative evaluation confuses cost remaining with cost reduced",
+  "work": "Shah-Rohlfs R, Singh K, Otchi E, et al. Implementation Research to Evaluate the Ghana Heart Initiative (Pilot Phase). Final Scientific Report, December 2023, pp. 129–130. Related journal work DOI 10.1007/s40258-026-01043-5.",
+  "claim": "The 2023 report describes service delivery costs at full coverage as 53.5% lower than comprehensive implementation.",
+  "reported_result": "The report describes a 53.5% reduction and about EUR 9.4 million in savings.",
+  "reconstruction": "Table 37 gives shares of 53.4684% remaining and 46.5316% saved. The absolute saving is EUR 9,362,246.",
+  "scope": "2023 final scientific report, full national coverage, scenario 2 versus scenario 1. The journal's separate budget totals are outside the corrected calculation.",
+  "implications": "The absolute difference and ranking of the three options remain supported. The prose misstates the relative saving by about seven percentage points.",
+  "limitations": "The check uses disclosed totals and does not establish programme effectiveness or policy value.",
+  "sources": [
+    {
+      "label": "2023 report, budget impact and Table 37",
+      "url": "https://www.ghanaheartinitiative.com/media/assets/library/pdfs/IREGHI-Evaluation_Report-Full-Final-for_GIZ.pdf#page=130"
+    },
+    {
+      "label": "Related journal article",
+      "url": "https://doi.org/10.1007/s40258-026-01043-5"
+    }
+  ]
+}

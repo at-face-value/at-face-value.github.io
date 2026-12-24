@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-314}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-314/}
+\begin{document}
+\AFVTitle{Schooling costs put two Jamaica early-childhood benefit-cost ratios below one at 11\%}
+\AFVAbstract{A published evaluation reports schooling-adjusted benefit-cost ratios of 1.00 and 1.09 at an 11\% discount rate. Reconstructing the disclosed earnings and costs gives 0.858 and 0.942. Both published schooling-adjusted internal rates of return are below 11\%, which independently supports the below-one result. The preferred 3\% comparison closely reproduces and the headline internal rates of return agree at the published precision.}
+
+\AFVSection{Reconstructing the published flows}
+Lopez Boo and Garc\'ia Balus evaluate the Jamaican home visiting intervention using labor-market outcomes and two earnings specifications. The base schedule values earnings from age~20 through 65 in 2017 US dollars. Costs of US\$777.18 per child occur in years~1 and 2, and Appendix~D adds US\$1,605 of schooling expenditure in year~16. With year~1 as time zero, those costs occur in periods 0, 1 and 15. The earnings stream uses period age minus one. The estimated monthly earnings gain below age~31 is \$383.33 minus \$307.63 for Return~1 and 35\% of \$254.39 for Return~2. At ages 31--65 the monthly gain is \$498.45 minus \$363.83 for both. Annual earnings equal 12 times those gains \cite[Tables 1--2 and Appendices C--D]{paper}.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Return 1} & \multicolumn{2}{c}{Return 2}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+With schooling costs & Published & Rebuilt & Published & Rebuilt\\
+\midrule
+BCR at 3\% & 7.68 & 7.68 & 8.01 & 8.016\\
+BCR at 11\% & 1.00 & 0.858 & 1.09 & 0.942\\
+IRR & 10.37\% & 10.37\% & 10.74\% & 10.74\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Could timing or specification explain the 11\% row?}
+A common shift of the valuation date multiplies benefits and costs by the same factor and leaves the BCR unchanged. The published schooling timing and earnings schedule reproduce both adjusted IRRs and closely matches the preferred comparison. Dropping schooling costs at 11\% yields about 1.05 and 1.16, above both entries. The discrepancy also survives the direct break-even consistency check. All costs precede earnings, so discounting more heavily lowers the BCR. The published IRRs of 10.37\% and 10.74\% therefore imply BCRs below one at 11\% on the same cash flows. Return~2's printed 1.09 would pass a strict above-one test. Return~1's printed 1.00 is rounded and appears at the threshold.
+
+\AFVSection{Scope}
+The finding concerns the 11\% point estimates under the published model, without changing assumed causal effects, uncertainty or the preferred comparison. The workbook is unavailable. The accompanying code reconstructs both cash flow series.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Lopez Boo F, Garc\'ia Balus NA. Estimating the Internal Rate of Return of the Influential Jamaica Early Childhood Intervention. \emph{Journal of Benefit-Cost Analysis}. 2026, pp.~52--71. Tables 1--2, Table C2 and Appendix D, pp.~70--71. \href{https://doi.org/10.1017/bca.2026.10055}{doi:10.1017/bca.2026.10055}.
+\end{thebibliography}
+\end{document}
+
+
+

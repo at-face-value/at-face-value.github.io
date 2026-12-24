@@ -1,0 +1,4 @@
+6% base 431.69, benefit-cost ratio 4.1176
+Costs up 10%: 417.8430; benefits down 10%: 374.6740
+12% discrepancy: 280.51 US$ million
+Minimum benefit-loss ratio: 0.576293484; conditional upper bound: 289.611306 US$ million

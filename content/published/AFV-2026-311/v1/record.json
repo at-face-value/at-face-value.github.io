@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-311",
+  "title": "The Canada Gazette's $6.1 million immigration-program cost is a ten-year present value",
+  "work": "Government of Canada. Regulations Amending the Immigration and Refugee Protection Regulations (Rural Community Immigration). Canada Gazette Part II, 160(22), 4 November 2026, SOR/2026-217.",
+  "claim": "Both versions of the regulatory analysis describe the economic development organization cost of about CAD $6.1 million in present value as annual.",
+  "reported_result": "Table 1 gives CAD $811,360 as the recurring cost, CAD $6,097,559 as total PV and CAD $868,155 annualized.",
+  "reconstruction": "The ten-period 7% discount factors give total PV of CAD $6,097,558.84 and equivalent annual cost of CAD $868,155.20.",
+  "scope": "Regulatory Impact Analysis Statement, both languages, and cost-benefit statement Tables 1 and 3.",
+  "implications": "The prose time unit is inconsistent. The underlying published aggregate still yields CAD $10,452,988 of net monetized cost.",
+  "limitations": "The underlying activity-level workbook was unavailable. Unmonetized benefits and policy merits are outside scope.",
+  "sources": [
+    {
+      "label": "English analysis",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-eng.html"
+    },
+    {
+      "label": "French analysis",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-fra.html"
+    }
+  ]
+}

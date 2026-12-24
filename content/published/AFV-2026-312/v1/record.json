@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-312",
+  "title": "Conflicting 12% sensitivity results for a World Bank agricultural project in Kenya",
+  "work": "World Bank. Implementation Completion and Results Report: National Agricultural and Rural Inclusive Growth Project (P153349), ICR00111, 31 January 2025.",
+  "claim": "Annex 4 Tables 7 and 8 report different economic net present values for the 12% social discount rate.",
+  "reported_result": "Table 7 gives US$151.19 million. Table 8 gives US$431.7 million, the same as its own 6% entry.",
+  "reconstruction": "The same-scope difference is US$280.51 million. A conditional bound using nonnegative benefit and cost streams over 20 years excludes US$431.7 million at 12%.",
+  "scope": "Ex-post economic sensitivity, Annex 4 Tables 6 to 9. The illustrative bound assumes nonnegative annual gross benefits and gross costs.",
+  "implications": "The conflict changes the reported robustness margin. Both estimates remain positive.",
+  "limitations": "No annual model workbook was available. The bound does not reproduce the exact Table 7 estimate.",
+  "sources": [
+    {
+      "label": "World Bank completion report, Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099021225120030047/pdf/BOSIB-e796d3f5-8543-40b3-83a2-173d197f220f.pdf#page=50"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-312}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-312/}
+\begin{document}
+\AFVTitle{Conflicting 12\% sensitivity results for a World Bank agricultural project in Kenya}
+\AFVAbstract{Two tables in a World Bank completion report give economic net present values of US\$151.19 million and US\$431.7 million for the same stated 12\% discount-rate sensitivity. The higher figure repeats the 6\% base result. The project horizon and published benefit and cost totals give a conditional upper bound below US\$431.7 million. Both published 12\% figures are positive, so the discrepancy changes the reported margin without reversing the viability sign.}
+
+\AFVSection{The two published results}
+Annex~4 of report ICR00111 assesses the 20-year ex-post economic result for the National Agricultural and Rural Inclusive Growth Project (P153349). At 6\%, Table~6 gives benefits of US\$570.16 million and costs of US\$138.47 million, which subtract to US\$431.69 million. This gives a benefit-cost ratio of 4.12. Both sensitivity tables agree at 2\% and 6\% to their displayed precision. At 12\%, Table~7 gives US\$151.19 million and Table~8 gives US\$431.7 million. The difference is US\$280.51 million against combined rounding tolerance of US\$0.055 million \cite[Annex 4, Tables 6--8]{icr}.
+
+\AFVSection{Reconciling the tables}
+Table~8 repeats its own 6\% base ENPV at 12\%. Applying the printed cost and benefit shocks to Table~6 reproduces other Table~8 results. For example, costs up 10\% give US\$417.843 million and benefits down 10\% give US\$374.674 million. A different carbon valuation is another possible scope explanation. Table~9 explicitly labels US\$431.7 million as the result at 6\% without carbon mitigation and reports different results of US\$483.9 million and US\$535.8 million including carbon mitigation. No scope change is stated for the Table~8 discount-rate row \cite[Tables 6--9]{icr}.
+
+\newpage
+\AFVSection{A bound on the 12\% result}
+The workbook is unavailable. Assume nonnegative annual benefit and cost streams from years 0 through 20. Write $B_r$, $C_r$ and $N_r=B_r-C_r$ for benefits, costs and net value discounted at rate $r$. For $t=1,\ldots,20$, the reduction in a benefit going from 6\% to 12\% is at least $k=0.57629$ times its increase going from 6\% to 2\%. Here $k$ is the rounded-down minimum of
+\[
+  \frac{1-(1.06/1.12)^t}{(1.06/1.02)^t-1}.
+\]
+Year-zero flows contribute zero to both differences. Thus $B_{.06}-B_{.12}\ge k(B_{.02}-B_{.06})\ge k(N_{.02}-N_{.06})$. Costs at 12\% are at least $(1.06/1.12)^{20} C_{.06}$. Together the inequalities give $N_{.12}\le\$289.61$ million at the displayed inputs, far below the Table~8 figure. The bound allows US\$151.19 million but does not reproduce it.
+
+\AFVSection{Economic significance and limits}
+The evidence favors a repeated base-case value in Table~8. Both published figures clear zero at 12\%. The margin changes by US\$280.51 million. The 22.8\% reported economic return can remain constant when the discount rate changes for a fixed cash-flow stream. The underlying annual project flows are needed to verify the exact Table~7 estimate. The accompanying script reproduces the table comparisons, sensitivities and the conditional bound.
+
+\begin{thebibliography}{1}
+\bibitem{icr} World Bank. \emph{Implementation Completion and Results Report: National Agricultural and Rural Inclusive Growth Project (P153349)}. ICR00111, 31 January 2025. Annex 4, pp.~38--40, Tables 6--9. \href{https://documents1.worldbank.org/curated/en/099021225120030047/pdf/BOSIB-e796d3f5-8543-40b3-83a2-173d197f220f.pdf#page=50}{Issuer report}.
+\end{thebibliography}
+\end{document}
+
+
+
