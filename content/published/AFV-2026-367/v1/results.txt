@@ -1,0 +1,3 @@
+Observed control mean above interval endpoint by EUR 2,122
+Incremental life-years inferred from ICER 1.060116; inferred from NMB 1.062823
+Compatible NMB from common estimates EUR 37,358.43 to 37,384.02

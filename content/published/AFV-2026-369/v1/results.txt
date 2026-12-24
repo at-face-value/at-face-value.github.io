@@ -1,0 +1,4 @@
+Implied QALY loss 0.0043002; display bounds [0.0042764, 0.0043239]
+GBP 20,000 postal net: prose +73, appendix +5
+GBP 30,000 postal net: prose +64, appendix -38
+GBP 30,000 nurse net: prose -147, appendix -324

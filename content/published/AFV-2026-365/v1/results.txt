@@ -1,0 +1,6 @@
+Cycle 1: simple 1.091; discounted 1.233; one-period loading candidate 1.23283
+Pass strict two-year screen: simple True, discounted True
+Cycle 2: simple 1.804; discounted 2.039; one-period loading candidate 2.03852
+Pass strict two-year screen: simple True, discounted False
+Cycle 2 lower rounding bound: 2.0385 years
+Minimum days beyond two years: 14.062

@@ -1,0 +1,5 @@
+Expected annual damage difference EURm 0.080, rounding interval 0.070 to 0.090
+Annual EURm 0.078: PV 1.606834, NPV -8.293166, BCR 0.162307
+Annual EURm 0.080: PV 1.648035, NPV -8.251965, BCR 0.166468
+Annual EURm 0.780: PV 16.068344, NPV +6.168344, BCR 1.623065
+Joint display bounds for benefit PV EURm 1.513314 to 1.650000, annual 0.073460 to 0.080095

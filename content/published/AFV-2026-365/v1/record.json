@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-365",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The two-year discounted payback claim in a Brazilian tambatinga study",
+  "work": "Schneider SE, Docema ML, Acioly TMS, et al. Economic sustainability of tambatinga farming in tropical earthen ponds under small-scale aquaculture conditions in Brazil. Discover Agriculture 4, 202, 24 June 2026. DOI 10.1007/s44279-026-00656-7.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article describes discounted payback within the second year for both cycles.",
+  "reported_result": "The tables report discounted paybacks of 1.233 and 2.039 years.",
+  "reconstruction": "The second-cycle lower rounding bound is 2.0385, beyond two years. Simple payback of 1.804 years reconciles the prose.",
+  "scope": "Cycle 2 timing statement and two-year comparison of simple and discounted recovery.",
+  "implications": "A strict illustrative discounted recovery screen fails for cycle 2. Its published return still exceeds the stated hurdle.",
+  "limitations": "Original modeled cash-flow timing and implemented payback formula are unavailable.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://link.springer.com/article/10.1007/s44279-026-00656-7"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

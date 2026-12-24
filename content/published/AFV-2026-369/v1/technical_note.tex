@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-369}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-369/}
+\begin{document}
+\AFVTitle{The twelve-month QALY contrast in the PACE-UP trial}
+\AFVAbstract{The PACE-UP narrative gives a 12-month postal-intervention QALY difference of negative 0.0009. The appendix gives negative 0.0043, consistent with the published cost saved per QALY lost. Using the two statements at \pounds30,000 per QALY gives point net benefits of \pounds64 and negative \pounds38 respectively. The underlying published base case supports the appendix reading.}
+
+\AFVSection{Rebuilding the twelve-month contrasts}
+The trial's economic narrative gives postal versus control negative 0.0009 QALYs and \pounds91 savings per participant. Appendix~3, Table~36 gives negative 0.0043 QALYs. The report's \pounds21,162 saved per QALY lost independently implies \(91/21162=0.0043002\) QALYs lost. Half-unit rounding of both monetary values permits approximately 0.0042764--0.0043239 QALYs lost, consistent with the appendix. The nurse versus control narrative gives negative 0.0007 QALYs, compared with negative 0.0066 in the appendix and an incremental cost of \pounds126 \cite[Chapter~4 and Appendix~3]{pace}.
+
+\AFVSection{Testing the decision threshold}
+For the postal intervention at \pounds30,000 per QALY, \(\lambda\Delta Q-\Delta C\) gives \pounds64 from the prose and negative \pounds38 from the appendix. The sign difference survives display rounding. At \pounds20,000 both are positive on point estimates. For nurse support, both estimates give negative net benefit at \pounds30,000. A different estimator or follow-up duration could explain differences in reported effects. The entries identify a 12-month base-case comparison and the published cost-per-QALY-lost calculation reproduces the larger decrement. The discrepancy is between printed descriptions. It does not establish a changed funded intervention, changed uncertainty estimates or an effect on the lifetime model.
+\begin{thebibliography}{2}
+\bibitem{pace} Harris T, Kerry S, Victor C, et al. \emph{A pedometer-based walking intervention in 45- to 75-year-olds, with and without practice nurse support: the PACE-UP three-arm cluster RCT}. Health Technology Assessment 22(37), 2018. doi:10.3310/hta22370. \href{https://njl-admin.nihr.ac.uk/document/download/2014664#page=72}{NIHR version of record}.
+\bibitem{app} Harris et al. Appendix~3, Economic evaluation, Table~36. \href{https://www.ncbi.nlm.nih.gov/books/NBK508065/?report=printable}{Economic appendix}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-368",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The direction of the public-sector cost intervals in the iSupport trial",
+  "work": "Anthony B, Doungsong K, MacLeod C, et al. Cost-consequence analysis of an e-health intervention to reduce distress in dementia carers. BMJ Open 15, e095611, 2025. DOI 10.1136/bmjopen-2024-095611.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The abstract and Table 2 give opposite-signed point estimates for the public-sector cost contrast and the same interval.",
+  "reported_result": "Table 2 attaches a positive community interval to a negative point and reproduces a comparable pattern in wider community costs.",
+  "reconstruction": "Opposite contrast orientation changes the total interval from GBP -33 to 342 into -342 to 33, with analogous community changes.",
+  "scope": "Reported base-case cost contrasts and separately oriented supplement comparisons.",
+  "implications": "The orientation changes the amount of potential savings and added costs. The total interval includes zero either way.",
+  "limitations": "Replicates and exact estimator are unavailable, so reflected intervals are a conditional reconciliation.",
+  "sources": [
+    {
+      "label": "Article and Table 2",
+      "url": "https://strathprints.strath.ac.uk/92960/1/Anthony-etal-2025-Cost-consequence-analysis-of-an-e-health-intervention-to-reduce-distress-in-dementia-carers.pdf#page=7"
+    },
+    {
+      "label": "Supplementary resource comparisons",
+      "url": "https://bmjopen.bmj.com/content/bmjopen/15/5/e095611/DC4/embed/inline-supplementary-material-4.pdf?download=true#page=20"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

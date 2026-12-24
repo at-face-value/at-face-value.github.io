@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-369",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The twelve-month QALY contrast in the PACE-UP trial",
+  "work": "Harris T, Kerry S, Victor C, et al. A pedometer-based walking intervention in 45- to 75-year-olds, with and without practice nurse support: the PACE-UP three-arm cluster RCT. Health Technology Assessment 22(37), 2018. DOI 10.3310/hta22370.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The 12-month narrative gives a QALY loss of 0.0009 with GBP 91 cost savings for postal delivery.",
+  "reported_result": "The appendix gives a loss of 0.0043 QALYs. The reported GBP 21,162 saved per QALY lost corroborates it.",
+  "reconstruction": "At GBP 30,000 per QALY, the two printed postal estimates imply GBP +64 and -38 respectively.",
+  "scope": "Twelve-month base-case contrasts in the original PACE-UP report.",
+  "implications": "The alternatives straddle zero at GBP 30,000. The appendix reproduces the economic base case.",
+  "limitations": "Original adjusted trial outputs are unavailable. Statistical uncertainty and lifetime results were not recomputed.",
+  "sources": [
+    {
+      "label": "NIHR version of record",
+      "url": "https://njl-admin.nihr.ac.uk/document/download/2014664#page=72"
+    },
+    {
+      "label": "Economic appendix",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK508065/?report=printable"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

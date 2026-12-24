@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-366",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The annual benefit cell for the Geul retention ponds",
+  "work": "Bril VC, de Bruijn J, de Moel H, Sadana T, Busker T, Botzen WJW, Aerts JCJH. Assessing the Effectiveness of Nature-Based Solutions and Building-Level Flood Risk Reduction Measures: An Open-Source Coupled Model. Water Resources Research 62, e2025WR041436, 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 1 gives annual flood-damage benefits of EUR 0.78m for the retention ponds.",
+  "reported_result": "The stated reference and scenario expected annual damages are EUR 8.45m and EUR 8.37m.",
+  "reconstruction": "The expected annual damages imply about EUR 0.08m. Using EUR 0.078m reproduces the displayed NPV and BCR at the stated timing.",
+  "scope": "Geul catchment retention-pond scenario and the published cost-benefit table.",
+  "implications": "Using the printed annual benefit literally produces the opposite sign from the published table's appraisal.",
+  "limitations": "Unrounded model damages and exact maintenance treatment are unavailable.",
+  "sources": [
+    {
+      "label": "Published study",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025WR041436"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

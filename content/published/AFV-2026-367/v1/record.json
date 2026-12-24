@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-367",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Cost intervals and net benefit in the hospital smoking cessation evaluation",
+  "work": "Pleym K, Engebretsen I, Sverre E, et al. Cost-effectiveness of in-hospital motivational smoking cessation counselling and proactive referral to community-based follow-up. Addiction 121(9), 2384\u20132395, 2026. DOI 10.1111/add.70460.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 4 presents identical cost intervals for two observed arm means and gives modeled lifetime net monetary benefit of EUR 37,475.",
+  "reported_result": "The reported observed control mean is EUR 13,973, above the EUR 11,851 upper endpoint.",
+  "reconstruction": "The observed gap is EUR 2,122. The common lifetime cost-effectiveness identity cannot reproduce the published net monetary benefit within rounding.",
+  "scope": "Observed arm-level hospital cost intervals and the separate modeled lifetime point estimates.",
+  "implications": "The net-benefit point estimate remains positive at the stated threshold. Its printed uncertainty range includes zero.",
+  "limitations": "Study replicates, the corrected control interval and exact lifetime estimators are unavailable.",
+  "sources": [
+    {
+      "label": "Version of record and Table 4",
+      "url": "https://findresearcher.sdu.dk/ws/portalfiles/portal/319203471/Addiction_-_2026_-_Pleym_-_Cost_effectiveness_of_in_hospital_motivational_smoking_cessation_counselling_and_proactive.pdf#page=9"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

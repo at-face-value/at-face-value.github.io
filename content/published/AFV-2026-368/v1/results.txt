@@ -1,0 +1,3 @@
+Total public sector GBP: point -146, reported [-33, +342], opposite contrast [-342, +33]
+Community GBP: point -82, reported [+32, +132], opposite contrast [-132, -32]
+Wider community GBP: point -98, reported [+47, +148], opposite contrast [-148, -47]
