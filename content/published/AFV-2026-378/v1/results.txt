@@ -1,0 +1,6 @@
+Years 0-10: PV user-years 12,723,570.47; AUD 0.26223 to 0.51982
+Years 1-10: PV user-years 11,231,960.47; AUD 0.29705 to 0.58885
+Years 0-9: PV user-years 11,857,989.90; AUD 0.28137 to 0.55776
+Cost 3336459: year-zero benefit AUD 391,139.86; later annual mean 294,531.91
+Cost 6613922: year-zero benefit AUD 775,363.50; later annual mean 583,855.85
+Increase when omitting year zero: 13.2801%

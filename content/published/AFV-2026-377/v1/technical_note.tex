@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-377}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-377/}
+\begin{document}
+\AFVTitle{Annualizing ten-year savings in the FAA aircraft maintenance rule}
+\AFVAbstract{The FAA's ten-year rule summary reports US\$487.96 million in present-value savings and US\$54.32 million annually at 3\%. Applying the annualization convention that reproduces the 7\% pair gives US\$57.20 million at 3\%. The calculation identifies a discrepancy of about US\$2.88 million annually conditional on keeping the printed 3\% present value.}
+
+\AFVSection{Checking the final rule summary}
+Table~1 gives savings of US\$487,964,345 at 3\% and US\$400,459,726 at 7\%, expressed in 2024 dollars over ten years. Convert each present value to an equivalent year-end flow using \(A=PV\,r/[1-(1+r)^{-10}]\). This gives US\$57,204,307 at 3\% and US\$57,016,456 at 7\%. The latter matches the final table to a dollar. The 3\% table entry is US\$54,323,376, a difference of US\$2,880,931 \cite[Section V.A, Table 1]{faa}.
+
+\AFVSection{Testing payment dates and decision implications}
+Beginning-of-year annuitization at 3\% gives about US\$55.54 million, still above the printed result. Keeping the published annual value instead would require a year-end present value of US\$463.39 million. The proposal's detailed rows use the same year-end conversion evident in the final 7\% pair \cite[Tables 4 and 6]{prop}. A different reference date, scenario or model export remains possible. The final model files are not available for deciding which cell should be revised. Both annual amounts remain positive. Holding the printed present values fixed would reverse the ordering of annual savings across rates without establishing a changed rule decision.
+\begin{thebibliography}{2}
+\bibitem{faa} Federal Aviation Administration. \emph{Inspection Programs for Single-Engine Turbine-Powered Airplanes and Unmanned Aircraft; and Miscellaneous Maintenance-Related Updates}. Final rule, 10 November 2026, FR Doc.~2026-22953. \href{https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22953.pdf#page=6}{Final rule and Table 1}.
+\bibitem{prop} Federal Aviation Administration. Proposed rule, 31 January 2024, FR Doc.~2024-00763. \href{https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-00763.htm}{Proposal and detailed tables}.
+\end{thebibliography}
+\end{document}

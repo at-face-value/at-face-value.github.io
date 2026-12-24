@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-375",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The check-cost rates used in the DEA telemedicine registration analysis",
+  "work": "Drug Enforcement Administration. Special Registrations for Telemedicine and Limited State Telemedicine Registrations. Final rule, 91 FR 77660, 2 December 2026, FR Doc. 2026-24421.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final small-entity narrative gives USD 3.20, 1.54 and 1.50 per check, while Table 24 uses higher rates.",
+  "reported_result": "The final Table 39 annual totals are USD 576, 449 and 445.",
+  "reconstruction": "The final rates reproduce the annual totals. The lower prose values match the proposed rule.",
+  "scope": "Published small-entity labor-cost and total-cost calculations for three occupational groups.",
+  "implications": "The final annual totals are supported. Literal prose use lowers the modeled amounts by a few dollars.",
+  "limitations": "The calculation uses the report's annual-check forecast and does not establish realized burdens.",
+  "sources": [
+    {
+      "label": "Final regulatory analysis",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/html/2026-24421.htm"
+    },
+    {
+      "label": "Proposed rule and earlier costs",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01099.htm"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,3 @@
+Physician: final rate USD 3.31, annual total 576.00, earlier prose 567.86, increment 8.14
+Physician assistant: final rate USD 1.59, annual total 448.72, earlier prose 445.02, increment 3.70
+Nurse practitioner: final rate USD 1.54, annual total 445.02, earlier prose 442.06, increment 2.96

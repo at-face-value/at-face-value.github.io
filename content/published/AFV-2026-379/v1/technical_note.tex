@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-379}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-379/}
+\begin{document}
+\AFVTitle{Gross value, net value and discounting in the SomosVoz evaluation}
+\AFVAbstract{The SomosVoz report calls \texteuro{}5.249 million its net value after investment. Its embedded calculator identifies that figure as gross value and gives \texteuro{}3.690 million net. The same calculator repeats its printed annual values without the stated 3.1\% discount. Applying that discount produces a conditional gross estimate of \texteuro{}5.170 million.}
+
+\AFVSection{Reproducing the gross and net quantities}
+The report's results prose calls \texteuro{}5,249,076.49 net present value and gives an investment of \texteuro{}1,559,073.95. Annex~X reports the gross amount and separately gives net present value of \texteuro{}3,690,002.54. Subtraction reproduces the latter exactly. The reported ratio of 3.37 also reproduces with gross value divided by investment. If the prose amount were net, the implied gross ratio would instead be 4.37. The calculation and the reported distribution of stakeholder benefits support a gross/net labeling error \cite[printed pp.~205--207, 229 and 280]{somos}.
+
+\AFVSection{Testing discounting inside the value map}
+The displayed annual flows through year~5 sum without discounting to \texteuro{}5,249,076.48. The annual present-value cells also repeat each displayed gross value. The preceding outcome rows show the stated retention or drop-off factors without an additional discount adjustment. Applying the calculator's stated 3.1\% rate to the printed year 0--5 amounts instead gives gross present value of \texteuro{}5,169,570.41, net present value of \texteuro{}3,610,496.46 and a ratio of 3.32. This adjustment assumes the displayed annual amounts are not already discounted elsewhere. The exact formulas in the underlying editable calculator are unavailable. The positive return survives both figures.
+\begin{thebibliography}{1}
+\bibitem{somos} Coordinadora Estatal de Plataformas Sociales Salesianas and evaluation team. \emph{El valor social de SomosVoz: un informe SROI evaluativo}. 2025, analysis and Annex X. \href{https://programapipii.org/wp-content/uploads/sites/3/2025/10/ESPANOL-SOMOS-VOZ-INFORME-EVALUATIVO-SROI-final-2025.pdf#page=281}{Evaluation report and embedded value map}.
+\end{thebibliography}
+\end{document}

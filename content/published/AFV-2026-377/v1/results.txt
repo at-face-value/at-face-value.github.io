@@ -1,0 +1,2 @@
+3%: end-year USD 57,204,307.37; start-year 55,538,162.49; end-year delta +2,880,931.37; PV supporting reported annual 463,389,416.06
+7%: end-year USD 57,016,455.73; start-year 53,286,407.23; end-year delta -0.27; PV supporting reported annual 400,459,727.89

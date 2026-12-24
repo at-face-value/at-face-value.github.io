@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-378",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Year-zero benefits in the FSANZ caffeine break-even analysis",
+  "work": "Food Standards Australia New Zealand. Proposal P1056 Caffeine Review. Decision Regulatory Impact Statement SD5, OIA24-07750, 24 March 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The assessment describes ten years of benefits and gives a per-user threshold of AUD 0.26 to 0.52.",
+  "reported_result": "The calculation credits projected users in 2030\u20132040 inclusive.",
+  "reconstruction": "The eleven entries reproduce the reported thresholds. Excluding year zero increases the thresholds about 13.28%.",
+  "scope": "The per-user switching value and separate averaging conventions in the decision impact statement.",
+  "implications": "Timing alone changes the per-user threshold. Actual quantified benefit and a decision reversal were not established.",
+  "limitations": "The model workbook and intended year-zero benefit accrual remain unavailable.",
+  "sources": [
+    {
+      "label": "Decision regulatory impact statement",
+      "url": "https://www.foodstandards.gov.au/sites/default/files/2026-03/P1056_SD5%20Decision%20Regulatory%20Impact%20Statement.pdf#page=77"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

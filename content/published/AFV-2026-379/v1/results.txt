@@ -1,0 +1,4 @@
+Published basis EUR gross 5,249,076.49; net 3,690,002.54; ratio 3.366791
+Ratio if prose amount were net 4.366791
+Displayed annual undiscounted sum EUR 5,249,076.48
+Conditional discounted gross EUR 5,169,570.41; net 3,610,496.46; ratio 3.315796

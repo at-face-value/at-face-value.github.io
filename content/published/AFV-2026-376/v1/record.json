@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-376",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "First-year and average classroom costs in the Mathematical Reasoning trial",
+  "work": "Flemons L, Morton C, Bradley E, Clutterbuck R, Poet H. Effectiveness trial of Mathematical Reasoning: evaluation report. Education Endowment Foundation, September 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The executive summary reports approximately GBP 652 per class per year.",
+  "reported_result": "The published schedule gives GBP 652.63 in the first year and GBP 1,457.88 over three.",
+  "reconstruction": "The class-year mean is GBP 485.96 and the pupil-year mean is GBP 19.44 at 25 pupil places per class.",
+  "scope": "Programme delivery cost summary and the detailed annual schedule for three years.",
+  "implications": "Applying the first-year amount repeatedly would overstate the scheduled three-year class cost by about GBP 500.",
+  "limitations": "The check does not estimate realized classroom expenditure or alter trial outcomes.",
+  "sources": [
+    {
+      "label": "Evaluation report and cost schedule",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/mathematical-reasoning_evaluation-report.pdf#page=93"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

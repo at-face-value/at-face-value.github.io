@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-379",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Gross value, net value and discounting in the SomosVoz evaluation",
+  "work": "Coordinadora Estatal de Plataformas Sociales Salesianas and evaluation team. El valor social de SomosVoz: un informe SROI evaluativo. 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The results prose labels EUR 5,249,076.49 as net present value after investment.",
+  "reported_result": "The internal calculator labels that amount as total present value and shows EUR 3,690,002.54 net.",
+  "reconstruction": "Subtracting the EUR 1,559,073.95 investment reproduces the displayed net. Applying the stated annual discount to the displayed inputs conditionally reduces gross value by about EUR 79,506.",
+  "scope": "Report's gross and net values and the public Annex X calculator page.",
+  "implications": "The reporting correction changes estimated net value while leaving the disclosed SROI positive.",
+  "limitations": "The original editable calculator and any upstream discount adjustment are unavailable.",
+  "sources": [
+    {
+      "label": "Evaluation report and embedded value map",
+      "url": "https://programapipii.org/wp-content/uploads/sites/3/2025/10/ESPANOL-SOMOS-VOZ-INFORME-EVALUATIVO-SROI-final-2025.pdf#page=281"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

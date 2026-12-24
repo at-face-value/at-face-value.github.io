@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-378}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-378/}
+\begin{document}
+\AFVTitle{Year-zero benefits in the FSANZ caffeine break-even analysis}
+\AFVAbstract{The FSANZ caffeine assessment describes ten years of benefits but credits eleven full annual entries from 2030 to 2040. That convention reproduces the reported A\$0.26--0.52 annual benefit required per daily user. Ten entries starting after year zero instead give A\$0.30--0.59 under the reported assumptions.}
+
+\AFVSection{Reconstructing the published threshold}
+The break-even model places all setup costs in year zero, uses 7\% discounting and credits a constant benefit per daily user. The population table runs from 2030 through 2040 inclusive. Discounting those eleven projected cohorts gives about 12.724 million user-years. Dividing the two reported cost amounts of A\$3,336,459 and A\$6,613,922 by that sum gives A\$0.26223 and A\$0.51982. The two reported average annual discounted benefits of A\$294,532 and A\$583,856 explain a different time window. Each equals total break-even benefits less the credited year-zero amount, divided by ten \cite[Appendix, pp.~72--77]{caf}.
+
+\AFVSection{Testing other ten-payment conventions}
+Omitting year zero gives A\$0.29705 to A\$0.58885 per daily user-year, about 13.28\% higher. Including year zero and omitting the final year instead gives A\$0.28137 to A\$0.55776. The regulation allows transition, so some benefit could begin before the first full year following setup. The published timing does not identify how one complete year-zero benefit fits a stated ten-year benefit count. The values are thresholds for a modeled comparison. The source does not monetize actual benefits sufficiently to infer a change in approval.
+\begin{thebibliography}{1}
+\bibitem{caf} Food Standards Australia New Zealand. \emph{Proposal P1056: Caffeine Review}. Decision Regulatory Impact Statement SD5, 24 March 2026. \href{https://www.foodstandards.gov.au/sites/default/files/2026-03/P1056_SD5%20Decision%20Regulatory%20Impact%20Statement.pdf#page=77}{Decision regulatory impact statement}.
+\end{thebibliography}
+\end{document}

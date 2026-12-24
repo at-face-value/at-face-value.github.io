@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-377",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Annualizing ten-year savings in the FAA aircraft maintenance rule",
+  "work": "Federal Aviation Administration. Inspection Programs for Single-Engine Turbine-Powered Airplanes and Unmanned Aircraft; and Miscellaneous Maintenance-Related Updates. Final rule, 91 FR 72397, 10 November 2026, FR Doc. 2026-22953.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final 3% table pairs USD 487.96 million present value with USD 54.32 million annually.",
+  "reported_result": "At 7%, the source reports USD 400.46 million PV and USD 57.02 million annually.",
+  "reconstruction": "The conversion reproduces the 7% annual value and gives USD 57.20 million at 3%. A year-start convention still fails the 3% pair.",
+  "scope": "Ten-year annualization in the final rule's all-manufacturers scenario.",
+  "implications": "Keeping the printed present values would reverse the relative ordering of the annual savings estimates.",
+  "limitations": "The separate final model was unavailable. The analysis cannot determine which printed input needs replacement.",
+  "sources": [
+    {
+      "label": "Final rule and Table 1",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22953.pdf#page=6"
+    },
+    {
+      "label": "Proposal and detailed tables",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-01-31/html/2024-00763.htm"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
