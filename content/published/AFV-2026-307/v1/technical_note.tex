@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+% At release, set the allocated report ID, actual issue date and record URL.
+\AFVMeta{AFV-2026-307}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-307/v1/}
+\begin{document}
+\AFVTitle{Earnings timing reverses the 12\% viability result for ADB's Kiribati campus}
+\AFVAbstract{The Asian Development Bank reported a 15.4\% economic return for the first tranche of its Pacific higher education programme. The published net cash flows reproduce that return, and the recovered gross benefits match the undiscounted total of 18 years of earnings benefits credited to each cohort at once. With the same costs and earnings assumptions, paying those benefits annually yields a 1.95\% or 1.75\% return depending on when payments start, below the report's 12\% hurdle in both cases. The public tables support the timing inference, while the original workbook is unavailable.}
+
+\AFVSection{The result being checked}
+The September 2018 completion report compares investment and campus operating costs with benefits from higher graduate earnings and associated spillovers for the University of the South Pacific campus in Kiribati. Appendix~8, paragraph~7 and Table~A8.3, report an economic internal rate of return (EIRR) of 15.4\% and net present value (NPV) of \$4,148,771. Footnote~4 explicitly retains the 12\% criterion from the earlier ADB guidelines \cite{pcr}. We use the table's dollar units and the stated wage inputs. Appendix~8, footnote~2, specifies the 2014 price level for the graduate salary.
+
+\AFVSection{Reproducing the published cash flows}
+For each year $t$, denote the printed cost by $C_t$ and the printed net benefit by $N_t$. At 12\%, discounting $N_t$ at the end of each year to year~0 gives \$4,148,771.89 and an EIRR of 15.367976\%. The printed gross-benefit column fails the identity $N_t=B_t-C_t$ in 27 rows. For example, year~4 prints \$7,138,648 in costs, \$5,153,330 in benefits and \$4,072,983 in net benefits. The net figure implies gross benefits of \$11,211,631.
+
+Using $B_t=C_t+N_t$ also reproduces two published sensitivity results in Table~A8.4. Scaling $B_t$ by 0.9 gives 7.50\% and $-\$4.65$ million, matching the lower wage-premium case. Dividing $B_t$ by 1.05 gives 11.97\% and $-\$0.04$ million, matching the no-spillover case at published precision. Using the printed gross columns literally gives NPV of $-\$36.26$ million. Swapping them from year~4 gives 19.62\% and $+\$9.50$ million. The published baseline is reproduced by the net series \cite[Tables A8.3--A8.4]{pcr}.
+
+\AFVSection{What the recovered benefits imply}
+The stated inputs give annual benefits of $(12{,}400-4{,}000)\times0.66\times1.05=\$5{,}821.20$ per graduate. Eighteen undiscounted payments total \$104,781.60. Dividing $B_t$ by that amount implies cohorts of approximately 107 and 113 graduates in years~4 and~5. For years~6--30, the projected cohort size is reproduced by
+\[
+  G_t=881\times0.13\times 1.05^{\min(t-5,11)}.
+\]
+Multiplying by \$104,781.60 per graduate matches the recovered benefits within \$0.56 per year. The rounded enrollment base of 881 and the plateau from year~16 are inferred from the figures. Table~A10.3 reports 880.7 equivalent full-time students in 2017 and Table~A8.1 reports 880.2. Using either reported base leaves the annualized NPV below $-\$44$ million \cite[Appendix 8, paragraphs 3--8 and Tables A8.1--A8.4, and Appendix 10, Table A10.3]{pcr}.
+
+\newpage
+\AFVSection{Could the lump sum already be discounted?}
+A cohort-year lump preserves NPV if it equals the discounted value of future receipts. At 12\%, the factor for 18 level payments is 8.11963 for a first payment in the cohort year and 7.24967 one year later. The recovered series implies 18. Reproducing it as a present value requires 2.22 or 2.48 times the stated annual benefit or fitted cohort size. With the first payment and cohort size fixed, real wage-premium growth of 12.00\% or 13.47\% per year would give the same result. ADB applies its 5\% growth assumption to graduate numbers. Adding 5\% real growth to each cohort's premium still gives NPVs of $-\$30.09$ million and $-\$35.85$ million \cite[paragraph 8 and Table A8.4]{pcr}.
+
+\AFVSection{Rebuilding annual benefits and testing the decision}
+For each cohort $t$ and lag $\ell\in\{0,1\}$, allocate $B_t/18$ in each year $t+\ell$ through $t+\ell+17$. Sum the overlapping streams and subtract published costs in years~1--30. Include all earnings through year~47 or~48. At 12\% the tail is equivalent to its discounted terminal value in year~30 \cite[paragraphs 47--49]{guidelines}.
+\begin{center}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Benefit timing & NPV at 12\% (\$m) & EIRR & Clears 12\%\\
+\midrule
+Published net series & $+4.15$ & 15.37\% & Yes\\
+Annual from cohort year & $-44.13$ & 1.95\% & No\\
+Annual from next year & $-48.38$ & 1.75\% & No\\
+\bottomrule
+\end{tabular}
+\end{center}
+Leaving years~4 and~5 upfront and annualizing only from year~6 gives an NPV of $-\$36.53$ million with immediate first payments. Truncation at year~30 makes both annualized NPVs more negative.
+
+\AFVSection{Scope, limits and reproduction}
+The workbook would be needed to resolve the exact formulas, the inconsistent gross column and the derivation of the first two campus cohorts. ADB's 2019 validation repeats the 15.4\% EIRR and records agreement on efficiency without a separate cohort calculation in that discussion \cite[paragraphs 25--26]{pvr}. The reversal applies to the 12\% test under the report's other assumptions. Actual earnings and the overall project rating are outside this test.
+
+The Python script uses the Table~A8.3 transcription to generate the cohort audit, annual flows and scenario results. The supporting files include source locators and run instructions.
+
+\begin{thebibliography}{3}
+\bibitem{pcr} Asian Development Bank. \emph{Higher Education in the Pacific Investment Program (Tranche 1): Completion Report}. Manila, September 2018. PCR:REG 1727, project 42291-025, loans 2870 and 3128. Appendix 8, pp.~29--32, and Appendix 10, p.~50. \href{https://www.adb.org/sites/default/files/project-documents/42291/42291-025-pcr-en.pdf}{Issuer PDF}.
+\bibitem{guidelines} Asian Development Bank. \emph{Guidelines for the Economic Analysis of Projects}. Manila, 2017. Paragraphs 47--49 and 167--168. \href{https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf}{Issuer PDF}.
+\bibitem{pvr} Asian Development Bank, Independent Evaluation Department. \emph{Regional: Higher Education in the Pacific Investment Program -- Tranche 1}. Validation Report PVR-633, October 2019. P.~7, paragraphs 25--26. \href{https://www.adb.org/sites/default/files/evaluation-document/529456/files/pvr-633_6.pdf}{Issuer PDF}.
+\end{thebibliography}
+\end{document}
+

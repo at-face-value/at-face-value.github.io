@@ -1,0 +1,15 @@
+{
+  "record_sha256": "44c053e1d0aa9e75902d1079c361a2aee4e761f4e8d1327e9a44e6e2aac35553",
+  "artifacts": {
+    "afv-note.sty": "022ca326367ea30cd025877792a966da8bbd0fd96957024d6e5dd27d8125de42",
+    "annual_cash_flows.csv": "4cdfd6e40a76e1e2593d9ca11fd90308ec8b82992e192e07882cfc76704ace11",
+    "cohort_reconstruction.csv": "43dbe0eafbf87752fc10665e601a1412b3772959d45d0c7e12d9d341d1353367",
+    "rebuild.py": "7ec5c5b377c0cb8df10a75d311a417bb9cdb190a401a2fce3ec58594e3f12b5b",
+    "REPRODUCIBILITY.md": "108878eafae62657e488b6179e1550295e326e584f265d26f8dd5c3fc5b0a1ac",
+    "results.json": "60e0fcb8b06b2c278b49e1d16f65c7e0a9948ee6e8712a3882c796416a471730",
+    "table_a8_3.csv": "02b8c5cd674a3a69013bc13d9238501ee98f842237bb65905c201fc7803f99b4",
+    "technical_note.pdf": "24396db6b903db7e9e516bc8c79928623dc0f7249acc34ea174d429dc9a7c5ae",
+    "technical_note.tex": "81fb5b60b5f5613edfe2ef33625f627d3d51356f017c735b601de5c91fda85b3",
+    "verification.txt": "7e833eef171a8232e9cd8765ffc043fa1dff6184c6fa1ca6125f81f302f162cc"
+  }
+}

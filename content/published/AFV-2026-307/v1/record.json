@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-307",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Earnings timing reverses the 12% viability result for ADB's Kiribati campus",
+  "work": "Asian Development Bank. Higher Education in the Pacific Investment Program (Tranche 1): Completion Report, September 2018, PCR:REG 1727, project 42291-025. Appendix 8, Tables A8.3 and A8.4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The reported economic internal rate of return of 15.4% exceeds the 12% hurdle.",
+  "reported_result": "Published net cash flows reproduce NPV of US$4.15 million and EIRR of 15.37%.",
+  "reconstruction": "Recovered gross benefits match 18 undiscounted annual earnings payments credited at once. Allocating the same benefits annually, including the full earnings tail, gives NPV of minus US$44.13 million or minus US$48.38 million and EIRR of 1.95% or 1.75%, depending on payment timing.",
+  "scope": "Conditional reconstruction of the Kiribati campus completion-report model, holding published costs and earnings assumptions fixed. The gross-benefit column is inconsistent with the net series; recovered gross benefits reproduce the published sensitivity results.",
+  "implications": "Both annual-payment reconstructions fall below the stated 12% hurdle. This reverses the reported economic viability test under the other published assumptions, not an independent assessment of the project or its overall rating.",
+  "limitations": "Original workbook unavailable; exact formulas, gross-column discrepancy and first two cohort derivations unresolved. The 2019 validation repeats the published EIRR without a separate cohort calculation in its efficiency discussion. No applicable correction located in the documented searches.",
+  "sources": [
+    {
+      "label": "ADB completion report, Appendix 8, Tables A8.3?A8.4",
+      "url": "https://www.adb.org/sites/default/files/project-documents/42291/42291-025-pcr-en.pdf"
+    },
+    {
+      "label": "ADB 2017 economic analysis guidelines",
+      "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf"
+    },
+    {
+      "label": "ADB 2019 validation report, paragraphs 25?26",
+      "url": "https://www.adb.org/sites/default/files/evaluation-document/529456/files/pvr-633_6.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release."
+}

@@ -1,0 +1,15 @@
+PASS: source series, baseline, two sensitivities, cohort fit, annual totals, and PV identities.
+printed_net: NPV 4,148,771.89, EIRR 15.367976%, clears 12% True
+literal_printed_gross_less_costs: NPV -36,259,444.07, EIRR unreported, clears 12% False
+swap_gross_headers_after_year_3: NPV 9,502,925.04, EIRR 19.615420%, clears 12% True
+published_wage_premium_minus_10_percent: NPV -4,646,852.76, EIRR 7.496942%, clears 12% False
+published_remove_spillovers: NPV -39,620.80, EIRR 11.965544%, clears 12% False
+annual_same_year_full_tail: NPV -44,131,240.10, EIRR 1.948509%, clears 12% False
+annual_next_year_full_tail: NPV -48,382,265.23, EIRR 1.747798%, clears 12% False
+annual_same_year_to_year_30: NPV -47,258,774.76, EIRR -9.489736%, clears 12% False
+annual_next_year_to_year_30: NPV -51,776,987.22, EIRR -11.456208%, clears 12% False
+leave_years_4_5_lumped_then_annualize: NPV -36,532,297.15, EIRR unreported, clears 12% False
+annual_same_year_5_percent_premium_growth: NPV -30,092,069.38, EIRR 6.484253%, clears 12% False
+annual_next_year_5_percent_premium_growth: NPV -35,847,291.37, EIRR 5.838840%, clears 12% False
+annual_same_year_fitted_cohorts_880_2: NPV -44,161,597.83, EIRR 1.938595%, clears 12% False
+annual_same_year_fitted_cohorts_880_7: NPV -44,142,624.24, EIRR 1.944792%, clears 12% False
