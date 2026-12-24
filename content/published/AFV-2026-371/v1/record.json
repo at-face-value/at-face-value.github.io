@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-371",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Placement denominators in the Bangladesh Skills for Employment completion report",
+  "work": "Asian Development Bank. Bangladesh: Skills for Employment Investment Program (Tranches 2 and 3, and Multitranche Financing Facility). Completion report, MFF 0081, June 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table A10.2 reports 66% for tranche 3 and 67% for the facility.",
+  "reported_result": "The printed counts are 114,095 of 178,279 and 445,483 of 655,621 respectively.",
+  "reconstruction": "Rates from those counts are 64.00% and 67.95%. Different denominator directions would be needed to reproduce both displayed rates.",
+  "scope": "Placement rates used in the economic annex and the distinct monitoring populations.",
+  "implications": "The printed employment input lacks a consistent denominator bridge to the economic evaluation.",
+  "limitations": "Individual eligibility, actual cohorts and economic model inputs were unavailable.",
+  "sources": [
+    {
+      "label": "Completion report and Table A10.2",
+      "url": "https://www.adb.org/sites/default/files/project-documents/42466/42466-014-pcr-1193161-en.pdf#page=147"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

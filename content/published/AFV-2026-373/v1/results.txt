@@ -1,0 +1,9 @@
+CO2: daily USD 8,439.793932
+NOx: daily USD 1.313885
+PM: daily USD 867.144566
+SO2: daily USD 30.767419
+Before rounding sum USD 9,339.019801; sum using rounded parts 9,339.01
+Implied higher CO2 price USD per tonne 53.209913
+Emissions value at 3 steps USD 10,279.49
+Emissions value at 4 steps USD 10,613.57
+Electricity cost with 3 steps USD 387,931.79

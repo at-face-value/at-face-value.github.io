@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-373",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The carbon benefit entry in the Siem Reap electric bus feasibility assessment",
+  "work": "Cities Development Initiative for Asia. Feasibility Study for the Electric Bus Fleet as Public Service in Siem Reap City, 54128-001. Final Report, version 1, 22 April 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 26 shows two daily carbon benefit amounts, USD 8,439.79 and 9,008.64, at one stated price.",
+  "reported_result": "Table 25 gives 169.30379 tonnes avoided daily and Table 26 prices it at USD 49.85 per tonne.",
+  "reconstruction": "The operands give USD 8,439.79 and the other pollutants yield the published USD 9,339.02 total after rounding.",
+  "scope": "Daily 2024-price emissions entries and their first-year escalation.",
+  "implications": "The published aggregate corroborates the lower carbon benefit. An overall project NPV or decision effect was not established.",
+  "limitations": "The annual model and exact escalation base date are unavailable.",
+  "sources": [
+    {
+      "label": "Final report and emissions tables",
+      "url": "https://cdia.asia/wp-content/uploads/2025/05/Final-Report_Siem-Reap-E-Bus.pdf#page=102"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

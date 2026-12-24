@@ -1,0 +1,21 @@
+Inorganic HYV: reported 3.09, result 3.088630, robust difference False
+Inorganic HYV: reported 1.32, result 1.372725, robust difference True
+Inorganic HYV: reported 2.51, result 2.516662, robust difference False
+Inorganic HYV: reported 1.68, result 1.684707, robust difference False
+Inorganic traditional: reported 4.46, result 4.457143, robust difference False
+Inorganic traditional: reported 1.98, result 1.980952, robust difference False
+Inorganic traditional: reported 3.63, result 3.631746, robust difference False
+Inorganic traditional: reported 2.42, result 2.431169, robust difference True
+Organic traditional: reported 5.06, result 5.051020, robust difference False
+Organic traditional: reported 2.25, result 2.244898, robust difference False
+Organic traditional: reported 4.11, result 4.115646, robust difference False
+Organic traditional: reported 2.74, result 2.755102, robust difference True
+Inorganic semi-dwarf: reported 5.70, result 5.698324, robust difference False
+Inorganic semi-dwarf: reported 2.28, result 2.532588, robust difference True
+Inorganic semi-dwarf: reported 4.51, result 4.643079, robust difference True
+Inorganic semi-dwarf: reported 3.10, result 3.108177, robust difference False
+Organic semi-dwarf: reported 5.89, result 5.885312, robust difference False
+Organic semi-dwarf: reported 2.61, result 2.615694, robust difference False
+Organic semi-dwarf: reported 4.74, result 4.795439, robust difference True
+Organic semi-dwarf: reported 3.26, result 3.210170, robust difference True
+Rounded differences 13; beyond display-rounding allowance 7

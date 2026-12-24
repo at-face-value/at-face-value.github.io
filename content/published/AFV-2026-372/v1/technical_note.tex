@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-372}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-372/}
+\begin{document}
+\AFVTitle{The Phase 1 economic return in the Micronesia energy and water appraisal}
+\AFVAbstract{The Micronesia appraisal describes the Phase 1 base return as 11.0\%, while its annual cash-flow table gives 10.9\%. Recalculating all 23 annual net flows gives 10.86293\%. Allowing the published flows to round independently cannot produce 11.0\% to one decimal. Both displayed rates exceed the 9\% hurdle.}
+
+\AFVSection{Reconstructing the Phase 1 cash flows}
+Annex~3 defines Phase~1 as Fefen, Etten and Piis Paneu. Paragraph~18 and Table~1 give 11.0\%. Table~2's annual cash flows conclude with 10.9\%. Discounting the 2025--2047 net flows, treating 2025 as time zero, gives NPV of 1,621.36 in the table's units at 9\%, agreeing with the displayed 1,621. Their zero-NPV rate is 10.86293\%. The NPV at 11.0\% is negative 104.52 \cite[paras.~8, 18--19 and Tables~1--2]{micro}.
+
+\AFVSection{Testing displayed precision and a different scope}
+Increasing and decreasing every displayed annual net by 0.05 bounds the rate locally within about 10.86233--10.86353\%. A rate that rounds to 11.0\% would require at least 10.95\%. The source gives the two estimates for Phase~1 and does not describe a separate valuation for Table~1. A different version of the annual schedule or a summary transcription could account for the gap. The disclosed schedule supports 10.9\% and a positive NPV at 9\%. It cannot identify the intended intermediate sensitivity inputs.
+\begin{thebibliography}{1}
+\bibitem{micro} Asian Development Bank. \emph{Climate-Resilient Energy and Water Sector Project}, Federated States of Micronesia, 49450-041. Annex~3, Economic Analysis. \href{https://www.adb.org/sites/default/files/linked-documents/49450-041-ea.pdf#page=5}{Economic analysis and annual flows}.
+\end{thebibliography}
+\end{document}

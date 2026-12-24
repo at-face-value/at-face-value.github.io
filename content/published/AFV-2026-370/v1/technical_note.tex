@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-370}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-370/}
+\begin{document}
+\AFVTitle{Reproducing the benefit-cost sensitivities for Kalanamak rice production}
+\AFVAbstract{The Kalanamak rice study applies common proportional shocks to five farm systems. Seven of the twenty benefit--cost sensitivity entries fail a conservative comparison allowing the displayed baseline and sensitivity cells to round independently. The stated worst-case shock reduces every ratio by one third, so it cannot establish a larger proportional deterioration for one system.}
+
+\AFVSection{Reconstructing the economic sensitivity table}
+The study defines benefit--cost ratio as undiscounted gross benefits divided by total production costs. For a benefit change \(b\) and a cost change \(c\), the new ratio is \((B/C)(1+b)/(1+c)\). Applying its four pairs of shocks to the source amounts in Table~3 produces 13 rounded differences from Table~5. Seven remain outside the rounding allowance based on the displayed baseline and scenario values. The inorganic semi-dwarf system, for instance, has gross income of INR 204,000 and costs of INR 53,700 per hectare. The worst and moderate-best cases give ratios of 2.53 and 4.64 where 2.28 and 4.51 are printed \cite[Section 2.5 and Tables 3--5]{rice}.
+
+\AFVSection{Checking a common denominator and resilience conclusion}
+For that system the printed best, worst and moderate-best cases imply incompatible underlying ratios of about 3.80, 3.42 and 3.69 respectively. A single revised cost boundary cannot reconcile those cells with the specified shocks. Under the worst-case shock each system's ratio is multiplied by \(0.8/1.2\). The study's statement about greater proportional deterioration for the conventional high-yielding system therefore does not follow from the stated scenarios. The high-yielding system still has the lowest worst-case ratio, and all five modeled systems remain above one. The separate ranking by discounted net income describes a different metric. The actual spreadsheet and its scenario formulas are unavailable.
+\begin{thebibliography}{1}
+\bibitem{rice} Nayak S, Nath A, Shukla S, Hossain SKM, Badoni S, Singh VK. \emph{Fostering Kalanamak rice farmer's resilience and profitability in India by integrating local knowledge into the seed system and markets}. Frontiers in Sustainable Food Systems 9, 2025. doi:10.3389/fsufs.2025.1647732. \href{https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1647732/pdf#page=9}{Published economic tables}.
+\end{thebibliography}
+\end{document}

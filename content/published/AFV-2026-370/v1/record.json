@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-370",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Reproducing the benefit-cost sensitivities for Kalanamak rice production",
+  "work": "Nayak S, Nath A, Shukla S, Hossain SKM, Badoni S, Singh VK. Fostering Kalanamak rice farmer\u2019s resilience and profitability in India by integrating local knowledge into the seed system and markets. Frontiers in Sustainable Food Systems 9, 2025. DOI 10.3389/fsufs.2025.1647732.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The worst-case and moderate-best ratios for inorganic semi-dwarf are 2.28 and 4.51.",
+  "reported_result": "The paper defines an undiscounted ratio and common proportional shocks.",
+  "reconstruction": "Applying the shocks gives 2.53 and 4.64, with seven scenario values inconsistent even allowing rounding.",
+  "scope": "Undiscounted benefit-cost ratios in the five systems and four published sensitivity cases.",
+  "implications": "All five systems stay above one. They each undergo the same proportional fall in the stated worst-case experiment.",
+  "limitations": "The spreadsheet and any undocumented case-specific inputs remain unavailable.",
+  "sources": [
+    {
+      "label": "Published economic tables",
+      "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1647732/pdf#page=9"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

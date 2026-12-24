@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-372",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Phase 1 economic return in the Micronesia energy and water appraisal",
+  "work": "Asian Development Bank. Climate-Resilient Energy and Water Sector Project, Federated States of Micronesia, 49450-041. Annex 3, Economic Analysis.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The narrative and sensitivity baseline give 11.0% for Phase 1, while Table 2 reports 10.9%.",
+  "reported_result": "Table 2 provides net flows for 2025\u20132047.",
+  "reconstruction": "The displayed series gives 10.86293% and reproduces the reported NPV at 9%. Its rounding bounds exclude 11.0%.",
+  "scope": "Published Phase 1 economic schedule and rounded baseline return.",
+  "implications": "Both reported figures and the reconstruction clear the 9% hurdle.",
+  "limitations": "Original economic workbook and sensitivity schedules are unavailable.",
+  "sources": [
+    {
+      "label": "Economic analysis and annual flows",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/49450-041-ea.pdf#page=5"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

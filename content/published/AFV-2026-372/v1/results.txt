@@ -1,0 +1,3 @@
+NPV at 9% in table units: 1621.360976
+Root 10.86292982%; bounds [10.86232837%, 10.86353127%]
+NPV at 11% in table units: -104.523010

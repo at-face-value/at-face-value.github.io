@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-374",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two base economic returns in the Liberia REEL additional-financing appraisal",
+  "work": "African Development Fund. Renewable Energy for Electrification in Liberia (REEL Project): Additional Financing. Appraisal Report, P-LR-FA0-005, November 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "English prose and Table 1 give different base-case economic return and net present value pairs.",
+  "reported_result": "The two pairs are 12.59% with USD 12.73m and 14.53% with USD 11.55m. The French paragraph supports the first pair.",
+  "reconstruction": "The two pairs have differences of 1.94 percentage points and USD 1.18m, beyond rounding. Changing only the reporting NPV discount rate does not change an IRR.",
+  "scope": "English and French 2025 additional-financing appraisal for the same REEL project family.",
+  "implications": "Both displayed estimates clear the 10% economic hurdle, with different reported margins.",
+  "limitations": "The original economic cash flows, alternative model vintage and numerical stress test outputs are unavailable.",
+  "sources": [
+    {
+      "label": "English appraisal",
+      "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/liberia_-_approved_renewal_energy_for_electrification_in_liberia_reel_project_clean_eng_final.pdf#page=19"
+    },
+    {
+      "label": "French appraisal",
+      "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/liberia_-_approuve_-_energies_renouvelables_pour_lelectrification_au_liberia_projet_reel_-_financement_additionnel_fr.pdf#page=21"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,7 @@
+168,103/247,211: calculated 67.999806%, reported 68%
+163,285/230,131: calculated 70.953066%, reported 71%
+114,095/178,279: calculated 63.998003%, reported 66%
+445,483/655,621: calculated 67.948251%, reported 67%
+Denominators permitting 66% from 114,095: 171,572 to 174,190
+Denominators permitting 67% from 445,483: 659,975 to 669,899
+Pooled ratio at 172871 tranche 3 certificates: 68.513395%

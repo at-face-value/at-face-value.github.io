@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-373}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-373/}
+\begin{document}
+\AFVTitle{The carbon benefit entry in the Siem Reap electric bus feasibility assessment}
+\AFVAbstract{The Siem Reap electric bus study prints US\$8,439.79 and US\$9,008.64 in the same daily carbon-benefit cell. The reported emissions reduction and unit price reproduce the lower figure. Combining all pollutants before rounding gives US\$9,339.02 per day, matching the published total.}
+
+\AFVSection{Rebuilding the emissions rows}
+Tables~25 and 26 report about 169.30379 tonnes of carbon dioxide avoided per day and a value of US\$49.85 per tonne. Their product is US\$8,439.7939. The higher value would require about US\$53.21 per tonne at the same quantity. The report gives no separate scenario or price for that value. Combining the independently calculated nitrogen oxide, particulate matter and sulfur dioxide savings with the lower carbon figure yields US\$9,339.02 per day before display rounding. Adding the individually rounded rows yields US\$9,339.01. This cent-level difference is consistent with rounding and does not support the higher carbon amount \cite[pp.~92--93, Tables 25--26]{bus}.
+
+\AFVSection{Checking first-year escalation}
+The report gives a daily emissions benefit of US\$10,279.49 for the first operational year. The lower combined total multiplied by \(1.0325^3\) reproduces it. The same factor applied to the reported 2024 electricity cost reproduces the 2028 operating-cost entry, supporting three escalation steps as a working convention. The calendar basis for that count is not explicit. These identities corroborate the lower daily carbon-benefit amount. The available schedule does not identify which amount entered the final economic NPV calculation \cite[para.~301, Table~14 and para.~339]{bus}.
+\begin{thebibliography}{1}
+\bibitem{bus} Cities Development Initiative for Asia. \emph{Feasibility Study for the Electric Bus Fleet as Public Service in Siem Reap City}, 54128-001. Final Report, 22 April 2025. \href{https://cdia.asia/wp-content/uploads/2025/05/Final-Report_Siem-Reap-E-Bus.pdf#page=102}{Final report and emissions tables}.
+\end{thebibliography}
+\end{document}
