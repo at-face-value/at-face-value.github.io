@@ -1,0 +1,7 @@
+Option 1 terminal value AUDm 4.80
+Option 1 terminal value AUDm 4.80
+Option 1 terminal value AUDm 4.80
+Option 1 weighted net AUDm 627.643333; printed 627.42
+Option 2 weighted gross AUDm 157.153333; printed 157.41
+Option 1 reduction using historical gross AUDm 273.87
+Option 1 reduction using reconstructed historical net AUDm 261.66

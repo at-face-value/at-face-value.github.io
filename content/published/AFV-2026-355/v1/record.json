@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-355",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Productivity returns and the clinical break-even claim in Kyrgyzstan's NCD investment case",
+  "work": "Ministry of Health of Kyrgyzstan. Prevention and control of noncommunicable diseases in Kyrgyzstan: the case for investment. Bishkek, 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Section 4.5 includes the CVD and diabetes clinical package among packages whose productivity benefits exceed costs over 15 years.",
+  "reported_result": "The table gives 2,535.0 million som of clinical productivity benefits and 37,561.7 million som in costs.",
+  "reconstruction": "The direct clinical ratio is 0.06749 and its generous timing-only upper bound is 0.10515. Four policy ratios also exceed their timing-only bounds.",
+  "scope": "Table 9 15-year implementation cost and productivity comparisons.",
+  "implications": "The clinical productivity comparison is below one. The four policy packages remain above one on their displayed operands.",
+  "limitations": "No country-specific workbook or a documented bridge to a different benefit scope is available.",
+  "sources": [
+    {
+      "label": "Investment case and Table 9",
+      "url": "https://uniatf.who.int/docs/uniatflibraries/default-document-library/kyrgyzstan-ncd-ic-2024-v21-280525.pdf#page=51"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

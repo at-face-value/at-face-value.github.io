@@ -1,0 +1,5 @@
+Tobacco: published 36.60; ratio 22.961744; upper bound 35.778900
+Alcohol: published 16.25; ratio 8.861730; upper bound 13.807254
+Physical activity: published 11.05; ratio 6.250539; upper bound 9.739877
+Salt: published 82.12; ratio 51.617575; upper bound 80.432909
+Clinical: published 0.06; ratio 0.067489; upper bound 0.105148

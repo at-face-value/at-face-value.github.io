@@ -1,0 +1,4 @@
+Alvarado 12%: implied NPV USDm 0.09; published 0.05; detailed 0.094; gap +0.04
+Pirane 4%: implied NPV USDm 42.14; published 42.12; detailed 42.139; gap +0.02
+Alvarado 6% detailed BCR 1.629577; reported headline 1.9
+Alvarado 12% detailed BCR 1.010151

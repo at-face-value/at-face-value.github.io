@@ -1,0 +1,5 @@
+Old River Cove FEMA: BCR 8.615282; NPV USDm 79.732; annual reconstruction USDm 90.2017 and 10.4697
+Old River Cove Texas: BCR 18.232283; NPV USDm 180.422; annual reconstruction USDm 190.8919 and 10.4697
+Coastal Heritage FEMA: BCR 0.611606; NPV USDm -5.495; annual reconstruction USDm 8.6531 and 14.1483
+Coastal Heritage Texas: BCR 1.535341; NPV USDm 7.574; annual reconstruction USDm 21.7224 and 14.1483
+Annuity factor 13.800746294

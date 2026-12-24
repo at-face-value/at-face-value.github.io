@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-357",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Weighted and historical net benefits in the Tamworth substation appraisal",
+  "work": "Transgrid. Maintaining safe and reliable operation of Tamworth substation. Project Assessment Conclusions Report, 6 December 2024; Material Change in Circumstances Assessment, January 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final appraisal reports AUD 627.42m in weighted Option 1 net benefits. The later comparison prints AUD 639.85m as the historical net baseline.",
+  "reported_result": "The published scenario NPVs are AUD 627.64m, 467.68m and 787.61m.",
+  "reconstruction": "The three scenarios average AUD 627.6433m and imply a common terminal value of AUD 4.80m. The later baseline pair matches both earlier gross cells.",
+  "scope": "Final Tamworth PACR and subsequent historical comparison in the material-change assessment.",
+  "implications": "The change in estimated benefits depends on the historical series used. Option 1 remains preferred in the published results.",
+  "limitations": "Internal workbook cells and the approved historical baseline are unavailable.",
+  "sources": [
+    {
+      "label": "Final appraisal",
+      "url": "https://www.transgrid.com.au/media/hrqlxj2v/transgrid-pacr_tamworth-substation.pdf#page=31"
+    },
+    {
+      "label": "Material-change assessment",
+      "url": "https://www.transgrid.com.au/media/zuhdiu41/maintaining-safe-and-reliable-operation-of-tamworth-substation_mcc-assessment_08-january-2026.pdf#page=6"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

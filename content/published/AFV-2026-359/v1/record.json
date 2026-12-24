@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-359",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Discount-rate sensitivity discrepancies in the Alvarado and Pirané flood appraisals",
+  "work": "World Bank. Climate Resilient Infrastructure for Urban Flood Risk Management Project, P178534. Project Appraisal Document PAD5292, 2 June 2023.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The summary gives an Alvarado BCR of 1.9 at 6% and NPV of USD 0.05m at 12%.",
+  "reported_result": "The detailed rows support BCR 1.6296 at 6% and NPV USD 0.094m at 12%.",
+  "reconstruction": "The summaries' own present values also identify a Piran\u00e9 4% NPV gap. Tests allow rounding and examine the alternate exchange-rate explanation.",
+  "scope": "Appraisal discount sensitivities for Alvarado and Piran\u00e9 under the displayed cost and benefit scope.",
+  "implications": "The arithmetic changes margins while the reproduced present values remain positive.",
+  "limitations": "The intended summary inputs and any model-vintage difference are unavailable.",
+  "sources": [
+    {
+      "label": "Project appraisal and sensitivity tables",
+      "url": "https://documents1.worldbank.org/curated/en/099060723160024210/pdf/BOSIB01a73a58f03d0bc5108fa655b69a86.pdf#page=64"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

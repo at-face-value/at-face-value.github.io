@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-358",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two switching margins in the Kenya water security completion report",
+  "work": "World Bank. Kenya Water Security and Climate Resilience Project, P117635, Implementation Completion and Results Report ICR00185, 19 December 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 4.5 reports a benefit-cost ratio of 3.99 and USD 61.417m in net benefits.",
+  "reported_result": "The displayed benefits and costs subtract to USD 84.822m.",
+  "reconstruction": "The proportional shocks in Table 4.6 imply a USD 123.768m and USD 62.351m component base supporting the displayed net.",
+  "scope": "Completion economic analysis, 30 years at 6%, with the alternative reported updated results noted.",
+  "implications": "The closing assessment stays positive. Conditional margins fall from 74.95% and 299.13% to 49.62% and 98.50% on the sensitivity-table bases.",
+  "limitations": "The original schedules, differences in scope and relative vintages remain unresolved.",
+  "sources": [
+    {
+      "label": "Completion report and Table 4.5",
+      "url": "https://documents1.worldbank.org/curated/en/099122425102515384/pdf/BOSIB-24e62aba-6021-41bf-82e8-bc2d425ba9ef.pdf#page=52"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

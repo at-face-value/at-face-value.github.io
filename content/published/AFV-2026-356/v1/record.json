@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-356",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two threshold statements in the Texas ecosystem services appraisal",
+  "work": "AECOM for Texas A&M AgriLife Extension Service. Ecosystem Service Values for Texas: Quantifying Environmental Benefits for Benefit-Cost Analysis of Green Infrastructure. August 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The text places Old River Cove's FEMA valuation and both Coastal Heritage Preserve valuation methods below a BCR of one.",
+  "reported_result": "Tables 5 and 6 show enough discounted ecosystem benefits to recover costs in the Old River Cove FEMA and Coastal Heritage Texas cases.",
+  "reconstruction": "The relevant ratios are 8.6153 and 1.5353 respectively. The stated annuity convention independently reproduces their directions.",
+  "scope": "Illustrative ecosystem services valuation comparisons for two restoration case studies.",
+  "implications": "The two tabulated comparisons clear the illustrative ratio-of-one threshold.",
+  "limitations": "Funding eligibility and omitted costs or benefits of a full appraisal are outside the published examples.",
+  "sources": [
+    {
+      "label": "Final report and tables",
+      "url": "https://agrilife.org/gift/files/2025/08/Ecosystem-Service-Values-for-Texas_FINAL-August-2025.pdf#page=35"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

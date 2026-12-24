@@ -1,0 +1,7 @@
+Table 4.5: USD 113,178,091 benefits, 28,356,033 costs, 84,822,058 net
+BCR 3.99132; benefit reduction 74.9457%; cost increase 299.1323%
+Table 4.6 inferred: USD 123,767,990 benefits, 62,351,010 costs, 61,416,980 net
+BCR 1.98502; benefit reduction 49.6227%; cost increase 98.5020%
+Table 4.5 residual USD 23,405,082
+Table 4.6 residual USD 4
+Annex less main-text net USD 4,126,976; EIRR gap 0.35 percentage points
