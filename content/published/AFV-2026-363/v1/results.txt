@@ -1,0 +1,4 @@
+Coverage mean with printed shapes: 0.00548697
+Coverage mean from underlying ratio: 0.35616438; fitted shapes 64.0274, 115.7418
+Coverage mean with rounded fitted shapes: 0.35555556
+Annual drug payer cost from ratio CAD 26.0499; literal shapes CAD 0.4013

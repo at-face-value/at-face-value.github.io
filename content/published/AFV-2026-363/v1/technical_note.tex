@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-363}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-363/}
+\begin{document}
+\AFVTitle{Drug coverage parameters in the Ontario thyroid ablation economic model}
+\AFVAbstract{The Ontario assessment states an Ontario Drug Benefit coverage probability of 0.356 and assigns Beta(0.64,116). Those shape parameters have mean 0.00549. Fitting the stated mean and standard error instead gives a first shape near 64, consistent with a decimal transcription error in the published parameter. The implemented model was unavailable.}
+
+\AFVSection{Rebuilding the uncertainty input}
+Table~25 reports 0.356 for coverage and identifies the two beta parameters as shapes. A beta distribution with the printed shapes has mean \(0.64/(0.64+116)=0.005487\). The source uses 5.2 million beneficiaries divided by 14.6 million provincial residents and describes a standard error of 10\% of the mean. With mean \(m\) and standard error \(s\), moment matching gives \(\alpha=m k\), \(\beta=(1-m)k\) and \(k=m(1-m)/s^2-1\). Using the underlying ratio gives shapes of about 64.03 and 115.74. The rounded pair 64 and 116 reproduces the reported probability to three decimal places \cite[Table~25, notes a, c and k]{thyroid}.
+
+\AFVSection{Conditional payer-cost implication}
+At C\$73.14 per annual course of levothyroxine, the underlying coverage ratio gives C\$26.05 per eligible hypothyroid patient-year, reproducing the published value. Literal sampling of the printed shapes would give about C\$0.40 in expected payer cost for that line. A fixed probability implemented separately or a correctly centered beta distribution in the model could preserve the reported results even if the table text contains the wrong shape. The model code and comparator-specific discounted hypothyroid years are unavailable. This comparison establishes the discrepancy in the public uncertainty input. A revised incremental ratio or decision cannot be inferred.
+\begin{thebibliography}{1}
+\bibitem{thyroid} Ontario Health. \emph{Ablative Technologies for Thyroid Nodules: A Health Technology Assessment}. Ontario Health Technology Assessment Series 26(3), 2026. Table~25 and economic methods. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC13268792/#T25}{Open assessment and Table 25}.
+\end{thebibliography}
+\end{document}

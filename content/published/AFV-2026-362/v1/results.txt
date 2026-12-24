@@ -1,0 +1,7 @@
+Current standard: subtotal CADm 139.59; reported 136.58; difference +3.01
+Current imaging: subtotal CADm 12.34; reported 13.20; difference -0.86
+Expanded standard: subtotal CADm 80.65; reported 78.93; difference +1.72
+Expanded imaging: subtotal CADm 52.78; reported 51.81; difference +0.97
+Component-based scenario totals CADm 151.93 and 133.43; savings 18.50
+Published scenario savings CADm 19.03
+Year one current standard component sum CADm 27.60

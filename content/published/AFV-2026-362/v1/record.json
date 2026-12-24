@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-362",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Reconciliation of the Ontario colorectal fluorescence imaging budget table",
+  "work": "Ontario Health. Indocyanine Green Fluorescence Imaging for Colorectal Surgery: A Health Technology Assessment. Ontario Health Technology Assessment Series 25(3), July 2025. PMCID PMC12291517.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The assessment reports five-year scenario resource savings of CAD 19.03m.",
+  "reported_result": "Table 21 shows a subtotal of CAD 136.58m for current standard care.",
+  "reconstruction": "The displayed category costs sum to CAD 139.59m. Category reconstruction across both scenarios gives CAD 18.50m in savings.",
+  "scope": "Published Table 21 five-year budget impact amounts and their reported accounting scope.",
+  "implications": "Both conditional comparisons show lower modeled costs under expanded use.",
+  "limitations": "The underlying model export and the link between component rows and scenario aggregates are unavailable.",
+  "sources": [
+    {
+      "label": "Issuer PDF and Table 21",
+      "url": "https://hqontario.ca/Portals/0/Documents/evidence/reports/hta-indocyanine-green-fluorescence-imaging-for-colorectal-surgery.pdf#page=79"
+    },
+    {
+      "label": "Open article and Table 21",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12291517/#T21"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

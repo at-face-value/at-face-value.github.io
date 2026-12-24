@@ -1,0 +1,6 @@
+Bell pepper: IRR 48.837262%, NPV at printed IRR 1,651,964.46 WST
+NPV with displayed factors 1,721,752.64; exact 11% NPV 1,729,403.22
+Mean-flow payback 2.002981; discounted two-year balance -34,584.29
+Tomato: IRR 44.688521%, NPV at printed IRR 1,444,059.40 WST
+NPV with displayed factors 1,505,639.94; exact 11% NPV 1,512,740.20
+Mean-flow payback 2.150868; discounted two-year balance -118,044.35

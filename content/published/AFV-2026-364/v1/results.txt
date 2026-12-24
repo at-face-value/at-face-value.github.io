@@ -1,0 +1,3 @@
+No GHG: reported combined USD thousands -4,318; reconstructed -4,816; remaining gap 498
+Low carbon value: reported combined USD thousands 58,705; reconstructed 58,207; remaining gap 498
+High carbon value: reported combined USD thousands 121,520; reconstructed 121,022; remaining gap 498

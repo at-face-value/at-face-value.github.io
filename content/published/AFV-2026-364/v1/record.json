@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-364",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The combined sensitivity row in the Lao agriculture competitiveness completion report",
+  "work": "World Bank. Lao PDR Agriculture Competitiveness Project, P161473. Implementation Completion and Results Report ICR00203, 23 September 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The combined stress repeats each reported economic value from the benefits-only stress.",
+  "reported_result": "An O&M increase by itself lowers all three NPVs by USD 498,000.",
+  "reconstruction": "The two isolated changes imply a further USD 498,000 reduction in the combined case in each carbon scope.",
+  "scope": "Reported combined proportional sensitivity at a 12% discount rate across three carbon valuations.",
+  "implications": "Without greenhouse-gas benefits the reconstructed combined outcome stays negative. Both carbon-inclusive cases stay positive.",
+  "limitations": "The original schedules and any undocumented interaction between the two shocks are unavailable.",
+  "sources": [
+    {
+      "label": "Completion report and sensitivity results",
+      "url": "https://documents1.worldbank.org/curated/en/099100925122041757/pdf/BOSIB-ba7b2fc4-0a77-4a75-8331-c621bac97296.pdf#page=42"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

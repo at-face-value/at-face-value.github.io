@@ -1,0 +1,6 @@
+Nominal share 96.983354%
+Rebuilt benefits AUDm 0.785700; rounding interval 0.776825 to 0.794625
+Other eight project benefits AUDm 29.47
+Portfolio residual AUDm 0.81
+NPV range AUDm 0.551825 to 0.579625
+BCR range 3.452556 to 3.695930

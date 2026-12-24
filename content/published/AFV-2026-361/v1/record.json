@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-361",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Ten-year funder attribution in the Australian fisheries circular economy evaluation",
+  "work": "GHD for Fisheries Research and Development Corporation. Annual RD&E Impact Assessment Program 2025 Final Report, Appendix J, Project 2020-078. July 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The ten-year FRDC-specific project assessment shows AUD 13.19m in benefits and BCR 61.0.",
+  "reported_result": "The total-project ten-year benefits are AUD 0.81m and the stated FRDC benefit allocation is 97%.",
+  "reconstruction": "The allocation supports about AUD 0.79m in benefits. The portfolio total less the other projects independently gives AUD 0.81m.",
+  "scope": "Ten-year project and funder scope, distinct from the separately reported thirty-year portfolio estimate.",
+  "implications": "The model remains positive under plausible reconstructed funder costs, with materially smaller net benefits.",
+  "limitations": "The model source and the exact treatment of attributable management costs are unavailable.",
+  "sources": [
+    {
+      "label": "Project assessment",
+      "url": "https://www.frdc.com.au/sites/default/files/documents/2020-078_bca_final.pdf#page=7"
+    },
+    {
+      "label": "Portfolio Table 2",
+      "url": "https://www.frdc.com.au/sites/default/files/documents/2425%20Impact%20Assessment%20-%20Summary.pdf#page=15"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

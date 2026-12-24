@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-360",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Internal rates of return for the Samoa protected-cultivation study",
+  "work": "Ubaub LT, Kader MA, Desai N, Ubaub OCC, Cai M. Protected cultivation with drip fertigation is a feasible option for growing high-value vegetables in Samoa. Sustainability 17, 7208, 9 August 2025. DOI 10.3390/su17167208.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study gives IRRs of 11.9% and 11.86% for bell pepper and tomato.",
+  "reported_result": "The reported WST 1,502,609 initial outlay and subsequent six annual cash flows do not yield zero NPV at those rates.",
+  "reconstruction": "Rebuilt IRRs are 48.84% and 44.69%. Rounded factors reproduce the published 11% NPVs within WST 3.",
+  "scope": "Six-year end-of-year net operating flows, using the published totals in each crop scenario.",
+  "implications": "Both crops remain above the 11% reference rate under the published scope.",
+  "limitations": "The original workbook and any separate undisclosed schedule are unavailable.",
+  "sources": [
+    {
+      "label": "Version of record and Table 5",
+      "url": "https://repository.usp.ac.fj/id/eprint/15137/1/sustainability-17-07208.pdf#page=7"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
