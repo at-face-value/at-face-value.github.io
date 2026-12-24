@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-351",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Reconciling the plotted unit costs in England's Family Finding programme",
+  "work": "Ecorys and Coram for the Department for Education. Evaluation of the Family Finding and Befriending and Mentoring Programme: year 2, July 2026, ISBN 978-1-83870-823-8.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Figure 5 reports an average GBP 3,459 per child using Q1\u2013Q3 spending and 1,977 recipients.",
+  "reported_result": "Table 11 gives GBP 4,517,480 in actual spending for Q1\u2013Q3.",
+  "reconstruction": "Plot extraction reproduces the average but gives GBP 6,041,383 when each ratio is multiplied by its plotted recipient count.",
+  "scope": "England Family Finding programme, Figure 5 expenditure reconciliation against Table 11.",
+  "implications": "The unit-cost benchmark cannot be assigned a corrected value without consistent spending and recipient coverage.",
+  "limitations": "The financial-to-project crosswalk and divisors actually used for the plotted units are unavailable.",
+  "sources": [
+    {
+      "label": "Issuer report and Figure 5",
+      "url": "https://assets.publishing.service.gov.uk/media/6a69c26a16bc92f51e1a42ce/Evaluation_of_FFBM_Programme_year_2.pdf#page=52"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

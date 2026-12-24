@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-354",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The seven-year visitor spending threshold in the Towns Fund evaluation",
+  "work": "Ministry of Housing, Communities and Local Government. Towns Fund Evaluation: Value-for-Money Annex, July 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The annex gives GBP 17.50 per visitor-hour as the seven-year footfall break-even threshold.",
+  "reported_result": "Table A.2 gives GBP 405,359,840 costs and GBP 86,624,453 annual GVA at GBP 26.50 per visitor-hour.",
+  "reconstruction": "Using the timing that reproduces the five-year comparison gives GBP 19.59 at seven years and GBP 17.43 at eight years.",
+  "scope": "Illustrative Future High Streets Fund footfall threshold in Table A.2 and the following prose.",
+  "implications": "At the stated GBP 17.50, seven years of benefits leave about GBP 43.34 million uncovered at 3.5%.",
+  "limitations": "The original worksheet, exact timing convention and omitted programme outcomes are unavailable.",
+  "sources": [
+    {
+      "label": "Value-for-money annex",
+      "url": "https://assets.publishing.service.gov.uk/media/6a55d47b2467584757371eb6/Towns_Fund_Evaluation_Value_for_Money_Annex.pdf#page=9"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

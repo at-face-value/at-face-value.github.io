@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-350",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Operating-cost shocks and reported returns in the South Sudan and Uganda interconnection appraisal",
+  "work": "African Development Bank. Multinational South Sudan\u2013Uganda Power Interconnection Project, revised addendum to the project appraisal report, November 2026, P-Z1-FA0-231 and associated project IDs.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The revised appraisal gives higher economic returns under the 3% and 5% maintenance-cost shocks.",
+  "reported_result": "The base and stressed returns are 35.2%, 36.5% and 35.6%. The base and capital shocks give ENPVs 255, 233 and 221 million UA.",
+  "reconstruction": "An isolated higher cost cannot raise a conventional return. Proportional capital cost changes imply 211 million UA for the 20% scenario from the base and 10% row.",
+  "scope": "Revised November 2026 appraisal sensitivity table for the South Sudan\u2013Uganda project family.",
+  "implications": "The displayed results remain above 12%, but the evidence does not establish recalculated project stress returns.",
+  "limitations": "Alternative model scopes, linked changes and cash-flow timing are not documented at the scenario level.",
+  "sources": [
+    {
+      "label": "Revised project appraisal",
+      "url": "https://www.afdb.org/sites/default/files/documents/projects-and-operations/multinational_south_sudan-_uganda_power_en.pdf#page=21"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

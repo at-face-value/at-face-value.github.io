@@ -1,0 +1,6 @@
+One-time USD 1293507.60; PV 1208885.61; ten-year annual 172118.11
+R-7 PV gross minus costs USD 1,544,595,119; reported net difference -49,055
+R-7 annual gross minus costs USD 108,034,162; reported net difference +84,062
+R-6 annual gross minus costs USD 134,417,971; reported net difference -54
+Common perpetuity annual cost USD 84,622.02
+Common perpetuity annual net USD 108,121,658.33

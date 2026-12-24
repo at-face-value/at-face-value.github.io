@@ -1,0 +1,4 @@
+Points 24; recipients 1977; unweighted costs GBP 3,459.94
+Implied spending GBP 6,041,383.16; difference GBP 1,523,903.16
+Difference 33.733%; +/- GBP 10/point gives aggregate tolerance GBP 19,770
+Weighted plotted ratio GBP 3,055.83; conditional pooled table ratio GBP 2,285.02

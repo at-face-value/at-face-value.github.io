@@ -1,0 +1,5 @@
+Entrants 495,833.34; equal-weight annual earnings USD 36,638.42
+Printed base surplus USD bn 19.096500
+Rebuilt earnings USD bn 181.665502; surplus 26.341498
+Share needed with printed earnings: 19.9696%
+Level tax total USD bn: 21.90; 17% of printed earnings: 22.389

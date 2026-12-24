@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-353}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-353/}
+\begin{document}
+\AFVTitle{Net savings and review-cost annualization in the HTI-5 final rule}
+\AFVAbstract{The HTI-5 final rule's perpetual savings table reports annualized net savings of US\$108,118,224. The printed gross savings and review cost subtract to US\$108,034,162. The review-cost entry reproduces from the ten-year table, while the gross and net entries follow the perpetuity convention. The exact corrected perpetual net requires a common valuation date and the underlying schedule.}
+
+\AFVSection{Reproducing both accounting horizons}
+In Table~R-7, gross annual savings of US\$108,206,280 less costs of US\$172,118 gives US\$108,034,162. The printed net exceeds that by US\$84,062. Present-value subtraction gives US\$1,544,595,119, US\$49,055 above the stated net. The rule's component inputs of 616 review units, three individuals, five hours and US\$139.99 per hour give a one-time cost of US\$1,293,507.60. Discounting one period at 7\% and annualizing for ten years reproduces the cost entries of US\$1,208,886 and US\$172,118 in Table~R-6, which are repeated in R-7 \cite[pp.~67980, 67989--67990]{onc}.
+
+\AFVSection{Testing a consistent annual equivalent}
+The R-7 gross and net annual amounts are both 7\% of their present values at display precision. Applying that convention to the printed cost PV gives US\$84,622 annual cost and US\$108,121,658 annual net if the printed gross PV is retained. The rule also describes savings beginning in 2027 and amounts in 2024 dollars. Those details do not independently establish a common valuation date or present-value bridge. Both tested net amounts remain positive. The December correction changes regulation text and does not amend the economic tables \cite{corr}. Separately, the 7\% annual net in R-6 subtracts to US\$134,417,971, US\$54 above the displayed amount.
+\begin{thebibliography}{2}
+\bibitem{onc} HHS, Office of the National Coordinator for Health Information Technology. \emph{Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity}. Final rule, 28 October 2026, FR Doc.~2026-21943. \href{https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21943.pdf#page=75}{Final rule and Tables R-6–R-7}.
+\bibitem{corr} HHS. Final rule correction, 11 December 2026, FR Doc.~2026-25282. \href{https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25282.htm}{December regulation-text correction}.
+\end{thebibliography}
+\end{document}

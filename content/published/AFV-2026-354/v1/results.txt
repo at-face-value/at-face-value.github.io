@@ -1,0 +1,9 @@
+First period 0, 5 payments, threshold GBP 26.536458
+First period 0, 7 payments, threshold GBP 19.594837
+First period 0, 8 payments, threshold GBP 17.430066
+First period 1, 5 payments, threshold GBP 27.465234
+First period 1, 7 payments, threshold GBP 20.280657
+First period 1, 8 payments, threshold GBP 18.040118
+PV at GBP 17.50 GBP 362,023,783.52; shortfall GBP 43,336,056.48
+Undiscounted seven-payment threshold GBP 17.715281
+Undiscounted with rounded GVA share GBP 17.449842

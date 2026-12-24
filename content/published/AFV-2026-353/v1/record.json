@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-353",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Net savings and review-cost annualization in the HTI-5 final rule",
+  "work": "U.S. Department of Health and Human Services. Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity. Final rule, 91 FR 67916, 28 October 2026, FR Doc. 2026-21943.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table R-7 reports perpetual accounting net annual savings of USD 108,118,224.",
+  "reported_result": "The table shows annual gross USD 108,206,280 and annual review costs USD 172,118.",
+  "reconstruction": "Literal subtraction gives USD 108,034,162. The cost line reproduces exactly at the ten-year annualization horizon.",
+  "scope": "Ten-year and perpetual accounting tables for the final HTI-5 rule, with the separate text correction checked.",
+  "implications": "All tested reconciliations retain annual savings near USD 108 million. The exact perpetual net remains underdetermined.",
+  "limitations": "The underlying schedule and common valuation date are needed for a corrected net figure.",
+  "sources": [
+    {
+      "label": "Final rule and Tables R-6\u2013R-7",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-21943.pdf#page=75"
+    },
+    {
+      "label": "December regulation-text correction",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25282.htm"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,6 @@
+Reported increase 1.3 pp; lower rounding bound 1.20 pp
+Reported increase 0.4 pp; lower rounding bound 0.30 pp
+Proportional +20% capital ENPV: 211 vs 221; gap 10; rounding allowance 2 UA million
+Maintenance identity residual -5; boundary rounding under ROUND_HALF_EVEN: (254, 230, 214)
+Maintenance identity residual -5; boundary rounding under ROUND_HALF_UP: (255, 231, 215)
+Maintenance identity residual -5; boundary rounding under ROUND_HALF_DOWN: (254, 230, 214)

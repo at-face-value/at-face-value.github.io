@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-352",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The earnings base and worker surplus in the independent-contractor rule",
+  "work": "U.S. Department of Labor. Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act. Final rule, 91 FR 75646, 23 November 2026, FR Doc. 2026-23777.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final rule applies 14.5% to reported ten-year gross earnings of USD 131.7 billion and gives USD 26.3 billion in worker surplus.",
+  "reported_result": "The reported earnings imply USD 19.10 billion in surplus at the stipulated share.",
+  "reconstruction": "The disclosed level-cohort operands instead give USD 181.67 billion in earnings and USD 26.34 billion in surplus.",
+  "scope": "Modeled labor-entry earnings, conditional worker-surplus reconstruction and separate tax-receipt scope.",
+  "implications": "Cohort reconstruction reproduces the reported surplus. It leaves the tax bridge and other regulatory totals unresolved.",
+  "limitations": "The published record lacks the underlying calculation, actual entry effects and a tax adjustment that reconciles projections.",
+  "sources": [
+    {
+      "label": "Final regulatory analysis",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23777.htm"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
