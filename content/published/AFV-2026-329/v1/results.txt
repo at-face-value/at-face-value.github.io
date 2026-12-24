@@ -1,0 +1,4 @@
+FCR sign -1: scale-one CF 0.2432; integer-grid operating 1.0000; financial 30.3825
+Reference continuous operating threshold: 4.3695
+FCR sign +0: scale-one CF -1.3120; integer-grid operating 4.3192; financial 34.2071
+FCR sign +1: scale-one CF -2.8672; integer-grid operating 8.5012; financial 38.3100

@@ -1,0 +1,7 @@
+Chanthabouly: tariff ENPV USD -4,047,554.23; alternate USD 776,696.59
+Sikottabong: tariff ENPV USD -8,013,882.08; alternate USD 1,537,806.41
+Xaysetha: tariff ENPV USD -7,613,702.62; alternate USD 1,461,014.85
+Sisattanak: tariff ENPV USD -3,898,990.55; alternate USD 748,188.28
+WTP BCR 0.32529
+Alternate quotient at annual tariff 5.76: 2.51241
+Alternate quotient at annual tariff 19.08: 8.32237

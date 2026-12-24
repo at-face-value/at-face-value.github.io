@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-326}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-326/}
+\begin{document}
+\AFVTitle{The 6 percent Tabasco flood-protection sensitivity selects 100 years instead of 250}
+\AFVAbstract{A Tabasco flood-protection analysis says future climates favor a 250-year riverine protection standard at a 6\% discount rate. In both future-climate rows of Appendix Table SV, the highest net present value is at 100 years. At the published 4\% base rate, 250 years does maximize net present value. The discrepancy changes the choice under the stated sensitivity assumptions.}
+
+\AFVSection{Ranking the reported alternatives}
+Haer et al.\ compare eight riverine protection standards for Tabasco. Section~4.4 discusses a 6\% discount-rate sensitivity and retains the 250-year standard for future climates. Appendix Section S.2 and Table~SV instead show that at 6\% the maximum net present values (NPVs) are at 100 years in both future scenarios. At 100 and 250 years, RCP2.6 gives US\$34.3 billion and US\$32.6 billion. RCP8.5 gives US\$32.6 billion and US\$31.2 billion. The runner-up in both rows is 50 years at US\$33.2 billion and US\$31.6 billion respectively. Even independently rounding each entry to US\$0.1 billion leaves both maxima unique \cite{paper}.
+
+\AFVSection{Alternative criteria and consequence}
+Table~V gives the strongest reconciliation. Under the baseline 4\% rate, 250 years yields US\$81.2 billion and US\$66.6 billion, slightly exceeding the respective 100-year values of US\$80.8 billion and US\$66.2 billion. This fits the standard named by the prose, but at the baseline rate. Switching from NPV to benefit-cost ratio would not explain the 6\% choice either. The maximum future-climate ratios at 6\% are at 25 years. The other sensitivity sections change distinct inputs and do not supply a separate 250-year optimum for Table~SV's conditions.
+
+Using the stated NPV criterion at 6\%, the 250-year choice forgoes modeled value of US\$1.7 billion and US\$1.4 billion in the two futures. These are comparisons within the published alternatives and assumptions, with no claim about actual standards adopted or realized losses. The accompanying script checks the rankings at the displayed precision.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Haer T, Botzen W, Zavala-Hidalgo J, Cusell C, Ward PJ. Economic evaluation of climate risk adaptation strategies: Cost-benefit analysis of flood protection in Tabasco, Mexico. \emph{Atm\'osfera}. 2017;30:101--120. Section 4.4, Table V and Appendix S.2, Table SV. \href{https://doi.org/10.20937/atm.2017.30.02.03}{doi:10.20937/atm.2017.30.02.03}.
+\end{thebibliography}
+\end{document}
+

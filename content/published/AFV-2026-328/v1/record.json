@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-328",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The local sorghum sensitivity in southern Mali reproduces at 5 percent rather than the stated 18 percent",
+  "work": "Coulibaly et al. A cost–benefit analysis of the production system with improved and climate-resilient sorghum varieties in southern Mali. Frontiers in Climate 6:1477039 (2025).",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 7 labels two local-variety scenarios as 18% yield changes with 7% higher variable costs.",
+  "reported_result": "The published positive-yield scenario loses 15,545 CFA francs per hectare.",
+  "reconstruction": "Using 5% and the rounded price reproduces all four revenue and net cells. Exact 18% on mean annual revenue gives a gain of 321.59 CFA francs per hectare.",
+  "scope": "Local-variety Table 7 scenarios 2 and 3 and supplementary annual farm budgets.",
+  "implications": "The sign changes under the literal positive shock but is sensitive to rounding and the selected baseline.",
+  "limitations": "The formula source and exact intended shock are not established. Baseline unprofitability is unaffected.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3389/fclim.2024.1477039"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

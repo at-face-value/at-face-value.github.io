@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-327",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Published tariff receipts do not cover operating costs in four Vientiane wastewater cases",
+  "work": "Sidlakone S, Ichiki A. Design Criteria for Decentralized Wastewater Treatment Systems Using Cost-Benefit Analysis: A Case Study of Vientiane Capital, Lao PDR. Journal of International Development Studies 35:29–51 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article reports all four treatment modules pass the willingness-to-pay tariff test.",
+  "reported_result": "Table 8 gives positive ENPVs between US$0.748m and US$1.537m.",
+  "reconstruction": "Per-capita receipts are US$5.76 annually against US$10 operating cost plus US$80 capital. The 15-year 5% rebuild gives ENPVs from minus US$3.899m to minus US$8.014m.",
+  "scope": "Published tariff test and treatment-module cost boundary; Tables 7–10.",
+  "implications": "All four published tariff passes fail under the documented cash flows.",
+  "limitations": "The formula pattern treating OPEX as an inflow reproduces Table 8, but original model formulas and non-tariff benefits remain unresolved.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.32204/jids.35.1_29"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

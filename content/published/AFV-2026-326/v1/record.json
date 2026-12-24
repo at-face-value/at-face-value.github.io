@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-326",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The 6 percent Tabasco flood-protection sensitivity selects 100 years instead of 250",
+  "work": "Haer T, Botzen W, Zavala-Hidalgo J, Cusell C, Ward PJ. Economic evaluation of climate risk adaptation strategies: Cost-benefit analysis of flood protection in Tabasco, Mexico. Atmósfera 30:101–120 (2017).",
+  "outcome": "numerical_discrepancy",
+  "claim": "Section 4.4 gives a 250-year optimum under future climates at 6%.",
+  "reported_result": "Table SV lists 100-year versus 250-year NPVs of US$34.3bn versus US$32.6bn and US$32.6bn versus US$31.2bn.",
+  "reconstruction": "Ranking all eight candidate standards selects 100 years uniquely in both future scenarios at 6%. The 4% baseline results explain the 250-year optimum there.",
+  "scope": "Future riverine climate scenarios at the 6% sensitivity rate; NPV criterion only.",
+  "implications": "The published 6% NPV-maximizing choice changes, with modeled margins of US$1.7bn and US$1.4bn.",
+  "limitations": "The result assumes the published alternatives and modeled NPV values and does not identify actual decisions or realized losses.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.20937/atm.2017.30.02.03"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

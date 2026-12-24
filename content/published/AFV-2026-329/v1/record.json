@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-329",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two small-scale operating thresholds are reversed in an aquaponics model",
+  "work": "Kifufu et al. Economic viability thresholds for aquaponic systems: a scale-up modeling framework based on empirical data. Frontiers in Sustainable Food Systems 10:1866776 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The feed conversion sensitivity rows appear reversed in the operating threshold column.",
+  "reported_result": "Table 12 assigns 8.50 to lower FCR and one or less to higher FCR.",
+  "reconstruction": "Rebuilding the cash flow assigns one or less to lower FCR and approximately 8.50 to higher FCR. Financial thresholds 30.38 and 38.31 reproduce in the published order.",
+  "scope": "Favorable scenario's operating and financial scale thresholds using the disclosed feed sensitivity.",
+  "implications": "The modeled operating classification reverses at integer scales one through eight. The reported financial classification survives.",
+  "limitations": "This result evaluates the assumed scale trajectory and does not measure real system performance at larger scales.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3389/fsufs.2026.1866776"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

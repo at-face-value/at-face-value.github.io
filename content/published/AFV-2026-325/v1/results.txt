@@ -1,0 +1,2 @@
+Direct quotient EUR 3,070,578.95; rounding-only range EUR 2,991,820.51 to 3,153,594.59
+Inferred counts 25/262 and 22/226; EUR 3,030,226.04 per event

@@ -1,0 +1,4 @@
+5% reconstruction revenues [Decimal('126618.660'), Decimal('114559.740')] net incomes [Decimal('-15544.750'), Decimal('-27603.670')]
+18% literal revenues [Decimal('142485.00'), Decimal('99015.00')] net incomes [Decimal('321.59'), Decimal('-43148.41')]
+Break-even shock 17.7337%
+Exact observed spread on rounded-price base, net CFA/ha -15.04

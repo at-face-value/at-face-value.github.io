@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-327}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-327/}
+\begin{document}
+\AFVTitle{Published tariff receipts do not cover operating costs in four Vientiane wastewater cases}
+\AFVAbstract{A Vientiane appraisal reports positive net present values for four wastewater treatment options at a willingness-to-pay tariff. Its US\$5.76 annual receipts per person are below the stated US\$10 annual operating cost, before recovery of capital. Rebuilding the 15-year tariff cash flows gives negative net present values in all four districts. Treating operating expenditure as an inflow and omitting tariff receipts reproduces the published table, but the original formulas remain unavailable.}
+
+\AFVSection{Rebuilding the stated cash flows}
+Sidlakone and Ichiki describe a tariff of US\$0.48 per person per month, an initial capital cost of US\$80 per person and annual operating expenditure of US\$10 per person. Table~7 gives districts with populations of 32,639, 64,623, 61,396 and 31,441. With year-zero capital and 15 annual receipts at US\$5.76, the 5\% economic net present value (ENPV) per person is $-80+(5.76-10)A$, where $A=\sum_{t=1}^{15}1.05^{-t}=10.379658$. That gives respectively minus US\$4.048m, US\$8.014m, US\$7.614m and US\$3.899m. The conventional ratio of discounted tariff receipts to capital plus operating costs is about 0.325 in all four. Table~8 instead gives positive ENPVs of US\$0.776m, US\$1.537m, US\$1.461m and US\$0.748m \cite[Tables 7--9]{paper}.
+
+\AFVSection{Testing a possible calculation convention}
+Treating annual operating expenditure as a positive inflow and omitting tariff receipts gives $P(10A-80)$ for population $P$. Truncation to whole thousands reproduces all four Table~8 totals. Dividing the tariff present value by that expression yields 2.5124, matching the published willingness-to-pay ratio. The same approach using the US\$1.59 monthly ability-to-pay tariff gives 8.3224, matching the corresponding 5\% entry. These are numerical fingerprints. They cannot identify the original spreadsheet logic, and some entries at other discount rates differ from the pattern.
+
+The 15-year operating cash flows reconstructed with the willingness-to-pay tariff are negative in every period after a negative initial investment, so no conventional positive IRR exists. The disclosed inputs fail the reported tariff-based investment test. The check covers the monetized treatment-module comparison. It leaves health and environmental benefits, subsidies and a full social appraisal outside scope. The accompanying script reproduces the discounted flows and alternative pattern.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Sidlakone S, Ichiki A. Design Criteria for Decentralized Wastewater Treatment Systems Using Cost-Benefit Analysis: A Case Study of Vientiane Capital, Lao PDR. \emph{Journal of International Development Studies}. 2026;35:29--51. Equations 3--4 and Tables 7--10. \href{https://doi.org/10.32204/jids.35.1_29}{doi:10.32204/jids.35.1\_29}.
+\end{thebibliography}
+\end{document}
+

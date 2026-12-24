@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-329}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-329/}
+\begin{document}
+\AFVTitle{Two small-scale operating thresholds are reversed in an aquaponics model}
+\AFVAbstract{An aquaponics scale-up model reports that a 10\% improvement in feed conversion raises the operating threshold to 8.50 while a 10\% deterioration lowers it to one or less. Rebuilding the stated cash flow gives the opposite ordering and reproduces both printed thresholds when their positions are exchanged. The financial thresholds independently reproduce in the published order.}
+
+\AFVSection{Rebuilding the feed conversion sensitivity}
+Kifufu et al.\ vary feed conversion ratio (FCR) by 10\% in the favorable production scenario, holding production and non-feed costs fixed. The published revenue and cost inputs give reference cash flow of $109.92-[126.70-0.20(19.44)-0.30(38.60)]=-1.312$ US dollars at scale one. The absolute FCR perturbation of feed expenditure is US\$1.5552. At scale $k$, let $\varepsilon_k$ denote the published efficiency schedule. For $s=-1$ under lower FCR and $s=+1$ under higher FCR, cash flow is
+\[
+ CF_s(k)=k[-1.312+70.088\varepsilon_k-s(1.5552)(1+\varepsilon_k)].
+\]
+At scale one the lower FCR gives positive US\$0.2432 and the higher FCR negative US\$2.8672. Interpolating across adjacent integer scales as specified gives an operating threshold of approximately 8.50 for higher FCR, with lower FCR already viable at scale one \cite[sections 2.3, 2.6 and 3.6]{paper}.
+
+\AFVSection{Table reconciliation and consequence}
+Table~12 prints 8.50 for lower FCR and one or less for higher FCR. Exchanging those two operating cells reproduces the reported magnitudes. A continuous instead of adjacent-integer root is about 8.53 for higher FCR, still giving the first viable integer scale of nine. At 10\% over ten years with investment US\$225.89 times $k^{0.65}$, the financial thresholds independently reproduce as 30.38 and 38.31 respectively, in the published order. Thus the operating interpretation for scales one through eight reverses while the financial thresholds survive. The finding audits the reported model and does not infer physical performance at untested scales.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Kifufu et al. Economic viability thresholds for aquaponic systems: a scale-up modeling framework based on empirical data. \emph{Frontiers in Sustainable Food Systems}. 2026;10:1866776. Sections 2.3 and 2.6--2.7, Table 12. \href{https://doi.org/10.3389/fsufs.2026.1866776}{doi:10.3389/fsufs.2026.1866776}.
+\end{thebibliography}
+\end{document}
+

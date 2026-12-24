@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-325}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-325/}
+\begin{document}
+\AFVTitle{The complete-case cost-effectiveness ratio in APOSTEL 8 is about one thousand times larger}
+\AFVAbstract{The APOSTEL 8 economic evaluation reports a complete-case estimate of EUR 3,030.2 per neonatal composite event avoided. Its disclosed cost and effect differences imply EUR 3.07 million. An inferred integer event-count pair reproduces 3,030.2 when the ratio is expressed in thousands of euros. The exact unrounded ratio and the acceptability curve require the original analysis outputs.}
+
+\AFVSection{Complete-case reconstruction}
+Van der Windt et al.\ compare atosiban and placebo in a trial-based economic evaluation in 2023 euros per infant. Table~3 gives an incremental cost of EUR~5,834.1, an event-free probability increment of 0.0019 and a complete-case ratio of EUR~3,030.2. Supplementary Table S6 confirms the cost units and increment \cite{paper,supp}. Direct division gives EUR~3,070,579 per composite event avoided. Allowing half a final displayed unit on both increments gives about EUR~2.99 million to EUR~3.15 million. Treating the printed ratio literally would require an incremental probability of about 1.93, outside the range of a probability difference.
+
+\AFVSection{Strongest reconciliation}
+There are 262 atosiban and 226 placebo infants in the complete-case samples. The full sample reports 37 and 40 adverse events respectively. Among the possible complete-case event counts bounded by those totals, the only crude difference rounding to 0.0019 uses 25 and 22 adverse events, respectively. With that inferred difference of 0.00192529 and the displayed arm cost difference of EUR~5,834.05, the ratio is approximately EUR~3,030,226. In thousands of euros this rounds to 3,030.2. The article labels the ratio in euros. Scaling both numerator and denominator to a common cohort would leave the conventional ratio unchanged.
+
+The inferred counts need confirmation, and their first arm event-free probability rounds directly to 0.90, while the table gives 0.91. The rounding-only range and thousandfold scale remain supported without assigning an exact corrected point estimate. The check concerns the complete-case point ratio. It does not locate a willingness-to-pay crossing, reanalyse the imputed base case or determine clinical or policy conclusions. The script reproduces the range and count search.
+
+\begin{thebibliography}{2}
+\bibitem{paper} Van der Windt et al. Cost-effectiveness of atosiban versus placebo for threatened preterm birth (APOSTEL 8 trial). \emph{PLOS One}. 2026;21:e0347475. Table 3 and Results. \href{https://doi.org/10.1371/journal.pone.0347475}{doi:10.1371/journal.pone.0347475}.
+\bibitem{supp} APOSTEL 8 economic evaluation, S1 File, Table S6. \href{https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347475.s001\&type=supplementary}{Supplementary tables}.
+\end{thebibliography}
+\end{document}
+

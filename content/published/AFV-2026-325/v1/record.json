@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-325",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The complete-case cost-effectiveness ratio in APOSTEL 8 is about one thousand times larger",
+  "work": "Van der Windt et al. Cost-effectiveness of atosiban versus placebo for threatened preterm birth (APOSTEL 8 trial). PLOS One 21:e0347475 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The complete-case euro ICER is inconsistent with the stated cost and probability increments.",
+  "reported_result": "Table 3 and Results give EUR 3,030.2 per avoided neonatal composite outcome.",
+  "reconstruction": "Direct division gives approximately EUR 3.07m. The unique inferred integer count pair gives EUR 3.03m, reproducing the published digits in thousands of euros.",
+  "scope": "Complete-case point ratio only, Table 3 and Supplementary Table S6.",
+  "implications": "The units change the magnitude by about three orders. The point ratio does not identify an acceptability-curve threshold.",
+  "limitations": "Exact counts and analysis scale need original outputs. The imputed base case and threshold crossing remain separate.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1371/journal.pone.0347475"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
