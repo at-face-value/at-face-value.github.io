@@ -1,0 +1,4 @@
+Financial ROI, cell K46: "95% CI: "&DOLLAR('PSA simulations'!$BI$45,2)&"; "&DOLLAR('PSA simulations'!$BI$6,2)
+  1,000 draws. Displayed: 6.39 to 9.34. Rebuilt: 1.632978 to 9.336930
+QALY ROI, cell K54: "95% CI: "&DOLLAR('PSA simulations'!$BJ$45,2)&"; "&DOLLAR('PSA simulations'!$BJ$6,2)
+  1,000 draws. Displayed: 8.33 to 11.22. Rebuilt: 2.980440 to 11.222655

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-319",
+  "title": "Two benefit-cost ratios are repeated across components in a Türkiye education appraisal",
+  "work": "World Bank. Implementation Completion and Results Report: Safe Schooling and Distance Education Project (P173997). Annex 4.",
+  "claim": "Table 2 gives benefit-cost ratios of 311 and 528 for Component 2 in the low and base attenuation cases.",
+  "reported_result": "Both suspect ratios repeat Component 1 values. Paragraph 10 instead gives 31 for Component 2 in the low case.",
+  "reconstruction": "The component's displayed operands and disclosed earnings model support BCRs around 39 and 67, with the high case near the published 98.",
+  "scope": "Attenuation sensitivity for Component 2, using Table 1 cost, Table 2 benefits and Tables 3 and 4 cross-checks.",
+  "implications": "The discrepancies change benefit-cost magnitude without reversing the conditional viability result.",
+  "limitations": "The exact workbook and its attribution of cost are unavailable. The check leaves causal learning effects and the overall economic return outside scope.",
+  "sources": [
+    {
+      "label": "World Bank completion report, Annex 4 Table 2",
+      "url": "https://documents1.worldbank.org/curated/en/099052226093584794/pdf/BOSIB-d8e70af2-52bc-4d36-a355-3c4c1a962bd0.pdf#page=49"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Year 8, x=338: NPV ~USD -11.8m, EIRR ~-19.8%
+Year 10, x=378: NPV ~USD -1.7m, EIRR ~4.1%
+Year 11, x=398: NPV ~USD 2.5m, EIRR ~8.9%
+Table 2 completion base: USD 62.1m NPV and 23.3% EIRR.

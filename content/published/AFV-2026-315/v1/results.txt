@@ -1,0 +1,4 @@
+Table 2 implied reopenings: 44124; Table 1 rate from its disclosed stock and reopenings: 13.8972%
+Reopenings at fixed 64.1%: 44122.594 or 28793.079
+Annual gap conditional on unit rate and price: USD 216,871,661.32 or 346,957,925.61
+Difference: USD 130,086,264.29

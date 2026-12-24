@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-315",
+  "title": "Veteran rapid re-housing capacity uses an all-program household count",
+  "work": "National Alliance to End Homelessness. How Much Would It Cost to Provide Housing First to All Households Staying in Homeless Shelters? Updated March 2025.",
+  "claim": "The veteran rapid re-housing funding calculation uses 68,834 households as placements in use.",
+  "reported_result": "Table 1 lists 68,834 households, 64.1% turnover and 9,566 reopened places. Table 2 implies approximately 44,124 reopenings.",
+  "reconstruction": "VA reports 68,834 households across all SSVF and 44,919 for rapid re-housing. Holding demand, turnover and price fixed, changing the denominator raises the modeled annual cost gap from about US$216.87m to US$346.96m.",
+  "scope": "2022 veteran rapid re-housing denominator and conditional funding sensitivity, not the full Housing First estimate.",
+  "implications": "The subgroup scope materially affects the funding sensitivity. The gap remains positive in both runs.",
+  "limitations": "The applicable rapid re-housing exit rate and the source of Table 1's reopening count remain unresolved. The sensitivity does not replace the published cost estimate.",
+  "sources": [
+    {
+      "label": "NAEH updated report, Tables 1 and 2 and Figure 3",
+      "url": "https://endhomelessness.org/wp-content/uploads/2025/03/3.11.25_Cost-to-Provide-Housing-First-to-All-Households-Staying-in-Shelters_Updated.pdf"
+    },
+    {
+      "label": "VA FY 2024 annual report, Exhibit 1.2",
+      "url": "https://department.va.gov/homeless/wp-content/uploads/sites/72/2026/04/SSVF_Annual_Report_FY2024.pdf"
+    }
+  ]
+}

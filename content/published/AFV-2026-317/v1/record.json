@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-317",
+  "title": "Two social return checks for the Bonymaen House reablement evaluation",
+  "work": "Spencer LH, Lynch M, Llewellyn M, Wallace C. Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report. Welsh Government, GSR 112/2026.",
+  "claim": "The upper sensitivity prose conflicts with the table, and the base acute-bed value conflicts with the adjustment convention used in both sensitivity tables.",
+  "reported_result": "Section 3.5 gives an upper ratio of 1.44. Table 3.5 gives 3.07. Table 3.3 assigns £1.4 million in net acute-bed value with printed deductions.",
+  "reconstruction": "Upper components independently yield 3.07 on £639,000 of fund investment. Applying the sensitivity convention to the base bed value gives £338,800 and a conditional total of £729,366.18.",
+  "scope": "The second sensitivity scenario and the base acute-bed adjustment, with fund and full-service denominators compared separately.",
+  "implications": "The upper ratio remains above one. The base ratio falls to 1.14 on fund investment and 0.47 on full delivery cost under the tested adjustment convention.",
+  "limitations": "The workbook, any intended base-case exemption and the gross bed valuation throughput remain unresolved. The full-cost result is conditional.",
+  "sources": [
+    {
+      "label": "Welsh Government report, Sections 2.5, 3.3 and 3.5",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf"
+    }
+  ]
+}

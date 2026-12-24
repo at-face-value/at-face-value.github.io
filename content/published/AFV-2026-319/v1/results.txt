@@ -1,0 +1,4 @@
+Attenuation .2: BCR 38.86514, 39.12165, model 39.14345; printed 311; implied cost 6.43087 USD m
+Attenuation .34: BCR 66.07073, 66.51768, model 66.54387; printed 528; implied cost 6.43939 USD m
+Attenuation .5: BCR 99.10610, 97.85853, model 97.85863; printed 98; implied cost 52.04082 USD m
+Implied cost at paragraph 10 low BCR of 31: 64.51613 USD m

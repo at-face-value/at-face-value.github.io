@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-318}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-318/}
+\begin{document}
+\AFVTitle{The Rwanda Renewable Energy Fund completion report gives two hurdle-passage timings}
+\AFVAbstract{The World Bank completion report says the Rwanda Renewable Energy Fund passes its economic hurdle by year 8. Its base-case figure shows a negative net present value and negative return in year 8, with the first plotted values clearing both thresholds around year 11. The figure-based timing check leaves the full-horizon base-case result of US\$62.1 million and 23.3\% intact. Exact annual cash flows are unavailable.}
+
+\AFVSection{Checking the figure against the prose}
+Annex~4, paragraph~18, describes the base case at completion and states that the project passes the hurdle by year~8 at a 6\% discount rate. Figure~1 plots net present value (NPV) against the left axis and economic internal rate of return (EIRR) against the right \cite[p.~31]{report}. At year~8 the bar and line are below zero on their respective axes. At year~10 the bar appears slightly negative and the line remains below 6\%. At year~11 both clear their thresholds. The accompanying script checks these readings from coordinates recorded on the issuer page rendered at 115 dots per inch. The chart cannot recover exact annual flows.
+
+\AFVSection{Reconciling basis and year convention}
+A shift between a year-zero and year-one convention changes labels by one year, smaller than the roughly three-year gap. A different scenario could yield another crossing, but the paragraph and figure both refer to completion and the paragraph explicitly describes the base case. The report supplies no alternate series or year crosswalk for the eight-year claim.
+
+Paragraph~9 cites Table~3 for the completion base result of US\$62.1 million and 23.3\%. Table~2 contains both values under the completion base case. The final values remain positive and the return remains above 6\%. The discrepancy concerns the timing in the figure and prose. The underlying annual cash flows and precise crossing year remain unverified.
+
+\begin{thebibliography}{1}
+\bibitem{report} World Bank. \emph{Implementation Completion and Results Report: Renewable Energy Fund (P160699)}. ICR00408. Annex 4, p.~31, paragraphs 9 and 18, Table 2 and Figure 1. \href{https://documents1.worldbank.org/curated/en/099061725192011980/pdf/BOSIB-ef4c72fc-1476-4da7-8b32-43cd84ebf0e9.pdf#page=41}{Issuer PDF}.
+\end{thebibliography}
+\end{document}
+

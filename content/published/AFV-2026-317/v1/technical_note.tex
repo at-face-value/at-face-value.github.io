@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-317}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-317/}
+\begin{document}
+\AFVTitle{Two social return checks for the Bonymaen House reablement evaluation}
+\AFVAbstract{A Welsh Government research report gives an upper-scenario social return of \pounds 1.44 per pound of Regional Integration Fund investment in prose. Its table, component sum and discussion support \pounds 3.07. A separate base-case hospital-bed row appears to retain the gross value despite printed adjustment rates. Applying the convention used in both sensitivity tables reduces the base ratio from 2.80 to 1.14 on the fund contribution and from 1.15 to 0.47 on total delivery cost. The base-case reconstruction is conditional on common treatment of the hospital-bed row.}
+
+\AFVSection{The upper scenario}
+Spencer et al.\ report \pounds 639,000 per year in Regional Integration Fund (RIF) funding and \pounds 1,556,400 in total 2024/25 service delivery costs \cite[sections 2.5.1 and 3.3]{report}. Section~3.5 refers to Table~3.5 but assigns the second sensitivity scenario a social return of \pounds 1.44 per pound of RIF funding. The table's four benefit amounts are \pounds 945,208.50, \pounds 103,779.90, \pounds 456.48 and \pounds 910,350.00. They sum to \pounds 1,959,794.88. Dividing by \pounds 639,000 gives 3.06697, matching Table~3.5 and the upper value in the discussion.
+
+Using the total delivery cost gives 1.25919. Using the hospital-bed component alone over the RIF contribution gives 1.42465. Neither yields 1.44 at the stated precision. A ratio of 1.44 on the RIF contribution would require \pounds 920,160 of benefits. The public report does not identify that numerator. Both reported upper-scenario ratios exceed one on the stated RIF basis.
+
+\newpage
+\AFVSection{The base-case hospital-bed adjustment}
+The lower and upper sensitivity rows show bed values of \pounds 145,600 and \pounds 910,350. Dividing by their respective retention products, $0.65\times0.40\times0.40$ and $0.90\times0.85\times0.85$, independently recovers \pounds 1.4 million in gross bed value. The base row displays \pounds 1.4 million as net despite listing 20\%, 45\% and 45\% deductions. Applying the same convention gives $\pounds 1{,}400{,}000\times0.80\times0.55\times0.55=\pounds 338{,}800$. Replacing only the bed row reduces net social value from \pounds 1,790,566.18 to \pounds 729,366.18 \cite[Tables 3.3--3.5]{report}.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Cost denominator & Published benefits & Conditional adjusted benefits\\
+\midrule
+RIF contribution & 2.80 & 1.14\\
+Full service cost & 1.15 & 0.47\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Interpretation}
+An undisclosed exemption for bed benefits in the base case could account for the published row, although the table lists deductions and both sensitivity rows apply them. The original value map is needed to resolve that possibility and verify the number of residents underlying the gross bed value. On the published RIF denominator the base case still exceeds one after adjustment. On the full-cost denominator it crosses below one. This is a conditional comparison of modeled social value with costs. It does not establish a change in actual funding or service outcomes.
+
+\begin{thebibliography}{1}
+\bibitem{report} Spencer LH, Lynch M, Llewellyn M, Wallace C. \emph{Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report}. Cardiff: Welsh Government, 3 December 2026, GSR 112/2026. Sections 2.5.1, 3.3, 3.5 and 4, Tables 3.3--3.5. \href{https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf}{English edition}.
+\end{thebibliography}
+\end{document}
+
+

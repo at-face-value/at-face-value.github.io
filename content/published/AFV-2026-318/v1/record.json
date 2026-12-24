@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-318",
+  "title": "The Rwanda Renewable Energy Fund completion report gives two hurdle-passage timings",
+  "work": "World Bank. Implementation Completion and Results Report: Renewable Energy Fund (P160699), ICR00408, Annex 4.",
+  "claim": "The completion report says the project passes the economic hurdle by year 8.",
+  "reported_result": "Paragraph 18 gives year 8. Figure 1 plots negative NPV and EIRR in year 8.",
+  "reconstruction": "Reading the plotted bars and line together locates the first year clearing the displayed 6% EIRR hurdle and zero NPV around year 11. Table 2 confirms final base-case US$62.1m and 23.3%.",
+  "scope": "Checks only the completion report's base-case timing and the table cross-reference for the terminal result.",
+  "implications": "The prose gives an earlier crossing than the figure. The final published appraisal remains positive.",
+  "limitations": "The exact annual model flows and the cause of the timing discrepancy are unavailable. The greenhouse-gas attribution question remains outside scope.",
+  "sources": [
+    {
+      "label": "World Bank completion report, p. 31",
+      "url": "https://documents1.worldbank.org/curated/en/099061725192011980/pdf/BOSIB-ef4c72fc-1476-4da7-8b32-43cd84ebf0e9.pdf#page=41"
+    }
+  ]
+}

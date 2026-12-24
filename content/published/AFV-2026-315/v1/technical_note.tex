@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-315}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-315/}
+\begin{document}
+\AFVTitle{Veteran rapid re-housing capacity uses an all-program household count}
+\AFVAbstract{A Housing First funding analysis uses 68,834 households for its veteran rapid re-housing capacity calculation. The Department of Veterans Affairs lists that count as unduplicated households across the entire Supportive Services for Veteran Families program and reports 44,919 households served by rapid re-housing. Holding demand, the stated turnover rate and unit cost fixed, changing only the count raises the estimated annual funding gap by about US\$130.1 million. The turnover applicable to the narrower population remains unresolved, so the difference is a sensitivity calculation.}
+
+\AFVSection{Matching the denominator and reproducing the funding sensitivity}
+The National Alliance to End Homelessness lists 68,834 annual veteran rapid re-housing placements in use, 64.1\% exits and 9,566 reopened placements in Table~1. The text accompanying Figure~3 gives 44,106 reopened placements. Table~2 reports 25,555 additional placements needed. Subtracting that number from Figure~3 demand of 69,679 implies 44,124 reopened placements. Both downstream figures are consistent at the displayed precision with 64.1\% of 68,834. The 9,566 printed in Table~1 is equivalent to 13.90\% on that denominator, outside the rounding interval \cite[Table 1 and note 11, Figure 3 and Table 2]{naeh}.
+
+Exhibit~1.2 of the VA annual report identifies 68,834 as all unduplicated FY2022 households served by Supportive Services for Veteran Families. It separately reports 44,919 for rapid re-housing, including households that may also have received prevention. At a fixed 64.1\%, the narrower count yields approximately 28,793 reopenings. Multiplying the remaining need by the published pooled price of US\$8,486 per placement gives about US\$346.96 million, compared with US\$216.87 million on the larger denominator using the same rounded inputs \cite{va,naeh}. The difference is US\$130.09 million. It isolates the denominator and does not estimate the correct matched turnover rate.
+
+\newpage
+\AFVSection{Alternative reconciliations and limits}
+A model could explicitly use all-program households to proxy rapid re-housing capacity. The source labels the input as rapid re-housing and describes reopened placements as a product of stock and exit rate. It supplies no conversion that maps prevention households into rapid re-housing capacity. A HUD residual of 14,924 households gives 64.1\% when used with 9,566. It does not identify SSVF turnover \cite{hud}. Holding the rate fixed is useful for sensitivity analysis only. A matching number of rapid re-housing household exits and a documented definition of available capacity are needed for a revised funding estimate. The published funding gap remains positive under both illustrated denominators.
+
+\begin{thebibliography}{3}
+\bibitem{naeh} National Alliance to End Homelessness. \emph{How Much Would It Cost to Provide Housing First to All Households Staying in Homeless Shelters?} Updated March 2025. Tables 1 and 2, Figure 3 and notes 8--11. \href{https://endhomelessness.org/wp-content/uploads/2025/03/3.11.25_Cost-to-Provide-Housing-First-to-All-Households-Staying-in-Shelters_Updated.pdf}{Issuer PDF}.
+\bibitem{va} US Department of Veterans Affairs. \emph{Supportive Services for Veteran Families FY 2024 Annual Report}. Exhibit 1.2, FY2022 household counts. \href{https://department.va.gov/homeless/wp-content/uploads/sites/72/2026/04/SSVF_Annual_Report_FY2024.pdf}{Issuer PDF}.
+\bibitem{hud} US Department of Housing and Urban Development. 2022 AHAR HMIS estimates workbook. Exit Status-Destination RRH, rows 4--5. \href{https://web.archive.org/web/20250109125533id_/https://www.huduser.gov/portal/sites/default/files/xls/2022-AHAR-HMIS-Estimates-of-Homelessness.xlsx}{Archived issuer workbook}.
+\end{thebibliography}
+\end{document}
+
+

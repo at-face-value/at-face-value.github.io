@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "release_date": "2026-12-25",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-316",
+  "title": "Two Sport England MOVES return intervals use a single draw as a lower bound",
+  "work": "Sport England. Model for Estimating the Outcomes and Values in the Economics of Sport (MOVES), December 2026 version 3 release.",
+  "claim": "Two cells display lower bounds labeled as 95% interval endpoints using one simulation draw instead of the stored 2.5th percentile.",
+  "reported_result": "Outcomes cells K46 and K54 display 6.39–9.34 and 8.33–11.22.",
+  "reconstruction": "The 1,000 stored draws give 1.63–9.34 for financial ROI and 2.98–11.22 for ROI including monetized QALYs.",
+  "scope": "Formula and cached draw check for the versioned December 2026 workbook and its stored example.",
+  "implications": "The display understates uncertainty by raising both lower endpoints. Both corrected lower endpoints still exceed one in this stored example.",
+  "limitations": "The check does not evaluate the probability model or transfer the interval to other scenarios.",
+  "sources": [
+    {
+      "label": "Sport England download and version history",
+      "url": "https://buddle.sportengland.org/guidance-and-support/measuring-impact"
+    },
+    {
+      "label": "Versioned MOVES workbook",
+      "url": "https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-12/MOVES%20v3%202023.xlsm?VersionId=8gG8jCjtxM3qtIRzhmugzfUEfFpfcm6L"
+    }
+  ]
+}

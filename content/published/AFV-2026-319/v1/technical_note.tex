@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-319}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-319/}
+\begin{document}
+\AFVTitle{Two benefit-cost ratios are repeated across components in a T\"urkiye education appraisal}
+\AFVAbstract{The World Bank's Safe Schooling and Distance Education completion report lists benefit-cost ratios of 311 and 528 for the low and base attenuation cases in Component 2. These match the ratios printed for Component 1, despite much lower benefits for Component 2. The published benefits and the surrounding cost and earnings assumptions imply Component 2 ratios around 39 and 67. The reconstructed ratios remain above one.}
+
+\AFVSection{The two cells and their operands}
+Annex~4, Table~2 gives Component~2 benefits of US\$2.0 billion at attenuation 0.20 and US\$3.4 billion at 0.34. Table~1 gives US\$51.46 million as the Component~2 sensitivity cost. Dividing gives 38.87 and 66.07. Using the more precise per-beneficiary benefits and 1.4 million beneficiaries gives 39.12 and 66.52. At attenuation 0.50 the same calculation gives 97.86, compatible with the printed 98. Tables~3 and~4 give base values of 67 and 66.5 for Component~2 \cite[Annex 4, pp.~39--42]{report}.
+
+A separate earnings reconstruction discounts US\$12,794 over 40 years at 10\%. Multiply by the 0.23 standard-deviation learning effect, 25\% earnings return per standard deviation, learning attenuation and 1.4 million beneficiaries. Divide by US\$51.46 million. This gives about 39.14, 66.54 and 97.86 in the three cases, supporting the surrounding cost basis.
+
+\AFVSection{Testing alternative cost scopes}
+Table~2 does not repeat its cost denominator. Obtaining 311 and 528 from the displayed benefits would require costs of about US\$6.43 million and US\$6.44 million. The report's actual, original allocation, revised allocation and paragraph~8 cost descriptions range from US\$32.0 million to US\$54.9 million. Paragraph~10 separately gives 31 in the low case, implying US\$64.52 million at the displayed benefits. The high ratio and the other base comparisons support the denominator of about US\$51.46 million. The workbook formulas are unavailable.
+
+\AFVSection{Decision and scope}
+The discrepancies change the magnitude of Component~2's reported return, with reconstructed ratios still above one. The check concerns the published conditional model. It leaves the causal learning effects and broader project return outside scope. The accompanying script reproduces the table and earnings-model comparisons.
+
+\begin{thebibliography}{1}
+\bibitem{report} World Bank. \emph{Implementation Completion and Results Report: Safe Schooling and Distance Education Project (P173997)}. Annex 4, pp.~39--42, paragraphs 5--12 and Tables 1--4, and Annex 3. \href{https://documents1.worldbank.org/curated/en/099052226093584794/pdf/BOSIB-d8e70af2-52bc-4d36-a355-3c4c1a962bd0.pdf#page=49}{Issuer PDF}.
+\end{thebibliography}
+\end{document}
+

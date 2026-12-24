@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-316}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-316/}
+\begin{document}
+\AFVTitle{Two Sport England MOVES return intervals use a single draw as a lower bound}
+\AFVAbstract{The December 2026 MOVES v3 workbook displays lower interval endpoints of 6.39 for financial return on investment and 8.33 for the return including quality-adjusted life years. Both display formulas select one simulation draw. Recomputing the 2.5th and 97.5th percentiles of the workbook's 1,000 stored draws gives 1.63 to 9.34 and 2.98 to 11.22. Both reconstructed lower endpoints remain above one in the stored example.}
+
+\AFVSection{The two workbook references}
+Sport England's MOVES v3 estimates health-related returns on investment for physical activity. In the versioned December 2026 workbook, the Outcomes cells K46 and K54 display intervals labelled as 95\% confidence intervals. In each formula the upper endpoint comes from row~6 of the corresponding simulation column. The lower endpoint comes from row~45 within the draws. The 2.5th and 97.5th percentiles are already computed in rows~5 and~6 \cite{workbook,web}.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Displayed} & \multicolumn{2}{c}{Reconstructed}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Return per pound invested & Lower & Upper & Lower & Upper\\
+\midrule
+Financial & 6.39 & 9.34 & 1.63 & 9.34\\
+Including monetized QALYs & 8.33 & 11.22 & 2.98 & 11.22\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The check reproduces the display using BI45 and BI6 for K46, and BJ45 and BJ6 for K54, on the PSA simulations sheet. It then sorts BI11:BI1010 and BJ11:BJ1010 and linearly interpolates at zero-based position $(1000-1)p$, matching Excel's inclusive percentile convention. The original row~5 results match those independent calculations.
+
+\AFVSection{Alternative interpretation and limits}
+If row~45 were an intended fixed quantile, the independent sort would select or interpolate at the same value. Its values, 6.3853 and 8.3332, differ from the intended lower percentiles by 4.75 and 5.35 respectively before rounding. Both are ordinary individual draws. The shared 95\% label and the existing lower-percentile formulas support using row~5 in the two display formulas. Correcting the references widens the intervals and leaves both lower endpoints above one for the stored example. The check concerns the archived draws and display formulas. It does not assess how the draws were generated or predict an interval for any other input scenario.
+
+To reproduce, obtain the versioned workbook from Sport England and pass it to the accompanying Python script. The script verifies its hash and reads the worksheet formulas and stored results without opening Excel or running macros.
+
+\begin{thebibliography}{2}
+\bibitem{workbook} Sport England. \emph{Model for Estimating the Outcomes and Values in the Economics of Sport (MOVES)}. Version 3, December 2026. Outcomes K46 and K54 and PSA simulations BI5:BJ6, BI45:BJ45 and BI11:BJ1010. \href{https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/2026-12/MOVES\%20v3\%202023.xlsm?VersionId=8gG8jCjtxM3qtIRzhmugzfUEfFpfcm6L}{Versioned workbook}.
+\bibitem{web} Sport England. \emph{Measuring impact}: MOVES downloads and version history. \href{https://buddle.sportengland.org/guidance-and-support/measuring-impact}{Publisher page}.
+\end{thebibliography}
+\end{document}
+

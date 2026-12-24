@@ -1,0 +1,5 @@
+Upper total GBP 1,959,794.88; RIF ratio 3.066972, full cost 1.259185
+Upper bed alone / RIF: 1.424648; implied numerator at 1.44: 920,160.00
+Implied gross bed GBP 1,400,000.00; adjusted base bed GBP 338,800.00
+Adjusted total GBP 729,366.18; RIF ratios 2.8021, 1.1414
+Full-cost ratios 1.1505, 0.4686
