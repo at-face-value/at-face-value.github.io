@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-401",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Commercialisation benefit dates in the Niger River completion report",
+  "work": "World Bank. Economic and Environmental Rehabilitation of the Niger River Project, P151909. Implementation Completion and Results Report ICR00168, 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Annex 4 paragraph reports zero benefit in 2028, and USD 2.9m in 2024 and afterwards.",
+  "reported_result": "Seven percent of the USD 41.9m gross amount gives USD 2.933m at the 2024 activity level.",
+  "reconstruction": "Zero in 2018 is consistent with the first table column. The displayed base PV totals reproduce USD 8.5m.",
+  "scope": "Commercialisation base-case chronology and overall Table 10 present-value arithmetic.",
+  "implications": "The prose misstates the calendar sequence. The comparison at 6% is positive on the disclosed base aggregates.",
+  "limitations": "The table omits 2028 and other intermediate years, and the actual annual sensitivity remains unresolved.",
+  "sources": [
+    {
+      "label": "Completion report and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099010825150549292/pdf/BOSIB143ac08730df185ab1ac29e3c72789.pdf#page=47"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,2 @@
+Month 12: gap USD 22 (2.389%); implied increments 0.144929, 0.148476
+Month 18: gap USD 394 (5.283%); implied increments 0.017898, 0.018896

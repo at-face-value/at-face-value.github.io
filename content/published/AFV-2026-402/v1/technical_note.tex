@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-402}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-402/}
+\begin{document}
+\AFVTitle{Portfolio vintage and discount rate in the Kenya housing finance completion report}
+\AFVAbstract{The Kenya housing finance completion report describes 4,915 mortgages and KES23 billion in scope. The listed cohorts total KES22 billion and use 4,663 loans. The reported return reproduces using that smaller portfolio with inferred technical-assistance timing. The completion report also attributes its 10\% discount rate to the appraisal, which specifies 15\%. A rate-only sensitivity leaves positive net present value.}
+
+\AFVSection{Reproducing the displayed portfolio}
+Annex~4 states its scope as 4,915 loans and KES23 billion. The listed 2021--25 cohorts total KES22 billion, and the mean-loan calculation uses 4,663. The completion report distinguishes the earlier 4,663-loan count and the September figure of 4,915 \cite[para.~29 and Annex 4]{icr}. We reconstruct 12 annual payments for each cohort, starting a year after origination, at 13\% without the project and 9.5\% with it. Allocating the reported US\$5 million of technical assistance equally in 2021--25 at the annex's KES170/US\$ gives NPV of KES2.3266 billion and IRR of 50.57\%, matching the reported KES2.33 billion and 50.6\%.
+
+\AFVSection{Testing a later snapshot and appraisal rate}
+Moving the extra KES1 billion into the final cohort on identical terms gives NPV of KES2.4466 billion and return of 51.50\%. This illustrates a later snapshot without identifying its actual terms. Paragraph~32 attributes the completion discount rate of 10\% to the appraisal. The appraisal specifies 15\% for a different credit-line model \cite[Annex 4, para.~4]{pad}. Raising only the rate on the smaller reconstructed completion portfolio changes NPV from US\$13.69 million to US\$8.90 million. Both are positive. The technical-assistance and exchange-rate treatment is inferred, and the model values borrower payment differences under its stated cost boundary.
+\begin{thebibliography}{2}
+\bibitem{icr} World Bank. \emph{Kenya Affordable Housing Finance Project}, P165034. Implementation Completion and Results Report ICR00624, 2026. \href{https://documents1.worldbank.org/curated/en/099070626134554643/pdf/BOSIB-871499e8-46f4-4dd2-a155-94363a226ff7.pdf#page=45}{Completion report and Annex 4}.
+\bibitem{pad} World Bank. \emph{Kenya Affordable Housing Finance Project}, P165034. Project Appraisal Document PAD2889, 2019. \href{https://documents1.worldbank.org/curated/en/405151556935423068/pdf/Kenya-Affordable-Housing-Finance-Project.pdf#page=47}{Project appraisal, Annex 4}.
+\end{thebibliography}
+\end{document}

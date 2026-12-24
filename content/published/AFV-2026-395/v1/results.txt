@@ -1,0 +1,3 @@
+Core BCR 1.026165; NPV GBP 66,077
+Contribution sign and cost treatments 1.067497 and 1.071568
+Mortality gap GBP 269,192, 10.388% of core PVB; substituted BCR 1.132761

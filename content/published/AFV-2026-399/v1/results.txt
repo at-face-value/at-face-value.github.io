@@ -1,0 +1,4 @@
+Nominal CAPEX 74.000; its PV 66.367441; modelled level O&M PV 41.165547
+Reported costs minus CAPEX PV 37.832559; headlined NPV 145.100
+O&M PV 35.9; all-in PV 102.267441; NPV 147.032559
+O&M PV 41.2; all-in PV 107.567441; NPV 141.732559

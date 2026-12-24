@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-397",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Discount-rate assignments in the UK nutrient profile model consultation appraisal",
+  "work": "Department of Health and Social Care. Applying an updated Nutrient Profile Model to promotions and advertising restrictions. Consultation impact assessment, DHSC OA 9696, March 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The March 2026 consultation appraisal claims Green Book consistency while listing 3.5% for health and 1.5% for the other benefits.",
+  "reported_result": "The contemporaneous standard rate for years 1\u201330 was 3.5%, and the health and life rate was 1.5%.",
+  "reconstruction": "A prose transposition resolves the documentary conflict. At year 25, lower-rate PV is 1.62876 times higher-rate PV.",
+  "scope": "Published rate assignments in paragraph 210, the Annex C method and the contemporaneous Treasury edition.",
+  "implications": "The cash-flow factor demonstrates why component assignments matter for appraisal. The aggregate direction and magnitude remain unresolved.",
+  "limitations": "Source workbook, annual component profiles and the actual rate flags were unavailable.",
+  "sources": [
+    {
+      "label": "Consultation impact assessment",
+      "url": "https://assets.publishing.service.gov.uk/media/69c1494cd588c92c483e4b9e/NPM-consultation-stage-impact-assessment.pdf#page=52"
+    },
+    {
+      "label": "Contemporaneous Treasury guidance",
+      "url": "https://assets.publishing.service.gov.uk/media/698dbcd17da91680ad7f4308/The_Green_Book_2026.pdf#page=46"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

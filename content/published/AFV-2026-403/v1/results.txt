@@ -1,0 +1,3 @@
+Displayed base ICER 80890.96; QALY-rounding interval 80462.96 to 81323.53
+Higher housing-cost ICER exceeds USD 100,000 by USD 20,826
+Cost interval endpoint difference USD 1,749; text rounded to thousands USD 483,000

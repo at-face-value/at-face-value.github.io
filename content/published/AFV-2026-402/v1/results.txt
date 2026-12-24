@@ -1,0 +1,5 @@
+Earlier cohort: KESbn at 10% 2.326562; IRR 50.567455%
+Extra final-cohort principal: KESbn at 10% 2.446624; IRR 51.497891%
+Earlier cohort at 10%: USDm 13.685659
+Earlier cohort at 12%: USDm 11.495983
+Earlier cohort at 15%: USDm 8.900822

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-398",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The return-on-investment formula in New Zealand's early warning appraisal",
+  "work": "London School of Economics and Political Science. Investing in Early Warning Capability for Floods and Storms. Final report for NEMA New Zealand, April 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The base-case societal ROI is 4.94. Table 4 labels the numerator with a division by costs outside the initiative.",
+  "reported_result": "The methods' subtraction gives 4.943218, consistent with the reported ROI and BCR.",
+  "reconstruction": "Division by the stated zero additional public costs is undefined. Replacing it with subtraction reconstructs the number.",
+  "scope": "April 2026 final report, societal total ROI in Table 4.",
+  "implications": "The label cannot be used to calculate the base case. The reported value and its threshold comparison reproduce.",
+  "limitations": "The check applies to the displayed operands and formula. It does not evaluate the underlying risk projections.",
+  "sources": [
+    {
+      "label": "Report and Table 4",
+      "url": "https://www.civildefence.govt.nz/assets/Uploads/documents/EMS-OS/LSE_Policy_Appraisal_Early_Warning_Capability_Final_Report.pdf#page=42"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

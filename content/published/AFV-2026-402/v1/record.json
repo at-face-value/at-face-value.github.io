@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-402",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Portfolio vintage and discount rate in the Kenya housing finance completion report",
+  "work": "World Bank. Kenya Affordable Housing Finance Project, P165034. Implementation Completion and Results Report ICR00624, 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report uses earlier portfolio cohorts and assigns to appraisal a discount rate different from the one stated in the PAD.",
+  "reported_result": "Using KES22bn and inferred technical-assistance timing gives KES2.32656bn NPV and 50.5675% return.",
+  "reconstruction": "An additional KES1bn in the final cohort gives KES2.4466bn. Using the appraisal's 15% rate on the earlier portfolio yields USD 8.90m.",
+  "scope": "Annex 4 borrower-payment model. Applying the appraisal rate is an isolated sensitivity within the same economic boundary.",
+  "implications": "Both the earlier and later-snapshot cases are positive; the 15% sensitivity is also positive.",
+  "limitations": "The report omits individual loan terms, technical-assistance timing and aggregate economic welfare inputs.",
+  "sources": [
+    {
+      "label": "Completion report and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099070626134554643/pdf/BOSIB-871499e8-46f4-4dd2-a155-94363a226ff7.pdf#page=45"
+    },
+    {
+      "label": "Project appraisal, Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/405151556935423068/pdf/Kenya-Affordable-Housing-Finance-Project.pdf#page=47"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

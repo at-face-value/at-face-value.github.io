@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-403",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The higher-housing-cost sensitivity in a model of stable housing for older adults",
+  "work": "Gande V, Goldhaber-Fiebert JD, Brandeau ML. Health and Economic Impacts of Stable Housing Provision for Older Adults. JAMA Health Forum. 2026;7(4):e260624.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The abstract describes sensitivities as consistently below USD 100,000/QALY.",
+  "reported_result": "The article reports USD 120,826/QALY when housing cost rises 50%.",
+  "reconstruction": "The published scenario is USD 20,826 above that threshold. An older-cohort cost interval endpoint also differs from the Results text.",
+  "scope": "Older-cohort base case and the article's own housing-cost sensitivity.",
+  "implications": "The sensitivity crosses the USD 100,000 threshold. The central and USD 150,000 comparisons remain favorable under the reported scenario.",
+  "limitations": "The note compares published results. It does not validate the microsimulation or identify an exact corrected interval.",
+  "sources": [
+    {
+      "label": "Publisher article",
+      "url": "https://cdn.jamanetwork.com/article-minimal/2847326"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

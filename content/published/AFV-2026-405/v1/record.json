@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-405",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The annual cost per pupil in the Children's University effectiveness trial",
+  "work": "Roy P, Lord P, Bradley E, Flemons L, Morton C, Tang S. Evaluation of Children's University, effectiveness trial. Education Endowment Foundation, March 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 28 and the executive summary present GBP 25.90 as the annual cost per pupil.",
+  "reported_result": "The reported result divides the three-year amount GBP 1,139.40 by the rounded annual enrolment 44.",
+  "reconstruction": "Dividing by all 130 pupil-years, or annualising both quantities, gives GBP 8.76.",
+  "scope": "Three-year financial costs listed in Table 28 and the five-term trial's modeled rollout.",
+  "implications": "The per-pupil-year budgeting metric changes materially while both values remain very low.",
+  "limitations": "These school outlays exclude the separately described costs and do not constitute a full economic cost.",
+  "sources": [
+    {
+      "label": "Evaluation report and Table 28",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/childrens_university_evaluation_report.pdf#page=94"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

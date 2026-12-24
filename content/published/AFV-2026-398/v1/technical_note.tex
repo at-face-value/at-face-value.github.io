@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-398}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-398/}
+\begin{document}
+\AFVTitle{The return-on-investment formula in New Zealand's early warning appraisal}
+\AFVAbstract{The New Zealand early warning capability appraisal reports a societal return of 4.94 per dollar of initiative cost. The methods reproduce this value by subtracting non-initiative costs before dividing by initiative costs. The formula label in Table~4 divides by non-initiative costs instead. That labelled calculation is undefined in the stated base case because those costs are zero.}
+
+\AFVSection{Reproducing Table 4}
+The April 2026 final appraisal gives NZ\$4,394,874,606 in discounted benefits and NZ\$889,071,546 in discounted initiative costs. Section~6.1 states that the base case has no public costs outside the initiative \cite[section 6.1 and Table 4, pp.~41--42]{nema}. The methods define societal ROI as benefits less non-initiative costs, divided by initiative costs. Applying that expression gives
+\[
+(4{,}394{,}874{,}606-0)/889{,}071{,}546=4.943218.
+\]
+
+\AFVSection{Reconciling the printed expression}
+Table~4 instead labels the numerator as benefits divided by non-initiative costs. This has a zero divisor under the stated scenario. Subtraction, as specified in the methods, gives the reported 4.94 and explains why the base-case ROI equals the benefit-cost ratio. The reported comparison at one therefore reproduces, and the evidence supports a correction to the formula label \cite[metric 3, p.~26 and Table 4, p.~42]{nema}.
+\begin{thebibliography}{1}
+\bibitem{nema} London School of Economics and Political Science. \emph{Investing in Early Warning Capability for Floods and Storms}. Final report to the National Emergency Management Agency, April 2026. \href{https://www.civildefence.govt.nz/assets/Uploads/documents/EMS-OS/LSE_Policy_Appraisal_Early_Warning_Capability_Final_Report.pdf#page=42}{Report and Table 4}.
+\end{thebibliography}
+\end{document}

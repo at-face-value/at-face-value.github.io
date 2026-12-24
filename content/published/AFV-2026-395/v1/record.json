@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-395",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The whole-scheme core benefit-cost ratio in the Scholars Way business case",
+  "work": "Bath and North East Somerset Council. Scholars Way Walking and Cycling Route. Full Business Case V4.1, redacted v2.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The summary's 1.07 and the detailed 1.03 both describe the scheme. Mortality benefits differ across the main text and appraisal table.",
+  "reported_result": "The executive summary gives 1.07. Table 3-7 gives 1.03 and GBP 1,076,514 for mortality.",
+  "reconstruction": "Published detailed values give 1.026165. Contribution alternatives give 1.067497 and 1.071568. The mortality values differ by GBP 269,192.",
+  "scope": "Exact V4.1 redacted v2, whole-scheme core monetised comparison and its premature-mortality component.",
+  "implications": "Both displayed ratios and the isolated higher mortality assumption stay in the Low monetised category.",
+  "limitations": "The detailed source supports 1.03 and the lower mortality value. It does not identify the executive-summary bridge or the provenance of the higher mortality amount.",
+  "sources": [
+    {
+      "label": "Full business case",
+      "url": "https://www.bathnes.gov.uk/sites/default/files/Scholars_Way_FBC_V4.1_response_to_GA_comments-redacted_v2_Accessibility.pdf#page=77"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

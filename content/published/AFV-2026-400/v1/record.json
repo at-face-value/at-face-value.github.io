@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-400",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The ex-post earnings horizon in the Belarus education completion report",
+  "work": "World Bank. Belarus Education Modernization Project, P148181. Implementation Completion and Results Report ICR00012, 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report gives 15 and 25 years for ex-post benefit accrual.",
+  "reported_result": "The detailed benefit and cost PVs of USD 332.5m and USD 121.4m reproduce 2.74.",
+  "reconstruction": "At 3%, the comparable 15-year level stream has 68.56% of the value of the 25-year stream.",
+  "scope": "Ex-post infrastructure and lab-related earnings benefits in the Belarus project.",
+  "implications": "Under an illustrative truncation the BCR falls to approximately 1.88. Both cases clear one.",
+  "limitations": "Actual cohort-level earnings and timing were unavailable, so the illustration does not replace the reported BCR.",
+  "sources": [
+    {
+      "label": "Completion report and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099081225171030403/pdf/BOSIB-1c6947d5-5bb2-4776-95a0-8a012afbec5d.pdf#page=46"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

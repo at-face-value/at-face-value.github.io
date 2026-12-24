@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-396}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-396/}
+\begin{document}
+\AFVTitle{The cardiology bed-equivalent estimate in Bradford's virtual ward evaluation}
+\AFVAbstract{Bradford's April--August 2024 evaluation gives 99 avoided inpatient days and 0.4 bed equivalents for cardiology. At the stated 90\% occupancy over 153 days, the estimate is 0.719 bed equivalents, or 0.7 to one decimal place. The earlier reporting period gives 0.4 for the same 99 days using a longer denominator. The five-month total and gross opportunity-value ratio both reproduce.}
+
+\AFVSection{Reconstructing the bed equivalents}
+Slide~28 gives 99 cardiology inpatient days avoided, based on nine discharges and an estimated 11 days per discharge. A bed at 90\% occupancy over 1 April through 31 August supplies $153 \times 0.90=137.7$ occupied days. This yields 0.719 beds, which rounds to 0.7. The same calculation gives 11.452 for all 1,577 days, matching the displayed 11.5 \cite[slides 26--28]{bra}.
+
+\AFVSection{Testing the preceding reporting period}
+For 26 June 2023 through 31 March 2024, there are 280 calendar days. The same 99 inpatient days avoided give $99/(280\times0.90)=0.393$ beds, reproducing the earlier display of 0.4. The five-month table repeats 0.4 despite its shorter denominator. The workbook would be needed to determine whether the earlier value was carried forward.
+The gross opportunity-value ratio on slide~30 uses avoided days, not the bed-equivalent cell. Its numerator of \pounds946,200 and denominator of \pounds193,620 yield 4.887, matching 4.9. These figures use modelled avoided bed-days and the trust's stated direct costs. They do not establish realized savings \cite[slides 26 and 29--30]{bra}.
+\begin{thebibliography}{1}
+\bibitem{bra} Bradford Teaching Hospitals NHS Foundation Trust. \emph{Service evaluation of the Virtual Services Team}. December 2024. \href{https://www.bradfordhospitals.nhs.uk/wp-content/uploads/2025/01/BTHFT-VST-Service-evaluation.pdf#page=28}{Service evaluation}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-399",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The project cost present value in the Western Cote d'Ivoire appraisal",
+  "work": "World Bank. Community and Local Development in Western C\u00f4te d\u2019Ivoire Project, P507888. Project appraisal PADHI01165, 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Annex 4 reports USD 104.2m of project cost PV, including USD 74.0m capital and USD 35.9m O&M.",
+  "reported_result": "Stated benefits of USD 249.3m minus total costs reproduce reported NPV of USD 145.1m.",
+  "reconstruction": "Capital PV at 6% is USD 66.367m. The two published O&M amounts imply all-in PV of USD 102.267m or USD 107.567m.",
+  "scope": "Whole-project Annex 4 cost reconciliation. The feeder-road typology return is outside the released finding.",
+  "implications": "Both disclosed cost variants leave a positive NPV at the stated discount rate.",
+  "limitations": "An annual O&M schedule, the workbook and the exact boundary of the reported USD 104.2m were unavailable.",
+  "sources": [
+    {
+      "label": "Project appraisal and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099043026113086768/pdf/BOSIB-4cabb126-b8be-4e6a-af44-5ac849d0a872.pdf#page=52"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-404",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The two sets of smoking cessation cost-per-quit estimates",
+  "work": "Liu et al. Cost-Effectiveness of Smoking Cessation Among Survivors of Cervical Intraepithelial Neoplasia or Cervical Cancer. JAMA Network Open. 2026;9(3):e261543.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The main analysis gives USD 921 and USD 7,458 per quit. The Discussion gives USD 899 and USD 7,064.",
+  "reported_result": "The displayed differences amount to USD 22 and USD 394 at months 12 and 18.",
+  "reconstruction": "The named sensitivity and subgroup rows have distinct values. At fixed average cost, each pair implies different effect increments.",
+  "scope": "Deterministic point estimates for MAPS versus standard treatment at both recorded time points.",
+  "implications": "The estimates have differing magnitudes and preserve the ranking across time and the point comparison at USD 10,000.",
+  "limitations": "The exact imputation and code are unavailable, so the report cannot be assigned a unique corrected point estimate or CEAC.",
+  "sources": [
+    {
+      "label": "Publisher article and Table 2",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2846288"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-396",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The cardiology bed-equivalent estimate in Bradford's virtual ward evaluation",
+  "work": "Bradford Teaching Hospitals NHS Foundation Trust. Service evaluation of the Virtual Services Team, December 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The five-month cardiology row reports 99 avoided days and 0.4 bed equivalents.",
+  "reported_result": "Using the stated 90% occupancy and April\u2013August window gives 0.719 beds.",
+  "reconstruction": "The same method gives 0.393 beds in the preceding period. The five-month total and opportunity-value ratio reproduce.",
+  "scope": "April\u2013August 2024 cardiology and all-specialty capacity, with the earlier window as a reconciliation test.",
+  "implications": "The discrepancy understates modelled cardiology capacity by 0.3 at displayed precision. The total and modeled return reproduce.",
+  "limitations": "The evaluation uses estimated avoided days. Source calculations and realized cash effects were unavailable.",
+  "sources": [
+    {
+      "label": "Service evaluation",
+      "url": "https://www.bradfordhospitals.nhs.uk/wp-content/uploads/2025/01/BTHFT-VST-Service-evaluation.pdf#page=28"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
