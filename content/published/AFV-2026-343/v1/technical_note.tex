@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-343}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-343/}
+\begin{document}
+\AFVTitle{The intermediate COVID-19 mortality valuation in the MACV social return analysis}
+\AFVAbstract{The MACV social return analysis reports US\$2.334 million for its intermediate mortality benefit. The displayed rate, valuation and exposure imply US\$5.235 million. Using the neighboring conservative counterfactual rate reproduces the published value to the displayed aggregate precision. These estimates are conditional valuations of a modeled mortality difference.}
+
+\AFVSection{Rebuilding the intermediate estimate}
+Figure~A10 sets an intermediate annual mortality difference of 480 per 100,000 and a value of a statistical life of US\$11.5 million. The same figure lists 433 veterans and an average 80-day stay. The stated conversion in the appendix gives \(480/100000 \times 11500000 \times 80/365.25=\) US\$12,090 per participant. Multiplying by 433 gives US\$5.235 million, compared with the two reported amounts of US\$5,391 and US\$2.334 million. Permitting nearest rounding of the rate, duration and valuation yields roughly US\$11,950--12,232 per participant \cite[pp.~42--43, Figure A10]{macv}.
+
+\AFVSection{Reconciling the reported result}
+Substituting the conservative column's 214 per 100,000 before its own adjustment yields US\$2.334 million at the published precision. At an inferred mean of 34,646 participant-days divided by 433, the same substitution also reproduces the intermediate per-participant amount. That duration rounds to 80 days and reproduces the conservative and high amounts per person and in aggregate as well. This supports a candidate cell-reference explanation. The report does not provide the underlying participant-day count or spreadsheet.
+
+The difference of approximately US\$2.90 million is for this benefit stream. It depends on applying a historical counterfactual rate to the modeled participants. A corrected programme-wide SROI requires the original aggregation and timing conventions. This check establishes an inconsistency in the monetary calculation for the stated scenario.
+\begin{thebibliography}{1}
+\bibitem{macv} Wilder Research. \emph{Social Return on Investment Analysis of Minnesota Assistance Council for Veterans}. December 2025, pp.~42--43. \href{https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=48}{Published appendix and Figure A10}.
+\end{thebibliography}
+\end{document}

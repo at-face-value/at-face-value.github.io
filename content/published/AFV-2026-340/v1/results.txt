@@ -1,0 +1,11 @@
+25-year mean discount factor: 0.648027608
+Reconstructed PV 46,323,356.67, residual +0.67
+Reconstructed PV 26,263,256.41, residual +0.41
+Reconstructed PV 79,199,785.36, residual +0.36
+Reconstructed PV -40,517,926.17, residual -0.17
+Capital PV: 19,084,547.76
+Published BCR unrounded: 5.8303
+20-year BCR: 4.9907
+Growth matching 20-year nominal loss: 2.2854%
+20-year escalated PV loss: 42,373,484.69
+Escalated PV loss difference: +1,855,558.69

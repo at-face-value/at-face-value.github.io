@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-341",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Chad water security appraisal reports two base-case net present values",
+  "work": "World Bank. Chad Water Security and Resilience Project (PASER), P507957. Project Appraisal Document PADHI01269, 29 May 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Annex 3 gives USD 39.1 million for base-case NPV at 10%.",
+  "reported_result": "Table 3.4 and the main text give USD 35.9 million for the same rate.",
+  "reconstruction": "Three separable sensitivity shocks imply USD 35.9 million at 10% and USD 93.1 million at 6%.",
+  "scope": "Published project economic analysis and reported 6% and 10% sensitivity rows.",
+  "implications": "Both baselines and the published combined higher-capital-cost and higher-revenue case have positive NPV.",
+  "limitations": "The original workbook is unavailable. The independently inferred baseline assumes additive present-value changes.",
+  "sources": [
+    {
+      "label": "Project appraisal",
+      "url": "https://documents1.worldbank.org/curated/en/099060126173538264/pdf/BOSIB-1c4f72e6-4881-4bd1-8614-12e07fb9e6d3.pdf"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

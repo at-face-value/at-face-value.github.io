@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-342",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The published fifteen-year cigarette-tax return in the Lebanon investment case",
+  "work": "World Health Organization and United Nations Development Programme. Investment case for tobacco control in Lebanon, 2024. ISBN 978-92-4-009517-5.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 2 gives a 629 to 1 return for a modeled 15-year increase in cigarette taxes.",
+  "reported_result": "The published entries are LBP 8,783 billion benefits and LBP 14.1 billion costs.",
+  "reconstruction": "The displayed entries give 622.91. Rounding gives a feasible interval from 620.67 to 625.16.",
+  "scope": "Fifteen-year cigarette-tax row in the English-language investment case.",
+  "implications": "The displayed economic case remains positive and its relative rank among the single interventions remains highest.",
+  "limitations": "Model worksheets are unavailable. The intended numerator or denominator and reason for the mismatch are unresolved.",
+  "sources": [
+    {
+      "label": "Publisher report and Table 2",
+      "url": "https://iris.who.int/bitstream/handle/10665/377032/9789240095175-eng.pdf#page=42"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

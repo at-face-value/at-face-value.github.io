@@ -1,0 +1,5 @@
+10% implied base USDm: 35.9; rounding bound +/-0.15
+10% combined stress USDm: 9.75
+6% implied base USDm: 93.1; rounding bound +/-0.15
+6% combined stress USDm: 63.95
+10% conflicting baseline gap USDm: 3.2

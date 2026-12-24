@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-340",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Twenty-five years of recurring flows in the Chesapeake Bay ferry appraisal",
+  "work": "Chesapeake Bay Passenger Ferry Feasibility Study. Final Report, August 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Section 5.2 caps recurring benefits at 20 years while Table 24 gives discounted and nominal amounts for four recurring streams.",
+  "reported_result": "Table 24 reports a discounted benefit-cost ratio of 5.8.",
+  "reconstruction": "Twenty-five level payments in years 3\u201327 reproduce every discounted category within USD 1. The stated 20 years gives a ratio of 4.99.",
+  "scope": "Four Table 24 recurring rows and the unchanged capital line, with the published cost convention.",
+  "implications": "The level-flow 20-year reconstruction remains above a benefit-cost ratio of one.",
+  "limitations": "The underlying workbook and the size of any vessel amortization overlap are unavailable.",
+  "sources": [
+    {
+      "label": "Study report",
+      "url": "https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/annapolis/FR2_ChspkBayPssngrFrryFsbltyStdy_Aug24_aad5ec39-07fa-4aff-9b1b-7f328c547702.pdf#page=55"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

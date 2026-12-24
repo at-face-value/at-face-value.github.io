@@ -1,0 +1,5 @@
+Printed and reported total USDm: 14.65 and 12.51
+Gap USDm: 2.14; rounding bound: 0.020
+Total with a negative Component 2 line USDm: 12.51
+Main text return less the 6% reference, percentage points: -0.9
+Annex return less the 6% reference, percentage points: +1.1

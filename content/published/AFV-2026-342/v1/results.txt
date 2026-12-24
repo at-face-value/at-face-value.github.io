@@ -1,0 +1,5 @@
+Tax ROI from the table: 622.907801
+Tax ROI from all permitted rounding: 620.671378 to 625.160142
+Implied cost at 629 given reported benefit: 13.963434 LBP billion
+Implied benefit at 629 given reported cost: 8868.900 LBP billion
+Combined-package table ratio: 86.118644

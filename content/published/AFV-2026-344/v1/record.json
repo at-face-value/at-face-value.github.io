@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-344",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Niger solar completion report gives two viability results for rural mini-grids",
+  "work": "World Bank. Niger Solar Electricity Access Project, P160170. Implementation Completion and Results Report ICR00066, 11 June 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report gives 5.1% in the summary and 7.1% in Annex 7 for Component 2, with positive USD 1.07m in each.",
+  "reported_result": "The main text gives total NPV of USD 12.51m and component NPVs of USD 1.65m, USD 1.07m and USD 11.93m.",
+  "reconstruction": "The lines total USD 14.65m as printed. Changing the sign of USD 1.07m yields USD 12.51m exactly.",
+  "scope": "Economic completion results for the rural mini-grid component and main-text aggregation.",
+  "implications": "The two component returns straddle the 6% reference discount rate. Both reported overall returns exceed 6%.",
+  "limitations": "The component schedules and model vintages are unavailable. The sign reconstruction is conditional on additive comparable NPVs.",
+  "sources": [
+    {
+      "label": "Completion report",
+      "url": "https://documents1.worldbank.org/curated/en/099072425163018451/pdf/BOSIB-f607c324-e4c8-4bf3-976e-9d2e738d2c8e.pdf#page=25"
+    },
+    {
+      "label": "Evaluation review",
+      "url": "https://documents1.worldbank.org/curated/en/099011526150522669/pdf/P160170-7fec531c-9ace-4706-a806-65eccff6ac0d.pdf"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

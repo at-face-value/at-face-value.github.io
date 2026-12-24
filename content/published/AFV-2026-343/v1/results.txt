@@ -1,0 +1,7 @@
+Intermediate displayed inputs: 12,090.35 per person, 5,235,121.15 aggregate
+Difference from reported aggregate: 2,901,121.15
+Rounding interval per person: 11,950.09 to 12,231.54
+Substitute 214 at 80 days: 2,333,991.51 aggregate
+Reconciled rate 189: 4,761.40 per person, 2,061,686.00 aggregate
+Reconciled rate 214: 5,391.21 per person, 2,334,395.78 aggregate
+Reconciled rate 480: 14,405.78 per person, 6,237,702.83 aggregate
