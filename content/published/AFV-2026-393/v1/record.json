@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-393",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The net-benefit sign convention in the Timor-Leste skills completion report",
+  "work": "Asian Development Bank. Timor-Leste: Mid-Level Skills Training Project, 45139-001. Completion Report, November 2022.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table A8.1 labels the net-benefit column A minus B, with A costs and B benefits.",
+  "reported_result": "The 2014 row gives costs of USD 2.40m, benefits USD 0.06m and net USD -2.34m.",
+  "reconstruction": "The rows and reported appraisal use benefits minus costs. Applying the heading literally flips the sign of NPV.",
+  "scope": "Revised annual economic flow table and sensitivity to the separate last receipt.",
+  "implications": "The printed flow analysis already applies the conventional sign and remains positive at 12%.",
+  "limitations": "The original workbook and time basis of the 2027 receipt remain unresolved.",
+  "sources": [
+    {
+      "label": "Completion report and Table A8.1",
+      "url": "https://www.adb.org/sites/default/files/project-documents/45139/45139-001-pcr-en.pdf#page=63"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

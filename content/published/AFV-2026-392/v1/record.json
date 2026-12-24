@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-392",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Rent and profit comparators in the Mekong Delta rice case study",
+  "work": "Phuong Vu and Choudhury. Potential for CO2 emission reduction from large-scale rice fields in the Mekong Delta, Vietnam: a case study on OM4040 rice variety. Frontiers in Sustainable Food Systems, 2025. DOI 10.3389/fsufs.2025.1617417.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The discussion gives after-rent profit of VND 5.2m per hectare and a smallholder comparator of VND 7.6m.",
+  "reported_result": "The cost-inclusive table gives VND 19.2m for large-scale farming and the per-hectare smallholder result of VND 22.9m.",
+  "reconstruction": "Subtracting the full charge twice recreates the discussion's large-scale number. Both direct smallholder normalizations give about VND 22.9m.",
+  "scope": "Displayed profit tables and rental scenarios, without assuming a realized seasonal allocation.",
+  "implications": "The unaligned figures cannot establish the cross-system profitability comparison.",
+  "limitations": "The exact land-rent time basis, tenant ledger and intended comparison units remain unresolved.",
+  "sources": [
+    {
+      "label": "Published study and Table 1",
+      "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1617417/full"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

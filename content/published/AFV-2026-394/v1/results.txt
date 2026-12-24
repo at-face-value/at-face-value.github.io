@@ -1,0 +1,4 @@
+Published adverse scenario difference USDm +20.764; EIRR difference +0.6 pp
+Gross affected PV required to generate the increase USDm 207.64
+PV effect of reported broad non-incremental benefit shock USDm 6.002
+First displayed cost alone reduces NPV by at least USDm 0.205401 with 2023 at time zero

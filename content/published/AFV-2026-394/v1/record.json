@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-394",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Operating-cost sensitivity in the Uzbekistan distribution network appraisal",
+  "work": "Asian Development Bank. Distribution Network Digital Transformation and Resiliency Project, Uzbekistan, 56231-001. Economic Analysis.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The row labeled a 10% increase in operation and maintenance reports higher ENPV and EIRR.",
+  "reported_result": "Base ENPV is USD 268.350m; the reported cost stress gives USD 289.114m.",
+  "reconstruction": "With-project costs alone must lower ENPV. A positive effect of the shown magnitude would require a USD 207.64m base if an isolated gross counterfactual cost rose by 10%.",
+  "scope": "The separately labeled operating-cost sensitivity and potential without-project reconciliation.",
+  "implications": "The published sensitivity remains above 9%. The exact corrected figure is unresolved.",
+  "limitations": "Apart from selected annual inputs, the full project and counterfactual maintenance cost schedules are unavailable.",
+  "sources": [
+    {
+      "label": "Economic analysis",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/56231-001-ea.pdf#page=5"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

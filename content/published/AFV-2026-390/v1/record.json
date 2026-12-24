@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-390",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The cost boundary of the San Pedro water expansion appraisal",
+  "work": "World Bank. Belize Blue Cities and Beyond Project, P181064. Project Appraisal Document PADHI00255, 9 January 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Annex 2 gives NPV of USD 1,719,470 and BCR 3.12 for the water expansion.",
+  "reported_result": "Its published benefit and cost amounts subtract to USD 3,322,640.",
+  "reconstruction": "The unexplained amount is USD 1,603,170. Deducting the cited nominal investment of USD 1.5m leaves USD 103,170.",
+  "scope": "South San Pedro water expansion, Annex 2, and its stated 6% discount rate.",
+  "implications": "The alternative cost boundaries change NPV and BCR magnitudes, while both tested comparisons remain favorable.",
+  "limitations": "Exact capital and operating allocation, valuation dates and the original annual schedule were unavailable.",
+  "sources": [
+    {
+      "label": "Appraisal and Annex 2",
+      "url": "https://documents1.worldbank.org/curated/en/099011325165527800/pdf/BOSIB1832852dc04e19b87176203ae5bff1.pdf#page=40"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

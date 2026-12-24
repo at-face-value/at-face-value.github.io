@@ -1,0 +1,4 @@
+Printed flows: NPV USDm 0.976455; IRR 16.396885%
+Without 2027: NPV USDm 0.696930; IRR 15.429821%
+Literal heading NPV USDm -0.976455
+First-row-at-year-end NPV USDm 0.871835; rounded-flow allowance +/-0.034870

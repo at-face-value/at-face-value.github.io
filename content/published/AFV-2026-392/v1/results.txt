@@ -1,0 +1,3 @@
+Explicit reported profit VNDm 19.2; removing stated rent 33.2; adding rent again 5.2
+Pooled VNDm per hectare 22.846154; mean normalized 22.916667
+Second division of displayed per-hectare amount gives 7.633333

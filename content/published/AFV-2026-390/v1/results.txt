@@ -1,0 +1,3 @@
+Gross less cost USD 3,322,640; reported USD 1,719,470; gap USD 1,603,170
+Gap after nominal investment USD 103,170; implied all-in cost USD 3,169,285
+Display BCR 3.121581 and NPV-consistent BCR 1.542542

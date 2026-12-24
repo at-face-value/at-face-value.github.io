@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-393}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-393/}
+\begin{document}
+\AFVTitle{The net-benefit sign convention in the Timor-Leste skills completion report}
+\AFVAbstract{The Timor-Leste completion table labels net benefits as costs minus benefits. Its individual entries and reported return use benefits minus costs. Recomputing the printed annual series gives an economic return of about 16.40\% and a positive net present value at 12\%. Following the heading literally would reverse the sign of the net present value.}
+
+\AFVSection{Checking the arithmetic against the heading}
+The revised economic table defines \(A\) as costs and \(B\) as benefits. Its last column specifies \(A-B\). In 2014 the inputs are US\$2.40 million in costs and US\$0.06 million in benefits. The displayed net is negative US\$2.34 million, which equals \(B-A\). Early cost-only years are likewise shown as negative, and the 2027 benefits-only row is positive. The data therefore follow the conventional net-benefit calculation rather than the displayed heading \cite[Appendix 8, Table A8.1]{tim}.
+
+\AFVSection{Rebuilding the reported sign and terminal sensitivity}
+The printed net flows give an internal rate of return of 16.40\%, close to the reported 16.42\%. At 12\% the reconstructed NPV is US\$0.976 million using 2012 as time zero, or US\$0.872 million with the first row discounted one period. The latter is consistent with the reported US\$0.88 million once annual display rounding is allowed. Reversing all signs leaves the zero of the series in place but reverses its NPV at 12\%. Removing the separate 2027 receipt gives about 15.43\% and positive NPV. The underlying model is unavailable to resolve the intended last receipt. The reported figures already use benefits less costs, and correcting the heading requires no change to those flows.
+\begin{thebibliography}{1}
+\bibitem{tim} Asian Development Bank. \emph{Timor-Leste: Mid-Level Skills Training Project}, 45139-001. Completion Report, November 2022. \href{https://www.adb.org/sites/default/files/project-documents/45139/45139-001-pcr-en.pdf#page=63}{Completion report and Table A8.1}.
+\end{thebibliography}
+\end{document}

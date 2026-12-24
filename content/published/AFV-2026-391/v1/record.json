@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-391",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The economic return before greenhouse-gas benefits in Eswatini's energy access appraisal",
+  "work": "World Bank. Eswatini Accelerating Sustainable and Clean Energy Access Transformation, P508960. Project Appraisal Document, 24 December 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The prose reports 16.4% before greenhouse-gas benefits and USD 33m in net value.",
+  "reported_result": "Table 4 gives 14.4% with the matching USD 33.0m and a separate low-carbon pair of 16.5% and USD 42.0m.",
+  "reconstruction": "The prose difference is 2 percentage points. Summing the no-greenhouse-gas component net values supports the tabulated scope.",
+  "scope": "Reported project-wide return before greenhouse-gas benefits, with separately labeled carbon cases.",
+  "implications": "Both figures exceed 6%, with different margins.",
+  "limitations": "The project annual flows are unavailable, precluding independent reconstruction of the exact return.",
+  "sources": [
+    {
+      "label": "Appraisal and economic tables",
+      "url": "https://documents1.worldbank.org/curated/en/099010725190017896/pdf/BOSIB-3490f72c-ac83-454c-b152-104786f2ee48.pdf#page=37"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
