@@ -1,0 +1,3 @@
+Benefit GBP 613m: NPV 201m; BCR 1.487864; NPV at +30% cost 77.40m
+Benefit GBP 677m: NPV 265m; BCR 1.643204; NPV at +30% cost 141.40m
+342 QALYs valued at GBP 70,000 = GBP 23.94m

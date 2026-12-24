@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-338}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-338/}
+\begin{document}
+\AFVTitle{The QueensLink low-scenario net present value conflicts with its chart}
+\AFVAbstract{QueensLink's March 2026 initial business case labels its low net present value minus US\$0.10 billion. The plotted benefits and costs instead imply about minus US\$1.99 billion. The core and high chart totals reproduce their printed labels. All three benefit-cost ratios reproduce using the cited US Department of Transportation convention, which leaves net present value unchanged.}
+
+\AFVSection{Reconstructing the chart}
+Figure~11.1 in the QueensLink Initial Business Case shows three benefit stacks above zero and common capital and operating costs below zero. Vector coordinates give about US\$4.121 billion of capital costs and US\$3.017 billion of operating costs. The three benefit stacks measure about US\$5.147 billion, US\$7.716 billion and US\$12.129 billion. Benefits minus both costs gives approximately minus US\$1.99 billion, plus US\$0.58 billion and plus US\$4.99 billion. The latter two agree with the printed plus US\$0.6 billion and plus US\$5.0 billion. The low label of minus US\$0.10 billion conflicts with the plotted totals \cite[Figure 11.1 and section 11.1]{report}.
+
+\AFVSection{The accounting-convention reconciliation}
+The cited USDOT benefit-cost convention treats operating costs as a negative benefit and divides the result by capital cost. Applying it gives about 0.517, 1.140 and 2.211, reproducing all three printed ratios. Moving a cost between these parts of the ratio leaves NPV unchanged \cite[sections 6.2 and 7]{usdot}. The other two NPV labels also independently test the chart scale and accounting basis. A different model run for the low label remains possible but is not identified in the published report.
+
+The low scenario remains below zero and the core and high scenarios remain positive. The approximate chart-supported value changes the magnitude of the low-case shortfall. The workbook is required to identify the exact result and why it differs from the chart label. The script applies the axis calibration to the chart coordinates.
+
+\begin{thebibliography}{2}
+\bibitem{report} Steer. \emph{QueensLink Initial Business Case}. March 2026. Table 7.1 and Figure 11.1. \href{https://thequeenslink.org/wp-content/uploads/2026/03/QueensLink-Initial-Business-Case-2026.pdf#page=73}{Report}.
+\bibitem{usdot} US Department of Transportation. \emph{Benefit-Cost Analysis Guidance for Discretionary Grant Programs}. December 2023. Sections 6.2 and 7. \href{https://www.transportation.gov/sites/dot.gov/files/2023-12/Benefit\%20Cost\%20Analysis\%20Guidance\%202024\%20Update.pdf}{Guidance}.
+\end{thebibliography}
+\end{document}
+

@@ -1,0 +1,4 @@
+Table A13.23: benefits 50312.90; costs 29902.53; 40% lower benefits NPV +285.21; 67% higher costs NPV +375.67
+Paragraph 50: benefits 51118.40; costs 30786.69; 40% lower benefits NPV -115.65; 67% higher costs NPV -295.37
+Visible NPV 19980.43; with 2051 interpolated 20409.68 BDT million
+2025 total cost replacement subtracts 87.53 BDT million of NPV

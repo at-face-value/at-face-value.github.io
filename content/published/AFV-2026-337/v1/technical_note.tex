@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-337}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-337/}
+\begin{document}
+\AFVTitle{One-year and recurring shopper time thresholds in the Health Star Rating consultation}
+\AFVAbstract{The Health Star Rating consultation gives a break-even shopper time saving of 62 seconds per weekly trip. The published cost and hourly value reproduce that order of magnitude when the whole discounted cost is recovered in one year. Spreading savings across ten years at the consultation's 7\% rate gives about 8.7 seconds, or 11.7 seconds if savings start in year three. The source does not establish how long the time savings would persist.}
+
+\AFVSection{Reproducing the shopper threshold}
+Food Standards Australia New Zealand's P1067 consultation gives an estimated present-value cost of A\$32.72 per shopper, A\$37 per hour for leisure time and a 62-second saving per weekly trip to break even. At 52 trips per year, converting the entire present value to hours and dividing by 52 gives $32.72(3600)/(37(52))=61.222$ seconds. This fits an upward-rounded one-year recovery test. The assessment uses a ten-year cost horizon and cites a precedent that first annualizes the required benefit before converting it to time per trip \cite{source,precedent}.
+
+\AFVSection{Timing and denominator reconciliations}
+If the benefit repeats for ten years at 7\%, the discounted number of annual periods is 7.02358. The resulting threshold is about 8.72 seconds per weekly trip. If benefits occur only in years three through ten, it is about 11.74 seconds. These are conditional timing comparisons. The report gives no measured stream of shopper time savings.
+
+The displayed A\$319.2 million total and the combined 9,707,839 shoppers valuing nutrition imply A\$32.88 per shopper. Multiplying the published A\$32.72 by that cohort implies A\$317.64 million. An undocumented subtotal could explain the difference, but the displayed numbers do not reconcile within rounding. Using A\$32.88 produces 61.52 seconds for the illustrative one-year test, still rounding to 62 seconds. The larger sensitivity comes from the time horizon. The note checks the presentation of the threshold without estimating actual benefit or deciding the policy case.
+
+\begin{thebibliography}{2}
+\bibitem{source} Food Standards Australia New Zealand. \emph{Proposal P1067 -- Health Star Rating System}. Consultation Regulation Impact Statement SD3, 28 October 2026. Section 5.8 and Table B3. \href{https://www.foodstandards.gov.au/sites/default/files/2026-10/P1067\%20SD3\%20Consultation\%20Regulation\%20Impact\%20Statement.pdf}{Issuer copy}.
+\bibitem{precedent} Australian Government. \emph{Country of Origin Labelling Decision Regulation Impact Statement}. 2016. pp.~68--69. \href{https://oia.pmc.gov.au/sites/default/files/posts/2016/04/Country-of-Origin-Labelling-Decision-RIS-1.pdf#page=69}{Cited precedent}.
+\end{thebibliography}
+\end{document}
+

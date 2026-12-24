@@ -1,0 +1,4 @@
+Low: benefit USD 5.147bn; NPV USD -1.991bn; USDOT BCR 0.517
+Core: benefit USD 7.716bn; NPV USD +0.578bn; USDOT BCR 1.140
+High: benefit USD 12.129bn; NPV USD +4.991bn; USDOT BCR 2.211
+Capital USD 4.121bn; operating USD 3.017bn

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-337",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "One-year and recurring shopper time thresholds in the Health Star Rating consultation",
+  "work": "Food Standards Australia New Zealand. Proposal P1067 – Health Star Rating System. Consultation Regulation Impact Statement SD3, 28 October 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table B3 labels a threshold of 62 seconds per weekly shop and AUD 32.72 cost per shopper.",
+  "reported_result": "The consultation reports AUD 319.2m total PV and 9,707,839 nutrition-valuing shoppers.",
+  "reconstruction": "The displayed total and cohort imply AUD 32.88, not AUD 32.72. Recovering the cost in one year gives 61.22 seconds on the printed cost; ten years gives 8.72, or 11.74 for years 3–10.",
+  "scope": "Consultation threshold arithmetic and conditional time stream, not a claim about measured shopper behavior.",
+  "implications": "The benefit horizon materially changes the illustrative threshold. The one-year rounded threshold still reaches 62 using the reconstructed cohort cost.",
+  "limitations": "The underlying cost subtotal and onset or duration of actual benefit are unavailable.",
+  "sources": [
+    {
+      "label": "Issuer report",
+      "url": "https://www.foodstandards.gov.au/sites/default/files/2026-10/P1067%20SD3%20Consultation%20Regulation%20Impact%20Statement.pdf"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

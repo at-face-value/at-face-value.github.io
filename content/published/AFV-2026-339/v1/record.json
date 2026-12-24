@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-339",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The Buronga substation narrative overstates Option 2 gross benefits",
+  "work": "Transgrid. Maintaining safe and reliable operation of Buronga substation. Project Assessment Conclusions Report, 6 December 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The narrative gives Option 2 gross benefits of AUD 259m, an advantage of AUD 53m and higher cost than Option 1.",
+  "reported_result": "The tables give AUD 109.09m and AUD 109.07m gross benefits, and AUD 5.40m and AUD 6.21m costs, for Options 2 and 1 respectively.",
+  "reconstruction": "Equal weights reproduce AUD 109.09m. The advantage is about AUD 0.02m and the Option 2 cost is lower. A separate earlier circuit-breaker project explains the approximate advantage and cost wording.",
+  "scope": "Buronga final report's weighted gross benefit and cost narrative, with earlier report triangulation.",
+  "implications": "The documented net-benefit ranking still favors Option 3. Applying the unsupported prose amount would change it.",
+  "limitations": "The provenance of AUD 259m and exact editing history remain unresolved.",
+  "sources": [
+    {
+      "label": "Issuer report",
+      "url": "https://www.transgrid.com.au/media/51yna2c4/transgrid-pacr_maintaining-safe-and-reliable-operation-of-buronga-substation.pdf#page=30"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

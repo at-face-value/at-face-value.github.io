@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-335}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-335/}
+\begin{document}
+\AFVTitle{Two ADB railway sensitivities give opposite viability results at the same stresses}
+\AFVAbstract{The Akhaura--Laksam completion report gives two base and 10\% benefit-reduction pairs at a 12\% discount rate. The pairs imply different benefit and cost present values. A 40\% benefit reduction or 67\% cost increase gives a positive result on the table's basis and a negative result on the prose basis. The printed annual schedule supports the table when an omitted year is interpolated, but the exact missing flow and underlying workbook remain unavailable.}
+
+\AFVSection{Competing published bases}
+Appendix 13 Table A13.23 of the ADB completion report gives base NPV of BDT~20,410.37 million and NPV after a 10\% benefit cut of BDT~15,379.08 million. Paragraph~50 instead gives 20,331.71 and 15,219.87 million at the same 12\% discount rate. Dividing each difference by 0.10 gives benefit present values of 50,312.90 and 51,118.40 million. Subtracting base NPV gives corresponding cost present values of 29,902.53 and 30,786.69 million \cite[Appendix 13]{report}.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+NPV in BDT million & Table A13.23 & Paragraph 50\\
+\midrule
+Benefits reduced 40\% & $+285.21$ & $-115.65$\\
+Costs increased 67\% & $+375.67$ & $-295.37$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\AFVSection{Reconstructing the annual evidence}
+Discounting the visible Table A13.24 net flows from end-2015 gives BDT~19,980.43 million. The rendered table skips 2051. Geometric interpolation of each benefit component and operating cost between 2050 and 2052 gives a diagnostic restored NPV of about BDT~20,410 million, close to the tabulated base. No exact missing observation is inferred. The annual 2025 O\&M line separately exceeds its total cost line. Replacing 365 by 636.87 in total costs changes discounted NPV by about BDT~87.53 million, but does not resolve the difference of BDT~805.50 million between the two implied benefit bases. The main report also repeats the lower base NPV \cite[paragraph 38 and Appendix 13]{report}.
+
+The table therefore has stronger corroboration within the displayed annual stream. Neither pair can be treated as a verified replacement for the other without establishing the missing row and model scope. Both bases clear zero, while the same adverse proportional shocks change sign across the two interpretations.
+
+\begin{thebibliography}{1}
+\bibitem{report} Asian Development Bank. \emph{South Asia Subregional Economic Cooperation Railway Connectivity: Akhaura--Laksam Double Track Project}. Completion Report, December 2025, project 46168-001. Appendix 13, pp.~71--73. \href{https://www.adb.org/sites/default/files/project-documents/46168/46168-001-pcr-en.pdf#page=81}{Issuer report}.
+\end{thebibliography}
+\end{document}
+

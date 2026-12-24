@@ -1,0 +1,4 @@
+One undiscounted year: 61.222453 seconds per weekly trip
+Ten end-of-year: 8.716700 seconds per weekly trip
+Years 3-10: 11.738416 seconds per weekly trip
+Displayed total / cohort: AUD 32.880644; published per-shopper total AUD 317,640,492.08

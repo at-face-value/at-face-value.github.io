@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-336",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two social benefit totals in the North East England fluoridation assessment",
+  "work": "Department of Health and Social Care. Community water fluoridation expansion in the north east of England: final impact assessment, IA 9617, February 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The same 40-year assessment gives GBP 613m and GBP 677m in social benefits.",
+  "reported_result": "The summary gives GBP 201m net benefit and Table 1 gives a 1.49 benefit-cost ratio.",
+  "reconstruction": "GBP 613m reproduces both figures and the 30% adverse cost sensitivity. GBP 677m would give GBP 265m NPV and a 1.64 ratio.",
+  "scope": "Final impact assessment's reported 40-year social perspective, Table 1 and paragraphs 65 and 74–77.",
+  "implications": "The alternate amount changes implied net value by GBP 64m, while both clear zero.",
+  "limitations": "The origin of GBP 677m and exact quality-of-life subtotal remain unverified.",
+  "sources": [
+    {
+      "label": "Issuer report",
+      "url": "https://assets.publishing.service.gov.uk/media/67cab943a175f08d198d8096/Community-water-fluoridation-north-east-expansion-final-impact-assessment.pdf"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

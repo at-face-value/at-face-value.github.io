@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-335",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two ADB railway sensitivities give opposite viability results at the same stresses",
+  "work": "Asian Development Bank. South Asia Subregional Economic Cooperation Railway Connectivity: Akhaura–Laksam Double Track Project. Completion report, December 2025, project 46168-001.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Two pairs of published 12% NPVs imply different switching values.",
+  "reported_result": "Table A13.23 and paragraph 50 each give a base NPV and an NPV after a 10% total benefit cut.",
+  "reconstruction": "A 40% benefit cut yields +BDT 285.21m or −BDT 115.65m; a 67% cost increase yields +BDT 375.67m or −BDT 295.37m. The printed annual series supports the table when its omitted year is interpolated.",
+  "scope": "Appendix 13 completion analysis, same stated 12% discount rate and proportional benefit/cost shocks.",
+  "implications": "The modeled adverse-case viability sign depends on which published basis is used. Both base cases remain positive.",
+  "limitations": "The omitted 2051 flow, 2025 cost definition, terminal treatment and cause of the two benefit bases remain unresolved.",
+  "sources": [
+    {
+      "label": "Issuer report",
+      "url": "https://www.adb.org/sites/default/files/project-documents/46168/46168-001-pcr-en.pdf#page=81"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

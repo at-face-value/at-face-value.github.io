@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-338",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The QueensLink low-scenario net present value conflicts with its chart",
+  "work": "Steer. QueensLink Initial Business Case. March 2026, Figure 11.1.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The low scenario's annotation gives negative US$0.10bn NPV.",
+  "reported_result": "Figure 11.1 shows common costs and differing low, core and high benefit stacks.",
+  "reconstruction": "Vector chart coordinates imply approximately minus US$1.99bn for low, plus US$0.58bn for core, and plus US$4.99bn for high. All printed BCRs reconcile under the stated federal convention.",
+  "scope": "Low-scenario chart consistency in the March 2026 business case.",
+  "implications": "The modeled low-scenario shortfall is much larger on the plotted basis. Its sign and the core/high signs are unchanged.",
+  "limitations": "The exact model output and origin of the low annotation remain unverified.",
+  "sources": [
+    {
+      "label": "Issuer report",
+      "url": "https://thequeenslink.org/wp-content/uploads/2026/03/QueensLink-Initial-Business-Case-2026.pdf#page=73"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
