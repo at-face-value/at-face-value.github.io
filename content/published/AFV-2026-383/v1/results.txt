@@ -1,0 +1,3 @@
+Option 1: final net 18.09; final scenario mean 18.09000; earlier net 16.87; displayed difference 1.22 AUDm
+Option 2: final net 15.84; final scenario mean 15.83667; earlier net 14.77; displayed difference 1.07 AUDm
+Weighted preference margin AUDm final 2.25, earlier 2.10

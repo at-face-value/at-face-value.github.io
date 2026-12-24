@@ -1,0 +1,3 @@
+Final weighted net by components AUDm 89.42, equal-weight mean 89.42
+Earlier weighted net AUDm 89.22
+Difference AUDm 0.20; rounding allowance 0.015

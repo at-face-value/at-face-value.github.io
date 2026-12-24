@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-384",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The weighted net benefit in the Line 8C/8J and 8C/8E final appraisal",
+  "work": "Transgrid. Managing risk on Line 8C/8J and 8C/8E. Project Assessment Conclusions Report, 15 November 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final report's Section 6.3 gives AUD 89.22m in weighted net benefits.",
+  "reported_result": "The final gross and signed cost give AUD 89.42m, as does the final scenario mean.",
+  "reconstruction": "The older prose amount is the earlier consultation report's exact rounded net.",
+  "scope": "Same project, two publication vintages and the final weighted net result.",
+  "implications": "The adjustment changes magnitude but all reported scenarios are positive.",
+  "limitations": "The editing history and build-up of price and assumption changes between vintages were unavailable.",
+  "sources": [
+    {
+      "label": "Final appraisal",
+      "url": "https://www.transgrid.com.au/media/fnypou5u/transgrid-pacr_line-8c8j-8c8e.pdf#page=27"
+    },
+    {
+      "label": "Earlier consultation report",
+      "url": "https://www.transgrid.com.au/media/w10btg5r/transgrid-pscr_line-8c8j-8c8e-pscr.pdf#page=30"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

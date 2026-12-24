@@ -1,0 +1,6 @@
+All to date: components 129.77; summary 129.74; gap 0.03; detailed 129.773
+All lifetime: components 178.93; summary 178.84; gap 0.09; detailed 178.929
+LRS to date: components 13.19; summary 13.17; gap 0.02; detailed 13.194
+LRS lifetime: components 23.64; summary 23.59; gap 0.05; detailed 23.643
+Lifetime LRS ratios, detailed 18.271252, summary 18.230294
+Detailed rounding bounds 18.263808 to 18.278701

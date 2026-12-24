@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-381",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Two social-return ratios in the Philanthropy Southwest family resource evaluation",
+  "work": "Franklin C, Gonzalez Y, Satish S, Yang K. 2024\u20132025 Philanthropy Southwest Capstone Social Return on Investment Final Report. Bush School, Texas A&M University, 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The narrative gives a social return of 3.56 per dollar.",
+  "reported_result": "The detailed calculation and conclusion give 3.54.",
+  "reconstruction": "Distinct cost and maltreatment-benefit inputs reproduce the two displayed ratios.",
+  "scope": "Parents as Teachers example in the 2024\u201325 Philanthropy Southwest capstone.",
+  "implications": "The two amounts reflect different inputs and both preserve modeled positive return.",
+  "limitations": "The editing history and original analytic model were unavailable.",
+  "sources": [
+    {
+      "label": "Capstone report and detailed calculation",
+      "url": "https://bush.tamu.edu/wp-content/uploads/2025/06/Brown_Final-Report-Social-Return-on-Investment-FRCs_24-25.pdf#page=52"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

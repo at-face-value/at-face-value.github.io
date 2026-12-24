@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-383",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Draft net benefits retained in the Line 82/95 final appraisal",
+  "work": "Transgrid. Managing risk on Line 82/95. Project Assessment Conclusions Report, 21 February 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The final appraisal quotes AUD 16.87m and AUD 14.77m in weighted net benefits.",
+  "reported_result": "The final scenario means and final gross-minus-cost calculations give AUD 18.09m and AUD 15.84m.",
+  "reconstruction": "Both prose amounts exactly match the older consultation report's weighted results.",
+  "scope": "Final Section 6.3 and its two credible options, with published draft provenance.",
+  "implications": "The amounts and preference margin differ. The final table still supports Option 1.",
+  "limitations": "The editions use different price bases and internal editing and approval history are unavailable.",
+  "sources": [
+    {
+      "label": "Final appraisal",
+      "url": "https://www.transgrid.com.au/media/d2vlorai/transgrid-pacr_line-82-95.pdf#page=30"
+    },
+    {
+      "label": "Earlier consultation report",
+      "url": "https://www.transgrid.com.au/media/pckfanoa/transgrid-pscr_line-82-95.pdf#page=32"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

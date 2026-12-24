@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-382",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Benefit totals and lifetime social return in the Free Bikes evaluation",
+  "work": "Volterra. National Evaluation of Free Bikes: Technical Appendix Report. October 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 25 gives summary totals below the displayed component sums for both the LRS scheme and all schemes.",
+  "reported_result": "The detailed lifetime LRS scheme benefit is GBP 23.643m against GBP 23.59m in its summary.",
+  "reconstruction": "Four component gaps exceed combined rounding. Detailed lifetime benefits and costs give 18.3 at one decimal versus summary 18.2.",
+  "scope": "Tables 23\u201325, scheme and pooled benefit aggregation and lifetime ratio.",
+  "implications": "The detailed LRS scheme ratio differs at the displayed precision. The pooled lifetime ratio remains near 16.",
+  "limitations": "The underlying exports and any undocumented adjustment are unavailable.",
+  "sources": [
+    {
+      "label": "Technical appendix and detailed results",
+      "url": "https://theaws.co.uk/wp-content/uploads/2026/05/VOLT_FreeBikes_Phase2_TechnicalAppendix_ISSUE-281025.pdf#page=65"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-380",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Annual benefit components in the Colorada Cotton weighing assessment",
+  "work": "Queensland Department of Primary Industries. Cost-benefit insights from the FarmTechConnect project with Nigel Burnett. Published case study, updated 12 October 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The case reports AUD 150,455 annual benefit from in-paddock weighing.",
+  "reported_result": "The printed four benefit components sum to AUD 150,155.",
+  "reconstruction": "Equal-cost fortnightly checks imply AUD 9,750 rather than the displayed AUD 9,450. That reconciles the headline, while the companion supports the lower total.",
+  "scope": "Annual benefit addition and conditional undiscounted return in the livestock weighing case.",
+  "implications": "The stated discrepancy modestly lowers the conditional nominal return. Discounted and comparative effects remain uncertain.",
+  "limitations": "The underlying dated cash flows and livestock benefit overlap are not disclosed.",
+  "sources": [
+    {
+      "label": "Cost-benefit case study",
+      "url": "https://www.dpi.qld.gov.au/news-media/news/colorada-cotton-cba"
+    },
+    {
+      "label": "Companion case study",
+      "url": "https://www.dpi.qld.gov.au/news-media/news/colorada-cotton"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
