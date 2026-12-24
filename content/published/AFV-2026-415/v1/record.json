@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-415",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The appraisal benchmark in Nepal's livestock project completion report",
+  "work": "World Bank. Nepal Livestock Sector Innovation Project, P156797. Appraisal PAD1605, 2017, and completion report ICR00004957, 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report calls 23.7% the appraisal EIRR.",
+  "reported_result": "The appraisal distinguishes the 24.8% economic return from the 23.7% financial return.",
+  "reconstruction": "Completion EIRR is 2.5 points below the comparable appraisal rate. The IEG split-rating check supports 2.35 in its overall sum.",
+  "scope": "Appraisal and completion benchmark comparison, including related IEG return and rating displays.",
+  "implications": "Correcting the appraisal comparator enlarges the decline, while the two reported economic rates exceed 10%.",
+  "limitations": "The underlying annual economic cash flows were outside the scope of this documentary reconstruction.",
+  "sources": [
+    {
+      "label": "Project appraisal",
+      "url": "https://documents1.worldbank.org/curated/en/265011512874832088/pdf/Nepal-Livestock-PAD1605-PAD-11162017.pdf#page=24"
+    },
+    {
+      "label": "Completion report",
+      "url": "https://documents1.worldbank.org/curated/en/099021025132539012/pdf/BOSIB-d3856054-8864-4421-87b2-69c22945bd7c.pdf#page=18"
+    },
+    {
+      "label": "Independent evaluation review",
+      "url": "https://documents1.worldbank.org/curated/en/099053025112015463/pdf/P156797-745b48ef-b96f-402d-8e3f-89d8abf01d45.pdf#page=15"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

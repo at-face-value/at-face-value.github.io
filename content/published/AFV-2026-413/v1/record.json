@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-413",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The capital cost quoted for ElectraNet's preferred insulation replacement",
+  "work": "ElectraNet. Managing the Risk of Line Insulation System Failures 2024\u20132028. Project Assessment Conclusions Report, 25 October 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Final section 3.1 and the conclusion give AUD 14.5m and AUD 34.4m for Option 1a.",
+  "reported_result": "The capital estimate difference is AUD 19.9m. The earlier insulation document supports AUD 34.4m.",
+  "reconstruction": "The separate breaker project has the lower estimate and corresponding asset wording. The weighted model display still reproduces.",
+  "scope": "Reported project estimates and displayed scenario NPVs for the October 2024 insulation assessment.",
+  "implications": "The two cost estimates refer to different assets in their source context. The published preferred option leads each displayed scenario.",
+  "limitations": "The exercise cannot identify actual capital expenditure or the precise model inputs.",
+  "sources": [
+    {
+      "label": "Final insulation assessment",
+      "url": "https://electranet.com.au/wp-content/uploads/2024/11/15233-PACR-Managing-the-Risk-of-Line-Insulation-System-Failures.pdf#page=13"
+    },
+    {
+      "label": "Insulation consultation",
+      "url": "https://electranet.com.au/wp-content/uploads/2024/11/Managing-the-Risk-of-Line-Insulation-System-Failure-2024-2028-PSCR.pdf#page=15"
+    },
+    {
+      "label": "Circuit-breaker consultation",
+      "url": "https://electranet.com.au/wp-content/uploads/2024/11/Managing-the-Risk-of-Circuit-Breaker-Failures-2024-2028-PSCR-1.pdf#page=16"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

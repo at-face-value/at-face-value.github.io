@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-414",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The reference scenario in the North West Sydney transmission sensitivities",
+  "work": "Transgrid. Maintaining reliable supply to North West Sydney. RIT-T Project Assessment Conclusions Report, 19 September 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Section 6.4 describes the capex and reliability tests as run against the central scenario.",
+  "reported_result": "Both midpoint pairs support AUD 1,167.65m and AUD 1,135.45m, closely matching weighted results.",
+  "reconstruction": "The midpoints exceed the stated central NPVs by AUD 62.45m and AUD 57.85m. A different baseline better explains the displayed pairs.",
+  "scope": "September 2025 Vineyard report, scenario weights, symmetric sensitivities and related scope wording.",
+  "implications": "Weighted interpretation resolves the numerical comparison. Option 1 still leads in the published scenario and sensitivity tables.",
+  "limitations": "Model-specific nonlinearities, base-case processing and any Parkes reference in the workbook are unverified.",
+  "sources": [
+    {
+      "label": "Vineyard final assessment",
+      "url": "https://www.transgrid.com.au/media/zvxhfqj3/transgrid-pacr_supply-to-north-west-sydney_final.pdf#page=29"
+    },
+    {
+      "label": "Separate Parkes assessment",
+      "url": "https://www.transgrid.com.au/media/qi3a0xn3/transgrid-pacr_supply-to-parkes.pdf#page=33"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

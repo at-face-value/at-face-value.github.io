@@ -1,0 +1,2 @@
+Main interval width GBP 1242; sensitivity width GBP 630
+Lower-end difference GBP 306; point ICER GBP 16884.615385

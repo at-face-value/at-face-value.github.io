@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-412",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The combined stress label in Papua New Guinea's energy appraisal",
+  "work": "Asian Development Bank. Sustainable Energy Sector Development Program (Subprogram 1), Papua New Guinea, Project 56023-001. Economic Analysis Annex 6(i).",
+  "outcome": "numerical_discrepancy",
+  "claim": "Row (d) names the base and cost-stress cases but gives an NPV different from the cost stress.",
+  "reported_result": "The cost stress alone gives USD 27.65m versus USD 21.51m in the combined row.",
+  "reconstruction": "Applying the cost and loss-saving shifts gives USD 21.52m, compatible within published precision.",
+  "scope": "Combined sensitivity in Table 2 at the appraisal's 9% social discount rate.",
+  "implications": "The source supports a different identification of combined shocks. The combined return remains above 9%.",
+  "limitations": "Exact implementation and any interaction between the shocks cannot be verified from the published rows.",
+  "sources": [
+    {
+      "label": "Economic analysis and Table 2",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/56023-001-ea.pdf#page=5"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

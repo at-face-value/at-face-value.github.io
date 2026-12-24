@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-411",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The two base-case cost intervals in the e-coachER trial report",
+  "work": "Taylor AH et al. Adding web-based behavioural support to exercise referral schemes for inactive adults with chronic health conditions: the e-coachER RCT. Health Technology Assessment. 2020;24(63).",
+  "outcome": "numerical_discrepancy",
+  "claim": "Tables 24 and 25 give different cost intervals around the same GBP 439 base estimate.",
+  "reported_result": "Table 24 and the prose give \u2212182 to 1,060; Table 25 gives 124 to 754.",
+  "reconstruction": "Only the first includes zero. The narrower interval exactly matches the whole-sample row in Table 25. The GBP 16,885 point ICER reproduces.",
+  "scope": "NIHR HTA economic evaluation, 12-month base case.",
+  "implications": "The alternative intervals imply different uncertainty about whether incremental costs exceed zero.",
+  "limitations": "The source does not provide a separately identified estimator or joint model draws to reproduce the study's acceptability curve.",
+  "sources": [
+    {
+      "label": "NIHR report, Tables 24 and 25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK564717/pdf/Bookshelf_NBK564717.pdf#page=93"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

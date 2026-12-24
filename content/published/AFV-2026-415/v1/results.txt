@@ -1,0 +1,3 @@
+Appraisal economic less completion 2.5 pts; reported comparison 1.4 pts
+IEG completion display gap 0.1 pts
+Split rating values 1.649344 and 2.350656; sum 4.000000; using printed intermediate 2.65 gives 4.30
