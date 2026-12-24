@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-407",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The employment-income assumption in the European bike-sharing return",
+  "work": "EY. Return on Investment in Bike Sharing Schemes. Final report for Cycling Industries Europe and EIT Urban Mobility, October 2025.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The ratio counts gross wages in annual positive impacts.",
+  "reported_result": "The displayed totals give 1.0893.",
+  "reconstruction": "Break-even requires 88.84% of gross wages with the headline or 89.29% with the detailed non-wage rows.",
+  "scope": "Net local-authority spending ratio, 2024 estimates.",
+  "implications": "Half of gross wages as benefit leaves the conditional ratio below one.",
+  "limitations": "The source does not identify net incremental employment benefits or a complete societal return.",
+  "sources": [
+    {
+      "label": "Final report",
+      "url": "https://www.eiturbanmobility.eu/wp-content/uploads/2025/10/ROI-in-bike-sharing-schemes_Final-report_en.pdf#page=21"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

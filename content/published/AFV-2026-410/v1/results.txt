@@ -1,0 +1,4 @@
+Incremental cost 14238.42; additional QALYs 0.96; sequential ICER 14831.69
+Display-compatible ICER 14678.77 to 14987.82
+One-time expected advantage 370.55; bounds 226.08 to 515.02
+Repeated advantage at 3 GDP per capita 27365.20

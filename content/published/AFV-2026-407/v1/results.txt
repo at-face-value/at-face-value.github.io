@@ -1,0 +1,3 @@
+Reported ratio from totals 1.089286
+EUR 81m other: wage share required 88.839286%; no wages 0.289286; half 0.689286
+EUR 80m other: wage share required 89.285714%; no wages 0.285714; half 0.685714

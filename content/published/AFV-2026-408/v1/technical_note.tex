@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-408}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-408/}
+\begin{document}
+\AFVTitle{The completion net present value in Cambodia's vocational education program}
+\AFVAbstract{The Cambodian vocational education completion report gives US\$103.4 million in base-case net present value in prose and US\$81.661 million in its annual cash-flow table. Discounting the displayed 2015--2041 flows at 12\% reproduces US\$81.661 million. The same flows give a 27.23\% return, above the 12\% hurdle.}
+
+\AFVSection{Reproducing the annual cash flows}
+Appendix~9, paragraph~15 gives economic NPV of US\$103.4 million. Table~A9.4 gives US\$81.7 million at 12\%, and Table~A9.5 gives US\$81.661 million. Discounting the signed 2015--2041 net-benefit column with 2015 as period one gives US\$81.6607 million, a difference of US\$21.7393 million from the prose. Solving for zero NPV gives a 27.2283\% return, matching the table after rounding \cite[Appendix 9, paras.~15--17 and Tables A9.4--A9.6]{adb}.
+
+\AFVSection{Testing alternative timing and rate}
+Putting 2015 at time zero gives US\$91.46 million at 12\%. Applying the 9\% rate in the adjacent sensitivity-table header with 2015 as period one also fails to yield the prose result. The appendix provides no separate dated cost or benefit bridge for US\$103.4 million. The reconstructed NPV remains positive at 12\%.
+\begin{thebibliography}{1}
+\bibitem{adb} Asian Development Bank. \emph{Cambodia: Technical and Vocational Education and Training Sector Development Program}. Project 46064-002. Completion report, November 2024. \href{https://www.adb.org/sites/default/files/project-documents/46064/46064-002-pcr-en.pdf#page=100}{Completion report and Appendix 9}.
+\end{thebibliography}
+\end{document}

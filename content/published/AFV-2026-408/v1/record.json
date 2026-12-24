@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-408",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The completion net present value in Cambodia's vocational education program",
+  "work": "Asian Development Bank. Cambodia: Technical and Vocational Education and Training Sector Development Program. Project 46064-002. Completion report, November 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Paragraph 15 gives USD 103.4m versus USD 81.661m in Table A9.5.",
+  "reported_result": "Annual net flows reproduce USD 81.6607m at 12% and 27.2283% EIRR.",
+  "reconstruction": "Putting 2015 at time zero gives USD 91.46m. At 9%, the adjacent header's rate also does not yield the prose value.",
+  "scope": "2015\u20132041 Table A9.5 annual net benefits, USD thousands.",
+  "implications": "The NPV difference is material and the viability conclusion at 12% reproduces.",
+  "limitations": "The underlying workbook and any timing or cost bridge for the prose were unavailable.",
+  "sources": [
+    {
+      "label": "Completion report and Appendix 9",
+      "url": "https://www.adb.org/sites/default/files/project-documents/46064/46064-002-pcr-en.pdf#page=100"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

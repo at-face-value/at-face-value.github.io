@@ -1,0 +1,2 @@
+Mixed comparison 4.093729; taker comparison 5.709759; proportion passing 71.6971%
+Headline return difference 7.9 percentage points

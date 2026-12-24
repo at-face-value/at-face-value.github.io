@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-407}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-407/}
+\begin{document}
+\AFVTitle{The employment-income assumption in the European bike-sharing return}
+\AFVAbstract{The European bike-sharing study compares EUR 305 million of positive annual impacts with EUR 280 million of net local-authority spending. Gross employment income accounts for EUR 224 million of the impacts. With all other inputs fixed, roughly 89\% of that wage proxy must count as additional benefit for the published comparison to reach one.}
+
+\AFVSection{Reproducing the public-spending ratio}
+The report gives EUR 305 million in annual impacts, including EUR 224 million in wages estimated from about 6,000 jobs. The denominator is EUR 280 million of net local-authority spending. The displayed totals give 1.089 euros of benefit per euro, consistent with the headline of about 1.10. The detailed rounded benefit entries sum to EUR 304 million \cite[slides 6, 21, 29, 32 and 68]{eit}.
+
+\AFVSection{Testing the net-benefit share of gross wages}
+The headline leaves EUR 81 million of non-wage impact. Keeping that and public spending fixed, excluding the wage proxy gives 0.289 and retaining half gives 0.689. Break-even requires $(280-81)/224=88.84\%$ of the wages. The rounded non-wage components of EUR 80 million give 89.29\%. Employment and training may have benefits, but the report does not supply a counterfactual employment or labour opportunity-cost estimate. This sensitivity identifies a condition for the public-spending comparison to break even.
+\begin{thebibliography}{1}
+\bibitem{eit} EY. \emph{Return on Investment in Bike Sharing Schemes}. Final report for Cycling Industries Europe and EIT Urban Mobility, October 2025. \href{https://www.eiturbanmobility.eu/wp-content/uploads/2025/10/ROI-in-bike-sharing-schemes_Final-report_en.pdf#page=21}{Final report}.
+\end{thebibliography}
+\end{document}

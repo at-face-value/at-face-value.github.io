@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-406",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The quality-benefit population in Liberia's secondary education return comparison",
+  "work": "World Bank. Improving Results in Secondary Education (IRISE), P164932. Appraisal, 2019, and completion report ICR00401, 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table A4.1 compares public-school examination takers with four-subject passers.",
+  "reported_result": "The two displayed counts imply a 4.09-fold difference.",
+  "reconstruction": "All examination takers yield 5.71-fold, with common public-school coverage unverified.",
+  "scope": "Quality-benefit population in the appraisal and completion report.",
+  "implications": "The reported return increase does not isolate a change under a matched population definition.",
+  "limitations": "Comparable school-sector data and annual component flows were unavailable.",
+  "sources": [
+    {
+      "label": "Appraisal, economic analysis",
+      "url": "https://documents1.worldbank.org/curated/en/924071562378509179/pdf/Liberia-Improving-Results-in-Secondary-Education-Project.pdf#page=134"
+    },
+    {
+      "label": "Completion report and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099032326090518173/pdf/BOSIB-38f78d91-59dd-4e13-acd3-e2444e9f5546.pdf#page=53"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

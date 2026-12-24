@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-410",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Choosing between one-time and repeated community diabetes prevention in Indonesia",
+  "work": "Hanifa RS et al. Cost-effectiveness of community-based type 2 diabetes prevention and control in Indonesia: a health economics modelling study. BMJ Public Health. 2025;3:e002161.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The article reports each comparison with no intervention.",
+  "reported_result": "Repetition versus one-time combined delivery costs Int$14,238.42 for 0.96 additional expected QALYs.",
+  "reconstruction": "The sequential ICER is Int$14,831.69/QALY and the one-time expected benefit advantage is Int$370.55 at one GDP per capita.",
+  "scope": "Mutually exclusive schedules for the same modelled cohort.",
+  "implications": "One-time delivery has higher expected NMB at one GDP per capita, with repetition favored at three GDP per capita.",
+  "limitations": "Joint simulation outputs are needed for a probability of being optimal.",
+  "sources": [
+    {
+      "label": "Publisher article and Table 3",
+      "url": "https://bmjpublichealth.bmj.com/content/3/2/e002161"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

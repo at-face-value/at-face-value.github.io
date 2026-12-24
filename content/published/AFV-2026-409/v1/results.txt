@@ -1,0 +1,4 @@
+90%-basis tonnes 183938.310, unit cost USD 553.878238; sales-basis tonnes 191646.771, unit cost USD 531.600019
+Implicit saleable shares 95.725612%, 89.995321%
+Tandem net USD 558891990; conventional net USD 369599245; difference USD 189,292,745
+Tandem net USD 545650654; conventional net USD 356357909; difference USD 189,292,745
