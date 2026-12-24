@@ -1,0 +1,16 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-385}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-385/}
+\begin{document}
+\AFVTitle{The ten percent base net present value of the Djibouti groundwater appraisal}
+\AFVAbstract{The Djibouti groundwater appraisal's economic prose gives US\$27.9 million in net benefits at a stated 10\% base rate, while the sensitivity table gives US\$14.3 million. A conservative consistency bound using the remaining published sensitivities and the disclosed cost scope excludes US\$27.9 million at 10\% under a common cash-flow series.}
+
+\AFVSection{Identifying the base and sensitivity rows}
+Paragraph~67 describes a 20-year calculation at 10\% and paragraph~70 reports US\$27.9 million net value and an 18.2\% return. Table~3 labels 6\%, 10\% and 12\% rows, with US\$27.6 million, US\$14.3 million and US\$9.6 million respectively. Its column heading mentions 6\%, but the separate row labels and paragraph~71's reason for choosing each rate support treating the rows as distinct valuations. Reassigning US\$27.9 million to 6\% would still leave US\$0.3 million at odds with that row \cite[paras.~67--71 and Table~3]{dj}.
+
+\AFVSection{Bounding the 10\% value}
+With nonnegative benefits their present value is convex in the rate. At 10\% it cannot exceed one third of their 6\% value plus two thirds of their 12\% value. Apply the same endpoint weights to the two published NPVs and then allow for the largest resulting difference in cost discount factors through year~20. Paragraph~69 gives US\$20 million capital and annual operations and maintenance equal to 5\% of capital, or at most US\$40 million combined under the disclosed boundary. Even allocating all costs to the year with the largest convexity allowance and rounding both endpoint NPVs upward gives a bound of US\$16.63 million. It is compatible with the 10\% table amount and excludes US\$27.9 million under the common-flow assumptions. Different runs or costs could explain the discrepancy. All published net values are positive.
+\begin{thebibliography}{1}
+\bibitem{dj} World Bank. \emph{Djibouti Groundwater Resilience and Water Supply Project}, P511492. Project Appraisal Document PADHI01309, 23 February 2026. \href{https://documents1.worldbank.org/curated/en/099022526185517020/pdf/BOSIB-6627ad95-4d9d-4eb9-84dd-aba69956570d.pdf#page=35}{Appraisal and Table 3}.
+\end{thebibliography}
+\end{document}

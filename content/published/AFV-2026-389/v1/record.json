@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-389",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The adverse sensitivity calculation in the Iraq chemical hotspots appraisal",
+  "work": "World Bank. Integrated Persistent Organic Pollutants and Chemical Hotspots Management Project, Iraq, P178935. Project Appraisal Document PAD00213, 29 January 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The 8% adverse sensitivity gives USD 239.10m net value and BCR 16.90 after increasing costs and reducing benefits.",
+  "reported_result": "The 8% cost-benefit row gives USD 203.40m net value and BCR 15.00.",
+  "reconstruction": "The specified proportional shocks yield USD 180.154m and BCR 12.273 at 8% using the displayed row.",
+  "scope": "Annex 1 economic scenario table, conditional on the published baseline and scenario labels.",
+  "implications": "The adverse scenario changes the estimated magnitude while retaining a positive modeled net value.",
+  "limitations": "Detailed schedules and any undocumented scope change or model vintage are unavailable.",
+  "sources": [
+    {
+      "label": "Appraisal and sensitivity table",
+      "url": "https://documents1.worldbank.org/curated/en/099020525101011669/pdf/BOSIB-203a7a78-13d6-4a40-9a78-5ac18eaf7603.pdf#page=45"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

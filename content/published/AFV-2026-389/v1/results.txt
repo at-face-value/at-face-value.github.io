@@ -1,0 +1,2 @@
+Favorable 4%: benefits USDm 670.726066; costs 15.526066; stress NPV 723.825213; reported less estimated -0.025213; stress BCR 52.800000
+Adverse 8%: benefits USDm 217.928571; costs 14.528571; stress NPV 180.154286; reported less estimated +58.945714; stress BCR 12.272727

@@ -1,0 +1,2 @@
+Implied exchange rate BDT per dollar 461.341853; rounded bounds [461.108449, 461.575332]
+At report rate: BDT total implies USDm 120.836820; USD total implies BDTm 3740.350000

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-385",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The ten percent base net present value of the Djibouti groundwater appraisal",
+  "work": "World Bank. Djibouti Groundwater Resilience and Water Supply Project, P511492. Project Appraisal Document PADHI01309, 23 February 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The economic prose gives USD 27.9 million NPV at the stated 10% base rate.",
+  "reported_result": "Table 3 gives USD 14.3 million in the 10% row.",
+  "reconstruction": "The two endpoint rates and reported nonnegative flow and cost scope yield a conditional USD 16.63 million upper bound at 10%.",
+  "scope": "Djibouti 20-year appraisal and the disclosed common discount-rate sensitivity scope.",
+  "implications": "All displayed cases remain positive while the magnitude depends on which base is used.",
+  "limitations": "The exact annual model and the nature of the conflicting paragraph figure remain unavailable.",
+  "sources": [
+    {
+      "label": "Appraisal and Table 3",
+      "url": "https://documents1.worldbank.org/curated/en/099022526185517020/pdf/BOSIB-6627ad95-4d9d-4eb9-84dd-aba69956570d.pdf#page=35"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

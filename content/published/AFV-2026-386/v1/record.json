@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-386",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The employment-service-centre cost unit in Nepal's YETI completion report",
+  "work": "World Bank. Youth Employment Transformation Initiative Project, Nepal, P160696. Implementation Completion and Results Report ICR00575, 16 December 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The per-centre cell gives 40.8 under a US dollar heading.",
+  "reported_result": "The displayed numerator is USD 30,697,166 and the denominator is 753 centres.",
+  "reconstruction": "The stated ratio yields USD 40,766.49, equivalent to USD 40.8 thousand. Neighbouring costs reconcile as dollars.",
+  "scope": "Report's own closing allocation and the reported employment-service-centre unit.",
+  "implications": "The missing unit changes a literal reading by roughly a factor of one thousand.",
+  "limitations": "The distribution of costs over centres and any cost-scope adjustments were unavailable.",
+  "sources": [
+    {
+      "label": "Completion report and cost table",
+      "url": "https://documents1.worldbank.org/curated/en/099122425101069168/pdf/BOSIB-ae7fefae-3f5f-4f07-ac76-d2b61c64a6f8.pdf#page=35"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

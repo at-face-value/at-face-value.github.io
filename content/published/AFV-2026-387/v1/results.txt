@@ -1,0 +1,6 @@
+Full cost base EIRR: prose 16.2, table 16.5, table minus prose +0.3
+Full cost base PV USDm: prose 19.7, table 20.2, table minus prose +0.5
+Direct cost base EIRR: prose 23.2, table 23.5, table minus prose +0.3
+Direct cost base PV USDm: prose 25.4, table 25.6, table minus prose +0.2
+Low carbon EIRR: prose 15.3, table 14.2, table minus prose -1.1
+High carbon EIRR: prose 14.5, table 11.8, table minus prose -2.7

@@ -1,0 +1,3 @@
+Base discrepancy USDm 13.60
+Max cost curvature 0.024402458; cash cost ceiling USDm 40.00
+Conditional upper bound on 10% NPV USDm 16.626098

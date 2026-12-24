@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-388",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The currency equivalents of the Chattogram water supply appraisal net value",
+  "work": "World Bank. Chattogram Water Supply Improvement Project, P176429. Project Appraisal Document PAD5172, 25 November 2024.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The appraisal prints USD 31.30m as equivalent to BDT 14.44bn.",
+  "reported_result": "The report's dated currency rate is BDT 119.50 per dollar.",
+  "reconstruction": "The printed pair implies BDT 461.34 per dollar. Conversion at the stated rate gives USD 120.84m or BDT 3.74035bn.",
+  "scope": "Paragraph 72 economic NPV and the appraisal's reported currency equivalents.",
+  "implications": "The magnitude changes substantially depending on which source amount is retained. Both displayed values are positive.",
+  "limitations": "The original economic valuation and currency conversion schedules were unavailable.",
+  "sources": [
+    {
+      "label": "Appraisal and economic analysis",
+      "url": "https://documents1.worldbank.org/curated/en/099120224134023035/pdf/BOSIB1b07c9b5405318f49183c027a2092e.pdf#page=31"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

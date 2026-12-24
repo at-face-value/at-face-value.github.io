@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-387",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Base and climate-adjusted returns in the Samoa SAFPROM completion report",
+  "work": "World Bank. Samoa Agriculture & Fisheries Productivity and Marketing Project, P165873. Implementation Completion and Results Report ICR00421, 26 March 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The economic annex prose cites the same base and climate scopes as Table 4.3 while giving different estimates.",
+  "reported_result": "The all-cost base pairs are 16.2% and USD 19.7m in prose versus 16.5% and USD 20.2m in the table.",
+  "reconstruction": "Direct-cost base and separate carbon-price comparisons also differ. The main report and IEG corroborate the tabulated estimates.",
+  "scope": "Completion economic results for two cost boundaries and two carbon-price scenarios.",
+  "implications": "The reported base and climate cases retain favorable return indications at 5%.",
+  "limitations": "The dated original economic workbook is unavailable, so individual cash flows and run provenance remain unresolved.",
+  "sources": [
+    {
+      "label": "Completion report and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099033026093022580/pdf/BOSIB-335ca6c0-7644-4906-a4bc-11d96101f779.pdf#page=56"
+    },
+    {
+      "label": "IEG report",
+      "url": "https://documents1.worldbank.org/curated/en/099092826114515632/pdf/P165873-375271a7-bcc5-4ce0-a23a-9955379817a5.pdf#page=16"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
