@@ -1,0 +1,7 @@
+Electricity from source operands USD/m3: 0.06 to 0.30
+Effective tariff lower bounds USD/kWh: 0.200, 0.467
+Scenario 5 PV electricity reduction USDm: 2.057000
+Scenario 2: OPEX midpoint 2.15, lifecycle midpoint USDm 21.8934
+Scenario 5: OPEX midpoint 2.25, lifecycle midpoint USDm 20.1442
+Scenario 4 nitrogen: 95.359% removal; 3.887 times limit
+Scenario 5 nitrogen: 91.642% removal; 7.000 times limit

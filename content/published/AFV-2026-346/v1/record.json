@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-346",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The cost per standard deviation reported for symbolic incentives in elementary schools",
+  "work": "Dadon-Golan Z, Ben-David Hadar I, Tsidkany R. Symbolic incentives in elementary schools. Frontiers in Education 11, 2026. DOI 10.3389/feduc.2026.1892999.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study compares the intervention with alternatives at USD 18\u201324 per standard deviation of apparent gain.",
+  "reported_result": "The reported pilot cost is USD 48\u201350 per pupil and the observed difference is 0.35 standard deviations.",
+  "reconstruction": "The stated pilot total implies USD 137\u2013143 per standard deviation. Awards alone give approximately USD 17\u201323.",
+  "scope": "Pilot costing, awarded intervention and its observed standardised outcome.",
+  "implications": "The cost boundary materially changes the comparison with other methods. Causal cost-effectiveness remains unresolved.",
+  "limitations": "Allocation of teacher compensation is ambiguous and teacher identity is confounded with the intervention.",
+  "sources": [
+    {
+      "label": "Published study",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1892999/full"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

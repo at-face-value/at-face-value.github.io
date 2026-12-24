@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-345}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-345/}
+\begin{document}
+\AFVTitle{The bootstrap interval and acceptability curve in a pressure injury prevention trial}
+\AFVAbstract{The pressure injury trial gives a 95\% percentile interval of 48,754 to 111,000 Turkish lira per injury averted. With a common set of positive-effect bootstrap draws, approximately 2.5\% or fewer should be accepted below the lower endpoint and at least 97.5\% above the upper endpoint. The published curve gives about 15\% at 45,000 and about 85\% at 120,000. The public outputs do not identify which uncertainty summary is correct.}
+
+\AFVSection{Comparing percentile and decision summaries}
+The study ranks 1,000 bootstrap cost-effectiveness ratios to obtain a 2.5th and a 97.5th percentile. Table~7 gives the resulting endpoints for the cost per hospital-acquired pressure injury averted. The authors describe all cost-effect pairs as more costly and more effective. For a draw with positive incremental effect \(E\), net benefit \(\lambda E-C\) is positive when the willingness to pay \(\lambda\) exceeds \(C/E\). A curve and percentile interval from the same pairs therefore obey the same empirical distribution. At thresholds strictly outside the interval, the percentile convention allows at most about 25 accepted draws below it and requires at least about 975 above it \cite[methods pp.~4--5, Table~7 and Figures~1--2]{pressure}.
+
+Figure~2 instead gives approximately 150 and 850 accepted draws at 45,000 and 120,000 lira, respectively. The comparison uses thresholds away from the endpoints to avoid possible ties at the reported percentiles. Plot reading and finite-sample quantile conventions cannot close gaps of this size. A different draw set or filtering rule could explain the mismatch. The report does not specify either distinction, and the bootstrap pairs are unavailable.
+
+\AFVSection{Relation to the point estimate}
+Mean costs differ by 22,968.98 lira and the crude injury-risk reduction is 13 of 45. Their ratio is 79,508.01 lira per injury averted. Table~7 reports 74,467.44. A different estimator, such as a mean of ratios, is possible. The public data do not identify it. Neither this comparison nor the curve mismatch establishes a locally valid willingness-to-pay threshold.
+\begin{thebibliography}{2}
+\bibitem{pressure} Demir-Uctepe AS, Karadag A. \emph{Cost-Effectiveness of a Nurse-Led Pressure Injury Prevention Care Bundle Among Adult Intensive Care Patients}. Nursing Open, 2026. doi:10.1002/nop2.70771. \href{https://doi.org/10.1002/nop2.70771}{Published trial}.
+\bibitem{pdf} National Library of Medicine, PMC13795806, article PDF, pp.~8--10. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13795806.1/PMC13795806.1.pdf#page=8}{Tables and figures}.
+\end{thebibliography}
+\end{document}

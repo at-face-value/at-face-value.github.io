@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-345",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The bootstrap interval and acceptability curve in a pressure injury prevention trial",
+  "work": "Demir-Uctepe AS, Karadag A. Cost-Effectiveness of a Nurse-Led Pressure Injury Prevention Care Bundle Among Adult Intensive Care Patients. Nursing Open 2026. DOI 10.1002/nop2.70771.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports a 95% percentile range of TRY 48,754 to 111,000 per injury averted.",
+  "reported_result": "Figure 2 gives approximately 15% acceptability at TRY 45,000 and 85% at TRY 120,000.",
+  "reconstruction": "A common positive-effect draw set would give at most about 2.5% and at least about 97.5% at those thresholds.",
+  "scope": "Bootstrap uncertainty and point-estimate arithmetic for injuries averted, not the day-based outcome.",
+  "implications": "The table cannot support the plotted acceptability probabilities under the stated common-draw interpretation.",
+  "limitations": "The bootstrap data, filtering and exact reported point estimator are unavailable. Plot readings are approximate.",
+  "sources": [
+    {
+      "label": "Published trial",
+      "url": "https://doi.org/10.1002/nop2.70771"
+    },
+    {
+      "label": "Tables and figures",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795806.1/PMC13795806.1.pdf#page=8"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

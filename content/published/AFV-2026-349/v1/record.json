@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-349",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Displaced annual net benefits and maintenance sensitivity in the Bunakha appraisal",
+  "work": "Asian Development Bank. Bunakha Green Power Development Project, Bhutan, 58276-001. Annex 3(i), Economic Analysis.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 1 shows a net-benefit line for every year. Table 2 shows NPV of BTN 33,815 million under a 20% maintenance-cost increase.",
+  "reported_result": "Operating costs are BTN 715 million each operating year. Published base NPV is BTN 38,130 million.",
+  "reconstruction": "Rebuilding the rows identifies a one-row displacement and reproduces the rounded base returns. The specified maintenance shock costs about BTN 804 million in present value.",
+  "scope": "Bunakha base cash flows with and without regional greenhouse-gas benefits, and the separately marked maintenance shock.",
+  "implications": "The reconstructed hurdle outcomes agree with the reported base cases and maintenance remains above 9%.",
+  "limitations": "The original workbook and intended sensitivity inputs are unavailable.",
+  "sources": [
+    {
+      "label": "Economic analysis and annual inputs",
+      "url": "https://www.adb.org/sites/default/files/project-documents/58276/58276-001-ld-1194666-en.pdf#page=5"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-348",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Electricity conversion and operating-cost ordering in a landfill leachate assessment",
+  "work": "Alkunaydiri AAM, Mu'azu ND, Jagaba AH. Techno-Economic Assessment of Integrated Wastewater Technologies for Sustainable Treatment of Highly Loaded Landfill Leachate Using GPS-XTM. Bioengineering 13(3), 359, 2026. DOI 10.3390/bioengineering13030359.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study describes Scenario 5 electricity costs of USD 0.60\u20131.40 per cubic metre and its operating cost midpoint as lowest.",
+  "reported_result": "The cited energy use is 1.2\u20133 kWh per cubic metre and the tariff USD 0.05\u20130.10 per kWh.",
+  "reconstruction": "The endpoints imply USD 0.06\u20130.30 per cubic metre. Scenario 2 has the lower tabulated total operating-cost midpoint.",
+  "scope": "Table 4 effluent values, Tables 5\u20136 and the related cost and compliance prose.",
+  "implications": "Scenario 5 retains the lower published lifecycle midpoint. Its effluent result fails some of the stated criteria.",
+  "limitations": "Exact model inputs, electricity billing adjustments and costs of meeting all stated limits are unavailable.",
+  "sources": [
+    {
+      "label": "Published article",
+      "url": "https://doi.org/10.3390/bioengineering13030359"
+    },
+    {
+      "label": "Updated PDF and cost tables",
+      "url": "https://mdpi-res.com/d_attachment/bioengineering/bioengineering-13-00359/article_deploy/bioengineering-13-00359-v2.pdf?version=1774418660#page=17"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-347",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The six percent sensitivity result for the Sekiya flood diversion",
+  "work": "Ishiwatari M, Fukuwatari T, Kawasaki A. Short-term optimization, long-term vulnerability: system-level economics of flood protection and urban development in the Shinanogawa River. Frontiers in Water, 2026. DOI 10.3389/frwa.2026.1748569.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 5 gives a standalone diversion net benefit of JPY 905 billion at 6%.",
+  "reported_result": "The 4% table and narrative imply JPY 365 billion in associated construction cost.",
+  "reconstruction": "At 6% the table identities imply JPY 16,783 billion in construction cost. Dated revaluation gives conditional net benefits of at least JPY 16,638.9 billion.",
+  "scope": "Standalone Sekiya diversion under the published consistent flood and construction definitions and 2015 valuation date.",
+  "implications": "The standalone estimated net remains positive, with substantially different magnitude.",
+  "limitations": "The detailed expenditure schedule and intended 6% cell are unavailable.",
+  "sources": [
+    {
+      "label": "Published study and Table 5",
+      "url": "https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2026.1748569/pdf#page=12"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

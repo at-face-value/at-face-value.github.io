@@ -1,0 +1,17 @@
+2050: reported 12297, same-year 12285, next-year 12297
+2051: reported 12317, same-year 12297, next-year 12317
+2052: reported 12346, same-year 12317, next-year 12346
+2053: reported 12384, same-year 12346, next-year 12383
+2054: reported 12430, same-year 12383, next-year 12429
+2055: reported 12484, same-year 12429, next-year 12483
+2056: reported 12546, same-year 12483, next-year 12545
+2057: reported 12616, same-year 12545, next-year 12616
+2058: reported 12694, same-year 12616, next-year 12694
+2059: reported 12780, same-year 12694, next-year 12780
+2060: reported 12874, same-year 12780, next-year 12875
+2061: reported 12976, same-year 12875, next-year 12976
+2062 same-year net 12976, reported 12297
+Base: IRR 17.128061%, NPV at 9% 38,128.8454 Nu million
+Exclude GHG: IRR 8.265496%, NPV at 9% -2,302.9622 Nu million
+Maintenance +20%: IRR 16.987843%, NPV at 9% 37,325.1796 Nu million
+Maintenance NPV change: 803.6658 Nu million

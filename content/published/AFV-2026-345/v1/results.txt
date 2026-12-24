@@ -1,0 +1,4 @@
+TRY 45,000: plot about 15%; common-draw bound 2.5%; gap about 125 draws
+TRY 120,000: plot about 85%; common-draw bound 97.5%; gap about 125 draws
+Crude cost per injury averted: TRY 79,508.01
+Crude net benefit at plotted reference: TRY -1,447.91
