@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-321",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The published electro-Fenton cost table gives incompatible energy and sludge inputs",
+  "work": "Ren X, Zhang X, Zhang C, et al. Sustainable and low-carbon removal of emerging contaminants by selective adsorption and phase-transferred electrocatalytic regeneration. Nature Communications (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The displayed electricity and sludge operands do not multiply to their reported costs.",
+  "reported_result": "Supplementary Table 14 gives 0.06 kWh, US$0.0767 per kWh and an electricity cost of US$9.57 per cubic metre for homogeneous EF.",
+  "reconstruction": "Workbook costs reproduce the article and imply about 124.8 kWh per cubic metre. Literal electricity gives US$0.65900 per cubic metre; literal electricity and sludge together give US$0.98293.",
+  "scope": "Fig. 7g workbook and Supplementary Tables 14 to 16, homogeneous electro-Fenton estimates.",
+  "implications": "The electricity-only and joint corrections rank the comparator differently against adsorption-plus-EF at US$0.96970.",
+  "limitations": "The volume, cost basis and matched treatment endpoint are unresolved. Neither conditional ranking is a corrected real-world comparison.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1038/s41467-026-77385-4"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

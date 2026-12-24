@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-323",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Percentage points and retained patients in an Ethiopian HIV service cost-effectiveness study",
+  "work": "Tarekegn TB, Demelash TB. Cost-effectiveness of differentiated HIV service delivery in North Wollo, Ethiopia: a retrospective study. BMJ Open 2026;16:e120948.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The prose calls the six-month dispensing result minus US$6.60 per patient retained while the table uses percentage-point units.",
+  "reported_result": "Table 4 divides US$70 less cost by 10.6 percentage points more retention.",
+  "reconstruction": "The ratio is minus US$6.60 per percentage point or about minus US$660 per additional patient retained. Observed counts give minus US$661.05.",
+  "scope": "Six-month dispensing compared with standard care and nine published Table 4 comparisons.",
+  "implications": "Pairwise dominance in the reported cost and retention contrasts survives the unit correction.",
+  "limitations": "The bootstrap draws are unavailable and causal or clinical conclusions are outside scope.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1136/bmjopen-2026-120948"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-321}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-321/}
+\begin{document}
+\AFVTitle{The published electro-Fenton cost table gives incompatible energy and sludge inputs}
+\AFVAbstract{A wastewater techno-economic comparison prices homogeneous electro-Fenton electricity at US\$9.57 per cubic metre, while its displayed quantity and tariff imply less than US\$0.005. The source workbook reproduces the published comparison and implies about 124.8 kWh per cubic metre. The sludge row also fails its multiplication check. Applying one or both literal entries yields different rankings, so the public data do not establish a corrected ranking at a common service level.}
+
+\AFVSection{Reported energy and cost}
+Supplementary Table~14 lists 0.06 kWh and US\$0.0767 per kWh for homogeneous electro-Fenton (EF), with an energy cost of US\$9.57 per cubic metre. The multiplication gives US\$0.004602. The Fig.~7 source workbook instead contains US\$9.56855 in electricity and a total of US\$10.22295 per cubic metre. The electro-oxidation model provides a tariff cross-check. Dividing its workbook electricity cost of US\$20.12616 by the Table~14 quantity of 262.50 kWh gives US\$0.0766711 per kWh. Applying this to the workbook's EF electricity cost implies approximately 124.8 kWh per cubic metre \cite{paper,si,data}.
+
+\AFVSection{Volume reconciliation and economic consequence}
+The emissions data imply quantities about ten times the cost quantities for both control methods. An underlying 0.0624 kWh EF run would give 124.8 kWh per cubic metre if divided by 0.5 litres and 1,248 if divided by 0.05 litres. The supplement documents 0.05 litre controls and does not document a 0.5 litre control for the cost comparison. The numerical bridge cannot establish which volume or treatment endpoint should govern the comparison.
+
+Holding the workbook's other inputs fixed, using the displayed EF electricity operands gives US\$0.65900 per cubic metre, below the reported adsorption-plus-EF US\$0.96970. But the same table's sludge row shows 0.01 tonnes at US\$37.64 per tonne, giving US\$0.3764 rather than the workbook's US\$0.05247. Using both literal entries gives about US\$0.98293, just above adsorption-plus-EF. Consistent comparison requires the underlying electricity, sludge, volume and achieved service on the same basis. These calculations establish documentation discrepancies and conditional rankings, with the matched-service ranking unresolved.
+
+\begin{thebibliography}{3}
+\bibitem{paper} Ren X, Zhang X, Zhang C, et al. Sustainable and low-carbon removal of emerging contaminants by selective adsorption and phase-transferred electrocatalytic regeneration. \emph{Nature Communications}. 2026. Fig.~7g. \href{https://doi.org/10.1038/s41467-026-77385-4}{doi:10.1038/s41467-026-77385-4}.
+\bibitem{si} Supplementary Information for the same article. Note 6 and Tables 14--16. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13654975.1/41467_2026_77385_MOESM1_ESM.pdf#page=71}{Publisher supplement}.
+\bibitem{data} Source Data for the same article. Fig.~7 worksheet, X4:AB7. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC13654975.1/41467_2026_77385_MOESM7_ESM.xlsx}{Source workbook}.
+\end{thebibliography}
+\end{document}
+
+

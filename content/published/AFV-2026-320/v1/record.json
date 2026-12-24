@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-320",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Competing input and coproduct values in a waste PET upcycling cost model",
+  "work": "Wang Y, Liu F, Chen J, et al. Scale-up upcycling of waste polyethylene terephthalate plastics to biodegradable polyglycolic acid plastics. Nature Communications (2025).",
+  "outcome": "numerical_discrepancy",
+  "claim": "Published PET and coproduct operands conflict with the charged amounts, and headline cost differs between abstract and Results.",
+  "reported_result": "The published waste PET cost is US$1,762.80 and the individual TPA credit is US$2,015 per tonne of PGA.",
+  "reconstruction": "The displayed quantities imply US$1,540.50 for PET and US$2,325 for TPA. Conditional net costs range from US$1,135.29 to US$1,667.59.",
+  "scope": "Fig. 6, abstract, Results, Supplementary Tables 11, 14 and 15.",
+  "implications": "The polyethylene and polypropylene comparisons can change with the reconciliation. The tested net costs still beat the three displayed biodegradable benchmarks.",
+  "limitations": "The model-linked saleable TPA quantity and the governing PET amount remain unresolved.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1038/s41467-025-59667-5"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

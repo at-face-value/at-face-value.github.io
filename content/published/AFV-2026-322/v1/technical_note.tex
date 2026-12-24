@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-322}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-322/}
+\begin{document}
+\AFVTitle{Average and full-engagement cost-effectiveness differ in a Botswana education trial}
+\AFVAbstract{The abstract of a Botswana trial links a 0.12 standard-deviation average learning gain to 0.89 standard deviations per US\$100. At the published US\$19 cost, the average effect implies about 0.63. The 0.89 figure instead fits an extrapolation to participation in all sessions, as the Discussion explains. The distinction changes the abstract's cost-effectiveness interpretation while leaving the measured learning effect intact.}
+
+\AFVSection{Which effect is being divided by cost?}
+Angrist et al.\ estimate an average intention-to-treat effect for a combined phone and text intervention in Botswana. The abstract links its 0.12 standard-deviation (SD) gain to 0.89 SD per US\$100. With the Discussion's approximate US\$19 per-child cost, the displayed average gain gives $0.12\times100/19=0.6316$. Using Table~1's 0.121 gives 0.6368. Extended Data Fig.~2 separately estimates an extrapolated all-sessions gain of 0.167 SD, which is about 0.17 and gives 0.8947 when the rounded effect is used. The Discussion assigns 0.63 to the average effect and 0.89 to the extrapolation \cite{paper}.
+
+\AFVSection{Rounding and the strongest reconciliation}
+Allowing half a final displayed unit around 0.121 SD and US\$19 gives an average ratio between 0.618 and 0.657. To obtain 0.89 with 0.121 SD would instead require a cost of about US\$13.60 per child. No such denominator is identified for the average comparison. The abstract appears to place the average effect beside the more favorable full-engagement estimate. Both numbers have source support on their own bases, but the two estimands cannot be linked by the stated cost conversion.
+
+The appropriate comparison for programme-wide average effectiveness is approximately 0.63 SD per US\$100 under the article's costing. The calculation does not change the estimated intervention effect, establish the cost of ensuring all sessions are completed or repeat the trial's causal analysis. The accompanying script reproduces both conversions and the rounding test.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Angrist N, Bergman P, Matsheng M. Experimental evidence on learning using low-tech when school is out. \emph{Nature Human Behaviour}. 2022;6:941--950. Abstract, Table 1, Discussion p.~946 and Extended Data Fig.~2. \href{https://doi.org/10.1038/s41562-022-01381-z}{doi:10.1038/s41562-022-01381-z}.
+\end{thebibliography}
+\end{document}
+

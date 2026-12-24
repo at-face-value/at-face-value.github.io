@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-323}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-323/}
+\begin{document}
+\AFVTitle{Percentage points and retained patients in an Ethiopian HIV service cost-effectiveness study}
+\AFVAbstract{The North Wollo study describes a six-month dispensing ratio of minus US\$6.60 per additional patient retained. Its table uses percentage-point differences and reproduces that number as minus US\$6.60 per percentage point. On a patient scale the ratio is about minus US\$660 per additional retained patient. The unit change preserves the result that costs are lower and retention is higher in the published contrast.}
+
+\AFVSection{Reproducing the published number}
+Tarekegn and Demelash report annual costs of US\$225 and US\$295 per enrolled patient and retention of 87.2\% and 76.6\% for six-month dispensing and standard care, respectively. Table~4 gives minus US\$6.60 in a column labelled per percent retained. The Results describe this as per additional patient retained \cite[Tables 2--4 and Results]{paper}. Dividing a US\$70 cost saving by 10.6 percentage points yields minus US\$6.6038. Dividing the same saving by the retention probability difference of 0.106 yields minus US\$660.38 per additional retained patient. Using the exact observed counts of 34/39 and 301/393 instead gives minus US\$661.05.
+
+\AFVSection{Reconciling the table and the prose}
+The percentage-point interpretation reproduces all nine Table~4 ratios using the displayed means and retention percentages. The prose can therefore be reconciled by correcting its unit. A simple group-scale check uses 100 comparable enrolled patients. The cost difference is minus US\$7,000 and the expected retention difference is 10.6 people, giving the same minus US\$660.38 per additional retained patient. The reported six-month bootstrap endpoints of minus 9.2 and minus 4.1 on the percentage-point scale convert to about minus US\$920 and minus US\$410 on the patient scale. The original draws are unavailable to re-estimate uncertainty.
+
+The published cost and retention differences retain their signs under either scale. The study's pairwise dominance over standard care on these inputs is unchanged. This check concerns presentation and units. It does not establish causal effectiveness, compare the alternatives at a new threshold or assess clinical decisions. The accompanying script reproduces the nine contrasts and the exact-count check.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Tarekegn TB, Demelash TB. Cost-effectiveness of differentiated HIV service delivery in North Wollo, Ethiopia: a retrospective study. \emph{BMJ Open}. 2026;16:e120948. Results and Tables 2--5. \href{https://doi.org/10.1136/bmjopen-2026-120948}{doi:10.1136/bmjopen-2026-120948}.
+\end{thebibliography}
+\end{document}
+
+

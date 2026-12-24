@@ -1,0 +1,5 @@
+Inferred tariff 0.07667109; quantity 124.79998 kWh/m3
+Literal electricity USD 0.004602; sludge USD 0.3764
+Conditional totals per m3: USD 0.659002 and 0.982932
+0.0624 kWh at 0.0005 m3: 124.8 kWh/m3
+0.0624 kWh at 0.00005 m3: 1248 kWh/m3

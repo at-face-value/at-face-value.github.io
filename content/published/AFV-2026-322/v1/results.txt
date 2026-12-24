@@ -1,0 +1,6 @@
+Effect .12: 0.631579 SD per USD 100
+Effect .121: 0.636842 SD per USD 100
+Effect .167: 0.878947 SD per USD 100
+Effect .17: 0.894737 SD per USD 100
+Average effect rounding range: 0.617949 to 0.656757
+Implied cost to yield 0.89: USD 13.5955

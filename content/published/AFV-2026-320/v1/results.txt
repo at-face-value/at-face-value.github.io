@@ -1,0 +1,5 @@
+Aggregate credits: USD 1357.59 per tonne of PGA
+Individual credits: USD 1667.59 per tonne of PGA
+Literal PET and aggregate: USD 1135.29 per tonne of PGA
+Literal PET and individual: USD 1445.29 per tonne of PGA
+PET row gap USD 222.30; TPA row gap USD 310.0; abstract vs Results gap USD 123.73

@@ -1,0 +1,4 @@
+Abstract: USD 100.19, DALYs averted 15.63; USD 6.410109 per DALY
+Deterministic: USD 334.1, DALYs averted 46.4; USD 7.200431 per DALY
+Probabilistic: USD 331.7, DALYs averted 156.4; USD 2.120844 per DALY
+Abstract operand rounding bounds: 6.386994 to 6.433387

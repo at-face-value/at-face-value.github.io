@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-322",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Average and full-engagement cost-effectiveness differ in a Botswana education trial",
+  "work": "Angrist N, Bergman P, Matsheng M. Experimental evidence on learning using low-tech when school is out. Nature Human Behaviour 6, 941–950 (2022).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The abstract treats the average effect and the extrapolated all-sessions efficiency as a single conversion.",
+  "reported_result": "The abstract links a 0.12 SD learning gain to 0.89 SD per US$100.",
+  "reconstruction": "At US$19, 0.12 SD gives 0.63 SD per US$100. The 0.89 ratio fits the extrapolated full-engagement effect at the published rounding.",
+  "scope": "Botswana trial abstract, Table 1, Discussion and Extended Data Fig. 2.",
+  "implications": "The average-arm cost-effectiveness statement changes. The measured average learning effect is unchanged.",
+  "limitations": "The extrapolated all-sessions result does not establish a cost or causal effect for compulsory full attendance.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1038/s41562-022-01381-z"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

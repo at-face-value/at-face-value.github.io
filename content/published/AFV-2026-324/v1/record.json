@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-324",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The malaria prevention abstract combines different cost-effectiveness inputs",
+  "work": "Okoro LN, Zoakah AI, Bupwatda P, et al. Cost-effectiveness of intermittent preventive therapy and insecticide-treated bed nets for malaria prevention among pregnant women in Jos North, Plateau State, Nigeria. Malaria Journal 25, 3 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The abstract's arm-level costs and DALYs do not reproduce the stated ICER.",
+  "reported_result": "The abstract gives US$2.12 per DALY averted alongside the costs and modeled effects.",
+  "reconstruction": "Abstract inputs give US$6.41 per DALY averted. Separate probabilistic inputs reproduce US$2.12; deterministic results give US$7.20.",
+  "scope": "Abstract and Tables 3 and 4 of the 2026 version of record.",
+  "implications": "All checked point estimates fall below both discussed thresholds. No revised acceptability probability is identified.",
+  "limitations": "The source does not explain the abstract's accompanying inputs. The underlying model and probabilistic draws were unavailable.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1186/s12936-025-05607-z"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
