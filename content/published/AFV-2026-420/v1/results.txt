@@ -1,0 +1,3 @@
+Printed: cost 84,904,580; gap 0; NPV 271,175,587; BCR 4.193886
+Table 5 rows: cost 84,997,177; gap 92,597; NPV 271,082,990; BCR 4.189318
+Table 2 rows: cost 84,997,178; gap 92,598; NPV 271,082,989; BCR 4.189318

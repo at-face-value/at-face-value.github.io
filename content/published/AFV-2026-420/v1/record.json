@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-420",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The discounted cost subtotal in Moldova's higher education appraisal",
+  "work": "World Bank. Moldova Higher Education Project. Project Appraisal Document PAD3405, February 2020.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The 2020 appraisal lists a discounted cost total of US dollars 84,904,580. Its three displayed cost rows sum to 84,997,177 in Table 5 and 84,997,178 in Table 2. The difference is about US dollars 92,600. Either denominator gives a benefit-cost ratio of 4.19 at the printed precision.",
+  "reported_result": "Annex 2 Table 5 lists direct costs of 35,158,692 dollars, indirect costs of 49,140,216 dollars and fees and loan servicing of 698,269 dollars. Table 2 uses one dollar more for direct costs. Both tables print total discounted costs of 84,904,580 dollars .",
+  "reconstruction": "The printed benefit subtotal of 356,080,167 dollars minus the printed cost subtotal gives 271,175,587 dollars, within one dollar of the reported NPV. Substituting the Table 5 cost-row sum gives a conditional NPV of 271,082,990 dollars and BCR 4.1893. The printed totals give BCR 4.1939. A netting adjustment could reconcile the aggregate with the components, but none is identified in these tables. The calculation does not establish which operand to replace and does not address the later additional-financing appraisal.",
+  "scope": "Documentary comparison for World Bank. Moldova Higher Education Project. Project Appraisal Document PAD3405, February 2020.",
+  "implications": "The printed benefit subtotal of 356,080,167 dollars minus the printed cost subtotal gives 271,175,587 dollars, within one dollar of the reported NPV.",
+  "limitations": "The public comparison is limited to the displayed operands and stated scope. The original model implementation was not independently verified.",
+  "sources": [
+    {
+      "label": "PAD3405, Table 2 p. 30 and Annex 2 Table 5 p. 75",
+      "url": "https://documents1.worldbank.org/curated/en/232091583719289928/pdf/Moldova-Higher-Education-Project.pdf#page=80"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

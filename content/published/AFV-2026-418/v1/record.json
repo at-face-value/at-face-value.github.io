@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-418",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The procedure-volume label in Ontario's renal denervation budget scenario",
+  "work": "Ontario Health. Renal Denervation for Uncontrolled Hypertension. Ontario Health Technology Assessment Series. 2026;26(2):1--150.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The renal denervation budget analysis labels a scenario as a 300 percent increase in procedures but describes approximately 1,900 procedures. The reference uptake totals 633, so tripling gives 1,899 while a literal 300 percent increase gives 2,532. The spending increments also support tripling. The precise modeled volumes remain unavailable.",
+  "reported_result": "Tables 15--17 and the discussion give a gross five-year reference of 633 procedures, including 120 in the current mix, and a CAD 8.87 million budget impact. At 50 percent higher uptake the reported impact is CAD 15.01 million. The disputed scenario gives CAD 33.41 million .",
+  "reconstruction": "Tripling gross uptake gives 1,899. Applying a literal 300 percent increase to gross uptake gives 2,532; applying it to the additional volume above current care gives 2,172. The disputed scenario adds CAD 24.54 million above reference compared with CAD 6.14 million in the 50 percent scenario. Their ratio, 3.997, is consistent with increasing gross uptake by 200 percent under proportional costs. This helps interpret the reported number. It does not verify the annual model inputs or give the budget impact of a fourfold-volume scenario.",
+  "scope": "Documentary comparison for Ontario Health. Renal Denervation for Uncontrolled Hypertension. Ontario Health Technology Assessment Series. 2026;26(2):1--150.",
+  "implications": "Tripling gross uptake gives 1,899.",
+  "limitations": "The public comparison is limited to the displayed operands and stated scope. The original model implementation was not independently verified.",
+  "sources": [
+    {
+      "label": "Tables 15 through 17 and budget-impact discussion, pp. 77 through 82",
+      "url": "https://www.hqontario.ca/Portals/0/documents/evidence/reports/hta-renal-denervation-for-uncontrolled-hypertension.pdf#page=81"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

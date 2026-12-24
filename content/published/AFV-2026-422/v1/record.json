@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-422",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "The equipment-to-capital-cost multiplier in the post-sorting model supplement",
+  "work": "Schmuck et al. Analysis of trade-offs of post-sorting plastic packaging. Nature, 2026. Supplementary information.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The post-sorting model supplement describes additional charges of 258 percent of equipment cost and prints a total multiplier of 4.3. The listed charges imply a total of 3.58 on a common additive basis. Neither factor explains the stated capital cost mode under the displayed equipment and alignment assumptions.",
+  "reported_result": "Supplementary section 1.5.7 and Table 9 give charges totaling 258 percent of equipment CAPEX. Including the equipment itself gives 358 percent on a common additive basis. The factor 4.3 is about 20.1 percent above 3.58. The separate European facilities alignment factor is 1.8 .",
+  "reconstruction": "Using all listed equipment including loaders and bag openers, the sensor price range, the 1.8 alignment and 200,000 tonnes per year, the 3.58 basis gives approximately EUR 352.48 to 397.59 per unit of annual capacity. The 4.3 basis gives EUR 423.37 to 477.55. Neither spans the EUR 405 mode. A different costing base or sequencing of charges could change these values, but the supplement does not give that bridge. This is an upstream calibration and documentation issue; it does not replace model results obtained by sampling the published distribution.",
+  "scope": "Documentary comparison for Schmuck et al. Analysis of trade-offs of post-sorting plastic packaging. Nature, 2026. Supplementary information.",
+  "implications": "Using all listed equipment including loaders and bag openers, the sensor price range, the 1.8 alignment and 200,000 tonnes per year, the 3.58 basis gives approximately EUR 352.48 to 397.59 per unit of annual capacity.",
+  "limitations": "The public comparison is limited to the displayed operands and stated scope. The original model implementation was not independently verified.",
+  "sources": [
+    {
+      "label": "Supplementary section 1.5.7 and Tables 7 and 9",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13253328.1/41586_2026_10606_MOESM1_ESM.pdf#page=10"
+    },
+    {
+      "label": "Article, DOI 10.1038/s41586-026-10606-4",
+      "url": "https://www.nature.com/articles/s41586-026-10606-4"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

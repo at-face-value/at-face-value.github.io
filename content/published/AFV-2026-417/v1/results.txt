@@ -1,0 +1,3 @@
+Cost 174960; vs conventional -7304; vs unshocked -19440
+Cost 213840; vs conventional 31576; vs unshocked 19440
+Literal stated premium plus further increase: 43714

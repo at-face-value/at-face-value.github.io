@@ -1,0 +1,2 @@
+Approval 2020-02-18; effectiveness 2021-03-16; elapsed 392 days
+Fixed-flow date shift by plus/minus one year: 82.544, 65.804 million (illustrative)

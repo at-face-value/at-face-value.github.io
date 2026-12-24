@@ -1,0 +1,2 @@
+Tripling: 1899 Literal +300% gross: 2532 Literal +300% incremental: 2172
+Relative spending increments 3.996743
