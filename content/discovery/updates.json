@@ -212,6 +212,10 @@
     "AFV-2026-006/v3": {
       "kind": "report_revision",
       "summary": "Upper cost calculation checked. The stated estimate reproduces in 2024 prices."
+    },
+    "AFV-2026-317/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 adds the hospital-bed benefit required to break even on two cost bases and explains what the available evidence establishes about causal attribution."
     }
   }
 }

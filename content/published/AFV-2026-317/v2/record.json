@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "release_date": "2026-12-26",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-317",
+  "title": "Two social return checks for the Bonymaen House reablement evaluation",
+  "work": "Spencer LH, Lynch M, Llewellyn M, Wallace C. Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report. Welsh Government, GSR 112/2026.",
+  "claim": "The upper sensitivity prose conflicts with the table, and the base acute-bed value conflicts with the adjustment convention used in both sensitivity tables.",
+  "reported_result": "Section 3.5 gives an upper ratio of 1.44. Table 3.5 gives 3.07. Table 3.3 assigns £1.4 million in net acute-bed value with printed deductions.",
+  "reconstruction": "Upper components independently yield 3.07 on £639,000 of fund investment. Applying the sensitivity convention to the base bed value gives £338,800 and a conditional total of £729,366.18.",
+  "scope": "The upper-scenario ratio, the base hospital-bed adjustment under the reported sensitivity convention, and the break-even requirements for two distinct cost bases.",
+  "implications": "Holding other benefits fixed, the conditional reconstruction takes the benefit–cost ratio on full delivery costs from 1.15 to 0.47. The modelled value continues to exceed the fund contribution.",
+  "limitations": "The original value map is needed to establish whether the bed amount is gross or intended to be net or exempt, and to verify the gross valuation population. The conditional comparison does not establish the result of a decision to change funding.",
+  "sources": [
+    {
+      "label": "Welsh Government GSR 112/2026, executive summary and assumed bed-day valuation",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=6"
+    },
+    {
+      "label": "Welsh Government report, section 2.5.1, fund contribution and full cost",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=14"
+    },
+    {
+      "label": "Welsh Government report, Table 3.3, base case",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=21"
+    },
+    {
+      "label": "Welsh Government report, Tables 3.4 and 3.5, sensitivity cases",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=26"
+    }
+  ],
+  "causal_attribution": {
+    "comparison": [
+      [
+        "Published hospital-bed benefit",
+        "£1,400,000 (100%)"
+      ],
+      [
+        "Full delivery break-even hospital-bed benefit",
+        "£1,165,834 (83.3%)"
+      ],
+      [
+        "AFV conditional hospital-bed benefit",
+        "£338,800 (24.2%)"
+      ]
+    ],
+    "paragraphs": [
+      "Full delivery cost was £1,556,400 in 2024/25. Holding £390,566.18 of other published benefits fixed, the bed benefit needed to cover that cost is £1,165,833.82. AFV calculates a full-cost benefit–cost ratio of about 1.15 using published benefits. If the £1.4 million is gross and the three deductions in Table 3.3 apply as in the sensitivity tables, the ratio falls to 0.47. That conditional reconstruction moves the comparison below break-even. An already adjusted or deliberately exempt base row would make applying those deductions unwarranted.",
+      "Against the £639,000 Regional Integration Fund contribution, the bed benefit required is £248,433.82. The ratio falls from 2.80 to 1.14, so the modelled value still covers that contribution. Covering the contribution does not establish what would happen to service provision or costs if the fund withdrew.",
+      "The report models 28 hospital bed-days avoided per resident at £500 a day. It does not establish what acute bed use would have been for comparable patients under alternative care or what cash expenditure would have changed. The 24.2% is the fraction of modelled benefit left after the deadweight, attribution and drop-off deductions. It is not an empirically estimated causal share."
+    ]
+  }
+}

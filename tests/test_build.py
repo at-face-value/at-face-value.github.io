@@ -34,6 +34,34 @@ class SiteTests(unittest.TestCase):
         self.assertIn('id="record-search"',listing)
         self.assertIn('data-outcome="corrected"',listing)
         self.assertTrue((out/"static/filter.js").is_file())
+    def test_attribution_is_visible_only_on_the_relevant_version(self):
+        self.release()
+        self.release(2,causal_attribution={
+            "paragraphs":["Holding other benefit fixed <as stated>."],
+            "comparison":[["Required benefit","£1,165,834"]],
+        })
+        out=self.root/"dist"
+        build.build(out,self.config,build.read_releases(self.channel),self.css)
+        family=out/"records/AFV-2026-999"
+        for path in (family/"index.html",family/"v2.html"):
+            text=path.read_text(encoding="utf-8")
+            self.assertIn('<h2 id="causal-attribution">Causal attribution</h2>',text)
+            self.assertIn('<th scope="row">Required benefit</th><td>£1,165,834</td>',text)
+            self.assertIn('fixed &lt;as stated&gt;',text)
+            self.assertLess(text.index('id="causal-attribution"'),text.index('id="limitations"'))
+        self.assertNotIn('id="causal-attribution"',(family/"v1.html").read_text(encoding="utf-8"))
+        self.assertIn('Causal attribution',(out/"records.html").read_text(encoding="utf-8"))
+
+    def test_attribution_rejects_private_text_and_malformed_rows(self):
+        for section in (
+            {"paragraphs":[]},
+            {"paragraphs":["Reviewed"],"comparison":[["Required benefit"]]},
+            {"paragraphs":["Reviewed"],"comparison":[["Workbook",r"C:\Users\example\test"]]},
+            {"paragraphs":["Reviewed"],"extra":True},
+        ):
+            with self.subTest(section=section),self.assertRaises(ValueError):
+                build.validate_attribution(section)
+
     def test_tamper(self):
         p=self.release();p.write_bytes(p.read_bytes()+b" ")
         with self.assertRaises(ValueError):build.read_releases(self.channel)

@@ -102,6 +102,11 @@ main.prose,main.record-page{max-width:830px}
 .record-section{border-top:1px solid var(--rule);padding:1.05rem 0 .25rem}
 .record-section h2{margin:0 0 .55rem}
 .record-section p{max-width:none}
+.attribution-comparison{border-collapse:collapse;margin:0 0 1rem;width:100%;max-width:45rem}
+.attribution-comparison caption{text-align:left;color:var(--muted);font-size:.9rem;padding:0 0 .4rem}
+.attribution-comparison th,.attribution-comparison td{padding:.45rem .65rem;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.attribution-comparison td,.attribution-comparison thead th:last-child{text-align:right}
+.attribution-comparison td{overflow-wrap:normal}
 .record-sections{margin-top:1.4rem}
 .citation-text{display:block;width:100%;field-sizing:content;min-height:4em;max-height:25em;resize:vertical;padding:8px 10px;border:1px solid var(--control);border-radius:4px;background:var(--raised);color:var(--ink);font:.93rem/1.5 var(--sans);overflow-wrap:anywhere}
 .citation-actions{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}

@@ -9,7 +9,7 @@ import scholarly
 
 ROOT=Path(__file__).resolve().parent
 REQUIRED={"id","version","title","work","release_date","outcome","claim","reported_result","reconstruction","scope","implications","limitations","sources"}
-OPTIONAL={"evidence","author_response","formal_check"}
+OPTIONAL={"evidence","author_response","formal_check","causal_attribution"}
 OUTCOMES={
     "clarified":"Clarified",
     "reproduced":"Reproduced within scope",
@@ -37,6 +37,24 @@ def validate_links(links,required=False):
         u=urlparse(item["url"])
         if u.scheme!="https" or not u.hostname or u.username or u.password or u.hostname in {"localhost","127.0.0.1"}:
             raise ValueError("Only public HTTPS evidence links allowed")
+def validate_attribution(section):
+    if not isinstance(section,dict) or "paragraphs" not in section or set(section)-{"paragraphs","comparison"}:
+        raise ValueError("Invalid causal attribution fields")
+    paragraphs=section["paragraphs"]
+    if not isinstance(paragraphs,list) or not paragraphs:
+        raise ValueError("Causal attribution needs at least one paragraph")
+    for text in paragraphs:
+        validate_text(text)
+    if "comparison" in section:
+        rows=section["comparison"]
+        if not isinstance(rows,list) or not rows:
+            raise ValueError("Expected causal attribution comparison rows")
+        for row in rows:
+            if not isinstance(row,list) or len(row)!=2:
+                raise ValueError("Expected a comparison label and value")
+            for text in row:
+                validate_text(text)
+
 def validate_record(r,cid,version):
     if not isinstance(r,dict) or not REQUIRED<=set(r) or set(r)-REQUIRED-OPTIONAL:
         raise ValueError("Unexpected or missing record fields")
@@ -47,6 +65,8 @@ def validate_record(r,cid,version):
     for key in {"author_response","formal_check"}&set(r):validate_text(r[key])
     validate_links(r["sources"],required=True)
     validate_links(r.get("evidence",[]))
+    if "causal_attribution" in r:
+        validate_attribution(r["causal_attribution"])
 def validate_artifact(p):
     if p.is_symlink() or not p.is_file():
         raise ValueError("Invalid release artifact")
@@ -206,6 +226,19 @@ def related_cases(records, source_groups):
     return related
 
 
+def attribution_section(section):
+    parts=['<section class="record-section" aria-labelledby="causal-attribution">',
+           '<h2 id="causal-attribution">Causal attribution</h2>']
+    if "comparison" in section:
+        parts.append('<table class="attribution-comparison"><caption>Comparison under the stated assumptions</caption>'
+                     '<thead><tr><th scope="col">Quantity</th><th scope="col">Value</th></tr></thead><tbody>')
+        for label,value in section["comparison"]:
+            parts.append(f'<tr><th scope="row">{esc(label)}</th><td>{esc(value)}</td></tr>')
+        parts.append('</tbody></table>')
+    parts.extend(paragraph(text) for text in section["paragraphs"])
+    parts.append('</section>')
+    return "".join(parts)
+
 def record_body(r,versions,*,version_page=False,report=None,related=(),classification="",work_sources="",timeline=None):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
@@ -220,6 +253,8 @@ def record_body(r,versions,*,version_page=False,report=None,related=(),classific
         parts.append(f'<p class="small"><a href="v{report["case_version"]}/index.html">Scholarly report, abstract and suggested citation</a></p>')
     parts.append('<div class="record-sections">')
     for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
+        if key=="limitations" and "causal_attribution" in r:
+            parts.append(attribution_section(r["causal_attribution"]))
         if key in r:
             parts.extend([f'<section class="record-section"><h2 id="{key.replace("_","-")}">{label}</h2>',paragraph(r[key]),'</section>'])
     parts.extend(['<section class="record-section"><h2 id="sources">Sources</h2>',links(r["sources"]),'</section>'])
@@ -268,6 +303,11 @@ def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
         fields.extend(source["label"] for source, _ in related)
         fields.extend(identifier["value"] for work in works for identifier in work["identifiers"])
         fields.extend([r.get("author_response",""),r.get("formal_check",""),OUTCOMES[r["outcome"]]])
+        if "causal_attribution" in r:
+            attribution=r["causal_attribution"]
+            fields.extend(["Causal attribution", *attribution["paragraphs"]])
+            for row in attribution.get("comparison",[]):
+                fields.extend(row)
         attrs+=f' data-search="{esc(" ".join(fields))}"'
         for axis, values in (taxonomy or {}).items():
             if values:
@@ -366,7 +406,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
               '<p class="small muted">Evaluations are chosen deliberately. These are counts of public records, not estimates of error prevalence or counts of distinct papers.</p></aside>') if latest else ""
     home=('<section class="hero"><div class="hero-copy"><div class="eyebrow">Independent research initiative</div>'
           f'<h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p>'
-          '<p>We use AI to check the inputs, assumptions and calculations behind economic evaluations. AI can misread a source or overstate the impact of an error. We welcome corrections and collaboration. We raise findings only with authors or responsible project teams, never with journals or editors.</p>'
+          '<p>We use AI to check economic evaluations. We reproduce calculations, test economic reasoning and, where relevant, examine whether the evidence supports the costs and benefits attributed to an intervention. AI can misread sources or overstate the impact of an error. We welcome corrections and collaboration. We raise findings only with authors or responsible project teams, never with journals or editors.</p>'
           '<div class="hero-actions"><a class="action" href="records.html">Explore verification records</a><a class="outline-action" href="technical-reports/index.html">Technical reports</a></div>'
           '<p class="small muted"><a href="methodology.html">How we verify claims</a> · <a href="about.html#contact">Request a verification or submit a correction</a></p></div>'+overview+'</section>')
     if latest:
@@ -474,7 +514,9 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
     write("methodology.html","Methodology",'<h1>Methodology</h1><p class="lead">Independent, scoped verification of economic evaluations.</p>'
           '<h2>Scope and selection</h2><p>We examine specific claims in cost-benefit, cost-effectiveness, cost-utility, budget impact and related published economic evaluations. Targeted discovery prioritises consequential and checkable claims. It is not a representative sampling programme; the public record cannot establish an error rate.</p>'
           '<h2>Independent reconstruction</h2><p>Identify the exact evaluation, published claim, inputs, units and conventions. Reconstruct the specified calculation and test alternative explanations, rounding, version differences and corrections. Distinguish incremental costs and effects, uncertainty, assumptions, and relevant decision criteria.</p>'
-          '<h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. AI can overstate the consequences of a discrepancy. We check whether the revised estimate changes the decision under the stated assumptions and threshold. If the available evidence cannot answer that question, we say so. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p>'
+          '<h2>Causal attribution</h2><p>When a claim attributes costs or outcomes to an intervention, we ask what would have happened under a feasible alternative. We check whether the evidence compares the same populations, services and time periods as the economic claim, which resources would change, and which adjustments the evaluation has already made.</p>'
+          '<p>Where the evidence and decision rule allow, we calculate the benefit or cost needed to reach break-even or change the preferred option. The requirement is separate from the effect supported by the evidence. The depth of the check depends on the evaluation and the claim. We put material findings and qualifications in the record and technical note.</p>'
+          '<h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. A reproduced calculation can still answer a different question from the one claimed. AI can overstate the consequences of a discrepancy. We check whether the revised estimate changes the decision under the stated assumptions and threshold. If the available evidence cannot answer that question, we say so. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p>'
           '<h2>Scientific and formal checking</h2><p>AI-assisted investigation and independent scientific review help test source fidelity, calculations and objections. Human confirmation is distinct from AI-supported checking. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p>'
           '<h2 id="release">Publication and corrections</h2><p>Publish scoped conclusions with their evidence, limitations and reviewed supporting materials. Preserve immutable prior releases and publish explicit revisions where warranted. Our approach is constructive and non-confrontational. We raise findings directly with authors and leave any decision to pursue a formal correction to them. We never contact journals or editors about our findings or ask them to take action. For institutional reports, we may contact the responsible project team. We assess replies on their merits. A record may briefly state whether an author agrees with a specific finding. One reply speaks only for its respondent unless explicitly made on behalf of others. Silence does not imply agreement. We respect confidentiality requests and keep correspondence and attachments private unless their release is authorised.</p>'
           '<p><a href="about.html#contact">Contact us about a verification or correction.</a></p>',

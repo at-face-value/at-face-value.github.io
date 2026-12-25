@@ -157,7 +157,7 @@ try {
   assert.equal(await js("document.getElementById('record-search').value"),"MATES");
   assert.equal(await js("document.getElementById('record-outcome').value"),"methodological_sensitivity");
   // Substring search also matches "estimates" in the sensitivity records.
-  assert.deepEqual((await visibleIds()).sort(),["AFV-2026-001","AFV-2026-006","AFV-2026-117"]);
+  assert.deepEqual((await visibleIds()).sort(),["AFV-2026-001","AFV-2026-117","AFV-2026-407","AFV-2026-427"]);
   await js("document.getElementById('clear-filters').focus()");
   await cdp("Input.dispatchKeyEvent",{type:"rawKeyDown",key:" ",code:"Space",windowsVirtualKeyCode:32});
   await cdp("Input.dispatchKeyEvent",{type:"keyUp",key:" ",code:"Space",windowsVirtualKeyCode:32});
@@ -258,6 +258,24 @@ try {
     assert(await js("Boolean(document.getElementById('classifications'))"));
   }
 
+  if(data.case_versions["AFV-2026-317/v2"]){
+    await go(base+"records/AFV-2026-317/v2.html");
+    assert(await js(`(() => {
+      const section=document.querySelector('section[aria-labelledby="causal-attribution"]');
+      return section?.querySelector("h2").textContent==="Causal attribution" &&
+        ["£1,400,000","£1,165,834","£338,800","1.15","0.47","24.2%"].every(value=>section.textContent.includes(value));
+    })()`));
+    await checkPage(390,"dark","Bonymaen v2 record");
+    if(screenshots){
+      await js("document.getElementById('causal-attribution').scrollIntoView()");
+      await snapshot("bonymaen-mobile-dark");
+    }
+    await go(base+"records/AFV-2026-317/v1.html");
+    assert(await js("!document.getElementById('causal-attribution')"));
+    await go(base+"records/AFV-2026-317/v2/");
+    assert(await js("document.querySelector('meta[name=citation_pdf_url]').content.endsWith('/AFV-2026-317/v2/technical_note.pdf')"));
+  }
+
   const reportPaths=["records/AFV-2026-001/v1/","records/AFV-2026-088/v1/","records/AFV-2026-088/v2/"];
   const reports=[];
   await cdp("Emulation.setFocusEmulationEnabled",{enabled:true});
@@ -296,8 +314,14 @@ try {
   await cdp("Emulation.setFocusEmulationEnabled",{enabled:false});
 
   await go(base+"technical-reports/");
-  const historicLink=await js(`[...document.querySelectorAll("#superseded-editions + ul a")]
-    .find(link=>link.textContent===${JSON.stringify(reports[1].title)}).href`);
+  const currentReportLink=await js(`(() => {
+    const cards=document.querySelectorAll('[data-report-family="AFV-2026-088"]');
+    return cards.length===1 ? cards[0].querySelector("h2 a").href : null;
+  })()`);
+  assert.equal(currentReportLink,base+reportPaths[2]+"index.html");
+  await go(currentReportLink);
+  const historicLink=await js(`[...document.querySelectorAll("#report-editions a")]
+    .find(link=>link.textContent.startsWith(${JSON.stringify(reports[1].title)}))?.href`);
   assert.equal(historicLink,base+reportPaths[1]+"index.html");
   await go(historicLink);
   assert.equal(await js("document.querySelector('.history-notice strong').textContent"),"Superseded report edition.");

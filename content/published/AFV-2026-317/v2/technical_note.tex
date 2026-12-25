@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-317}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-317/v2/}
+\begin{document}
+\AFVTitle{Social return and causal attribution in the Bonymaen House reablement evaluation}
+\AFVAbstract{The published upper-scenario table and component sum give £3.07 per pound of Regional Integration Fund investment, versus £1.44 in the prose. In the base case, with other benefits fixed, hospital-bed benefits must reach £1,165,834 to cover full delivery costs. The published bed benefit is £1.4 million. Applying the same deduction convention as in the sensitivity tables conditionally reduces it to £338,800, taking the benefit--cost ratio calculated on full delivery costs from 1.15 to 0.47. The fund contribution is still covered in this calculation. The source evidence does not identify the bed-days prevented relative to alternative care.}
+
+\AFVSection{Upper-scenario ratio}
+Spencer et al.\ report £639,000 from the Regional Integration Fund (RIF) and £1,556,400 in full 2024/25 service delivery costs \cite[§2.5.1]{report}. Section 3.5 gives £1.44 per pound of RIF funding for the second sensitivity scenario. The four benefits in Table 3.5 are £945,208.50, £103,779.90, £456.48 and £910,350. Their sum, £1,959,794.88, gives £3.07 per pound of RIF funding, as in the table. Both ratios are above one. Using the full cost gives 1.26, while using the bed benefit alone over the RIF contribution gives 1.42. Neither explains 1.44.
+
+\AFVSection{Base-case hospital-bed adjustment}
+The base-case table credits £1,400,000 in hospital-bed benefit and £390,566.18 in other benefits. The two sensitivity rows give £145,600 and £910,350 for hospital beds. Dividing by the corresponding retained fractions, \(0.65\times0.40\times0.40\) and \(0.90\times0.85\times0.85\), independently recovers £1,400,000 in gross value \cite[Tables 3.3--3.5]{report}. The base table lists 20\%, 45\% and 45\% deductions for deadweight, attribution to other influences and drop-off. If the base amount is gross and those deductions apply as in the sensitivity tables, the bed credit is
+\[
+\text{\pounds}1{,}400{,}000\times0.80\times0.55\times0.55=\text{\pounds}338{,}800.
+\]
+The report's sensitivity prose describes different starting percentages. This calculation uses Table 3.3. If the base row was already net or intentionally exempt, applying the deductions would be unwarranted. The value map would resolve the convention.
+
+\newpage
+\AFVSection{Causal attribution}
+With £390,566.18 of other benefits held fixed, the hospital-bed benefit required to cover the £1,556,400 cost of full service delivery is £1,165,833.82. The amount is 83.3\% of the published bed benefit. This is a break-even requirement on monetised benefit.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Hospital-bed benefit & Amount & Share of published value\\
+\midrule
+Published & £1,400,000 & 100\%\\
+Required at full delivery cost & £1,165,834 & 83.3\%\\
+AFV conditional reconstruction & £338,800 & 24.2\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Total benefits fall from £1,790,566.18 to £729,366.18 under this convention. Relative to full delivery costs, the benefit--cost ratio falls from approximately 1.15 to 0.47. The reconstruction moves the modelled economic result below break-even. Both ratios are AFV calculations from the stated cost basis. On the £639,000 RIF contribution alone, the required bed benefit is £248,433.82 and the ratio falls from 2.80 to 1.14, remaining above one. This second calculation describes coverage of the contribution. It does not estimate how provision, other funding or costs would change if the fund withdrew.
+
+The executive summary applies an assumed 28 hospital bed-days avoided per resident, valued at £500 a day \cite[Executive summary and §§2.2--2.5]{report}. Stakeholder evidence and resident responses inform the service description and reported outcomes. The report does not establish how long similar patients would have spent in hospital under feasible alternatives, such as a different discharge or step-down pathway. The 24.2\% is the fraction of modelled monetary value retained after three assumed deductions. It is not an empirical estimate of the share caused by the service. Hospital capacity released, NHS expenditure avoided, and the resources used under alternative care are distinct quantities that the reported analysis does not establish.
+
+\begin{thebibliography}{1}
+\bibitem{report} Spencer LH, Lynch M, Llewellyn M, Wallace C. \emph{Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report}. Cardiff: Welsh Government, 3 December 2026, GSR 112/2026. \href{https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf}{English edition}.
+\end{thebibliography}
+\end{document}
