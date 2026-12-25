@@ -1,0 +1,39 @@
+{
+  "title": "Quality of life and hospital admissions in the New Zealand hospice appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The report converts a 24% quality-of-life improvement to 2.4 life-satisfaction points and credits about NZ$35 million in admission savings to two groups of hospice recipients.",
+  "reported_result": "The report values about NZ$48.2 million of wellbeing. The cited trial has an approximately 24% within-arm change on a Kansas City Cardiomyopathy Questionnaire subscale and separately reports an EQ-5D self-rated health result.",
+  "reconstruction": "The published endpoints do not identify a validated conversion to a 0–10 life-satisfaction change. An illustrative omission of this one line reduces the gross benefit–cost ratio from about 1.59 to 1.11, with other lines held fixed.",
+  "scope": "Quality-of-life valuation and transfer of a before and after comparison to 2,091 hospice recipients in the 2023 appraisal.",
+  "implications": "Omitting the wellbeing line leaves a ratio of 1.11. At fixed funding and other benefits, this comparison needs about 69.1% of the NZ$35 million admission component to break even.",
+  "limitations": "The attributable reduction in admissions for these recipients remains unknown. The scenarios illustrate dependence on two inputs and do not estimate the return to hospice care.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices"
+    }
+  ],
+  "work": "Sustainable funding for hospice services: Health and social impacts of specialist hospice palliative care and an economic case for investment. Final Report 2024-09-05, verified on cover; exact retrieved 74-page PDF hash locked. Report p35; Table1 p39 (PDF44); Table8 p67 (PDF72); Brannstrom and Boman2014 Table2 and KCCQ results.",
+  "id": "AFV-2026-107",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "Page 66 credits about NZ$35 million of the NZ$102.018 million in hospital admission savings to patients with chronic illness and need or maximal need. The report takes 267 hospital visits before hospice care and 97 after it among 73 patients. Applying the difference per patient to 2,091 recipients gives about 4,869 visits, valued at NZ$7,235 each. The cited study concerns advanced chronic obstructive pulmonary disease (footnote 95).",
+      "The comparison needed is hospital use by those recipients over the same period without hospice care. The before and after counts alone cannot separate the effect of care from changes over time or establish the same reduction across the wider group. Page 38 describes marginal resource values. Avoiding admissions can release resources even if spending does not fall by the same amount.",
+      "With the quality-of-life line omitted, the remaining surplus over government funding is NZ$10.828 million. Using the rounded NZ$35 million admission component, parity requires retaining about 69.1% of its value if all other entries stay fixed. Omitting both lines gives a ratio of 0.760. With all benefits included except this admission component, the ratio stays above one.",
+      "For the report’s separate comparison of direct savings with funding, the surplus is NZ$7.767 million. About 77.8% of this admission component must remain for those savings to cover funding. Neither calculation estimates the share caused by hospice care. Benefits outside the quantified totals could also matter."
+    ],
+    "comparison": [
+      [
+        "Other quantified benefits retained, quality of life omitted",
+        "69.1% of the NZ$35 million needed"
+      ],
+      [
+        "Direct savings only",
+        "77.8% of the NZ$35 million needed"
+      ]
+    ]
+  }
+}

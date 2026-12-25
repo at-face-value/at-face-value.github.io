@@ -3892,6 +3892,72 @@
       "context": [
         "scenario"
       ]
+    },
+    "AFV-2026-050/v3": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
+    },
+    "AFV-2026-107/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input",
+        "model",
+        "scope",
+        "incremental"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
+    },
+    "AFV-2026-211/v2": {
+      "topic": [
+        "health-other",
+        "education"
+      ],
+      "evaluation": [
+        "roi",
+        "cea"
+      ],
+      "mechanism": [
+        "report",
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-390/v2": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "scope",
+        "incremental"
+      ],
+      "context": [
+        "scenario"
+      ]
     }
   }
 }

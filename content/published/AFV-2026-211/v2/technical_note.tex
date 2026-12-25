@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-211}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-211/v2/}
+\begin{document}
+\AFVTitle{ICU training costs, patient capacity and the claim of financial recovery}
+\AFVAbstract{A European intensive care training study describes cost recovery within a month even in its least favourable scenario. The model takes about 33 days to recover the societal investment. It values each potential admission at the average cost of treatment. Recovery in 30 days through admissions alone would require 6,059 euros in net value per admission even if all 3,310 were additional. The model does not establish cash recovery. The reported investment also gives 1,659 euros per qualifying trainee, below the 1,720 euros in the abstract.}
+
+\AFVSection{Timing and cost per worker}
+Ebm and colleagues evaluate rapid workforce training for intensive care units (ICUs). Table~3 includes EUR~15,534,685 for trainees' time in the total societal cost of EUR~20,055,235. The five items sum to this total. Dividing by the 12,086 trainees who met the competency criterion gives EUR~1,659.38 per quality-adjusted healthcare worker, matching the table at whole-euro precision. The abstract's EUR~1,720 would imply about 11,660 qualifying trainees at the same total cost. \cite{study}
+
+The least favourable scenario in Table~4 credits \(3{,}310\times 5{,}500=\) EUR~18,205,000 per month. This falls EUR~1,850,235 short of the investment, a return of \(-9.23\%\). With uniform accrual, recovery takes \(30(20{,}055{,}235/18{,}205{,}000)=33.05\) days. Table~4 and the results agree at whole-day precision. The discussion says recovery occurs within one month. \cite{study}
+
+\AFVSection{Causal attribution}
+The study converts nurse shifts to potential admissions using staffing ratios, utilisation and length of stay. It values a stay at average treatment cost. This can indicate the scale of services available during a crisis. The discussion and conclusion go further in describing financial returns. The authors acknowledge limited evidence linking training to clinical outcomes. \cite{study}
+
+Let \(f\) be the fraction of the 3,310 admissions that would be additional relative to alternative staffing, and \(v\) their mean net value in euros after accounting for other treatment resources and displaced care. For admissions alone to cover the societal investment in 30 days, \(3{,}310fv\) must reach EUR~20,055,235. Even at \(f=1\), this requires EUR~6,058.98 per admission. At EUR~5,500 in net value the required fraction would exceed 100\%.
+
+Average treatment cost alone establishes neither additional volume nor net value. Financial recovery would require tracking cash outlays and receipts separately from the opportunity cost of trainee time. The check does not re-estimate clinical outcomes or the probabilistic analysis.
+\begin{thebibliography}{1}
+\bibitem{study} Ebm C, Istrate M, Van Gelder F, Szőllősi GJ, Alexandre J, Azoulay E, Kesecioglu J, Cecconi M. Return on investment of rapid ICU workforce upskilling: An economic and cost-effectiveness analysis. \emph{Intensive Care Medicine}. 2025;51:1453--1461. Methods, Tables 1--4, Discussion and Conclusion. \href{https://doi.org/10.1007/s00134-025-08033-6}{DOI}.
+\end{thebibliography}
+\end{document}

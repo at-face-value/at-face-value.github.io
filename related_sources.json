@@ -4,6 +4,7 @@
     "url": "https://doi.org/10.3390/curroncol33040220",
     "cases": [
       {"id": "AFV-2026-081", "version": 1, "locator": "Journal version of record, Table 1 and section 7.2"},
+      {"id": "AFV-2026-081", "version": 2, "locator": "Journal version of record, Table 1 and section 7.2, and Supplementary Table S1"},
       {"id": "AFV-2026-109", "version": 1, "locator": "Journal version of record, PDF p. 7, section 7.4 and Table 3, and supplement Table S2"}
     ]
   },

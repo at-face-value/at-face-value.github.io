@@ -218,10 +218,11 @@ def related_cases(records, source_groups):
             target = "index.html" if member is records[case["id"]][-1] else f'v{case["version"]}.html'
             members[key] = (f'<a href="../{esc(case["id"])}/{target}">{esc(member["title"])}</a>'
                             f'<br><span class="small">{esc(case["locator"])}</span>')
-        if len(members) < 2:
+        if len({case_id for case_id, _ in members}) < 2:
             raise ValueError("A shared source needs two verification records")
         for key in members:
-            siblings = "".join(f'<li>{link}</li>' for other, link in members.items() if other != key)
+            other_cases = {other[0]: link for other, link in sorted(members.items()) if other[0] != key[0]}
+            siblings = "".join(f'<li>{link}</li>' for link in other_cases.values())
             related.setdefault(key, []).append((source, siblings))
     return related
 

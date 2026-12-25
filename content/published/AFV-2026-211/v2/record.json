@@ -1,0 +1,38 @@
+{
+  "title": "ICU training costs, patient capacity and the claim of financial recovery",
+  "outcome": "source_discrepancy",
+  "claim": "The article describes recovery of training costs within a month even in the least favourable scenario. It also reports a cost per quality-adjusted healthcare worker and describes immediate financial benefits.",
+  "reported_result": "The Discussion says the lowest scenario pays back within a month and the abstract gives EUR 1,720 per quality-adjusted healthcare worker.",
+  "reconstruction": "The cost and benefit figures give payback after about 33 days, in agreement with Table 4. The total cost and worker count give EUR 1,659.38 per quality-adjusted healthcare worker.",
+  "scope": "Timing of the modelled societal return from additional ICU capacity, the interpretation of that return and the reported cost per qualifying trainee.",
+  "implications": "The least favourable scenario falls €1,850,235 short after one modelled month. Its roughly 33-day payback values capacity at average treatment cost. Actual financial recovery remains unverified.",
+  "limitations": "No estimate of additional admissions, health outcomes or receipts is inferred here. The probabilistic analysis addresses a different question.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s00134-025-08033-6"
+    }
+  ],
+  "work": "Return on investment of rapid ICU workforce upskilling, Intensive Care Medicine 51, 1453–1461 (2025), DOI 10.1007/s00134-025-08033-6. Methods, Tables 1–4, Discussion and Conclusion.",
+  "id": "AFV-2026-211",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The study converts trained nurses’ shifts into potential ICU throughput. In the least favourable scenario it credits 3,310 admissions per month at €5,500 each, using the average cost of treating a patient to value a stay. This can describe the scale of services available during a crisis.",
+      "Recovery of the €20,055,235 societal investment in 30 days through admissions alone would require €6,058.98 of net value per admission if all 3,310 were additional. If some patients would have received care under alternative staffing, the requirement per additional admission rises.",
+      "The study does not establish additional admissions relative to alternative staffing, their value after treatment costs and displaced care, or net receipts. The societal investment includes €15,534,685 for trainee time. Financial payback would depend on cash outlays and inflows."
+    ],
+    "comparison": [
+      [
+        "Assumed value of one ICU stay",
+        "€5,500"
+      ],
+      [
+        "Net value needed per case for 30-day recovery at full volume",
+        "€6,058.98"
+      ]
+    ]
+  }
+}

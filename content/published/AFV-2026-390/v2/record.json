@@ -1,0 +1,39 @@
+{
+  "id": "AFV-2026-390",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Costs and incremental benefits in the San Pedro water expansion appraisal",
+  "work": "World Bank. Belize Blue Cities and Beyond Project, P181064. Project Appraisal Document PADHI00255, 9 January 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Annex 2 reports a net present value of US$1,719,470 and a benefit–cost ratio of 3.12 for the water expansion, including health gains.",
+  "reported_result": "Its published benefit and cost amounts subtract to USD 3,322,640.",
+  "reconstruction": "The unexplained amount is USD 1,603,170. Deducting the cited nominal investment of USD 1.5m leaves USD 103,170.",
+  "scope": "South San Pedro water expansion, Annex 2, and its stated 6% discount rate.",
+  "implications": "Both cost comparisons give positive net values before reassessing benefits. The appraisal does not establish the share of local disease burden avoided by new connections.",
+  "limitations": "The component valuations, treatment of transfers, annual schedule and investment timing are insufficiently specified to determine a revised net value or decision.",
+  "sources": [
+    {
+      "label": "Appraisal and Annex 2",
+      "url": "https://documents1.worldbank.org/curated/en/099011325165527800/pdf/BOSIB1832852dc04e19b87176203ae5bff1.pdf#page=40"
+    }
+  ],
+  "author_response": "No AFV outreach was made.",
+  "causal_attribution": {
+    "paragraphs": [
+      "Annex 2 includes health gains in the quantified benefits. Footnote 36 allocates a share of Belize’s 18 deaths and 1,147 disability-adjusted life years (DALYs) attributed to unsafe water, sanitation and hygiene in 2019 to San Pedro by population. This estimates local burden. It does not show how much illness the new connections in southern San Pedro would prevent compared with continued tanker supply.",
+      "A safer supply could reduce disease. Estimating the effect requires the exposure of newly connected users under each supply arrangement and the share of the burden that changes. The footnote describes valuing DALYs and lost production from deaths separately. Because DALYs include years lost to premature death, the treatment of mortality in the two valuations matters. The component calculations are unavailable, so overlap cannot be established.",
+      "The appraisal also counts utility receipts, customer savings and construction jobs. Unconnected users already pay a utility tariff as well as buying tanker water. A combined economic account would match fees and tariffs to customer payments, trace tanker resources released and value labor at its opportunity cost. Additional utility revenue can matter separately to the utility. The annex does not show how the economic totals reconcile these flows.",
+      "At 6%, a net reduction in discounted benefits of US$1,719,470 (35.17%) would bring net value to zero at the implied cost. At the displayed cost the corresponding reduction is US$3,322,640 (67.96%). Both tests hold costs fixed. Without the component amounts neither test establishes a change in the investment decision."
+    ],
+    "comparison": [
+      [
+        "At implied costs of US$3,169,285",
+        "35.17% reduction to break even"
+      ],
+      [
+        "At displayed costs of US$1,566,115",
+        "67.96% reduction to break even"
+      ]
+    ]
+  }
+}

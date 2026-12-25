@@ -1,0 +1,42 @@
+{
+  "id": "AFV-2026-050",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "title": "Programme costs and break-even savings in a Chilean prehabilitation appraisal",
+  "work": "Berríos-Arvey et al., Cost Effectiveness and Resource Allocation 24:57 (2026), DOI 10.1186/s12962-026-00745-w, Methods and Tables 2–5.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 2 reports CLP 435,500 per patient for the trimodal programme. Table 3 and the abstract use CLP 243,158 per patient and CLP 92.4 million annually for 380 patients. The projected financial return relies mainly on shorter stays.",
+  "reported_result": "Table 3 reports CLP 109.06 million annual savings and CLP 16.66 million annual net benefit; Table 4 reports CLP 38.383 million five-year NPV.",
+  "reconstruction": "Table 2's 15×18,500 + 6×16,000 + 3×14,000 + 20,000 = CLP 435,500. Table 3's 92.4m/380 = CLP 243,158 rounded, leaving an unexplained CLP 192,342 per-patient gap. Its net benefit 109.06m−92.4m=16.66m reproduces. If the full Table 2 bundle applied to all 380 with savings fixed, annual net would be −CLP 56.43m and flat-flow five-year NPV about −CLP 238.69m, conditionally.",
+  "scope": "The tables give two per-patient cost bases. A narrower operating budget might explain the difference. The full-bundle calculation is conditional. The five-year break-even test uses equal annual flows.",
+  "implications": "At the lower annual cost, the hospital needs about 90.72% of projected savings for five-year break-even. The full bundle would require 157.73%. The incremental hospital cost and actual spending released remain unresolved.",
+  "limitations": "The final Europe PMC article XML supplied the inputs. The earlier thesis uses a different uptake and cash-flow structure. These thresholds do not establish the effect on hospital stays or the cash released.",
+  "sources": [
+    {
+      "label": "Berríos-Arvey et al. 2026, final article, Tables 2–4",
+      "url": "https://doi.org/10.1186/s12962-026-00745-w"
+    },
+    {
+      "label": "Europe PMC final full-text XML",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML"
+    }
+  ],
+  "author_response": "An author confirmed the discrepancy between the per-patient costs in Tables 2 and 3.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The study assumes three fewer inpatient days per patient relative to usual care, at CLP 95,000 per day from hospital records. It adds CLP 2,000 per patient for other savings. A shorter stay can free capacity without reducing spending by the full assigned cost.",
+      "With 380 patients each year, five equal year-end flows, 10% discounting and CLP 24,773,549 invested initially, the Table 3 budget requires savings of CLP 260,356 per patient. With the other CLP 2,000 retained, each of three avoided days must release about CLP 86,119 for cash break-even.",
+      "Applying the full Table 2 bundle throughout would require CLP 452,698 per patient, equivalent to 4.74 days at full daily value plus the same other savings. Neither the local reduction in stay nor the amount of spending avoided is established by the projection."
+    ],
+    "comparison": [
+      [
+        "Required saving per patient, Table 3 budget",
+        "CLP 260,356"
+      ],
+      [
+        "Required saving per patient, full Table 2 bundle",
+        "CLP 452,698"
+      ]
+    ]
+  }
+}

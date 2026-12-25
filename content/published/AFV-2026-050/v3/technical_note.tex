@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-050}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-050/v3/}
+\begin{document}
+\AFVTitle{Programme costs and break-even savings in a Chilean prehabilitation appraisal}
+\AFVAbstract{A Chilean hospital appraisal reports costs of 435,500 and 243,158 pesos per treated patient without explaining the difference. The lower budget gives the reported annual net benefit of 16.66 million pesos. Five-year financial break-even requires about 260,356 pesos saved per patient, or 90.72\% of projected savings. Applying the full service bundle would raise this requirement to 452,698 pesos. A shorter stay can free beds without reducing spending by the full cost assigned to each day. The hospital's actual incremental costs and savings remain unresolved.}
+\AFVSection{Reported programme costs}
+Berr\'ios-Arvey and colleagues project the financial viability of a trimodal prehabilitation programme for elective oncologic surgery at a Chilean public hospital \cite{berrios}. Their hospital-perspective analysis assumes 380 participants annually for five years, reports 2025 Chilean pesos (CLP), and discounts at 10\%. Table 2 is headed ``Resource utilization and cost per patient in the trimodal prehabilitation program.'' Its unit costs are described as derived from institutional salary scales and allocated overhead.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Table 2 service & Sessions per patient & CLP per session & CLP per patient\\
+\midrule
+Exercise training & 15 & 18,500 & 277,500\\
+Nutrition & 6 & 16,000 & 96,000\\
+Psychological support & 3 & 14,000 & 42,000\\
+Initial multidisciplinary assessment & 1 & 20,000 & 20,000\\
+\midrule
+Full reported bundle & & & \textbf{435,500}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The four products sum exactly to the Table 2 total. Table 3, labelled the annual budget impact of the programme, instead reports CLP\,243,158 cost per patient and CLP\,92,400,000 total annual programme cost. The latter divided by 380 is CLP\,243,157.895, which explains its rounded unit cost. The abstract and Methods likewise use CLP\,92.4 million annual operating cost. The two labelled per-patient programme costs differ by CLP\,192,342, or 44.2\% of the Table 2 bundle.
+
+\AFVSection{Published cash flow and conditional comparison}
+Table 3 estimates CLP\,287,000 savings per patient. Its annual financial result follows from these inputs.
+\begin{equation*}
+380(287{,}000)-92{,}400{,}000
+=109{,}060{,}000-92{,}400{,}000
+=\mathrm{CLP}\,16{,}660{,}000.
+\end{equation*}
+Table 4's displayed discounted cash flows sum to its reported five-year NPV of CLP\,38,382,700. Thus the positive financial result is arithmetically consistent with the lower Table 3 cost basis.
+
+\newpage
+\AFVSection{Which costs enter the budget?}
+If all 380 patients incur the full Table~2 bundle each year, annual cost is CLP~165.49 million. With projected savings unchanged, annual net benefit becomes negative CLP~56.43 million. With CLP~24,773,549 invested at year zero and five equal year-end flows at 10\%, the conditional net present value (NPV) is about negative CLP~238.69 million. The same discounting gives positive CLP~38.381 million on the lower cost basis, close to the displayed sum on page~1. \cite{berrios}
+
+An incremental operating budget could use existing staff time, fewer sessions or different overhead allocations. Both cost descriptions refer to salaries and overhead. The initial investment is separate. The article gives no reconciliation of the CLP~73.09 million annual difference. The earlier feasibility document uses different uptake and cash flows. \cite{berrios,zenodo}
+
+\AFVSection{Causal attribution}
+The article draws on published evidence to assume three fewer inpatient days relative to usual care. At CLP~95,000 per day from hospital records, that gives CLP~285,000 per patient. The authors raise the estimate to CLP~287,000 for minor savings related to fewer complications. They acknowledge uncertainty in the reduction in stay. Table~5 already shows a loss at two days. How much spending falls if three days are avoided? A freed bed can serve another patient while staffing costs continue. \cite{berrios}
+
+For annual programme cost \(C\), break-even savings per patient equal
+\[
+\frac{C+24{,}773{,}549/a}{380},\qquad a=\sum_{t=1}^{5}(1.10)^{-t}=3.790787.
+\]
+The Table~3 budget requires CLP~260,356 per patient. Retaining CLP~2,000 for other savings leaves CLP~86,119 per avoided day at three days. The full bundle requires CLP~452,698 per patient, equivalent to 4.74 days at CLP~95,000 plus the same other savings. The published data establish neither the local effect on stay nor the spending released.
+
+Table~5's annual amounts reproduce using daily costs alone. Without the extra CLP~2,000, the two break-even durations at full daily value are 2.74 and 4.77 days. These thresholds use equal year-end flows throughout, independently of the NPV entries in Table~5.
+\begin{thebibliography}{2}
+\bibitem{berrios} Berr\'ios-Arvey H, Landaeta S\'anchez D, D\'iaz Canales F, et al. \href{https://doi.org/10.1186/s12962-026-00745-w}{Institutional budget impact and financial viability of a trimodal prehabilitation program in oncologic surgery: a five-year analysis in a public hospital}. \emph{Cost Effectiveness and Resource Allocation}. 2026;24:57. DOI: 10.1186/s12962-026-00745-w. Abstract, Methods, Tables 2--5. \href{https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML}{Final full text}.
+\bibitem{zenodo} Berr\'ios-Arvey H, et al. \href{https://doi.org/10.5281/zenodo.18650218}{Factibilidad de la implementaci\'on de un programa de prehabilitaci\'on trimodal en usuarios oncol\'ogicos adultos en el Hospital Regional de Talca}. Zenodo, underlying feasibility document. DOI: 10.5281/zenodo.18650218.
+\end{thebibliography}
+\end{document}

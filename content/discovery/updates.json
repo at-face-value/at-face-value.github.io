@@ -232,6 +232,22 @@
     "AFV-2026-343/v2": {
       "kind": "report_revision",
       "summary": "Edition 2 explains what the historical COVID-19 mortality benchmark implies and confirms that the illustrated valuation is excluded from continuing return ratios."
+    },
+    "AFV-2026-050/v3": {
+      "kind": "report_revision",
+      "summary": "The revised note quantifies the hospital spending reduction per avoided day needed for the prehabilitation projection to break even."
+    },
+    "AFV-2026-107/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 follows one hospital-admission benefit to its source and quantifies its importance to break-even after the earlier wellbeing check."
+    },
+    "AFV-2026-211/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 distinguishes modeled ICU capacity from financial recovery and calculates the net value required per additional admission."
+    },
+    "AFV-2026-390/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 checks the comparison behind health benefits and the treatment of utility payments in the San Pedro water expansion appraisal."
     }
   }
 }

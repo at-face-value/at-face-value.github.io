@@ -3564,6 +3564,77 @@
         "status": "matched",
         "work_key": "kirby-roi3"
       }
+    ],
+    "AFV-2026-050/v3": [
+      {
+        "url": "https://doi.org/10.1186/s12962-026-00745-w",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00745-w"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "xml",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00745-w"
+      }
+    ],
+    "AFV-2026-107/v2": [
+      {
+        "url": "https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "martinjenkins-sustainable-hospice-funding"
+      }
+    ],
+    "AFV-2026-211/v2": [
+      {
+        "url": "https://doi.org/10.1007/s00134-025-08033-6",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1007-s00134-025-08033-6",
+        "locator": "Printed pp.1453,1455-1458; Results and Discussion worst-case statements"
+      }
+    ],
+    "AFV-2026-081/v2": [
+      {
+        "url": "https://doi.org/10.3390/curroncol33040220",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3390-curroncol33040220",
+        "edition": "Journal version of record",
+        "locator": "Table 1 and section 7.2"
+      }
+    ],
+    "AFV-2026-005/v2": [
+      {
+        "url": "https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "hse-naloxone-drug-insights-2"
+      }
+    ],
+    "AFV-2026-080/v2": [
+      {
+        "url": "https://doi.org/10.2147/OPTH.S599816",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-2147-opth-s599816"
+      }
     ]
   },
   "works": {
