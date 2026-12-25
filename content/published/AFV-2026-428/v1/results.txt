@@ -1,0 +1,5 @@
+Level annual non-carbon benefits 228.354826; IRR 23.927803%; joint stress 18.656391 USDm
+Lower bound -1.010211 USDm, t=9,28, flows 1066.205472,6200.592872
+Upper bound 30.892465 USDm, t=14,15, flows 2957.680380,586.762693
+Low carbon: IRR 54.356322%; joint stress NPV 1622.721449 USDm
+High carbon: IRR 66.164029%; joint stress NPV 3207.783811 USDm

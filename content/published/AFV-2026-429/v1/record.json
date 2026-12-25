@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-429",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Reinvestment timing and additionality in RIBA's social housing scenarios",
+  "work": "RIBA and Volterra. Foundations for the Future: a new delivery model for social housing.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The reported year-five housing delivery exceeds a generous funding ceiling under the literal three-year resale-reinvestment lag.",
+  "reported_result": "Year five: 820 South West homes and 435 North East homes.",
+  "reconstruction": "Under the disclosed lag, no bridge funding and sales on completion, a deliberately generous ceiling gives 562.41 and 377.36 homes.",
+  "scope": "Regional timing comparison and conditional national present-value additionality threshold.",
+  "implications": "Chronology materially affects the volume attributed to recycling sales. Land opportunity cost and incremental benefits remain open.",
+  "limitations": "The workbook, transaction dates and a defensible national counterfactual were unavailable.",
+  "sources": [
+    {
+      "label": "RIBA report, modelling assumptions and tables",
+      "url": "https://www.riba.org/media/1nhbmyj5/riba-social-housing-report-foundations-for-the-future.pdf#page=19"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

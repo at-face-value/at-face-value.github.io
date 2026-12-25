@@ -1,0 +1,3 @@
+South West: ceiling 562.413260; reported 820; gap at least 257.586740
+North East: ceiling 377.356020; reported 435; gap at least 57.643980
+National break-even share 44.927536%, full-retention headroom GBP 1.52bn

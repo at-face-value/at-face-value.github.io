@@ -1,0 +1,5 @@
+Start 2020, first cancellation 44.7: PV 49.479622, adjusted NPV 24.220378, principal delay 42.820378 USDm
+Start 2020, first cancellation 44.8: PV 49.536365, adjusted NPV 24.163635, principal delay 42.863635 USDm
+Start 2021, first cancellation 44.7: PV 55.417176, adjusted NPV 18.282824, principal delay 36.882824 USDm
+Start 2021, first cancellation 44.8: PV 55.480728, adjusted NPV 18.219272, principal delay 36.919272 USDm
+One-year origin diagnostic: 65.803571 or 82.544000 USDm; break-even deduction 73.7 USDm

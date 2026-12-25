@@ -1,0 +1,4 @@
+Paired linear-area bounds: 0.0325 to 0.0575
+Cross-sectional bounds: 0.035 to 0.055
+Rounded-input published ICER: 7933.3333; QALYs implied by reported ICER: 0.089328
+Conditional ICER: 12417.39 to 21969.23; NMB 911.00 to 2161.00

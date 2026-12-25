@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-424",
+  "version": 2,
+  "release_date": "2026-12-25",
+  "title": "Valuation dates and cancelled financing in Ogun State's economic evaluation",
+  "work": "World Bank. Ogun State Economic Transformation Project, P164031. Implementation Completion and Results Report, 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report gives inconsistent effectiveness labels and reports a deduction for cancelled financing.",
+  "reported_result": "USD 73.7m base NPV, USD 24.2m adjusted NPV and 16.3% adjusted return.",
+  "reconstruction": "Discounting the dated cancellation amounts as an extra cost gives USD 49.48m, reproducing the adjusted NPV to publication precision.",
+  "scope": "Documentary reconciliation and conditional comparison of alternative treatment of financing.",
+  "implications": "The matched deduction leaves NPV positive. It does not identify the alternative economic use of the funds.",
+  "limitations": "The original cash flows, workbook and evidence about the alternative use of the cancelled financing are unavailable.",
+  "sources": [
+    {
+      "label": "Completion report, Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099063026203033901/pdf/BOSIB-6f82f0eb-eaaa-4781-a851-d053c7a8a90e.pdf#page=40"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

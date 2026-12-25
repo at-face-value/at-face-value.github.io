@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-425",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Catchment benefits and attribution in Tanzania's REGROW completion report",
+  "work": "World Bank. Tanzania Resilient Natural Resource Management for Tourism and Growth (P150523). Implementation Completion and Results Report, Annex 4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The catchment present-value subtotal differs from the sum of all three benefit lines.",
+  "reported_result": "USD 9.20m catchment benefit PV and USD 12.10m Component 3 NPV.",
+  "reconstruction": "All displayed detailed benefit rows sum to USD 10.50m. Counting them once each yields a conditional USD 13.40m Component 3 NPV.",
+  "scope": "Source cross-check of Annex 4 and a separate reading of its attribution scenarios.",
+  "implications": "All tested component readings have positive NPV. The project-wide scenarios require additional annual benefits even at full tourism attribution.",
+  "limitations": "No annual workbook, overlap adjustment or causal estimate was available.",
+  "sources": [
+    {
+      "label": "Completion report, Annex 4 Table 4.1",
+      "url": "https://documents1.worldbank.org/curated/en/099060526095540473/pdf/BOSIB-4826ae50-f49a-4083-94a7-ab20447ab14e.pdf#page=49"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

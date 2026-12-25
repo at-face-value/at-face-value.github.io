@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-427}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-427/}
+\begin{document}
+\AFVTitle{Utility change and QALY accrual in an Australian telehealth trial}
+\AFVAbstract{The telehealth trial reports a 0.09 difference in health utility and interprets it as 0.09 quality-adjusted life years. If the published endpoint means and paired utility-change contrast apply to the same survivors, linear interpolation over one year instead bounds the unadjusted gain between 0.0325 and 0.0575 QALYs at the table's precision. The reported mean cost increase still gives positive point net monetary benefit at A\$50,000 per QALY under that reconstruction. The trial's acceptability curve cannot be reconstructed from the published summaries.}
+
+\AFVSection{Separating a utility difference from an accrual}
+Table 6 gives 12-month mean utilities of 0.63 and 0.54. The results report a 0.09 advantage over 12 months and the discussion interprets it as 0.09 QALYs. The methods describe individual final-minus-baseline changes and a straight line over 12 months. For a common analysis sample, let $F$ be the endpoint contrast and $G$ the contrast in change. The baseline contrast is $F-G$ and the one-year area under the contrast is $F-G/2$. With the table rounded to two places, $F$ can range from 0.08 to 0.10 and $G$ from 0.085 to 0.095 if its reported 0.09 represents paired change. The implied outer bound is 0.0325--0.0575, with a central value of 0.045 \cite[PDF pp.~5, 7 and 9--10, Table 6]{plos}.
+
+\AFVSection{Testing alternative estimands}
+The equal displayed baseline means apply to 86 and 85 participants, versus 83 and 80 at follow-up. Treating these as cross-sectional arm means gives a separate area bound of 0.035--0.055, conditional on interpolating those means despite their different samples. Equal-baseline change-adjusted accrual would give half the utility change. An immediate and sustained endpoint effect could give the full utility difference over a year, but does not follow the reported interpolation. A different analytic cohort, weighting or post-baseline trajectories would require separate evidence \cite[PDF pp.~5 and 10]{plos}.
+
+\AFVSection{Point decision and uncertainty}
+At A\$714 incremental mean cost, the survivor-area bounds imply approximately A\$12,417--21,969 per QALY and A\$911--2,161 in point net monetary benefit at A\$50,000 per QALY. The article reports A\$7,993 per QALY. Using the rounded 0.09 and A\$714 gives about A\$7,933, which is compatible with hidden precision. The conditional calculation combines published costs with reconstructed utility accrual and does not recover an intention-to-treat QALY effect, the cost-effectiveness plane or the acceptability curve. Participant data are subject to the study's ethics access process \cite[PDF pp.~1, 5 and 9--10]{plos}.
+\begin{thebibliography}{1}
+\bibitem{plos} Bohingamu Mudiyanselage S, Stevens J, Toscano J, Kotowicz MA, Steinfort CL, Hayles R, Watts JJ. Cost-effectiveness of personalised telehealth intervention for chronic disease management: A pilot randomised controlled trial. \emph{PLOS ONE}. 2023;18(6):e0286533. doi:10.1371/journal.pone.0286533. \href{https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286533}{Article, methods and Table 6}.
+\end{thebibliography}
+\end{document}

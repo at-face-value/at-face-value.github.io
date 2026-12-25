@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-427",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Utility change and QALY accrual in an Australian telehealth trial",
+  "work": "Bohingamu Mudiyanselage S et al. Cost-effectiveness of personalised telehealth intervention for chronic disease management. PLOS ONE. 2023;18(6):e0286533.",
+  "outcome": "methodological_sensitivity",
+  "claim": "A 0.09 utility contrast is interpreted as 0.09 QALYs although the methods describe linear accrual.",
+  "reported_result": "The study reports a utility advantage of 0.09 and an ICER of AUD 7,993 per QALY.",
+  "reconstruction": "Two-endpoint linear interpolation with the same survivor sample yields a conditional 0.0325 to 0.0575 QALYs.",
+  "scope": "Method-to-result comparison and rounded-input sensitivity for point estimates.",
+  "implications": "The conditional estimate remains above the zero-NMB threshold at AUD 50,000 per QALY. Exact probability is unresolved.",
+  "limitations": "Paired utility scores, mortality handling across samples and original bootstrap data are unavailable.",
+  "sources": [
+    {
+      "label": "Article, methods and Table 6",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286533"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

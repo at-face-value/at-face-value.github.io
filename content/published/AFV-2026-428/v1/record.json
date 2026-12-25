@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-428",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "When Congo Basin forest benefits clear the joint appraisal stress",
+  "work": "World Bank. Sustainable Congo Basin Forest Economies (P505923), Phase 1. Project Appraisal Document.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The no-carbon NPV and EIRR do not identify the sign of the joint stress result under the reported horizon.",
+  "reported_result": "The base no-carbon appraisal gives USD 773m at 9% and 24% EIRR. The text gives a positive simultaneous stress.",
+  "reconstruction": "A level-benefits schedule reproduces the reported base and positive stress; other schedules match the base and give both signs.",
+  "scope": "Conditional timing bounds for nonnegative post-project benefits, equal cost instalments and a specified discount origin.",
+  "implications": "The sign of the model's no-carbon stress cannot be inferred from the published base NPV and return.",
+  "limitations": "The workbook, exact stressed cost scope, annual cash flows and stress column are unavailable.",
+  "sources": [
+    {
+      "label": "Project appraisal, Table 5 and joint stress",
+      "url": "https://documents1.worldbank.org/curated/en/099030626151575112/pdf/BOSIB-b25aa12a-92b4-4a83-9ad4-e2073b20b84f.pdf#page=37"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

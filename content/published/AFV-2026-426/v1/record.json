@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-426",
+  "version": 1,
+  "release_date": "2026-12-25",
+  "title": "Direct benefits and additionality in Australia's polysilicon study",
+  "work": "Australian Silicon Study (AusSi). Australian Silicon (AusSi) Study Knowledge Sharing Report. May 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The page 35 chart and text assign opposite amounts to direct and indirect contribution.",
+  "reported_result": "The prose reports AUD 4.0bn direct and AUD 5.9bn indirect, with total AUD 9.9bn.",
+  "reconstruction": "The legend assigns AUD 4.0bn to indirect segments, leaving AUD 5.9bn direct. Swapping the legend entries reconciles the split.",
+  "scope": "Reporting discrepancy and a conditional contribution-to-support comparison.",
+  "implications": "The direct-only ratio moves from 2.11 to 3.11 under the alternative reading. Total contribution and the combined ratio agree.",
+  "limitations": "No underlying confidential model or evidence identifying incremental social benefits is public.",
+  "sources": [
+    {
+      "label": "Knowledge sharing report, page 35",
+      "url": "https://arena.gov.au/assets/2026/05/Australian-Silicon-Study-AusSi-Study-May2026.pdf#page=35"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

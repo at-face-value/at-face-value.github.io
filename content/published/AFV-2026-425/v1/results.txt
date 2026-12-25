@@ -1,0 +1,9 @@
+Published subtotal: catchment benefits 9.20, NPV 5.90, BCR 2.7879, component NPV 12.10
+All subrows: catchment benefits 10.50, NPV 7.20, BCR 3.1818, component NPV 13.40
+First two subrows: catchment benefits 4.30, NPV 1.00, BCR 1.3030, component NPV 7.20
+Implied last line: 4.90; monitored share: 13.7255%
+Tourism share 5%: annual component 2 USDm 14 (6% scenario), 29 (17% target)
+Tourism share 30%: annual component 2 USDm 11 (6% scenario), 26 (17% target)
+Tourism share 50%: annual component 2 USDm 8 (6% scenario), 23 (17% target)
+Tourism share 80%: annual component 2 USDm 5 (6% scenario), 20 (17% target)
+Tourism share 100%: annual component 2 USDm 3 (6% scenario), 17 (17% target)
