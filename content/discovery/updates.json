@@ -216,6 +216,22 @@
     "AFV-2026-317/v2": {
       "kind": "report_revision",
       "summary": "Edition 2 adds the hospital-bed benefit required to break even on two cost bases and explains what the available evidence establishes about causal attribution."
+    },
+    "AFV-2026-005/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 tests the all-recipient mortality comparison and shows how it changes the modelled productivity result at the 2% fatality assumption."
+    },
+    "AFV-2026-080/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 distinguishes a reimbursement change from a societal resource-cost change and reconstructs both net benefit comparisons."
+    },
+    "AFV-2026-081/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 checks the comparison with the QUARTZ trial in the supporting evidence for the modelled alternative."
+    },
+    "AFV-2026-343/v2": {
+      "kind": "report_revision",
+      "summary": "Edition 2 explains what the historical COVID-19 mortality benchmark implies and confirms that the illustrated valuation is excluded from continuing return ratios."
     }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "title": "Net benefit of IMRT in Greece and the supportive-care estimate attributed to QUARTZ",
+  "work": "Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life, Current Oncology (2026), DOI 10.3390/curroncol33040220, Tables 1–2, section 7.2 and Supplementary Table S1.",
+  "outcome": "method_discrepancy",
+  "claim": "The article classifies IMRT as unlikely to be cost-effective because the printed ICER exceeds the threshold. Supplementary Table S1 describes its 0.30 QALY estimate for supportive care in non-small cell lung cancer as lower than the approximately 0.38 QALY it attributes to QUARTZ.",
+  "reported_result": "The displayed IMRT comparison with its hypothetical no-radiotherapy comparator saves €826.73 and gives about 0.0060 fewer QALYs.",
+  "reconstruction": "At €30,000/QALY, the displayed pair gives positive incremental net monetary benefit of €646.73. Using the loss implied by the printed ICER gives approximately €643.73, still positive.",
+  "scope": "Six-month deterministic comparison of intensity-modulated radiotherapy (IMRT) with its hypothetical alternative in Greece, and a separate check of the source cited for one disease-specific proxy.",
+  "implications": "IMRT has higher net monetary benefit on the displayed inputs. The selected lung cancer proxy exceeds the cited trial mean. The effect of this source discrepancy on the mixed IMRT comparison is unknown.",
+  "limitations": "The trial enrolled a narrower population. Neither the matching of comparator costs and outcomes to the Greek cohort nor a ranking of radiotherapy techniques follows from this calculation. The reported probability of cost-effectiveness answers a separate question.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/curroncol33040220"
+    },
+    {
+      "url": "https://www.mdpi.com/article/10.3390/curroncol33040220/s1",
+      "label": "Supplementary Tables S1 and S2"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599/",
+      "label": "QUARTZ trial, Results and Figure 2C"
+    }
+  ],
+  "id": "AFV-2026-081",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The Greek study compares 152 IMRT patients with a hypothetical group receiving no radiotherapy. At €30,000 per QALY, this alternative would tie IMRT at a cost of €5,497.05 with outcomes fixed, or at 0.40956 QALY with costs fixed.",
+      "QUARTZ reports 41.7 quality-adjusted days for optimal supportive care alone, about 0.114 QALY. Its patients had non-small cell lung cancer with brain metastases unsuitable for surgery or stereotactic radiotherapy. The 0.30 QALY selected in Table S1 is higher than this trial mean.",
+      "Table S1 allows proxy estimates. Its €6,000 and 0.30 QALY for non-small cell lung cancer differ from the €2,300 and 0.110 QALY for lung cancer in Table 2. Separate adjustments for patient mix or follow-up could explain the difference. The study does not show how to derive the mixed IMRT comparator from those figures."
+    ],
+    "comparison": [
+      [
+        "Trial mean as cited in Table S1",
+        "About 0.38 QALY"
+      ],
+      [
+        "Trial mean from 41.7 quality-adjusted days",
+        "About 0.114 QALY"
+      ]
+    ]
+  }
+}

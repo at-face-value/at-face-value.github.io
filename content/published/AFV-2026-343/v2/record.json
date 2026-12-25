@@ -1,0 +1,46 @@
+{
+  "id": "AFV-2026-343",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Valuing and interpreting COVID-19 mortality in the MACV social return analysis",
+  "work": "Wilder Research. Social Return on Investment Analysis of Minnesota Assistance Council for Veterans, December 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Figure A10 values the intermediate 2020–2021 mortality difference at USD 5,391 per participant and USD 2.334m in aggregate.",
+  "reported_result": "The displayed inputs are 480 deaths per 100,000 participant-years, USD 11.5m valuation, 80 days and 433 participants.",
+  "reconstruction": "The formula gives USD 12,090 per participant and USD 5.235m. Using the nearby conservative counterfactual rate and a plausible unrounded duration reproduces the published rows.",
+  "scope": "Modeled pandemic lodging mortality valuation and the interpretation of the counterfactual claim.",
+  "implications": "The intermediate benefit subtotal differs by about USD 2.90m. It is excluded from continuing social return totals. The modeled alternative risk places a bound on what the scenario alone can establish about deaths prevented.",
+  "limitations": "The exact exposure, original spreadsheet and mortality risk among comparable veterans without lodging are unavailable. The scenario cannot establish how many deaths were actually prevented.",
+  "sources": [
+    {
+      "label": "Published appendix and Figure A10",
+      "url": "https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=48"
+    },
+    {
+      "label": "Published Figure 12 and interpretation",
+      "url": "https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=23"
+    },
+    {
+      "label": "Porter et al., original comparative mortality study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9856229/"
+    }
+  ],
+  "author_response": "No AFV outreach was made.",
+  "causal_attribution": {
+    "paragraphs": [
+      "Wilder Research says the lodging effort likely prevented deaths and explicitly excludes the mortality valuation from continuing social return totals. MACV reported no known COVID-19 deaths among participants during their stays. The alternative rate comes from historical Los Angeles County data, which do not establish mortality among comparable Minnesota veterans without the lodging package.",
+      "Applying 480 deaths per 100,000 participant-years to 433 people for 80 days gives 0.455 expected deaths without lodging. If this rate is treated as the marginal counterfactual rate, the chance of at least one death without lodging cannot exceed that mean. Preventing a death requires a death in the alternative, so this scenario alone puts the chance of any death prevented below 46% before taking the reported outcomes into account.",
+      "This is a bound within the stated scenario, not a probability for the observed participants conditional on their survival. Different underlying risks could give a different bound. Expected-value mortality pricing can still be substantial. The evidence does not establish how many deaths the programme prevented, and revising the illustrative subtotal leaves the reported continuing ratios unchanged."
+    ],
+    "comparison": [
+      [
+        "Intermediate modeled alternative over 80 days",
+        "0.455 expected deaths"
+      ],
+      [
+        "Chance of any death prevented under this model",
+        "Below 46%, before conditioning"
+      ]
+    ]
+  }
+}

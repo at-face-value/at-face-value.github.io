@@ -1,0 +1,38 @@
+{
+  "id": "AFV-2026-005",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Training costs and the mortality comparison in Ireland’s naloxone evaluation",
+  "work": "Evans et al. (2022), HSE evaluation of naloxone administration by addiction and homeless service providers in Ireland, 2018–2020.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The report combines training, supply and administration costs with modelled productivity benefits and reports €2.36 benefit per euro spent.",
+  "reported_result": "Table 4.2 prints total training costs of €112,605, and Table 4.5 carries that figure into aggregate cost €410,419, net benefit €558,131 and benefit-cost ratio 2.36.",
+  "reconstruction": "The four Table 4.2 training rows and three annual totals each sum to €122,200. The €9,595 difference is exactly the displayed materials and equipment row. With this row included and other published inputs held fixed, total cost is €420,014, net benefit €548,536 and ratio 2.31.",
+  "scope": "The cost-aggregation correction and a separate conditional check of the population basis for the 2018–2020 mortality-linked productivity benefit.",
+  "implications": "Including the materials cost lowers the return to 2.31 using reported benefits. An alternative interpretation of the fatality assumption makes the conditional 2% three-year productivity comparison fall below zero while the report's survivor calculation is positive.",
+  "limitations": "The fatality risk for comparable recorded overdoses without naloxone, causal deaths avoided and person-level productivity values are not identified. The comparison does not establish a lifetime or welfare result.",
+  "sources": [
+    {
+      "label": "HSE Drug Insights Report 2, Tables 4.2 and 4.5",
+      "url": "https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "Table 4.4 applies the assumed rates to the 560 observed survivors. The report also describes untreated fatality risk across recipients. On that reading, compare expected deaths across all 569 administrations without naloxone with the nine reported deaths after naloxone. A survivor-specific risk is a different assumption, and the cited evidence does not establish it for these events.",
+      "Holding the report’s within-period productivity valuation and corrected programme cost fixed, 2% gives 11.20 expected deaths avoided under the survivor calculation and 2.38 under the all-recipient comparison. The corresponding net productivity values are about +€70,391 and −€315,803. At 3.95% both calculations still clear costs.",
+      "These calculations require matched overdose events, follow-up and death ascertainment. The alternative interpretation changes the modelled comparison at 2%. It does not identify the actual effect of naloxone or an overall economic decision."
+    ],
+    "comparison": [
+      [
+        "2% survivor calculation",
+        "+€70,391 net productivity"
+      ],
+      [
+        "2% all-recipient calculation",
+        "−€315,803 net productivity"
+      ]
+    ]
+  }
+}

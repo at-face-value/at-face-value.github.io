@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-343}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-343/v2/}
+\begin{document}
+\AFVTitle{Valuing and interpreting COVID-19 mortality in the MACV social return analysis}
+\AFVAbstract{The MACV social return analysis reports US\$2.334 million for its intermediate mortality benefit. The displayed rate, valuation and exposure imply US\$5.235 million. Using the neighboring conservative counterfactual rate reproduces the published value to the displayed aggregate precision. The valuation is excluded from continuing return ratios. The intermediate benchmark implies 0.455 expected deaths without lodging, which limits what the scenario alone can establish about deaths prevented.}
+
+\AFVSection{Rebuilding the intermediate estimate}
+Figure~A10 sets an intermediate annual mortality difference of 480 per 100,000 and a value of a statistical life of US\$11.5 million. The same figure lists 433 veterans and an average 80-day stay. The stated conversion in the appendix gives \(480/100000 \times 11500000 \times 80/365.25=\) US\$12,090 per participant. Multiplying by 433 gives US\$5.235 million, compared with the two reported amounts of US\$5,391 and US\$2.334 million. Permitting nearest rounding of the rate, duration and valuation yields roughly US\$11,950--12,232 per participant \cite[pp.~42--43, Figure A10]{macv}.
+
+\AFVSection{Reconciling the reported result}
+Substituting the conservative column's 214 per 100,000 before its own adjustment yields US\$2.334 million at the published precision. At an inferred mean of 34,646 participant-days divided by 433, the same substitution also reproduces the intermediate per-participant amount. That duration rounds to 80 days and reproduces the conservative and high amounts per person and in aggregate as well. This supports a candidate cell-reference explanation. The report does not provide the underlying participant-day count or spreadsheet.
+
+The difference of approximately US\$2.90 million is confined to this modeled benefit stream.
+
+\newpage
+\AFVSection{Causal attribution}
+Wilder Research says the lodging effort likely prevented deaths and explicitly excludes the mortality benefit from continuing social return totals \cite[pp.~17--18, Figure 12, and pp.~41--43]{macv}. MACV reported no known COVID-19 deaths among participants during their stays. The alternative rate is drawn from historical Los Angeles County data \cite{porter}, which do not establish the risk for comparable Minnesota veterans without the lodging package.
+
+Applying 480 deaths per 100,000 participant-years to 433 people for 80 days gives an expected count of \(433\times80\times480/(365.25\times100000)=0.455\) deaths without lodging. Treating this benchmark as the marginal counterfactual rate, the probability of at least one death without lodging cannot exceed the mean count. Preventing at least one death requires at least one death in the alternative, so this scenario alone puts the probability of any death prevented below 46\% before conditioning on the reported outcomes. This argument requires no assumption of independent deaths.
+
+The bound applies to the stated model. It does not give a probability conditional on observed survival or rule out a higher underlying risk. A low probability of an event can coexist with substantial expected monetary benefit. The cited evidence does not establish deaths prevented. Revising the illustrative mortality subtotal leaves the reported continuing ratios unchanged.
+\begin{thebibliography}{1}
+\bibitem{macv} Wilder Research. \emph{Social Return on Investment Analysis of Minnesota Assistance Council for Veterans}. December 2025, pp.~42--43. \href{https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=48}{Published appendix and Figure A10}.
+\bibitem{porter} Porter NA et al. Race and ethnicity and sex variation in COVID-19 mortality risks among adults experiencing homelessness in Los Angeles County, California. \emph{JAMA Network Open}. 2022. \href{https://doi.org/10.1001/jamanetworkopen.2022.45263}{Original study}.
+\end{thebibliography}
+\end{document}

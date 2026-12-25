@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-081}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-081/v2/}
+\begin{document}
+\AFVTitle{Net benefit of IMRT in Greece and the supportive-care estimate attributed to QUARTZ}
+\AFVAbstract{In a Greek study, intensity-modulated radiotherapy (IMRT) saves 826.73 euros and loses 0.006 quality-adjusted life-year (QALY) against hypothetical care without radiotherapy. At 30,000 euros per QALY, the savings exceed the value of the loss by 646.73 euros. The supplement also describes a lung cancer estimate of 0.30 QALY as lower than the value reported by the QUARTZ trial. The trial reports 41.7 quality-adjusted days for supportive care alone, about 0.114 QALY. The selected estimate exceeds that mean. The impact of this discrepancy on the mixed IMRT cohort cannot be determined.}
+\AFVSection{Published pairwise result}
+Vardaki and colleagues compare costs and quality-adjusted life-years (QALYs) for several radiotherapy techniques with hypothetical no radiotherapy. The study evaluates six months without discounting and applies a willingness-to-pay threshold of 30,000 euros per QALY. Section~7.2 and the abstract cite a positive incremental cost-effectiveness ratio of 135,529.51 euros per QALY for intensity-modulated radiotherapy (IMRT) as evidence of limited cost-effectiveness. Section~7.2 also identifies IMRT as less costly and less effective than the hypothetical comparator. \cite{study}
+
+\AFVSection{Threshold calculation from Table 1}
+The expected monetary gain equals the savings minus the value of the QALYs forgone. The threshold comparison reverses when both increments are negative. A larger positive ratio means greater savings per QALY forgone. At 30,000 euros per QALY, the loss of 0.0060 QALY is valued at 180 euros, compared with savings of 826.73 euros. Thus the incremental net monetary benefit of IMRT versus no radiotherapy is positive 646.73 euros per patient. \cite{study}
+
+\begin{center}\small
+\begin{tabular}{p{0.28\linewidth}rrr}
+\toprule
+Table 1 measure & No radiotherapy & IMRT & Difference \\
+\midrule
+Cost (euros) & 6,143.78 & 5,317.05 & $-826.73$ \\
+QALYs & 0.388 & 0.3820 & $-0.0060$ \\
+Net monetary benefit (euros) & 5,496.22 & 6,142.95 & $+646.73$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Net monetary benefit values QALYs at 30,000 euros each.}
+\end{center}
+
+The rounded inputs imply savings of 137,788 euros per QALY forgone. The published ratio implies a loss of approximately 0.0061 QALY and a positive margin of 643.73 euros. Allowing for rounding of all four displayed inputs gives a margin of 630 to 663 euros. The 47.8\% probability of cost-effectiveness in Table~S2 answers a different question from this comparison of point estimates. \cite{study,supplement}
+
+\newpage
+\AFVSection{Causal attribution}
+The study compares 152 IMRT patients with a hypothetical alternative derived from published evidence. The authors acknowledge the limits of this indirect comparison. For a group receiving no radiotherapy to tie IMRT at the stated threshold, its cost would have to fall from 6,143.78 to 5,497.05 euros at the displayed QALYs, or its outcome would have to rise from 0.388 to about 0.40956 QALY at the displayed costs. Neither calculation identifies what the same patients would have experienced without radiotherapy. \cite{study}
+
+Table~S1 assigns 0.30 QALY to best supportive care in non-small cell lung cancer. It calls this lower than the approximately 0.38 QALY attributed to QUARTZ. The trial reports a mean of 41.7 quality-adjusted days for optimal supportive care alone. Dividing by 365.25 days per year gives 0.114 QALY. The selected 0.30 QALY therefore exceeds the cited arm mean. QUARTZ enrolled patients with brain metastases unsuitable for surgery or stereotactic radiotherapy. Its result cannot be transferred directly to the broader Greek cohort. \cite{supplement,trial}
+
+\AFVSection{Limits of the comparison}
+Table~S1 allows weighted and proxy estimates. Its 6,000 euros and 0.30 QALY for non-small cell lung cancer differ from the 2,300 euros and 0.110 QALY for lung cancer in Table~2. Differences in case mix or follow-up could justify separate estimates. They cannot explain the stated trial mean. The Greek study includes direct medical and some non-medical costs. The tables do not show how the lung cancer estimates combine with other conditions to produce the costs and outcomes of the IMRT comparator. \cite{study,supplement}
+
+The positive margin applies to the published IMRT comparison. Substituting the trial mean alone would leave costs and outcomes drawn from different populations. The data do not establish a revised margin or a ranking across techniques. A search through 26 December 2026 found no applicable published correction. \cite{study,versions}
+
+\begin{thebibliography}{4}
+\bibitem{study} Vardaki, E., Tolia, M., Michalakelis, C. and Vozikis, A. \emph{Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life: A Real-World Cost Utility Analysis in Greece}. Current Oncology 33, 220 (2026), abstract, sections~4 and 7.2, Tables~1 and 2. \href{https://doi.org/10.3390/curroncol33040220}{Publisher article}.
+\bibitem{supplement} Vardaki, E., et al. \emph{Supplementary Materials for Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life}. Tables~S1 and S2. \href{https://www.mdpi.com/article/10.3390/curroncol33040220/s1}{Publisher supplement}.
+\bibitem{versions} MDPI. \emph{Article Version Notes for Current Oncology 33, 220}. \href{https://www.mdpi.com/1718-7729/33/4/220/notes}{Publisher version history}.
+\bibitem{trial} Mulvenna, P., et al. \emph{Dexamethasone and supportive care with or without whole brain radiotherapy in treating patients with non-small cell lung cancer with brain metastases unsuitable for resection or stereotactic radiotherapy (QUARTZ): results from a phase 3, non-inferiority, randomised trial}. Lancet 388, 2004--2014 (2016), Results and Figure~2C. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599/}{Trial report}.
+\end{thebibliography}
+\end{document}
