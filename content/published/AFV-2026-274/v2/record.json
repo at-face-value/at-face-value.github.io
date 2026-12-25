@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-274",
+  "version": 2,
+  "title": "Extended dominance in a Canadian urinary infection model",
+  "work": "Cost-effectiveness and budget impact of the management of uncomplicated urinary tract infection by community pharmacists (DOI 10.1186/s12913-019-4303-y)",
+  "release_date": "2026-12-26",
+  "outcome": "method_discrepancy",
+  "claim": "Table 2 compares community pharmacist, family physician and emergency physician management of uncomplicated urinary tract infection. The analysis defines extended dominance by comparing a strategy's incremental ratio with the next most effective strategy .",
+  "reported_result": "The strategy described as extendedly dominated has the highest published mean effectiveness. The three displayed cost and effect pairs form an increasing-slope frontier at the reported precision. At the source's typical willingness to pay, the lower-cost strategy can still be preferred.",
+  "reconstruction": "Reading the table gives costs of CAD72.47, CAD141.53 and CAD368.16 with effectiveness of 0.75137, 0.75142 and 0.75146 quality-adjusted life months. Sequential slopes are approximately CAD1.38 million and CAD5.67 million. At the middle cost, a linear mix of the two endpoints produces about 0.751391 months, below the middle point. Ordinary application of an extended-dominance rule leaves the highest-effect endpoint on the frontier.",
+  "scope": "Sanyal C et al. Cost-effectiveness and budget impact of the management of uncomplicated urinary tract infection by community pharmacists. BMC Health Services Research. 2019;19:499.",
+  "implications": "The most effective option stays on the displayed deterministic frontier. The authors’ preferred option at their typical willingness to pay can still be justified.",
+  "limitations": "At ordinary display precision the endpoint remains most effective and the second slope remains steeper. An economic choice at finite willingness to pay can exclude an otherwise nondominated option. This note concerns the frontier label on the displayed reference-case means. It does not rerun model simulations or make a treatment recommendation.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s12913-019-4303-y",
+      "label": "Published source and checked locator"
+    }
+  ],
+  "author_response": "An author agreed that the emergency-physician strategy appears non-dominated on the published mean estimates; the original model calculation is unavailable for confirmation."
+}

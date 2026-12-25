@@ -1,0 +1,22 @@
+Zimbabwe, Table 5 total: USD 1,366,726,833
+  Seed houses/merchants: 7.670143%
+  Seed multipliers: 4.582086%
+  Farmers: 28.301990%
+  Traders: 20.086767%
+  Processors: 39.359014%
+  Farmers + traders 48.388757%; farmers + processors 67.661004%
+  Without seed actors: farmers + traders 55.145283%
+Burundi, Table 5 total: USD 3,207,760,555
+  Seed houses/merchants: 0.042284%
+  Seed multipliers: 0.067772%
+  Farmers: 77.272850%
+  Traders: 22.575117%
+  Processors: 0.041976%
+  Farmers + traders 99.847967%; farmers + processors 77.314826%
+  Without seed actors: farmers + traders 99.957978%
+Burundi Table 6, Female: USD 991,491,202; 40.000000%
+Burundi Table 6, Male: USD 1,487,236,802; 60.000000%
+Difference between displayed Burundi gender allocations: USD 495,745,600
+Zimbabwe total implied by Farmers amount and prose share 41%: USD 943,441,210
+Zimbabwe total implied by Traders amount and prose share 24%: USD 1,143,880,129
+Zimbabwe total implied by Processors amount and prose share 23%: USD 2,338,826,978

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-280",
+  "version": 2,
+  "title": "Comparator denominator in an English glucose-monitoring budget model",
+  "work": "Budget impact analysis of continuous glucose monitoring in individuals with type 2 diabetes on insulin treatment in England (DOI 10.1186/s13561-024-00505-7)",
+  "release_date": "2026-12-26",
+  "outcome": "accounting_discrepancy",
+  "claim": "Alsaif and colleagues, page 7, report 132,940 model visits without training. Appendix 2 Table 15 gives 181,737 basecase visits with continuous monitoring and 201,535 with self monitoring citeaudited.",
+  "reported_result": "The glucose-monitoring study reports a 34 percent visit reduction after omitting training. Its appendix identifies the starting value quoted for that reduction as the self-monitoring comparator.",
+  "reconstruction": "Within the continuous-monitoring arm, the difference is 181737-132940=48797 visits, or 26.85 percent. Relative to self monitoring it is 68,595 visits, or 34.04 percent. The two arms in the basecase differ by 19,798 as reported.",
+  "scope": "Alsaif et al. Health Economics Review, 2024. Publisher PDF and supplemental Appendix 2, Table 15.",
+  "implications": "Clarifies the apparent size of the simulation's no-training effect. No revision to the basecase cost or activity calculation follows.",
+  "limitations": "The arithmetic identifies the denominator used and recovers the basecase. Changes in modeled activity do not establish observed utilization or resolve separate questions about benefits or patient outcomes.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s13561-024-00505-7",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1186/s13561-024-00505-7.pdf",
+      "label": "Linked primary evidence 2"
+    }
+  ],
+  "author_response": "An author acknowledged that the comparator needs clearer explanation; the two reported visit comparisons use different denominators."
+}

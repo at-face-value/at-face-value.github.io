@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-007",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Option 3's undiscounted total appears as a 7% present value in an Australian impact analysis",
+  "work": "Australian Communications and Media Authority (2024), Triple Zero mobile phone access impact analysis.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 17 labels the Option 3 ten-year aggregate a present value at a 7% discount rate.",
+  "reported_result": "Table 17 gives Option 3 benefits A$91,711,811, costs A$128,355,179 and net −A$36,643,368 in its labelled present-value row.",
+  "reconstruction": "Those figures are the undiscounted sums of the displayed annual entries. Discounting the annual stream at 7%, with year 1 at t=0 as the report's convention implies, gives net −A$40,558,813, already reported in Table 18. The difference in net loss magnitude is A$3,915,445.",
+  "scope": "This is a Table 17 reporting and aggregation inconsistency. Table 18 already presents the discounted result. Whole-dollar annual rounding explains approximately A$1 differences in discounted components.",
+  "implications": "The Option 3 loss is materially understated in the labelled Table 17 row, but the adjacent sensitivity table gives the 7% result and no changed option ranking is established.",
+  "limitations": "A separate difference between Table 16 and Table 17 annual Option 3 benefit schedules remains unresolved and is not treated as a corrected model stream. No revised table has been independently verified.",
+  "sources": [
+    {
+      "label": "ACMA impact analysis, Tables 16–18",
+      "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/10/Impact%20Analysis_3.pdf"
+    }
+  ],
+  "author_response": "The responsible team confirmed the Table 17 error and AFV's calculation; a publisher correction has not been independently verified."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-037",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "title": "Discounting and the evidence for positive returns in the Bangladesh education appraisal",
+  "work": "Government of Bangladesh Ministry of Primary and Mass Education, NextGen Primary Education Program feasibility study, April 2025 cover, officially posted April 2026.",
+  "outcome": "method_discrepancy",
+  "claim": "The ministry-posted 25-year feasibility table applies a 6% discount rate, reporting benefit PV US$99,927,986, cost PV US$15,164,424, ENPV US$84,763,562 and BCR 6.59.",
+  "reported_result": "Annex 8 gives net benefits of US$84.76m at 6% and US$159.49m at 12% (SD 0.1). All 25 annual net PV entries equal the benefit PV despite positive PV costs.",
+  "reconstruction": "Discounting the same annual amounts at 5%, 6% and 12% gives net values of US$7.07m, US$5.21m and minus US$1.31m. At 6% the ratio is 1.344 and the annual stream implies an internal rate of return of 10.25%. Compounding benefits and discounting costs reproduces only the 6% row within rounding.",
+  "scope": "Table 11 and Annexes 7 and 8 of the posted feasibility study. The disclosure check assumes a zero opening balance, fixed dates, three years of net costs followed by net gains, and rounded cumulative balances. It withholds annual amounts.",
+  "implications": "Three selected balances guarantee positive net value at 6%. Nine guarantee both a positive sign at 6% and a negative sign at 12% for unchanged flows. These counts are minimal within this disclosure menu. No actual policy reversal is established.",
+  "limitations": "The workbook and sensitivity-specific annual flows are unavailable. The fixed-stream calculation cannot identify the original scenarios. Other timing or disclosure restrictions could change the minimum counts.",
+  "sources": [
+    {
+      "label": "Ministry of Primary and Mass Education feasibility study, Table 11 and Annexes 7–8",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf"
+    },
+    {
+      "label": "Ministry notice linking the study, 21 April 2026",
+      "url": "https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6"
+    }
+  ],
+  "author_response": "The responsible team acknowledged the possible discounting problem in the earlier appraisal and reported that a revised appraisal supersedes those inputs; the revised document has not been independently verified."
+}

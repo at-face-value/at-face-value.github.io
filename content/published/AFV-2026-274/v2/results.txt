@@ -1,0 +1,3 @@
+UTI sequential slope | 0 | 1.3812E+6
+UTI sequential slope | 1 | 5.66575E+6
+UTI convex interpolation at family care cost | 0.7513910199871487030335824681

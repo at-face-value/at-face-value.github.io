@@ -1,0 +1,42 @@
+{
+  "title": "QALY stress tests and second-eye reimbursement in a cataract-surgery evaluation",
+  "work": "Cost-Utility Analysis of Immediate Sequential and Delayed Sequential Bilateral Cataract Surgery in a Middle-Income Country, DOI 10.2147/OPTH.S599816, Table 4 and adjacent Results.",
+  "outcome": "method_discrepancy",
+  "claim": "The article's Results reject the immediate sequence as a cost-effective alternative beginning at the 5% QALY-loss scenario. The study also concludes that a 75% reduction in second-eye reimbursement makes immediate surgery no longer cost-effective.",
+  "reported_result": "Table 4 displays savings of THB3,335 with QALY losses of 0.0065, 0.018 and 0.0295 across the 5%, 10% and 15% scenarios.",
+  "reconstruction": "At the stated THB160,000/QALY threshold, incremental net monetary benefit is +THB2,295, +THB455 and −THB1,385 respectively.",
+  "scope": "Deterministic incremental comparison of immediate and delayed bilateral cataract surgery over three months. Includes effect stress tests and the societal interpretation of a payer-to-provider reimbursement change.",
+  "implications": "Immediate surgery has greater modelled net benefit at 5% and 10% QALY loss and lower net benefit at 15%. A reimbursement cut alone does not identify a change in societal resource cost or invalidate the base-case comparison under fixed resources and QALYs.",
+  "limitations": "The reported cohort comparison need not identify clinical effects of surgery timing. No uptake, resource-use or financial viability response to a reimbursement cut was estimated.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.2147/OPTH.S599816"
+    },
+    {
+      "label": "Full text, Table 4 and Supplement 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101813/"
+    }
+  ],
+  "id": "AFV-2026-080",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "author_response": "An author confirmed the 5% and 10% QALY-loss comparisons under the stated threshold and distinguished economic cost-effectiveness from clinical acceptability. The reimbursement comparison was not addressed in that response.",
+  "causal_attribution": {
+    "paragraphs": [
+      "Table 4 adds THB 5,250 to the incremental cost of immediate surgery in the 75% reimbursement cut, exactly 75% of the THB 7,000 per-eye fee in Supplement 1. At the study’s value of THB 160,000 per QALY the published inputs give a net monetary benefit of −THB 1,115.",
+      "If the change is solely a payment from payer to provider, the saving to one offsets the lost revenue to the other. At unchanged resources, base valuations and the reported 0.005 QALY difference, the societal margin stays at +THB 4,135. A change in payment can still matter to the provider’s finances and change which care is delivered. The study does not estimate those responses.",
+      "The prospective cohort compares observed patients receiving immediate and delayed surgery. The immediate group was younger, so the reported QALY contrast is held fixed as a model input and need not identify the clinical effect of timing."
+    ],
+    "comparison": [
+      [
+        "75% cut, published-input net benefit",
+        "−THB 1,115"
+      ],
+      [
+        "75% cut, payment transfer only",
+        "+THB 4,135"
+      ]
+    ]
+  }
+}

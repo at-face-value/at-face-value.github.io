@@ -3661,6 +3661,64 @@
         "work_key": "doi-10-2147-opth-s599816",
         "locator": "Table 4 and Supplement 1"
       }
+    ],
+    "AFV-2026-007/v2": [
+      {
+        "url": "https://oia.pmc.gov.au/sites/default/files/posts/2024/10/Impact%20Analysis_3.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "acma-triple-zero-impact-analysis"
+      }
+    ],
+    "AFV-2026-037/v3": [
+      {
+        "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mopme/2026/3/76ba57a0-9d41-468a-9171-25a17d16860d.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "bangladesh-npep-feasibility",
+        "locator": "Table 11 and Annexes 7–8"
+      },
+      {
+        "url": "https://mopme.gov.bd/pages/notices/feasibility-study-for-nextgen-primary-education-program-npep-f21zm0-69e740ef17e9bd2f1d2b44f6",
+        "label": "Source listing",
+        "role": "index",
+        "format": "html",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-080/v3": [
+      {
+        "url": "https://doi.org/10.2147/OPTH.S599816",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-2147-opth-s599816",
+        "locator": "Table 4, Results and Supplement 1"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101813/",
+        "label": "Archived full text and supplement",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-2147-opth-s599816",
+        "locator": "Table 4 and Supplement 1"
+      }
+    ],
+    "AFV-2026-133/v2": [
+      {
+        "url": "https://doi.org/10.1002/fes3.70056",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1002-fes3-70056"
+      }
     ]
   },
   "works": {

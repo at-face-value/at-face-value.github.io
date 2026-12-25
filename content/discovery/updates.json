@@ -248,6 +248,38 @@
     "AFV-2026-390/v2": {
       "kind": "report_revision",
       "summary": "Edition 2 checks the comparison behind health benefits and the treatment of utility payments in the San Pedro water expansion appraisal."
+    },
+    "AFV-2026-007/v2": {
+      "kind": "author_response",
+      "summary": "Table 17 discrepancy confirmed."
+    },
+    "AFV-2026-037/v3": {
+      "kind": "author_response",
+      "summary": "Earlier appraisal and revised appraisal distinguished."
+    },
+    "AFV-2026-080/v3": {
+      "kind": "author_response",
+      "summary": "QALY stress-test interpretation clarified."
+    },
+    "AFV-2026-133/v2": {
+      "kind": "author_response",
+      "summary": "Text and table allocation discrepancies confirmed."
+    },
+    "AFV-2026-268/v3": {
+      "kind": "author_response",
+      "summary": "Percentage reporting error clarified."
+    },
+    "AFV-2026-274/v2": {
+      "kind": "author_response",
+      "summary": "Displayed frontier interpretation clarified."
+    },
+    "AFV-2026-280/v2": {
+      "kind": "author_response",
+      "summary": "Visit-comparator ambiguity acknowledged."
+    },
+    "AFV-2026-283/v2": {
+      "kind": "author_response",
+      "summary": "Domain reporting discrepancy confirmed."
     }
   }
 }

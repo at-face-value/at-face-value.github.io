@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-280}{1}{20 December 2026}{https://at-face-value.github.io/records/AFV-2026-280/}
+\begin{document}
+\AFVTitle{Comparator denominator in an English glucose-monitoring budget model}
+\AFVAbstract{The glucose-monitoring study reports a 34 percent visit reduction after omitting training. Its appendix identifies the starting value quoted for that reduction as the self-monitoring comparator.}
+\AFVSection{Original claim and source}
+Alsaif and colleagues, page 7, report 132,940 model visits without training. Appendix 2 Table 15 gives 181,737 basecase visits with continuous monitoring and 201,535 with self monitoring cite{audited}.
+\AFVSection{Independent reconstruction}
+Within the continuous-monitoring arm, the difference is $181737-132940=48797$ visits, or 26.85 percent. Relative to self monitoring it is 68,595 visits, or 34.04 percent. The two arms in the basecase differ by 19,798 as reported.
+\AFVSection{Economic interpretation and limits}
+The arithmetic identifies the denominator used and recovers the basecase. Changes in modeled activity do not establish observed utilization or resolve separate questions about benefits or patient outcomes.
+\begin{thebibliography}{1}
+\bibitem{audited} Alsaif et al. Health Economics Review, 2024. Publisher PDF and supplemental Appendix 2, Table 15. \url{https://link.springer.com/content/pdf/10.1186/s13561-024-00505-7.pdf}
+\end{thebibliography}
+\end{document}

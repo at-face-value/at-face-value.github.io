@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-268",
+  "version": 3,
+  "title": "Simulation probabilities for anticoagulation management",
+  "work": "Cost‐Effectiveness Analysis of Patient Self‐Management of Warfarin Among Patients With Non‐Valvular Atrial Fibrillation (DOI 10.1002/phar.70154)",
+  "release_date": "2026-12-26",
+  "outcome": "numerical_discrepancy",
+  "claim": "The paragraph accompanying Figure S1B reports 1,000 simulations and describes the cost and QALY signs of the three percentages .",
+  "reported_result": "Three disjoint quadrants for anticoagulation management service versus usual care are described as containing 77.2, 6, and 22.2 percent of draws. Their total exceeds 100 percent.",
+  "reconstruction": "The displayed percentages sum to 105.4 percent. Assigning generous rounding of one half percentage point to the whole-number entry and 0.05 percentage points to each rounded decimal entry still leaves 104.8 percent.",
+  "scope": "Anticoagulation management economic evaluation. Figure S1B discussion.",
+  "implications": "The printed probabilistic partition is inconsistent. If the other two printed shares are held fixed, 0.6% restores a 100% total; the base-case calculation is unchanged.",
+  "limitations": "The 0.6% residual is conditional on the other displayed shares and is consistent with the author's clarification. AFV did not independently rerun the probabilistic model or verify a publisher correction. The technical note records the evidence available at its original issue.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1002/phar.70154",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13176797/",
+      "label": "Linked primary evidence 2"
+    }
+  ],
+  "author_response": "An author confirmed a typographical error in the 6% entry; the corrected share of 0.6% is also the residual required for the displayed percentages to sum to 100%."
+}

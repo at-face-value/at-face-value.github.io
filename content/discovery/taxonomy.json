@@ -3959,6 +3959,63 @@
         "deterministic",
         "scenario"
       ]
+    },
+    "AFV-2026-007/v2": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-037/v3": {
+      "topic": [
+        "education"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "time"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-080/v3": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-133/v2": {
+      "topic": [
+        "other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

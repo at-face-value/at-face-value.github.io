@@ -1,0 +1,21 @@
+{
+  "title": "Bean programme benefit shares differ between the text and tables",
+  "outcome": "source_discrepancy",
+  "claim": "The article describes how the benefit of bean programmes was distributed across value-chain actors and by gender.",
+  "reported_result": "The text gives 65% for Zimbabwe farmers and traders and 60% for Burundi women farmers.",
+  "reconstruction": "The published tables give 48.39% for the Zimbabwe grouping and 40% for Burundi women farmers.",
+  "scope": "Published values in the identified source, under the comparisons specified in the technical note.",
+  "implications": "The differences change the interpretation of who received reported programme benefits.",
+  "limitations": "The table shares are reproducible. The underlying allocation data were unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1002/fes3.70056"
+    }
+  ],
+  "work": "Economic Viability of Scaling Improved Bean Technologies in Burundi and Zimbabwe. 2025; Food and Energy Security14(1):e70056;17February. Section4.4 Table6 and immediately following paragraph; Table7 controls.",
+  "id": "AFV-2026-133",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "An author confirmed the text-to-table discrepancies in the Zimbabwe actor shares and the Burundi gender shares; a publisher correction has not been independently verified."
+}

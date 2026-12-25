@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-007}{1}{12 December 2026}{https://at-face-value.github.io/records/AFV-2026-007/}
+\begin{document}
+\AFVTitle{Option 3's undiscounted total appears as a 7\% present value in an Australian impact analysis}
+\AFVAbstract{An Australian Communications and Media Authority impact analysis labels Option 3's ten-year net benefit as a 7\% present value of \(-\text{A\$}36.64\) million. That figure is the undiscounted sum of the displayed annual cash flows. Applying the report's discount convention gives \(-\text{A\$}40.56\) million, as correctly reported in the following sensitivity table. This is a material presentation inconsistency, without a demonstrated change in option ranking.}
+
+\AFVSection{Original economic claim}
+The Authority's October 2024 analysis compares direct regulation (Option 2) and industry self- or co-regulation (Option 3) with the status quo over ten years, in 2024 Australian dollars \cite{acma}. The paragraph before Table 17 (printed pp.~35--36) says that present values use a 7\% discount rate. The bottom row is labelled ``Present value (7\%)''. For Option 3, it lists total benefits A\$91,711,811, costs A\$128,355,179, and net benefit \(-\)A\$36,643,368. The text then describes a loss of nearly A\$37 million. Option 2's discounted net benefit is A\$67,109,070.
+
+\AFVSection{Independent reconstruction}
+The ten annual Option 3 benefit and cost entries in Table 17 sum exactly to the stated bottom-row amounts. Hence the bottom row is an undiscounted aggregate for this option. With year 1 at \(t=0\), which reproduces the companion sensitivity table, the stated 7\% convention is
+\[
+ \operatorname{PV}(X)=\sum_{t=0}^{9}\frac{X_t}{1.07^t}.
+\]
+Using each displayed annual amount gives the following comparison. Differences of A\$1 between a discounted displayed-row sum and a report total are compatible with whole-dollar rounding of annual inputs.
+\newpage
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Option 3 measure & Benefit (A\$m) & Cost (A\$m) & Net (A\$m)\\
+\midrule
+Table 17 labelled PV, actually sum & 91.712 & 128.355 & \(-36.643\)\\
+PV at 7\%, displayed annual rows & 83.219 & 123.778 & \(-40.559\)\\
+Table 18, 7\% sensitivity & 83.219 & 123.778 & \(-40.559\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+At whole-dollar precision, the displayed-row calculation gives benefit A\$83,219,013.38 and cost A\$123,777,826.37; their difference is \(-\)A\$40,558,812.99. Table 18 (printed p.~37) gives A\$83,219,013, A\$123,777,827 and \(-\)A\$40,558,813. Thus the Table 17 loss is understated in magnitude by A\$3,915,445 relative to the report's own 7\% sensitivity result. Discounting Option 2's annual rows agrees with its reported 7\% totals to within A\$1, confirming the timing convention.
+
+\AFVSection{Interpretation and boundary}
+Calling Table 17 an undiscounted summary would reconcile its Option 3 arithmetic but conflict with its explicit label and the preceding explanation; Option 2 in the same row is discounted. The correctly discounted Option 3 result already appears in Table 18, so this check establishes an internal reporting conflict, not a new model result or a changed preferred option. Option 2 remains positive and Option 3 negative on the displayed figures.
+
+Table 16 and Table 17 distribute Option 3's benefits differently by year while having almost identical undiscounted totals. The available report section does not resolve which annual stream reflects the intended model. The present finding is confined to discounting the cash flows actually printed in Table 17; it does not settle that separate schedule question or quantify unreported benefits.
+
+\begin{thebibliography}{1}
+\bibitem{acma} Australian Communications and Media Authority. \emph{Requirements to Identify and Manage Mobile Phones Unable to Access the Triple Zero (000) Emergency Call Service: Impact Analysis}. October 2024. \url{https://oia.pmc.gov.au/sites/default/files/posts/2024/10/Impact%20Analysis_3.pdf}.
+\end{thebibliography}
+\end{document}
