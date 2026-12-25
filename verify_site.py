@@ -19,12 +19,15 @@ class Page(HTMLParser):
         self.icons=[]
         self.canonicals=[]
         self.cards={}
+        self.report_families=Counter()
         self.h1=0
         self.main=0
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
+        if tag=="article" and "data-report-family" in a:
+            self.report_families[a["data-report-family"]]+=1
         if tag=="article" and "data-case-version" in a:
             key=a["data-case-version"]
             assert key not in self.cards,(key,"duplicate catalogue card")
@@ -67,6 +70,8 @@ def audit_reports(root,pages):
     reports,by_version=scholarly.collect_reports(records)
     expected=set()
     catalogue=pages[root/"technical-reports/index.html"]
+    assert catalogue.report_families==Counter({cid:1 for cid in reports}), "Expected one card per report family"
+    assert not catalogue.ids["superseded-editions"]
     for cid,family in reports.items():
         current=family["current"]
         assert "../"+current["path"]+"index.html" in catalogue.links, (cid,"not discoverable from catalogue")
@@ -86,7 +91,10 @@ def audit_reports(root,pages):
             assert page.canonicals[0] in page.text_by_id["report-citation"],(p,"citation edition URL")
             assert page.text_by_id["report-bibtex"]==scholarly.bibtex(report,config),(p,"BibTeX")
             if report != current:
-                assert "../"+report["path"]+"index.html" in catalogue.links,(p,"superseded edition discoverability")
+                assert "../"+report["path"]+"index.html" not in catalogue.links,(p,"historical edition in catalogue")
+                current_page=pages[root/current["path"]/"index.html"]
+                assert f'../v{report["case_version"]}/index.html' in current_page.links,(p,"superseded edition discoverability")
+                assert current_page.ids["report-editions"]==1,(p,"edition disclosure")
                 assert f'../v{current["case_version"]}/index.html' in page.links,(p,"current edition link")
             assert report["pdf_name"] in page.links and "../index.html" in page.links,(p,"report access")
             assert scholarly.digest(p.parent/report["pdf_name"])==report["sha256"],(p,"released PDF bytes")

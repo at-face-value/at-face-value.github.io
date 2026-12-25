@@ -317,7 +317,7 @@ def report_body(report, family, current, config):
             'The note records a scoped check, not certification of an entire evaluation. '
             f'<a href="../v{report["case_version"]}.html">Case record accompanying this report</a> · '
             f'<a href="../v{report["case_version"]}.html#materials">Verification materials</a>.</p></section>'+
-            ('<section class="record-section"><h2>Other report editions</h2><ul>'+history+'</ul></section>' if history else ""))
+            ('<details class="report-bibtex" id="report-editions"><summary>Other report editions</summary><ul>'+history+'</ul></details>' if history else ""))
 
 
 
@@ -456,25 +456,16 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
         browse.write_data(downloads,base,data,versions_by_key,timeline)
         shutil.copy2(ROOT/"discovery.schema.json",downloads/"discovery.schema.json")
     note_rows=[]
-    superseded_rows=[]
     for r in notes:
         cid=esc(r["id"])
         report=reports[r["id"]]["current"]
         path="../"+report["path"]
-        note_rows.append(f'<article class="note-entry"><div class="eyebrow">{cid} · Report v{esc(report["printed_version"])} · {esc(report["publication_date"])}</div>'
+        note_rows.append(f'<article class="note-entry" data-report-family="{cid}"><div class="eyebrow">{cid} · Report v{esc(report["printed_version"])} · {esc(report["publication_date"])}</div>'
                          f'<h2><a href="{esc(path)}index.html">{esc(report["title"])}</a></h2><p class="work">{esc(report["author"])}</p>'
                          f'<p><a href="{esc(path+report["pdf_name"])}">Full-text PDF</a> <span class="file-name">· <a href="../records/{cid}/index.html">Current verification record</a></span></p></article>')
-        for earlier in reports[r["id"]]["editions"]:
-            if earlier != report:
-                superseded_rows.append(f'<li><a href="../{esc(earlier["path"])}index.html">{esc(earlier["title"])}</a>'
-                                       f' <span class="small">· {cid} · Version {esc(earlier["printed_version"])}'
-                                       f' · {esc(earlier["publication_date"])} · Superseded</span></li>')
-    history_link='<p><a href="#superseded-editions">Superseded report editions</a></p>' if superseded_rows else ""
-    history_section=('<section><h2 id="superseded-editions">Superseded report editions</h2><ul>'
-                     +''.join(superseded_rows)+'</ul></section>') if superseded_rows else ""
     catalogue=('<h1>Technical reports</h1><p class="lead">Citable research reports and reproducible economic checks.</p>'
                f'<p class="small muted">{len(notes)} current report families. Each report has its own landing page, complete abstract, bibliographic metadata, references and full-text PDF. Open the verification record for the latest scientific status.</p>'
-               +history_link+(''.join(note_rows) or '<p>No technical notes have been released.</p>')+history_section)
+               +(''.join(note_rows) or '<p>No technical notes have been released.</p>'))
     write("technical-reports/index.html","Technical reports",catalogue,"../",
           active="notes",canonical_path="technical-reports/",page_class="index-page")
     # Preserve the old public URL as a navigable compatibility catalogue.
