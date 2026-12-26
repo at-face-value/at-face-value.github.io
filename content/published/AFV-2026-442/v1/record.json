@@ -1,0 +1,40 @@
+{
+  "title": "Five-year infection totals and retention assumptions in Uganda's HIV prevention budget model",
+  "work": "An Enhanced Retention Strategy to Prevent the Vertical Transmission of HIV in Uganda: A Budget Impact Analysis, published version DOI 10.1007/s41669-025-00587-x, Tables 2–3 and §3.1.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The model compares routine prevention of vertical HIV transmission with an enhanced retention package and reports five-year infant infection totals.",
+  "reported_result": "Table 3 reports 13,565 modeled infections and 84,939 expected infections in the enhanced strategy, with assumed annual attrition of 8% under enhancement versus 37% under routine care.",
+  "reconstruction": "The five enhanced-strategy rows sum to 11,194 modeled and 70,313 expected infections. Routine care sums to 18,054 modeled infections. The source for 37% observed 103 of 279 participants lost to follow-up under a different, local follow-up window.",
+  "scope": "The five annual outcome rows and evidentiary basis of the modeled support-package comparison.",
+  "implications": "The displayed annual enhanced and routine rows differ by 6,860 modeled infections. This is a direct row comparison. The difference of 6,933 reported elsewhere subtracts the two averted subsets against their different expected totals.",
+  "limitations": "The source workbook is unavailable. Effects on the main budget total and actual package benefits cannot be reconstructed from the displayed differences.",
+  "id": "AFV-2026-442",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published budget impact analysis, Tables 2–3",
+      "url": "https://doi.org/10.1007/s41669-025-00587-x"
+    },
+    {
+      "label": "Ntungamo follow-up study",
+      "url": "https://doi.org/10.1155/2018/7540587"
+    },
+    {
+      "label": "DolPHIN-2 randomized comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35905752/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The budget model compares enhanced retention support with continuation of routine prevention of vertical transmission, not one HIV medication against another.",
+      "The DolPHIN-2 trial randomized antiretroviral regimens. Its follow-up rate cannot identify the incremental support-package effect. The rural Ntungamo source had staggered enrolment and supplies no national annual loss rate, so the modeled 37% versus 8% contrast remains an assumption.",
+      "The displayed rows identify a difference in modeled outcomes under those inputs. An effect on actual infant infections and budget commitments requires evidence on comparative retention and programme resource use."
+    ]
+  }
+}

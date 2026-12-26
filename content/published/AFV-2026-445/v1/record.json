@@ -1,0 +1,40 @@
+{
+  "title": "The monetary benchmark for avoided school absence in an Italian air-filtration trial",
+  "work": "Resources for the Future Working Paper 25-17, §5.1 and footnote 18. Federici et al., PLOS ONE 2018, DOI 10.1371/journal.pone.0202787.",
+  "outcome": "source_discrepancy",
+  "claim": "The economic calculation compares the cost per avoided school absence day with a monetary value of €102 per day attributed to influenza sources.",
+  "reported_result": "Based on ten years of costs and the attendance effect, the working paper reports approximately €10.61 per avoided day and a favorable benefit-cost ratio.",
+  "reconstruction": "The displayed costs and attendance assumption reproduce €10.61 per avoided day. The cited influenza cost studies estimate healthcare costs per episode, rather than the broad value of one avoided school day from any cause.",
+  "scope": "The unit and resource perimeter of the benchmark applied to the randomized attendance estimate.",
+  "implications": "Dividing €102 by €10.61 gives about 9.62. The citations do not supply the per-day valuation needed for that comparison. A day would have to be worth around €10.61 to break even under the cost model's assumptions.",
+  "limitations": "The school-day value and durability of the attendance effect have not been established over ten years.",
+  "id": "AFV-2026-445",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Air filtration study, §5.1 and footnote 18",
+      "url": "https://media.rff.org/documents/WP_25-17.pdf"
+    },
+    {
+      "label": "Cited direct healthcare cost study",
+      "url": "https://doi.org/10.1371/journal.pone.0202787"
+    },
+    {
+      "label": "Cited Italian influenza study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21414357/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The classroom trial compares adding a portable air purifier with prevailing practice and measures recorded absences, regardless of cause.",
+      "Randomization supports the attendance contrast within the trial. The recorded absence outcome does not identify influenza episodes, parental work loss or childcare costs. The ten-year valuation relies on continued attendance gains and equipment performance at comparable operating costs.",
+      "The observed attendance finding still stands. An applicable per-day value and evidence on persistence are needed to use it for a benefit-cost decision."
+    ]
+  }
+}

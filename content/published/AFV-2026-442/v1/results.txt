@@ -1,0 +1,4 @@
+Enhanced modeled infections 11,194; total printed 13,565
+Enhanced expected infections 70,313; total printed 84,939
+Routine modeled infections 18,054; direct annual row difference 6,860
+Local follow-up source proportion: 36.92%

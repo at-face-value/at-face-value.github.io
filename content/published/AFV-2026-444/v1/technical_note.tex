@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-444}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-444/}
+\begin{document}
+\AFVTitle{Effort and yield at the modeled maximum for Namibia's hake fishery}
+\AFVAbstract{The estimated overall biological maximum is reported at 53,534 fishing hours and 132,832 tonnes of catch. The printed coefficients imply an unconstrained modeled maximum of 78,231 tonnes at 33,672 hours. Ordinary rounding cannot reconcile the two sets of figures. The displayed coefficients and the reported maximum do not describe a single curve with the stated functional form. A corrected biological or economic fishing target requires the original calibration.}
+
+\AFVSection{Published comparison and reconstruction}
+The same section describes an overall yield curve with a linear term of 4.6467 and a quadratic reduction term of 0.000069. The printed coefficients imply an unconstrained modeled maximum of 78,231 tonnes at 33,672 hours. Ordinary rounding cannot reconcile the two sets of figures. \cite{base}
+
+For yield a times effort minus b times effort squared, the positive interior maximum is at a divided by twice b. At the reported effort and maximum yield the same functional form instead requires approximately 4.96253 for a and 0.00004635 for b. The corresponding changes exceed the rounding intervals of the coefficients.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The model compares projected catch and costs under different levels of fishing effort. It fits biological outcomes over 2000--2024 and uses separate economic data over 2018--2023.
+
+\textbf{Causal problem.} Past catch and modeled yield reflect stock dynamics, gear, changing practices and catchability. The economic model also includes prices, effort costs and ancillary receipts. Neither the printed equation nor its reconstruction isolates a causal effect of a management intervention.
+
+\textbf{Implication.} The mismatch makes the published curve insufficient for selecting a revised target. A different calibration may reconcile the table before any biological or economic decision is changed.
+
+\begin{thebibliography}{3}
+\bibitem{base} Nalukaku et al., Frontiers in Marine Science 12 (2025), DOI 10.3389/fmars.2025.1688036, §§2.2--2.3 and 3.3.1, Table 1. \href{https://doi.org/10.3389/fmars.2025.1688036}{Published article, Table 1 and §§2--3}
+\end{thebibliography}
+\end{document}

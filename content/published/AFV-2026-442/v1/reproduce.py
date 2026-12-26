@@ -1,0 +1,7 @@
+enhanced = sum((2095, 2157, 2254, 2318, 2370))
+expected = sum((13511, 13782, 14057, 14338, 14625))
+routine = sum((3502, 3560, 3600, 3661, 3731))
+print(f'Enhanced modeled infections {enhanced:,}; total printed 13,565')
+print(f'Enhanced expected infections {expected:,}; total printed 84,939')
+print(f'Routine modeled infections {routine:,}; direct annual row difference {routine-enhanced:,}')
+print(f'Local follow-up source proportion: {103/279:.2%}')

@@ -1,0 +1,4 @@
+Deposited female and pooled point estimates 2,969.38, 2,969.38
+Deposited limits 706.99, 5,231.76
+Single cutoffs differ by USD 78,984.19
+Double cutoffs differ by USD 157,968.38
