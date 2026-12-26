@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-343}{3}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-343/v3/}
+\begin{document}
+\AFVTitle{Valuing and interpreting COVID-19 mortality in the MACV social return analysis}
+\AFVAbstract{A Minnesota evaluation says emergency lodging likely prevented deaths from COVID-19. Its intermediate scenario implies 0.455 expected deaths without lodging. Before taking observed outcomes into account, that puts the chance of preventing any death below 46\%. The displayed inputs also give US\$5.235 million in expected benefits compared with the reported US\$2.334 million. The authors excluded this amount from continuing social return totals, so those returns are unaffected.}
+
+\AFVSection{Rebuilding the intermediate estimate}
+Figure~A10 sets an intermediate annual mortality difference of 480 per 100,000 and a value of a statistical life of US\$11.5 million. The same figure lists 433 veterans and an average 80-day stay. The stated conversion in the appendix gives \(480/100000 \times 11500000 \times 80/365.25=\) US\$12,090 per participant. Multiplying by 433 gives US\$5.235 million, compared with the two reported amounts of US\$5,391 and US\$2.334 million. Permitting nearest rounding of the rate, duration and valuation yields roughly US\$11,950--12,232 per participant \cite[pp.~42--43, Figure A10]{macv}.
+
+\AFVSection{Reconciling the reported result}
+Substituting the conservative column's 214 per 100,000 before its own adjustment yields US\$2.334 million at the published precision. At an inferred mean of 34,646 participant-days divided by 433, the same substitution also reproduces the intermediate per-participant amount. That duration rounds to 80 days and reproduces the conservative and high amounts per person and in aggregate as well. This supports a candidate cell-reference explanation. The report does not provide the underlying participant-day count or spreadsheet.
+
+The difference of approximately US\$2.90 million is confined to this modeled benefit stream.
+
+\newpage
+\AFVSection{Causal attribution}
+The programme reported no known COVID-19 deaths during the veterans' stays. Would anyone have died without the lodging? The evaluation uses a historical rate from Los Angeles County. We do not know whether Minnesota veterans would have faced that risk. \cite[pp.~17--18, Figure 12 and pp.~41--43]{macv} \cite{porter}
+
+Even if we accept the intermediate rate, it gives 0.455 expected deaths without lodging across 433 people over 80 days. To prevent a death, at least one person would have had to die without the programme. The chance of that happening cannot exceed the expected number of deaths. The calculation is \(433\times80\times480/(365.25\times100000)=0.455\). It does not require independent outcomes.
+
+So before taking the observed outcomes into account, this scenario puts the chance of preventing any death below 46\%. The scenario alone cannot support the claim that saving a life was more likely than not. It does not tell us the probability after learning that no deaths were reported. A different underlying risk could change the result. Even a small chance of avoiding a death can have substantial expected value. The authors excluded this valuation from the continuing return ratios.
+
+\begin{thebibliography}{1}
+\bibitem{macv} Wilder Research. \emph{Social Return on Investment Analysis of Minnesota Assistance Council for Veterans}. December 2025, pp.~42--43. \href{https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=48}{Published appendix and Figure A10}.
+\bibitem{porter} Porter NA et al. Race and ethnicity and sex variation in COVID-19 mortality risks among adults experiencing homelessness in Los Angeles County, California. \emph{JAMA Network Open}. 2022. \href{https://doi.org/10.1001/jamanetworkopen.2022.45263}{Original study}.
+\end{thebibliography}
+\end{document}

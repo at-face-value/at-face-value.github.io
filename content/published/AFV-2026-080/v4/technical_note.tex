@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-080}{3}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-080/v4/}
+\begin{document}
+\AFVTitle{QALY stress tests and second-eye reimbursement in a cataract-surgery evaluation}
+\AFVAbstract{In a Thai study of cataract surgery, the savings from operating on both eyes immediately outweigh the modelled health loss in the 5\% and 10\% scenarios but fall short at 15\%. In a separate scenario the study treats a cut to the second-eye fee as a cost to society. If only the payment changes, the payer saves what the provider loses. Immediate surgery then retains a net advantage of THB 4,135 instead of falling behind by THB 1,115. How providers would respond remains unknown.}
+
+\AFVSection{Published decision and comparison}
+Nguyen and colleagues compare immediate sequential bilateral cataract surgery (ISBCS) with delayed sequential bilateral cataract surgery (DSBCS) over three months from a societal perspective. They apply a willingness-to-pay threshold of 160,000 Thai baht (THB) per quality-adjusted life-year (QALY). Their base case reports 3,335 THB in savings and 0.005 additional QALY for immediate surgery. In the results text on p.~4, the authors describe a 5\% reduction in ISBCS QALYs as enough to make the procedure less effective and exclude it as an alternative. Table~4 provides the inputs for that stress test and for reductions of 10\% and 15\%. \cite{study}
+
+\AFVSection{Incremental net monetary benefit}
+At a value of \(\lambda\) per QALY, incremental net monetary benefit is \(\lambda\Delta Q-\Delta C\), with changes calculated as immediate minus delayed surgery. If an option saves money and loses QALYs, the ratio of two negative increments gives the saving per QALY forgone. The option has positive incremental net monetary benefit when that saving exceeds the threshold. Using the published costs and QALYs gives the following results at 160,000 THB per QALY. \cite{study}
+
+\begin{center}\small
+\begin{tabular}{p{0.35\linewidth}rrr}
+\toprule
+ISBCS scenario & Cost change (THB) & QALY change & Net benefit (THB) \\
+\midrule
+Base case & $-3,335$ & $+0.0050$ & $+4,135$ \\
+QALYs reduced by 5\% & $-3,335$ & $-0.0065$ & $+2,295$ \\
+QALYs reduced by 10\% & $-3,335$ & $-0.0180$ & $+455$ \\
+QALYs reduced by 15\% & $-3,335$ & $-0.0295$ & $-1,385$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\AFVSection{When the economic preference changes}
+The base case favors immediate surgery on both costs and effects. With lower modeled effectiveness in Table~4, the saving of 3,335 THB covers a loss of up to 0.02084 QALY at the stated threshold, corresponding to an approximately 11.24\% reduction from the published 0.230 QALY in the immediate group, with delayed surgery held at 0.225. At the 5\% and 10\% reductions immediate surgery still has the higher monetary net benefit. At the 15\% reduction delayed surgery has the higher monetary net benefit. Requiring a minimum clinical outcome independently of costs could produce a different decision. The paper gives no separate numerical requirement for interpreting these stress tests. \cite{study}
+
+\AFVSection{Causal attribution}
+The study counts a 75\% fee cut as an extra THB 5,250 cost of immediate surgery. The provider loses that revenue, but the payer saves exactly the same amount. If patients receive the same care with the same resources, what has become more expensive for society? Table~4 adds exactly the lost share of the THB~7,000 fee. Supplement~1 uses reimbursement to approximate cost. Reducing that proxy directly would lower the cost. \cite[Methods, Table 4 and Supplement 1]{study}
+
+The published figures put immediate surgery THB 1,115 behind delayed surgery. If only the payment changes, immediate surgery stays THB 4,135 ahead. Both calculations use the study's extra 0.005 QALY for immediate surgery and THB 160,000 per QALY. The table shows net monetary benefit for immediate surgery relative to delayed surgery, with resource use and valuations fixed in the final column.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Second-eye reimbursement cut & Published inputs & Payment-only\\
+\midrule
+25\% & THB +2,385 & THB +4,135\\
+50\% & THB +635 & THB +4,135\\
+75\% & THB $-1,115$ & THB +4,135\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A lower fee could lead providers to change staffing or offer fewer operations. The study does not measure those responses. It also compares different groups of patients. Those who had immediate surgery were younger, so timing alone may not explain the observed health difference.
+
+\begin{thebibliography}{1}
+\bibitem{study} Nguyen, C. N., Somkijrungroj, T., Pongsachareonnont, P. F. and Tulvatana, W. \emph{Cost-Utility Analysis of Immediate Sequential and Delayed Sequential Bilateral Cataract Surgery in a Middle-Income Country}. Clinical Ophthalmology 20, 599816 (2026), pp.~3--6 and Tables~3 and 4. \href{https://doi.org/10.2147/OPTH.S599816}{Publisher article}.
+\end{thebibliography}
+\end{document}

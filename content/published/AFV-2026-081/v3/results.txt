@@ -1,0 +1,23 @@
+2D       dC -2773.00 EUR   dQ -0.2126   ICER    +13043.27 EUR/QALY   INMB -3605.00 EUR
+3D-CRT   dC -1059.12 EUR   dQ +0.0120   ICER    -88260.00 EUR/QALY   INMB +1419.12 EUR
+IMRT     dC  -826.73 EUR   dQ -0.0060   ICER   +137788.33 EUR/QALY   INMB +646.73 EUR
+VMAT     dC +1287.64 EUR   dQ +0.0436   ICER    +29533.03 EUR/QALY   INMB +20.36 EUR
+Pooled   dC  -284.14 EUR   dQ +0.0088   ICER    -32288.64 EUR/QALY   INMB +548.14 EUR
+IMRT display-only value of QALY at parity: EUR 137,788.33
+IMRT QALY loss implied by the published ICER: 0.006100000
+IMRT INMB using the published ICER implied loss: EUR +643.73
+IMRT QALY loss allowed at the article's threshold: 0.0275577
+IMRT INMB range from display rounding: EUR +630.22 to +663.24
+Illustrative raw-mean comparison among RT cohorts; comparability is not assumed by the study.
+2D       raw NMB at article threshold EUR +1395.00
+3D-CRT   raw NMB at article threshold EUR +10324.12
+IMRT     raw NMB at article threshold EUR +6142.95
+VMAT     raw NMB at article threshold EUR +5783.77
+2D to IMRT raw incremental ratio: EUR 10,428.90; IMRT to 3D-CRT: EUR 346.31; 2D to 3D-CRT: EUR 6,722.84
+QUARTZ optimal supportive care alone: 41.7 quality-adjusted days = 0.11417 QALY
+S1 NSCLC: 0.30 QALY is below the attributed 0.38 but above the trial mean.
+S1 NSCLC proxy: EUR 6,000 and 0.30 QALY. Table 2 lung proxy: EUR 2,300 and 0.110 QALY.
+No replacement of Table 1 IMRT costs or QALYs with a disease-specific proxy.
+IMRT and comparator net monetary benefits: EUR 6,142.95 and EUR 5,496.22
+Comparator cost at parity with 0.388 QALY: EUR 5,497.05
+Comparator QALYs at parity with EUR 6,143.78: 0.40956

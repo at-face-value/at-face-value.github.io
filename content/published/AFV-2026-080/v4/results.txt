@@ -1,0 +1,9 @@
+Base: INMB THB +4,135.00
+5% QALY decrease: INMB THB +2,295.00
+10% QALY decrease: INMB THB +455.00
+15% QALY decrease: INMB THB -1,385.00
+25% reimbursement cut: payment difference THB 1,750.00; published incremental cost THB -1,585.00; published-input INMB THB +2,385.00; transfer-only INMB THB +4,135.00
+50% reimbursement cut: payment difference THB 3,500.00; published incremental cost THB +165.00; published-input INMB THB +635.00; transfer-only INMB THB +4,135.00
+75% reimbursement cut: payment difference THB 5,250.00; published incremental cost THB +1,915.00; published-input INMB THB -1,115.00; transfer-only INMB THB +4,135.00
+Transfer-only comparison holds published base resource quantities, shadow values and point QALYs fixed.
+No estimation of clinical effects, provider viability, resource responses or longer-term adoption.

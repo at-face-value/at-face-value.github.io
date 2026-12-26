@@ -1,0 +1,28 @@
+{
+  "title": "ICU training costs, patient capacity and the claim of financial recovery",
+  "outcome": "source_discrepancy",
+  "claim": "The authors say intensive care training pays for itself within a month even in their least favourable scenario.",
+  "reported_result": "The study values 3,310 potential admissions a month at €5,500 each. Its abstract reports €1,720 per qualifying trainee.",
+  "reconstruction": "The model gives €18,205,000 in a month against an investment of €20,055,235. Recovering that amount takes about 33 days, as Table 4 shows. Dividing the investment by 12,086 qualifying trainees gives €1,659.38 each.",
+  "scope": "The time needed to cover training costs, the value assigned to greater capacity and the cost per qualifying trainee.",
+  "implications": "Even using the study’s value per stay, the first month falls €1,850,235 short. The hospital’s actual cash return remains unknown.",
+  "limitations": "The study does not establish extra admissions, patient outcomes or cash receipts. Its separate probability analysis answers a different question.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s00134-025-08033-6"
+    }
+  ],
+  "work": "Return on investment of rapid ICU workforce upskilling, Intensive Care Medicine 51, 1453–1461 (2025), DOI 10.1007/s00134-025-08033-6. Methods, Tables 1–4, Discussion and Conclusion.",
+  "id": "AFV-2026-211",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The study estimates how many patients trained nurses could care for. How many of those patients would otherwise have gone without intensive care? Some might have received care under other staffing arrangements. And the €5,500 average cost of a stay tells us what treatment costs, not what the hospital earns or what patients gain.",
+      "Even if all 3,310 admissions were additional, each would need to generate €6,058.98 in net value to cover the investment in 30 days. If fewer admissions were additional, each would have to contribute more.",
+      "The investment includes €15,534,685 for trainees’ time. To establish financial payback we would need the actual cash paid out and received."
+    ]
+  }
+}

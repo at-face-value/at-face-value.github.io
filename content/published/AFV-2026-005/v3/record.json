@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-005",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "title": "Training costs and the mortality comparison in Ireland’s naloxone evaluation",
+  "work": "Evans et al. (2022), HSE evaluation of naloxone administration by addiction and homeless service providers in Ireland, 2018–2020.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Ireland’s naloxone evaluation reports €2.36 in productivity benefits for every euro spent. The estimate depends on how many deaths the programme prevented.",
+  "reported_result": "The report uses €112,605 for training and €410,419 for the whole programme. It reports net benefits of €558,131.",
+  "reconstruction": "Both the training items and the annual totals add to €122,200. The difference of €9,595 matches the materials and equipment row. Including it raises programme costs to €420,014 and reduces net benefits to €548,536 at the reported productivity value.",
+  "scope": "Training costs and the way the report estimates deaths avoided and productivity gains in 2018–2020.",
+  "implications": "Including materials reduces the return to €2.31 per euro. At an assumed 2% risk of death without naloxone, the choice of whose risk to count changes whether productivity gains cover costs.",
+  "limitations": "The records cannot establish how many of the same people would have died without naloxone. This calculation covers three years of productivity and leaves wider health benefits open.",
+  "sources": [
+    {
+      "label": "HSE Drug Insights Report 2, Tables 4.2 and 4.5",
+      "url": "https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The report estimates lives saved by applying an assumed risk of death without naloxone to the 560 recorded survivors. But does that risk describe the survivors alone or all 569 recorded administrations, including the nine reported deaths? The answer changes the calculation.",
+      "At 2%, the report’s approach gives 11.20 expected deaths avoided. If 2% describes all recorded events, we would expect 11.38 deaths without naloxone. Subtracting the nine reported deaths leaves 2.38 expected deaths avoided.",
+      "With corrected costs and the report’s productivity values, the first calculation gives a three-year net gain of €70,391. The second gives a loss of €315,803. At 3.95%, both calculations cover costs.",
+      "A risk specific to survivors could support the first calculation if treatment caused none of the nine deaths. The cited sources do not establish that risk. Comparing all events requires comparable overdoses, follow-up and recording of deaths. Neither calculation tells us the actual number of lives saved."
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\usepackage{textcomp}
+\newcommand{\euro}{\ifmmode\text{\texteuro}\else\texteuro\fi}
+\AFVMeta{AFV-2026-005}{3}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-005/v3/}
+\begin{document}
+\AFVTitle{Training costs and the mortality comparison in Ireland’s naloxone evaluation}
+\AFVAbstract{Ireland's naloxone evaluation reports 2.36 euros in productivity benefits per euro spent. Including training materials reduces that figure to 2.31. At a 2\% assumed risk of death without treatment, applying the risk to survivors alone gives a three-year net gain of 70,391 euros. Applying it to all recorded events and accounting for nine deaths gives a loss of 315,803 euros. The available evidence does not establish how many lives the programme saved.}
+
+\AFVSection{Reported calculation}
+Evans and colleagues' HSE report evaluates naloxone administration by addiction and homeless service providers during 2018--2020 \cite{evans}. The economic numerator is \(\euro968{,}550\) in modelled productivity associated with lives assumed saved over those three years. It is separate from the report's lifetime productivity projection. Table 4.2 (printed p.~21) lists training costs; Table 4.5 (p.~24) combines training, naloxone supply and distribution, and administration costs. The foreword (p.~2) and discussion present a \(\euro2.36\) return per euro spent.
+
+The published grand total for training is \(\euro112{,}605\). With \(\euro281{,}822\) for supply and distribution and \(\euro15{,}992\) for administration, aggregate cost is \(\euro410{,}419\). Hence the reported figures reproduce:
+\[
+ \frac{968{,}550}{410{,}419}=2.359905\simeq 2.36,
+ \qquad 968{,}550-410{,}419=\euro558{,}131.
+\]
+
+\AFVSection{Reconciliation of the training table}
+Four training components are printed in Table 4.2. Their sum, and the independent sum of its annual totals, are both \(\euro122{,}200\).
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Training component, 2018--2020 & Amount (\euro)\\
+\midrule
+Instructor costs & 15,570\\
+Training materials and equipment & 9,595\\
+Lost productivity of trainees & 90,041\\
+Travel and subsistence & 6,994\\
+\midrule
+Sum of components & 122,200\\
+Printed total & 112,605\\
+\bottomrule
+\end{tabular}
+\end{center}
+The annual totals \(29{,}001+50{,}478+42{,}721=122{,}200\) include the materials cost. The \(\euro9{,}595\) gap exactly matches that row. Table 4.5 carries the lower grand total forward while retaining the annual amounts.
+
+\AFVSection{Same-input economic consequence}
+Including the cost already present in the component and annual rows changes aggregate cost to \(\euro420{,}014\). With the published three-year benefit held fixed:
+\[
+ \frac{968{,}550}{420{,}014}=2.305995\simeq 2.31,
+ \qquad 968{,}550-420{,}014=\euro548{,}536.
+\]
+This is a cost-aggregation correction under the report's displayed inputs. Excluding training materials deliberately would require excluding them from both the component list and annual totals; the report gives no such convention. A separate \(\euro3\) inconsistency in Table 4.5's 2020 net row is immaterial to the aggregate correction.
+
+The cost correction retains the published three-year benefit. Its mortality assumption is a separate question.
+
+\AFVSection{Causal attribution}
+The report estimates lives saved by applying an assumed risk of death without naloxone to the 560 recorded survivors. But does that risk describe the survivors alone or all 569 recorded administrations, including the nine reported deaths? The answer changes the calculation.
+
+At 2\%, the report's approach gives 11.20 expected deaths avoided. If 2\% describes all recorded events, we would expect 11.38 deaths without naloxone. Subtracting the nine reported deaths leaves 2.38 expected deaths avoided. For a risk \(p\) across all events the calculation is \(569p-9\). Table~4.4 uses \(560p\), while Section~4.5 describes risk among recipients. A literal fatal-to-nonfatal ratio in the footnote would be an odds, not a probability.
+
+The table uses corrected costs of \euro420,014 and the implied annual productivity value of about \euro43,786 per expected death avoided. At 2\%, the result changes from a gain to a loss. At 3.95\%, both calculations cover costs. \cite[Sections 2.3.2 and 4.4--4.5, Tables 3.2 and 4.4--4.5]{evans}
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Assumed percentage & Survivor basis & All recipients\\
+\midrule
+2\%, expected deaths avoided & 11.20 & 2.38\\
+2\%, productivity less cost & \euro+70,391 & \euro$-315,803$\\
+3.95\%, expected deaths avoided & 22.12 & 13.48\\
+3.95\%, productivity less cost & \euro+548,536 & \euro+170,026\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A risk specific to survivors could support the first calculation if treatment caused none of the nine deaths. The cited sources do not establish that risk. Comparing all events requires comparable overdoses, follow-up and recording of deaths. Neither calculation tells us the actual number of lives saved. Productivity may vary between people. These three-year figures cannot establish clinical effects or lifetime returns.
+
+\begin{thebibliography}{1}
+\bibitem{evans} Evans D, Bingham T, Hamza S, Keenan E. \emph{Naloxone Administration by Addiction \& Homeless Service Providers in Ireland: 2018--2020}. HSE Drug Insights Report 2. National Social Inclusion Office; 2022. \url{https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf}.
+\end{thebibliography}
+\end{document}

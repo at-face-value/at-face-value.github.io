@@ -1,0 +1,14 @@
+Relative within-arm KCCQ change: 23.84%
+Relative EQ-5D global-rating difference from abstract arm levels: 18.76%
+Relative EQ-5D global-rating change, six months paired: 28.78%
+Relative EQ-5D global-rating change, available follow-ups paired: 19.50%
+Report assumption per patient: NZD 4,431.20
+Report assumption at 10,880 patients: NZD 48,211,456.00
+Financial savings / funding: 1.07709
+All reported benefits / funding: 1.58584
+Remaining benefits / funding, omitting QoL line only: 1.10747
+Visits extrapolated: 4869.45; value at 4869 visits: NZD 35,227,215
+Omitting QoL: surplus NZD 10,828,000, parity share 69.1%
+Direct savings: surplus NZD 7,767,000, parity share 77.8%
+Omitting both lines: 0.76010
+Omitting admission component alone: 1.23847

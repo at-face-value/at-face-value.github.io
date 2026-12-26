@@ -1,0 +1,21 @@
+Table 2 cost per patient (CLP): 435500
+Table 3 cost per patient as printed (CLP): 243158
+Table 3 cost per patient from annual cost (CLP): 243157.895
+Per-patient gap, using printed Table 3 value (CLP): 192342
+Annual saving on 380-patient basis (CLP): 109060000
+Table 3 annual cost and net (CLP): 92400000 16660000
+Table 4 displayed discounted values sum (CLP): 38382700
+Flat-flow NPV on Table 3 basis (CLP): 38380958.58
+Conditional full-bundle annual cost and net (CLP): 165490000 -56430000
+Conditional full-bundle flat-flow NPV (CLP): -238687646.40
+Annuity factor, 5 year-end flows: 3.790786769
+Table 3: required saving CLP 260,355.79 per patient, 90.72% of CLP 287,000
+  Other offset CLP 2,000 per patient: CLP 86,118.60/day at 3 days or 2.7195 days at CLP 95,000/day
+  Other offset CLP 0 per patient: CLP 86,785.26/day at 3 days or 2.7406 days at CLP 95,000/day
+Full Table 2: required saving CLP 452,697.89 per patient, 157.73% of CLP 287,000
+  Other offset CLP 2,000 per patient: CLP 150,232.63/day at 3 days or 4.7442 days at CLP 95,000/day
+  Other offset CLP 0 per patient: CLP 150,899.30/day at 3 days or 4.7652 days at CLP 95,000/day
+Table 5: 2 days, annual net CLP -20,200,000 without the extra CLP 2,000 per patient
+Table 5: 3 days, annual net CLP 15,900,000 without the extra CLP 2,000 per patient
+Table 5: 5 days, annual net CLP 88,100,000 without the extra CLP 2,000 per patient
+These are break-even conditions. Neither the causal reduction in days nor the budget released was measured here.

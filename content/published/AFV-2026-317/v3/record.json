@@ -1,0 +1,41 @@
+{
+  "version": 3,
+  "release_date": "2026-12-26",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-317",
+  "title": "Two social return checks for the Bonymaen House reablement evaluation",
+  "work": "Spencer LH, Lynch M, Llewellyn M, Wallace C. Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report. Welsh Government, GSR 112/2026.",
+  "claim": "The evaluation credits Bonymaen House with £1.4 million in hospital bed savings. It also gives two different figures for the return on the same fund contribution in its upper scenario.",
+  "reported_result": "The text reports £1.44 per pound of funding in the upper scenario. Table 3.5 reports £3.07. In the base case, Table 3.3 lists three deductions alongside the £1.4 million bed benefit.",
+  "reconstruction": "The upper scenario adds up to £3.07 per pound. If the £1.4 million is the starting value and the three deductions apply as they do in the other scenarios, the bed benefit falls to £338,800.",
+  "scope": "The return on the Regional Integration Fund contribution and whether total benefits cover the full cost of running the service.",
+  "implications": "Under that calculation, benefits cover £0.47 of each pound spent delivering the service, down from £1.15. They still cover the fund contribution, which pays only part of the cost.",
+  "limitations": "The original calculation would show whether the deductions already apply and how many residents the valuation covers. We do not know how many hospital days the service actually prevented.",
+  "sources": [
+    {
+      "label": "Welsh Government GSR 112/2026, executive summary and assumed bed-day valuation",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=6"
+    },
+    {
+      "label": "Welsh Government report, section 2.5.1, fund contribution and full cost",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=14"
+    },
+    {
+      "label": "Welsh Government report, Table 3.3, base case",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=21"
+    },
+    {
+      "label": "Welsh Government report, Tables 3.4 and 3.5, sensitivity cases",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=26"
+    }
+  ],
+  "causal_attribution": {
+    "paragraphs": [
+      "The evaluation assumes that each Bonymaen House resident spent 28 fewer days in hospital, worth £500 a day. How long would those residents have stayed in hospital under another discharge or step-down service? The available accounts do not establish that difference. A bed that becomes available to another patient may also leave NHS spending unchanged.",
+      "The whole service cost £1,556,400 in 2024/25. Holding other benefits at £390,566.18, hospital bed savings must reach £1,165,833.82 to cover that cost. That is 83.3% of the reported £1.4 million.",
+      "If we apply the three deductions in Table 3.3 to £1.4 million, only £338,800 remains. Even counting that entire amount, benefits fall short of full costs. The 24.2% left after the deductions tells us how the calculation works. It does not tell us what share of hospital days the service prevented. If the original figure already includes the deductions or an exemption applies, we should not deduct them again.",
+      "On this calculation, total benefits fall from £1,790,566.18 to £729,366.18. The ratio of benefits to full costs falls from 1.15 to 0.47. Against the £639,000 fund contribution alone, the required bed saving is £248,433.82 and the ratio falls from 2.80 to 1.14. The service still covers that contribution on paper. What would happen to care and other funding if the fund withdrew remains unknown."
+    ]
+  }
+}

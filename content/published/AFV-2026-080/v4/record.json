@@ -1,0 +1,32 @@
+{
+  "title": "QALY stress tests and second-eye reimbursement in a cataract-surgery evaluation",
+  "work": "Cost-Utility Analysis of Immediate Sequential and Delayed Sequential Bilateral Cataract Surgery in a Middle-Income Country, DOI 10.2147/OPTH.S599816, Table 4 and adjacent Results.",
+  "outcome": "method_discrepancy",
+  "claim": "The authors conclude that immediate cataract surgery on both eyes stops being cost-effective at a 5% loss of health benefit. They reach the same conclusion in a separate scenario with a 75% cut in the second-eye fee.",
+  "reported_result": "Immediate surgery saves THB 3,335 in the health-loss scenarios. Table 4 gives losses of 0.0065, 0.018 and 0.0295 quality-adjusted life years (QALYs) at 5%, 10% and 15%.",
+  "reconstruction": "Valuing each QALY at THB 160,000, the savings exceed the value of the health loss by THB 2,295 at 5% and THB 455 at 10%. At 15%, the loss outweighs the savings by THB 1,385.",
+  "scope": "Immediate versus delayed surgery over three months and how a change in the fee affects costs to society.",
+  "implications": "The model favours immediate surgery in the first two health-loss scenarios. A lower fee alone does not make surgery use more resources.",
+  "limitations": "We do not know how providers would respond to a lower fee or how much of the observed health difference was due to timing.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.2147/OPTH.S599816"
+    },
+    {
+      "label": "Full text, Table 4 and Supplement 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101813/"
+    }
+  ],
+  "id": "AFV-2026-080",
+  "version": 4,
+  "release_date": "2026-12-26",
+  "author_response": "An author confirmed the 5% and 10% QALY-loss comparisons under the stated threshold and distinguished economic cost-effectiveness from clinical acceptability. The reimbursement comparison was not addressed in that response.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The study counts a 75% fee cut as an extra THB 5,250 cost of immediate surgery. The provider loses that revenue, but the payer saves exactly the same amount. If patients receive the same care with the same resources, what has become more expensive for society?",
+      "The published figures put immediate surgery THB 1,115 behind delayed surgery. If only the payment changes, immediate surgery stays THB 4,135 ahead. Both calculations use the study’s extra 0.005 QALY for immediate surgery and THB 160,000 per QALY.",
+      "A lower fee could lead providers to change staffing or offer fewer operations. The study does not measure those responses. It also compares different groups of patients. Those who had immediate surgery were younger, so timing alone may not explain the observed health difference."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "AFV-2026-343",
+  "version": 3,
+  "release_date": "2026-12-26",
+  "title": "Valuing and interpreting COVID-19 mortality in the MACV social return analysis",
+  "work": "Wilder Research. Social Return on Investment Analysis of Minnesota Assistance Council for Veterans, December 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation says emergency lodging likely prevented COVID-19 deaths among Minnesota veterans. Its intermediate scenario values that benefit at US$2.334 million.",
+  "reported_result": "Figure A10 reports US$5,391 per person for 433 people over 80 days. It lists a rate of 480 deaths per 100,000 people per year and a value of US$11.5 million per death avoided.",
+  "reconstruction": "Those inputs give about US$12,090 per person, or US$5.235 million. Using the nearby lower rate of 214 and a slightly different unrounded duration can reproduce the published figures.",
+  "scope": "The value assigned to deaths avoided and whether the scenario supports the word “likely”.",
+  "implications": "The intermediate estimate differs by about US$2.90 million. The authors excluded this benefit from their continuing social return totals, so those ratios stay the same.",
+  "limitations": "We lack the original spreadsheet, exact time at risk and a reliable estimate of mortality among similar veterans without lodging.",
+  "sources": [
+    {
+      "label": "Published appendix and Figure A10",
+      "url": "https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=48"
+    },
+    {
+      "label": "Published Figure 12 and interpretation",
+      "url": "https://www.mac-v.org/wp-content/uploads/2026/01/MACV_SROI_12-25.pdf#page=23"
+    },
+    {
+      "label": "Porter et al., original comparative mortality study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9856229/"
+    }
+  ],
+  "author_response": "No AFV outreach was made.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The programme reported no known COVID-19 deaths during the veterans’ stays. Would anyone have died without the lodging? The evaluation uses a historical rate from Los Angeles County. We do not know whether Minnesota veterans would have faced that risk.",
+      "Even if we accept the intermediate rate, it gives 0.455 expected deaths without lodging across 433 people over 80 days. To prevent a death, at least one person would have had to die without the programme. The chance of that happening cannot exceed the expected number of deaths.",
+      "So before taking the observed outcomes into account, this scenario puts the chance of preventing any death below 46%. The scenario alone cannot support the claim that saving a life was more likely than not. It does not tell us the probability after learning that no deaths were reported. A different underlying risk could change the result."
+    ]
+  }
+}

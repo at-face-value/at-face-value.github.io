@@ -4016,6 +4016,135 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-107/v3": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input",
+        "model",
+        "scope",
+        "incremental"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
+    },
+    "AFV-2026-211/v3": {
+      "topic": [
+        "health-other",
+        "education"
+      ],
+      "evaluation": [
+        "roi",
+        "cea"
+      ],
+      "mechanism": [
+        "report",
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-343/v3": {
+      "topic": [
+        "social",
+        "infection"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "calculation",
+        "uncertainty"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-390/v3": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "scope",
+        "incremental"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
+    },
+    "AFV-2026-005/v3": {
+      "topic": [
+        "mental"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "scope"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
+    },
+    "AFV-2026-080/v4": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "scope"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-081/v3": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental",
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-050/v4": {
+      "topic": [
+        "oncology"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "scope"
+      ],
+      "context": [
+        "deterministic",
+        "scenario"
+      ]
     }
   }
 }

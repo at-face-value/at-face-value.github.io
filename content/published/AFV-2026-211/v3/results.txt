@@ -1,0 +1,12 @@
+Societal training cost EUR 20,055,235 including trainee time EUR 15,534,685
+Per trainee EUR 1,146.41, per qualifying trainee EUR 1,659.38
+At EUR 1,720 each, implied qualifying count 11,660.02
+Worst: 3,310 x EUR 5,500 = EUR 18,205,000 monthly modelled value
+  One-month ROI -9.2257%, payback 33.0490 days on a 30-day month
+  Modelled first month shortfall EUR 1,850,235
+  Required net benefit per modelled admission in 30 days: EUR 6,058.98
+  Required fraction at EUR 5,500 net per additional admission: 110.16%
+Base: 9,281 x EUR 12,500 = EUR 116,012,500 monthly modelled value
+  One-month ROI 478.4649%, payback 5.1861 days on a 30-day month
+Capacity only: fraction additional x net value per additional case x volume must cover societal investment.
+The published cost proxy does not establish the additional volume, net value or cash recovery.

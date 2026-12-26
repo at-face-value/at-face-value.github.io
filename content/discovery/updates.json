@@ -280,6 +280,42 @@
     "AFV-2026-283/v2": {
       "kind": "author_response",
       "summary": "Domain reporting discrepancy confirmed."
+    },
+    "AFV-2026-107/v3": {
+      "kind": "report_revision",
+      "summary": "How much of the estimated hospital saving is needed to cover hospice funding?"
+    },
+    "AFV-2026-211/v3": {
+      "kind": "report_revision",
+      "summary": "How many extra admissions would training make possible, and what would they be worth?"
+    },
+    "AFV-2026-317/v3": {
+      "kind": "report_revision",
+      "summary": "Why covering the fund contribution and covering the full cost give different answers."
+    },
+    "AFV-2026-343/v3": {
+      "kind": "report_revision",
+      "summary": "What the mortality benchmark can tell us about the chance that lodging saved a life."
+    },
+    "AFV-2026-390/v3": {
+      "kind": "report_revision",
+      "summary": "How much illness would new water connections prevent compared with tanker deliveries?"
+    },
+    "AFV-2026-005/v3": {
+      "kind": "report_revision",
+      "summary": "Why the assumed mortality risk gives different results for survivors and all recipients."
+    },
+    "AFV-2026-080/v4": {
+      "kind": "report_revision",
+      "summary": "Why a lower surgical fee can change provider revenue without changing the cost to society."
+    },
+    "AFV-2026-081/v3": {
+      "kind": "report_revision",
+      "summary": "What the cited lung cancer trial can tell us about care without radiotherapy."
+    },
+    "AFV-2026-050/v4": {
+      "kind": "report_revision",
+      "summary": "How much spending must fall when patients leave hospital earlier?"
     }
   }
 }
