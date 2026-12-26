@@ -1,0 +1,6 @@
+Audited EUR per contract: 1032.64
+Annual fiscal break-even earnings in EUR: 140.25
+Stamp less administration: EUR -45, conditional total EUR 18455
+Stamp less administration: EUR 5, conditional total EUR 23505
+Stamp less administration: EUR 75, conditional total EUR 29575
+Original optimistic arithmetic: EUR 29920

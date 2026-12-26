@@ -1,0 +1,40 @@
+{
+  "title": "Fiscal assumptions in the French integration and naturalisation scenarios",
+  "work": "Batut and Govind, Les incohérences économiques du durcissement des politiques migratoires, Fondation Jean-Jaurès 2026, Tables 1–2.",
+  "outcome": "method_discrepancy",
+  "claim": "The report models net public receipts from the integration contract and from naturalisation using projected earnings and administrative charges.",
+  "reported_result": "The integration scenarios assume annual earnings gains of EUR800 to EUR1,500. The report acknowledges that the cited study does not find significant income or employment effects. The optimistic naturalisation table uses EUR420 in net administrative receipts.",
+  "reconstruction": "The stated integration cost, fiscal take and discounting imply annual earnings of about EUR140 for fiscal break-even over 20 years. For naturalisation, restricting government receipts to the EUR255 stamp per application gives EUR75 net administration in the optimistic scenario, holding public cost at EUR180.",
+  "scope": "Projected incremental government balances under the two alternatives and the evidence for their modeled operands.",
+  "implications": "Keeping the tax and benefit assumptions fixed gives EUR29,575 under the stamp-only version, compared with EUR29,920 from the optimistic table inputs. The table has a malformed number for that total. The scenarios do not establish actual receipts.",
+  "limitations": "Costs and earnings for the currently eligible participants under either policy alternative are unmeasured. Private applicant expenses do not accrue to government.",
+  "id": "AFV-2026-461",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer analysis, Tables 1–2",
+      "url": "https://www.jean-jaures.org/publication/les-incoherences-economiques-du-durcissement-des-politiques-migratoires/"
+    },
+    {
+      "label": "Older language-training evidence, Table 6",
+      "url": "https://docs.iza.org/dp11331.pdf#page=36"
+    },
+    {
+      "label": "Cour des comptes audit, Table 9",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-02/20250211-Missions-financement-controle-Etat-associations-dans-politique-dimmigration-et-d-integration.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The integration analysis considers the present contract versus no contract for otherwise eligible people. Its cited older study compares additional language instruction around the old CAI rule threshold. Naturalisation is compared with continued prior residency.",
+      "The older threshold study estimates changes in specific employment outcomes near the threshold. Those coefficients do not identify a sustained earnings gain from the present contract. The naturalisation inputs draw on distinct transitions in France and Spain, and therefore do not identify the current fiscal effect.",
+      "Break-even earnings and the administrative receipt bounds are checks of the stated comparisons. Identifying net policy value requires longer-term incremental earnings, taxes and real costs for the affected groups."
+    ]
+  }
+}

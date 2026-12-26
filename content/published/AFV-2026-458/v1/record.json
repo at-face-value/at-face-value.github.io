@@ -1,0 +1,32 @@
+{
+  "title": "Gross turnover and social value in the Finnish golf study",
+  "work": "Kettinen et al., The social significance of golf in Finland in the year 2021 based on SROI analysis, Frontiers in Sports and Active Living, published 2026, Tables 5–7 and Discussion.",
+  "outcome": "method_discrepancy",
+  "claim": "The study reports a base modeled social-return ratio of 1.9 and a supplementary ratio of 2.4 after applying a gross-output multiplier to golf spending.",
+  "reported_result": "The study combines a value for enjoyment, modeled savings and receipts, and spending. The authors explicitly qualify the multiplied result as a supplementary gross-output scenario.",
+  "reconstruction": "EUR332 million plus EUR80.9 million plus 1.7 times EUR220 million gives EUR786.9 million. Dividing by EUR332 million gives 2.37, which rounds to 2.4. The multiplier counts output, and the payments in that category do not measure the net value of resources.",
+  "scope": "Published 2021 national accounting inputs and the modeled social-return ratio.",
+  "implications": "Both reported ratios reproduce. Expenditure and tax flows require a separate account from net social benefits. The study does not establish a net return for expanding golf.",
+  "limitations": "Participant activity and spending in the relevant alternative are unmeasured.",
+  "id": "AFV-2026-458",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Tables 5–7 and Discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341685/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares golf participants' reported activity with age- and sex-based inactivity figures for the general population. It uses 2021 annual spending and valuation proxies to construct the numerator.",
+      "About 8% of members surveyed responded. The study reports higher engagement among respondents and other year-round activity for nearly 90%. The activity comparison does not identify what additional activity golf caused or what would have replaced golf spending and time.",
+      "The gross-output calculation and the published ratio can be checked directly. A benefit-cost comparison needs incremental costs and benefits against a specified alternative."
+    ]
+  }
+}
