@@ -1,0 +1,32 @@
+{
+  "title": "Citywide scaling in the Turin traffic-camera study",
+  "work": "Sabatino and Caramma, Information technology and road safety, Regional Science and Urban Economics 115 (2025), 104154, Introduction, Conclusion and Tables 2 and 6.",
+  "outcome": "method_discrepancy",
+  "claim": "The study derives an implication of about 11% fewer crashes across Turin from its traffic-camera comparison.",
+  "reported_result": "The preferred model gives a 29.6% decrease at treated traffic lights. All signalized intersections historically account for about 36% of the city's crashes.",
+  "reconstruction": "Multiplying 29.6% by 36% gives 10.656%. This uses the citywide exposure share for all signalized intersections while the evaluated installations covered 11 of 747.",
+  "scope": "The local comparison, the citywide implication under uniform proportional effects and the cost-benefit calculation for installed sites.",
+  "implications": "The broad projection requires similar proportional impacts at unevaluated sites and no offsetting changes. The study's own treated-site calculation gives EUR278,272 in projected avoided crash costs against EUR692,813 in investment and monitoring.",
+  "limitations": "The selected sites and traffic risk differ from the complete network. The calculation does not measure citywide costs or the causal effect of replacing police patrols.",
+  "id": "AFV-2026-493",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Tables 2 and 6 and Conclusion",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0166046225000717"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The staggered evaluation compares the installed cameras at selected riskier signalized junctions with comparison intersections over time.",
+      "The evidence is local to the prototype network and its traffic conditions. The historical share of crashes for all traffic lights does not establish a common effect across other sites or a network-wide counterfactual outcome.",
+      "The implied citywide calculation can be checked while retaining the local estimate and cost basis. It does not determine a citywide expansion or enforcement decision."
+    ]
+  }
+}

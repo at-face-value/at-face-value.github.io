@@ -1,0 +1,32 @@
+{
+  "title": "Financial and economic costs in Indonesia's HPV pilot costing",
+  "work": "medRxiv version 1, 29 June 2026, DOI 10.64898/2026.06.24.26356497, Table 6 and Discussion. Preliminary preprint.",
+  "outcome": "source_discrepancy",
+  "claim": "The Discussion pairs approximately US$640,000 of economic costs with US$28.92 per vaccinated girl.",
+  "reported_result": "Table 6 gives US$644,215.23 economic costs at US$38.56 per girl. The financial calculation gives US$483,138.35 and US$28.92.",
+  "reconstruction": "Both table pairs imply roughly 16,707 vaccinated girls. The Discussion mixes a total and a unit amount from different costing perspectives.",
+  "scope": "Provider financial and economic costs for the same estimated vaccinated population in preprint version 1.",
+  "implications": "The table’s financial share of the stated US$27.5 million budget remains about 1.76%. The scope mismatch does not yield a new national budget estimate.",
+  "limitations": "The pilot costing cannot determine comparative access or the budget consequences of wider rollout without matching resources and reach.",
+  "id": "AFV-2026-490",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Current medRxiv v1, Table 6 and Discussion",
+      "url": "https://doi.org/10.64898/2026.06.24.26356497"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The descriptive evaluation costs delivery at pilot sites and projects to provincial implementation under stated reach assumptions.",
+      "Measured provider inputs and modeled population coverage do not compare causal access or outcomes under a different delivery option. The financial and economic valuations represent different resource boundaries.",
+      "The costing perspectives can be reconciled within the study. Neither applies automatically to incremental national resources or a different adoption decision."
+    ]
+  }
+}

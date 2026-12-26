@@ -1,0 +1,3 @@
+Active INR per 0.1 descriptive SD: 2476.09
+Inclusive INR per 0.1 descriptive SD: 3671.72
+Conditional USD at INR73.90 per dollar: 273.52

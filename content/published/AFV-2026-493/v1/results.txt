@@ -1,0 +1,2 @@
+Network-scope implication: 10.656%
+Modeled crash benefit EUR: 278,272; net excluding fines EUR: -414,541

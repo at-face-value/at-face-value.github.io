@@ -1,0 +1,3 @@
+Expanded percentage from displayed inputs: 2.42
+Implicit standard percentage at reported expanded 3.6: 1.80
+Gross EUR 54558.00; payback years 1.741; including maintenance 1.788

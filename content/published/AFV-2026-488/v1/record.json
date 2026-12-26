@@ -1,0 +1,32 @@
+{
+  "title": "Expanded uncertainty in the Portuguese industrial heat recovery appraisal",
+  "work": "Domingues, Industrial Energy Efficiency and Thermal-Energy Recovery Dynamics: Technologies and Investment-Grade Assessment, TK 2025(4), pp. 23–34, Table 2 and associated discussion.",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal reports expanded uncertainty of approximately 3.6% at a coverage factor of two.",
+  "reported_result": "Table 2 identifies the combined standard uncertainty as 1.21%.",
+  "reconstruction": "Multiplying the displayed 1.21% by two gives 2.42%. An expanded value of 3.6% with that factor would require standard uncertainty of 1.8%.",
+  "scope": "Reported uncertainty inputs for the case-model annual heat-recovery estimate.",
+  "implications": "The stated central simple payback still reproduces on its gross benefits and capital cost basis. The available inputs do not establish the actual expanded interval.",
+  "limitations": "Unpublished uncertainty components or a different annual extrapolation could affect the interval.",
+  "id": "AFV-2026-488",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher article, Table 2 and discussion",
+      "url": "https://doi.org/10.71448/tk202542"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study estimates recovered heat against boiler-supplied useful heat without recovery, adjusting measurements for operation and annual utilization.",
+      "Annual value depends on usable heat, fuel displacement, operating conditions and tariffs. Before-after comparisons and adjusted savings do not measure realized incremental cash benefits.",
+      "The displayed uncertainty multiplication can be checked without substituting a new interval or inferring a change in the investment decision."
+    ]
+  }
+}
