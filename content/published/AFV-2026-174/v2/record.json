@@ -1,0 +1,21 @@
+{
+  "title": "Terminal 18 particulate savings exceed what the stated quantity can support",
+  "outcome": "conditional_incompatibility",
+  "claim": "The appraisal reports a present value from avoided fine-particle emissions and identifies its valuation guidance.",
+  "reported_result": "It assigns US$272,693 to the published 0.0036 metric tons.",
+  "reconstruction": "A generous quantity-rounding bound using the highest listed unit value gives less than US$3,902 before discounting. The listed unit rates also mix values inconsistent with the cited schedule.",
+  "scope": "Published aggregate economic figures and the stated comparison tested in the report.",
+  "implications": "At the appraisal’s highest listed unit value, the stated fine-particle quantity supports less than US$3,902 of benefits before discounting. Keeping the other entries fixed reduces the weigh-in-motion benefit–cost ratio from 1.27 to at most about 0.70. The combined pavement and weigh-in-motion ratio stays around 1.14. The actual avoided quantity remains uncertain.",
+  "limitations": "The source does not identify the actual avoided quantity, valuation year or workbook input.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://s3.us-west-2.amazonaws.com/nwseaportalliance.com.if-us-west-2-or/s3fs-public/2025-10/fy25_nwsa_pidp_bca_report.pdf"
+    }
+  ],
+  "work": "Terminal 18 Efficiency Project: FY2025 PIDP Benefit-Cost Analysis Report. Current official 2025-10 asset; PDF creation metadata September 2025. Tables 11-12 p.11 and component summary Table 2 p.4.",
+  "id": "AFV-2026-174",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release."
+}

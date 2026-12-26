@@ -887,6 +887,20 @@
         "deterministic"
       ]
     },
+    "AFV-2026-053/v2": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
     "AFV-2026-054/v1": {
       "topic": [
         "screening",
@@ -1853,6 +1867,21 @@
         "deterministic"
       ]
     },
+    "AFV-2026-120/v2": {
+      "topic": [
+        "health-other",
+        "environment"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "incremental"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
     "AFV-2026-121/v1": {
       "topic": [
         "employment"
@@ -2487,6 +2516,21 @@
       ]
     },
     "AFV-2026-174/v1": {
+      "topic": [
+        "transport"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "calculation",
+        "input"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-174/v2": {
       "topic": [
         "transport"
       ],
@@ -3284,6 +3328,20 @@
       ]
     },
     "AFV-2026-046/v2": {
+      "topic": [
+        "screening"
+      ],
+      "evaluation": [
+        "bia"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-046/v3": {
       "topic": [
         "screening"
       ],

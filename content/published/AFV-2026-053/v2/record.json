@@ -1,0 +1,39 @@
+{
+  "id": "AFV-2026-053",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Printed outcome rows do not reproduce a Social Navigators SROI total",
+  "work": "NIHR PHIRST Fusion, South Tyneside Social Navigators final evaluation, July 2024, Table 8 and §§5.3–5.5; companion BMJ Open Quality article 2025.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The evaluation reports £1,090,987 base social value and 2.97:1 SROI on £367,278.81 service input costs; Table 8 provides three scored outcomes plus £590,936 participant financial gains.",
+  "reported_result": "Table 8 lists 63 advice outcomes at £2,523, 30 socialising outcomes at £2,856 and 16 health-access outcomes at £9,846 net social value each.",
+  "reconstruction": "The three printed products sum £402,165; with £590,936 financial gains, total £993,101, £97,886 below the headline and a conditional 2.704:1 ratio. Exchanging socialising and health-access counts gives £1,090,961, within £26 of the headline. The 1.36 financial-exclusion sensitivity matches the headline's implied £500,051 scored subtotal, not Table 8's £402,165.",
+  "scope": "The published Table 8 rows, adjacent prose gains and headline cannot all represent the same labelled aggregation. The prose assigns the two outcome amounts to crossed labels. A count/label transposition is plausible but does not establish the underlying participant mapping or a unique corrected SROI.",
+  "implications": "The £97,886 row-to-total gap is about 9% of the stated base social value and changes the literal displayed-row SROI from 2.97 to 2.70. Both ratios exceed one; no council-budget saving, causal attribution of all gains or policy reversal is established.",
+  "limitations": "The report notes missing matched outcome data and valuation sensitivity. The 2025 peer-reviewed companion repeats the figures and is the same evaluation family. Individual-level data and unrounded proxy values were unavailable; no applicable correction or substantive author response was verified by 13 December 2026. Official sources are linked, not redistributed.",
+  "sources": [
+    {
+      "label": "NIHR Social Navigators final report, July 2024, Table 8 pp.35–36",
+      "url": "https://phirst.nihr.ac.uk/wp-content/uploads/2024/09/South-Tyneside-Social-Navigators-Evaluation-Final-Report.pdf"
+    },
+    {
+      "label": "van der Graaf et al., BMJ Open Quality 2025, companion article",
+      "url": "https://doi.org/10.1136/bmjoq-2024-003290"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Combined sensitivity",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation reports £2.97 of social value for each £1 spent on South Tyneside’s Social Navigators, including £590,936 in financial gains to participants.",
+      "The base case assumes that none of those financial gains would have occurred without the service. The report shows that participants received help and financial gains. It does not measure what they would have gained through usual advice or other services. The spending comparison for the Council would also need to identify who paid for each gain and what Council spending changed.",
+      "Reallocating the two printed recipient counts as in the earlier reconciliation reproduces the reported ratios for separate 50% and 75% deductions from gross scored benefits. If the 50% deduction is applied and the financial gains are also omitted, the ratio is about 0.82 using those counts, or 0.64 using the literal table counts.",
+      "The published one-at-a-time tests stay above one. The combined illustration falls below one under both count readings. It estimates neither the share of financial gains caused by the service nor the Council’s budget effect."
+    ]
+  }
+}

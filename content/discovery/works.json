@@ -770,6 +770,25 @@
         "work_key": "doi-10-1136-bmjoq-2024-003290"
       }
     ],
+    "AFV-2026-053/v2": [
+      {
+        "url": "https://phirst.nihr.ac.uk/wp-content/uploads/2024/09/South-Tyneside-Social-Navigators-Evaluation-Final-Report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nihr-social-navigator-final",
+        "locator": "Table 8 pp.35–36"
+      },
+      {
+        "url": "https://doi.org/10.1136/bmjoq-2024-003290",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1136-bmjoq-2024-003290"
+      }
+    ],
     "AFV-2026-054/v1": [
       {
         "url": "https://doi.org/10.1136/bmjopen-2025-112006",
@@ -1751,6 +1770,18 @@
         "locator": "Section 2.3 pp.4-5; Table 4 and sections 3.4-3.5 p.12"
       }
     ],
+    "AFV-2026-120/v2": [
+      {
+        "url": "https://doi.org/10.1088/2752-5309/ae25c8",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1088-2752-5309-ae25c8",
+        "edition": "Journal version of record",
+        "locator": "Section 2.3 pp.4-5; Table 4 and sections 3.4-3.5 p.12"
+      }
+    ],
     "AFV-2026-121/v1": [
       {
         "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf",
@@ -2245,6 +2276,17 @@
       }
     ],
     "AFV-2026-174/v1": [
+      {
+        "url": "https://s3.us-west-2.amazonaws.com/nwseaportalliance.com.if-us-west-2-or/s3fs-public/2025-10/fy25_nwsa_pidp_bca_report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nwsa-terminal-18-pidp-2025-bca",
+        "locator": "PDF creation metadata September 2025; Tables 11-12 p.11 and component summary Table 2 p.4"
+      }
+    ],
+    "AFV-2026-174/v2": [
       {
         "url": "https://s3.us-west-2.amazonaws.com/nwseaportalliance.com.if-us-west-2-or/s3fs-public/2025-10/fy25_nwsa_pidp_bca_report.pdf",
         "label": "Audited source",
@@ -3072,6 +3114,33 @@
         "format": "xlsx",
         "status": "matched",
         "work_key": "doi-10-1016-j-vhri-2026-101614"
+      }
+    ],
+    "AFV-2026-046/v3": [
+      {
+        "url": "https://doi.org/10.1016/j.vhri.2026.101614",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-vhri-2026-101614"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41842877/",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-vhri-2026-101614"
+      },
+      {
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2212109926000282-mmc3.xlsx",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "xlsx",
+        "status": "matched",
+        "work_key": "doi-10-1016-j-vhri-2026-101614",
+        "locator": "BIA Worksheet B4:E4, B8:F8, B12:D12, and rows 16, 20, 24, 28 and 32"
       }
     ],
     "AFV-2026-050/v2": [

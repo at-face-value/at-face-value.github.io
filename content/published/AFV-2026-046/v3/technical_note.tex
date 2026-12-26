@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-046}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-046/}
+\begin{document}
+\AFVTitle{Two incompatible five-year budget-impact estimates for a Victorian school dental programme}
+\AFVAbstract{The issue-assigned abstract of a Victorian school dental evaluation reports AUD\$96.9 million in additional five-year government spending and financial protection for 121,284 additional children. The publisher-linked budget-impact workbook instead calculates a base-case increment of AUD\$30.514 million and 101,857 additional children; its three disclosed sensitivity scenarios also do not yield the abstract's pair. The abstract may reflect an unreported scenario or another model version, but the published sources do not identify it. The finding concerns the reported scale of the budget impact, not the direction of spending, a uniquely corrected model output, or the separate cost-effectiveness analysis. Holding other budget inputs fixed, a new sensitivity calculation shows that the spending increment changes sign when about 44.83\% of the group that would otherwise receive no care enters.}
+
+\AFVSection{The economic claim and source}
+Brooks and Nguyen assess a targeted school-based dental check-up programme against standard Victorian public oral healthcare \cite{article}. Their budget-impact analysis projects government spending and the number of children gaining financial protection over five years. The abstract, indexed under the article's November 2026 issue assignment, says statewide implementation could cost the government AUD\$96.9 million more and protect 121,284 additional children. It calls the comparator the ``base-case scenario.''
+
+The article links a supplementary budget-impact worksheet, Appendix File 2 \cite{workbook}. That worksheet models a status quo and a programme base case, followed by three sensitivity scenarios. It provides the population, uptake shares, unit costs and formulas needed to reconstruct the budget estimates. The publisher's indexed main-text Results and Table 4 agree with the worksheet at displayed precision, but the current final-issue main-text PDF could not be directly retrieved for this check. The comparison below rests on the issue-assigned abstract and publisher-linked workbook.
+
+\AFVSection{Independent reconstruction}
+The worksheet assumes a target population of 459,554.2 children, an 86.7\% any-care share, AUD\$809.75 standard-care and AUD\$361.97 intervention costs per child, and a multiplier of 2.5 from the two-year model to five years. Its base case shifts 18\% of private-care and 32\% of standard-care users into the programme, with previously untreated children also entering. Re-evaluating the worksheet's formulas gives
+\begin{equation*}
+\begin{aligned}
+\text{status quo} &= \text{AUD\$348.442041 million},\\
+\text{programme base case} &= \text{AUD\$378.955893 million},\\
+\text{increment} &= \text{AUD\$30.513852 million},\\
+\text{additional protected children} &= 101{,}856.549.
+\end{aligned}
+\end{equation*}
+The workbook's cached results match these calculations. Rounding yields the indexed Table 4 base values of AUD\$30.5 million and 101,857 children.
+
+\begin{center}
+\small
+\begin{tabular}{p{7.0cm}rr}
+\toprule
+Published route & Increment (AUD\$m) & Additional children\\
+\midrule
+Issue-assigned abstract & 96.9 & 121,284\\
+Appendix File 2 base case & 30.514 & 101,857\\
+Higher uptake: 50\% private and standard shifts & 61.365 & 174,276\\
+Upper intervention unit cost & 65.397 & 101,857\\
+Higher uptake and upper unit cost & 119.231 & 174,276\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The abstract's increment exceeds the worksheet base by AUD\$66.386 million, a factor of 3.176; its additional-child count exceeds it by 19,427. Neither difference can arise from displayed rounding. The abstract pair is absent from the worksheet's four programme scenarios.
+
+\AFVSection{Causal attribution}
+
+\textbf{Claim.} The published workbook projects A\$30.51 million more government spending over five years for school dental checks than for continued standard care.
+
+\textbf{Evidence.} The workbook moves all 61,121 children who would otherwise receive no care into the programme. It also shifts some private and public patients into the programme. That scenario describes assumed entry and does not measure how many families will take up care. In Appendix File 2, F20 takes the full F8 count; G20 adds switchers and K20 records the spending increment.
+
+\textbf{Break-even uptake.} Keeping those other switches and unit costs fixed, five-year government spending is the same as under standard care when about 44.83\% of the group that would otherwise receive no care enters. The change ranges from A\$24.80 million less when none enters to A\$30.51 million more when all enter.
+
+\textbf{Implication.} The direction of the budget impact in this workbook depends on take-up by children who would otherwise receive no care. The model also counts private-care switchers as newly protected by public provision. Actual take-up and the separate cost-effectiveness conclusion remain unresolved by this check.
+
+\AFVSection{Interpretation and implications}
+The abstract may reflect an unreported scenario or model version. Its budget and coverage pair is absent from all four published scenarios, each of which increases spending. The final-issue main text and separate two-year cost-effectiveness model remain unavailable for verification. Financial protection is a modelled coverage measure.
+
+\begin{thebibliography}{2}
+\bibitem{article} Brooks RD, Nguyen TM. \href{https://doi.org/10.1016/j.vhri.2026.101614}{Cost-Effectiveness and Budget Impact Analysis for a Targeted School-Based Dental Check-Up Program Compared With Standard Care Through Victorian Public Oral Healthcare, Australia}. \emph{Value in Health Regional Issues}. 2026;56:101614. DOI: 10.1016/j.vhri.2026.101614. Abstract; budget-impact Results and Table 4 (publisher indexed text). \href{https://pubmed.ncbi.nlm.nih.gov/41842877/}{Issue-assigned PubMed record}.
+\bibitem{workbook} Brooks RD, Nguyen TM. \href{https://ars.els-cdn.com/content/image/1-s2.0-S2212109926000282-mmc3.xlsx}{Appendix File 2: Budget Impact Analysis Worksheet}, supplementary material to \emph{Value in Health Regional Issues} 2026;56:101614. Input cells B4--E4, B8--F8, B12--D12; status quo row 16 and scenario rows 20, 24, 28 and 32.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,16 @@
+Table 8 printed advice/social/health totals (GBP): 158949 85680 157536
+Table 8 printed scored-outcome sum (GBP): 402165
+Table 8 plus financial gains (GBP): 993101
+Reported total and gap (GBP): 1090987 97886
+Table-literal ratio, conditional: 2.703943
+Reported-value ratio: 2.970460
+Reported scored subtotal less financial gains (GBP): 500051
+Swap counts 30/16, total and gap (GBP): 1090961 26
+Published financial-exclusion ratio: 1.361502
+Table-literal financial-exclusion ratio: 1.094986
+Prose amount sum (GBP): 500050
+Crossed prose amount checks (GBP): 295380 45696
+Printed counts, 50% scored deadweight: with financial gains 2.252797; without financial gains 0.643839
+Printed counts, 75% scored deadweight: with financial gains 1.930877; without financial gains 0.321920
+Swapped counts, 50% scored deadweight: with financial gains 2.432219; without financial gains 0.823261
+Swapped counts, 75% scored deadweight: with financial gains 2.020588; without financial gains 0.411631

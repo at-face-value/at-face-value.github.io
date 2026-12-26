@@ -1,0 +1,18 @@
+CS1 frontier using the displayed rounded means
+  Baseline -> B1D3+: GBP 1,782.99/QALY
+  B1D3+ -> B2D3+: GBP 171,703.70/QALY
+  Highest Table 4 mean NMB: B1D3+, GBP 26,779; difference vs text selection GBP 0
+CS2 frontier using the displayed rounded means
+  Baseline -> C1a: GBP 9,516.13/QALY
+  C1a -> B2D3+: GBP 16,692.31/QALY
+  Highest Table 4 mean NMB: B2D3+, GBP 540; difference vs text selection GBP 215
+CS3 frontier using the displayed rounded means
+  Baseline -> A1D1: GBP 6,341.58/QALY
+  A1D1 -> B1D3+: GBP 10,723.40/QALY
+  B1D3+ -> B2D3+: GBP 10,983.87/QALY
+  Highest Table 4 mean NMB: B2D3+, GBP 3,754; difference vs text selection GBP 995
+CS1 Table A1: D3+ GBP 29,411; top Table 4 option GBP 26,771
+CS2 Table A1: D3+ GBP 1,122; top Table 4 option GBP 542
+  Published NMB difference between top Table 4 and text option: GBP 218
+CS3 Table A1: D3+ GBP 5,225; top Table 4 option GBP 3,761
+  Published NMB difference between top Table 4 and text option: GBP 998
