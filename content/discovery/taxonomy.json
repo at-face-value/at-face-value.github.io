@@ -301,6 +301,24 @@
         "deterministic"
       ]
     },
+    "AFV-2026-002/v2": {
+      "topic": [
+        "justice"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "input",
+        "time",
+        "calculation",
+        "report"
+      ],
+      "context": [
+        "scenario",
+        "deterministic"
+      ]
+    },
     "AFV-2026-003/v1": {
       "topic": [
         "screening",

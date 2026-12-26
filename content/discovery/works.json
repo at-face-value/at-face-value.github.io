@@ -49,6 +49,33 @@
         "work_key": "doi-10-4073-csr-2013-12"
       }
     ],
+    "AFV-2026-002/v2": [
+      {
+        "url": "https://doi.org/10.3389/fpsyg.2023.1162286",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3389-fpsyg-2023-1162286",
+        "locator": "Sections 2.3, 2.7.1.1 and 3.3, Tables 3 and 8–9, and Data Sheet 1 Equation 1"
+      },
+      {
+        "url": "https://why-me.org/wp-content/uploads/2026/01/Economic-Evaluation-of-Restorative-Justice-Model.xlsx",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "xlsx",
+        "status": "matched",
+        "work_key": "doi-10-3389-fpsyg-2023-1162286"
+      },
+      {
+        "url": "https://doi.org/10.4073/csr.2013.12",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-4073-csr-2013-12"
+      }
+    ],
     "AFV-2026-003/v1": [
       {
         "url": "https://doi.org/10.1177/09691413261458098",

@@ -1,0 +1,43 @@
+{
+  "id": "AFV-2026-002",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Restorative justice return: workbook settings and effect-scale limits",
+  "work": "Grimsey Jones et al. (2023), economic evaluation of restorative justice after sentence in England and Wales.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article reports a return of £14.37 per pound spent and gives an effect input of −0.185 and a 3.5% discount rate.",
+  "reported_result": "The currently linked public workbook reproduces 14.372994, but uses effect input −0.193 and zero discount. Article Table 8 prints 74.25 avoided offences per 100 referrals as the total of five rows.",
+  "reconstruction": "The five Table 8 rows sum to 67.77, beyond possible rounding to 74.25. Applying the article's two stated settings to the present public workbook calculation, with immediate costs and year-end benefits, gives 13.402708. At fixed benefits, the direction of the article's cost-sensitivity prose is reversed.",
+  "scope": "The Table 8 arithmetic and cost-direction wording are reporting discrepancies. The article and presently linked workbook use different settings; the workbook version used for the journal publication is not authenticated. The 13.40 return is a conditional current-workbook scenario, not an established corrected return.",
+  "implications": "The settings difference changes this workbook scenario but does not yield a validated causal benefit-cost ratio. The conversion of an odds-scale contrast to a multiplier on expected offence counts remains an unresolved methodological question, not a proven model defect.",
+  "limitations": "The underlying frequency-odds construction, historical journal workbook and corrected causal return are unavailable. Shared trials and alternative pooling definitions limit interpretation of the effect input. No substantive author response or pertinent correction was verified for this release.",
+  "sources": [
+    {
+      "label": "Grimsey Jones et al. 2023, Tables 3 and 8, section 3.3",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1162286"
+    },
+    {
+      "label": "Currently linked public model workbook",
+      "url": "https://why-me.org/wp-content/uploads/2026/01/Economic-Evaluation-of-Restorative-Justice-Model.xlsx"
+    },
+    {
+      "label": "Strang et al. 2013 Campbell review",
+      "url": "https://doi.org/10.4073/csr.2013.12"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "What the trial figures show",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation reports £14.37 in social benefits for each pound spent adding restorative justice to conventional justice. The base case values the offences the model expects to prevent in the year after the intervention.",
+      "To value avoided offences, the model needs the change in the number of offences with and without restorative justice. It uses a ratio obtained by converting a trial summary back to an odds scale. The reported inputs do not establish that this ratio also measures the change in offence counts.",
+      "In one Northumbria trial, the converted odds-scale ratio is about 0.55. The reported annualised means for the same trial were 0.82 and 2.08 offences per year at risk, a ratio of about 0.39. The distinction matters when the ratio is multiplied by the expected number of offences.",
+      "The linked workbook reproduces £14.37 per pound. Applying the article’s effect input and 3.5% discount rate to that workbook gives £13.40, with the same count conversion and benefits at year-end. The evidence leaves the causal change in first-year offence counts and the resulting return unresolved."
+    ]
+  }
+}
