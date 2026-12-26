@@ -1,0 +1,68 @@
+{
+  "version": 4,
+  "release_date": "2026-12-26",
+  "outcome": "numerical_discrepancy",
+  "author_response": "No AFV outreach was made.",
+  "id": "AFV-2026-317",
+  "title": "Two social return checks for the Bonymaen House reablement evaluation",
+  "work": "Spencer LH, Lynch M, Llewellyn M, Wallace C. Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report. Welsh Government, GSR 112/2026.",
+  "claim": "The evaluation credits Bonymaen House with £1.4 million in hospital bed savings. It also gives two different figures for the return on the same fund contribution in its upper scenario.",
+  "reported_result": "The text reports £1.44 per pound of funding in the upper scenario. Table 3.5 reports £3.07. In the base case, Table 3.3 lists three deductions alongside the £1.4 million bed benefit.",
+  "reconstruction": "The upper scenario adds up to £3.07 per pound. If the £1.4 million is the starting value and the three deductions apply as they do in the other scenarios, the bed benefit falls to £338,800.",
+  "scope": "The return on the Regional Integration Fund contribution and whether total benefits cover the full cost of running the service.",
+  "implications": "Under that calculation, benefits cover £0.47 of each pound spent delivering the service, down from £1.15. They still cover the fund contribution, which pays only part of the cost.",
+  "limitations": "The original calculation would show whether the deductions already apply and how many residents the valuation covers. We do not know how many hospital days the service actually prevented.",
+  "sources": [
+    {
+      "label": "Welsh Government GSR 112/2026, executive summary and assumed bed-day valuation",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=6"
+    },
+    {
+      "label": "Welsh Government report, section 2.5.1, fund contribution and full cost",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=14"
+    },
+    {
+      "label": "Welsh Government report, Table 3.3, base case",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=21"
+    },
+    {
+      "label": "Welsh Government report, Tables 3.4 and 3.5, sensitivity cases",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf#page=26"
+    }
+  ],
+  "causal_attribution": {
+    "paragraphs": [
+      "The evaluation credits Bonymaen House with £1.4 million in hospital bed savings. It assumes that each resident avoided 28 hospital days at £500 a day.",
+      "How long would residents have stayed in hospital under another discharge or step-down service? The available accounts do not establish that difference. A bed freed for another patient may also leave NHS spending unchanged.",
+      "Covering just the fund contribution requires £248,433.82 in bed savings. The calculation cannot tell us what care would replace the service if the fund withdrew or how much NHS spending would change.",
+      "The whole service cost £1,556,400. With other benefits fixed at £390,566.18, bed savings must reach £1,165,833.82, or 83.3% of the published value. If £1.4 million is the starting amount, the three deductions in Table 3.3 leave £338,800. That 24.2% comes from the calculation. It does not measure how many days the service prevented.",
+      "Even counting the entire £338,800, benefits fall short of full costs but still cover the £639,000 fund contribution. The original calculation is needed to check whether the deductions already apply or the bed benefit was exempt. Applying them twice would understate benefits."
+    ],
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Funding comparison",
+      "Break-even requirement",
+      "Implication"
+    ],
+    "comparison": [
+      [
+        "Full service cost, published benefits",
+        "£1.15"
+      ],
+      [
+        "Full service cost, after deductions",
+        "£0.47"
+      ],
+      [
+        "Fund contribution alone, published benefits",
+        "£2.80"
+      ],
+      [
+        "Fund contribution alone, after deductions",
+        "£1.14"
+      ]
+    ],
+    "caption": "Benefits per pound, with other benefits fixed"
+  }
+}

@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-317}{4}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-317/v4/}
+\begin{document}
+\AFVTitle{Social return and causal attribution in the Bonymaen House reablement evaluation}
+\AFVAbstract{Bonymaen House would need £1,165,834 in hospital bed savings to cover the full cost of the service, holding other benefits fixed. The evaluation reports £1.4 million. If its base case uses the same deductions as its sensitivity tables, the saving falls to £338,800. Benefits would then cover the fund contribution but fall short of full costs. The evaluation does not establish how many hospital days residents avoided. In a separate upper scenario, the table supports £3.07 per pound of funding, compared with £1.44 in the text.}
+
+\AFVSection{Upper-scenario ratio}
+Spencer et al.\ report £639,000 from the Regional Integration Fund (RIF) and £1,556,400 in full 2024/25 service delivery costs \cite[§2.5.1]{report}. Section 3.5 gives £1.44 per pound of RIF funding for the second sensitivity scenario. The four benefits in Table 3.5 are £945,208.50, £103,779.90, £456.48 and £910,350. Their sum, £1,959,794.88, gives £3.07 per pound of RIF funding, as in the table. Both ratios are above one. Using the full cost gives 1.26, while using the bed benefit alone over the RIF contribution gives 1.42. Neither explains 1.44.
+
+\AFVSection{Base-case hospital-bed adjustment}
+The base-case table credits £1,400,000 in hospital-bed benefit and £390,566.18 in other benefits. The two sensitivity rows give £145,600 and £910,350 for hospital beds. Dividing by the corresponding retained fractions, \(0.65\times0.40\times0.40\) and \(0.90\times0.85\times0.85\), independently recovers £1,400,000 in gross value \cite[Tables 3.3--3.5]{report}. The base table lists 20\%, 45\% and 45\% deductions for deadweight, attribution to other influences and drop-off. If the base amount is gross and those deductions apply as in the sensitivity tables, the bed credit is
+\[
+\text{\pounds}1{,}400{,}000\times0.80\times0.55\times0.55=\text{\pounds}338{,}800.
+\]
+The report's sensitivity prose describes different starting percentages. This calculation uses Table 3.3. If the base row was already net or intentionally exempt, applying the deductions would be unwarranted. The value map would resolve the convention.
+
+\newpage
+\AFVSection{Causal attribution}
+\textbf{Claim.} The evaluation credits Bonymaen House with £1.4 million in hospital bed savings. It assumes that each resident avoided 28 hospital days at £500 a day. \cite[Executive summary and §§2.2--2.5]{report}
+
+\textbf{Causal problem.} How long would residents have stayed in hospital under another discharge or step-down service? The available accounts do not establish that difference. A bed freed for another patient may also leave NHS spending unchanged.
+
+\textbf{Funding comparison.} Covering just the fund contribution requires £248,433.82 in bed savings. The calculation cannot tell us what care would replace the service if the fund withdrew or how much NHS spending would change.
+
+\textbf{Break-even requirement.} The whole service cost £1,556,400. With other benefits fixed at £390,566.18, bed savings must reach £1,165,833.82, or 83.3\% of the published value. If £1.4 million is the starting amount, the three deductions in Table 3.3 leave £338,800. That 24.2\% comes from the calculation. It does not measure how many days the service prevented.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Hospital-bed benefit & Amount & Share of published value\\
+\midrule
+Published & £1,400,000 & 100\%\\
+Required at full delivery cost & £1,165,834 & 83.3\%\\
+AFV conditional reconstruction & £338,800 & 24.2\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Implication.} Even counting the entire £338,800, benefits fall short of full costs but still cover the £639,000 fund contribution. The original calculation is needed to check whether the deductions already apply or the bed benefit was exempt. Applying them twice would understate benefits. With the deductions, total benefits fall from £1,790,566.18 to £729,366.18. The full-cost ratio falls from 1.15 to 0.47 and the fund-only ratio from 2.80 to 1.14.
+
+\begin{thebibliography}{1}
+\bibitem{report} Spencer LH, Lynch M, Llewellyn M, Wallace C. \emph{Bonymaen House reablement service in Swansea: A Social Return on Investment (SROI) report}. Cardiff: Welsh Government, 3 December 2026, GSR 112/2026. \href{https://www.gov.wales/sites/default/files/statistics-and-research/2026-11/bonymaen-house-reablement-service-in-swansea-a-social-return-on-investment-sroi-report-084111.pdf}{English edition}.
+\end{thebibliography}
+\end{document}

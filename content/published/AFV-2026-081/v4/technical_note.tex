@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-081}{4}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-081/v4/}
+\begin{document}
+\AFVTitle{Net benefit of IMRT in Greece and the supportive-care estimate attributed to QUARTZ}
+\AFVAbstract{In a Greek evaluation, intensity-modulated radiotherapy saves 826.73 euros per patient at a modelled loss of 0.006 quality-adjusted life years. At the study's threshold, savings exceed the value of that loss by 646.73 euros. The supplement also describes its lung cancer estimate as lower than a trial mean. Converting the trial's 41.7 quality-adjusted days to years shows the opposite. The trial patients differ from the wider Greek group, so this check cannot establish a revised treatment effect.}
+\AFVSection{Published pairwise result}
+Vardaki and colleagues compare costs and quality-adjusted life-years (QALYs) for several radiotherapy techniques with hypothetical no radiotherapy. The study evaluates six months without discounting and applies a willingness-to-pay threshold of 30,000 euros per QALY. Section~7.2 and the abstract cite a positive incremental cost-effectiveness ratio of 135,529.51 euros per QALY for intensity-modulated radiotherapy (IMRT) as evidence of limited cost-effectiveness. Section~7.2 also identifies IMRT as less costly and less effective than the hypothetical comparator. \cite{study}
+
+\AFVSection{Threshold calculation from Table 1}
+The expected monetary gain equals the savings minus the value of the QALYs forgone. The threshold comparison reverses when both increments are negative. A larger positive ratio means greater savings per QALY forgone. At 30,000 euros per QALY, the loss of 0.0060 QALY is valued at 180 euros, compared with savings of 826.73 euros. Thus the incremental net monetary benefit of IMRT versus no radiotherapy is positive 646.73 euros per patient. \cite{study}
+
+\begin{center}\small
+\begin{tabular}{p{0.28\linewidth}rrr}
+\toprule
+Table 1 measure & No radiotherapy & IMRT & Difference \\
+\midrule
+Cost (euros) & 6,143.78 & 5,317.05 & $-826.73$ \\
+QALYs & 0.388 & 0.3820 & $-0.0060$ \\
+Net monetary benefit (euros) & 5,496.22 & 6,142.95 & $+646.73$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\emph{Net monetary benefit values QALYs at 30,000 euros each.}
+\end{center}
+
+The rounded inputs imply savings of 137,788 euros per QALY forgone. The published ratio implies a loss of approximately 0.0061 QALY and a positive margin of 643.73 euros. Allowing for rounding of all four displayed inputs gives a margin of 630 to 663 euros. The 47.8\% probability of cost-effectiveness in Table~S2 answers a different question from this comparison of point estimates. \cite{study,supplement}
+
+\newpage
+\AFVSection{Causal attribution}
+\textbf{Claim.} The study estimates what would have happened to 152 patients treated with intensity-modulated radiotherapy (IMRT) if they had received care without radiotherapy.
+
+\textbf{Causal problem.} The authors use other studies. Can results from QUARTZ, a trial in people with brain metastases unsuitable for surgery or stereotactic radiotherapy, represent the wider Greek group? The authors acknowledge the indirect comparison. \cite{study}
+
+\textbf{Source check.} The supplement says its estimate of 0.30 quality-adjusted life years (QALYs) for supportive care in non-small cell lung cancer is lower than the QUARTZ mean. Dividing the trial's 41.7 quality-adjusted days by 365.25 shows the opposite. \cite{supplement,trial}
+
+\begin{center}\small
+\emph{Quality-adjusted life years for supportive care}\par\smallskip
+\begin{tabular}{@{}p{0.55\linewidth}p{0.36\linewidth}@{}}\toprule
+Trial mean as quoted in the supplement & About 0.38\\
+Estimate chosen by the authors & 0.30\\
+Trial mean converted from days & About 0.114\\
+\bottomrule\end{tabular}\end{center}
+
+\textbf{Implication.} The published comparison favours IMRT by EUR~646.73 per patient on average. Simply substituting the trial mean would mix results from different populations. We cannot establish how correcting the trial comparison would change that margin.
+
+At the stated threshold, care without radiotherapy would tie IMRT if its cost fell from 6,143.78 to 5,497.05 euros with outcomes fixed, or if its outcome rose from 0.388 to 0.40956 QALY with costs fixed. \cite{study}
+
+Table~S1 allows weighting and proxies. It gives 6,000 euros and 0.30 QALY for non-small cell lung cancer versus 2,300 euros and 0.110 QALY for lung cancer in Table~2. Patient mix or follow-up might explain this difference, but the weights for the wider group are unknown. We cannot rank techniques from these figures. No applicable correction was found through 26 December 2026. \cite{study,supplement,versions}
+
+\begin{thebibliography}{4}
+\bibitem{study} Vardaki, E., Tolia, M., Michalakelis, C. and Vozikis, A. \emph{Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life: A Real-World Cost Utility Analysis in Greece}. Current Oncology 33, 220 (2026), abstract, sections~4 and 7.2, Tables~1 and 2. \href{https://doi.org/10.3390/curroncol33040220}{Publisher article}.
+\bibitem{supplement} Vardaki, E., et al. \emph{Supplementary Materials for Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life}. Tables~S1 and S2. \href{https://www.mdpi.com/article/10.3390/curroncol33040220/s1}{Publisher supplement}.
+\bibitem{versions} MDPI. \emph{Article Version Notes for Current Oncology 33, 220}. \href{https://www.mdpi.com/1718-7729/33/4/220/notes}{Publisher version history}.
+\bibitem{trial} Mulvenna, P., et al. \emph{Dexamethasone and supportive care with or without whole brain radiotherapy in treating patients with non-small cell lung cancer with brain metastases unsuitable for resection or stereotactic radiotherapy (QUARTZ): results from a phase 3, non-inferiority, randomised trial}. Lancet 388, 2004--2014 (2016), Results and Figure~2C. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599/}{Trial report}.
+\end{thebibliography}
+\end{document}

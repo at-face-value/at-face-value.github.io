@@ -52,6 +52,20 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn('id="causal-attribution"',(family/"v1.html").read_text(encoding="utf-8"))
         self.assertIn('Causal attribution',(out/"records.html").read_text(encoding="utf-8"))
 
+    def test_signposted_finding_precedes_table_and_implication_follows(self):
+        data=dict(signposts=["Claim","Causal problem","Finding","Implication"],
+                  paragraphs=["One","Two","Three","Four"],comparison=[["A","1"]],caption="Cost & benefit")
+        build.validate_attribution(data)
+        page=build.attribution_section(data)
+        self.assertIn("<caption>Cost &amp; benefit</caption>",page)
+        self.assertIn("<strong>Causal problem.</strong> Two",page)
+        self.assertLess(page.index("Three"),page.index("<table"))
+        self.assertLess(page.index("</table>"),page.index("<strong>Implication."))
+        for bad in (dict(data,signposts=["Short"]),dict(data,caption=""),dict(data,comparison=[])):
+            with self.assertRaises(ValueError):build.validate_attribution(bad)
+        legacy=build.attribution_section(dict(paragraphs=["Legacy"],comparison=[["A","1"]]))
+        self.assertLess(legacy.index("</table>"),legacy.index("Legacy"))
+
     def test_attribution_rejects_private_text_and_malformed_rows(self):
         for section in (
             {"paragraphs":[]},

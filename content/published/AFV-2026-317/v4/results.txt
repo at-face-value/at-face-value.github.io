@@ -1,0 +1,14 @@
+Upper table total GBP 1,959,794.88; RIF ratio 3.066972
+Upper full delivery ratio 1.259185
+Upper bed alone / RIF 1.424648; numerator implied by 1.44 GBP 920,160.00
+Gross beds recovered independently GBP 1,400,000.00 and 1,400,000.00
+Published beds GBP 1,400,000.00; other benefits held fixed GBP 390,566.18
+Conditional beds GBP 338,800.00; modelled retention 24.2%
+Published and conditional total social value GBP 1,790,566.18, 729,366.18
+Full service delivery: cost GBP 1,556,400.00; bed break-even GBP 1,165,833.82 (83.3% of published beds)
+  BCR using published benefits 1.150454; conditional BCR 0.468624
+  Published-benefit margin GBP +234,166.18; conditional margin GBP -827,033.82
+RIF contribution: cost GBP 639,000.00; bed break-even GBP 248,433.82 (17.7% of published beds)
+  BCR using published benefits 2.802138; conditional BCR 1.141418
+  Published-benefit margin GBP +1,151,566.18; conditional margin GBP +90,366.18
+The thresholds are conditional arithmetic. The report does not identify incremental bed-days or cash savings.

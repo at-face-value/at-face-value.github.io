@@ -1,0 +1,46 @@
+{
+  "title": "ICU training costs, patient capacity and the claim of financial recovery",
+  "outcome": "source_discrepancy",
+  "claim": "The authors say intensive care training pays for itself within a month even in their least favourable scenario.",
+  "reported_result": "The study values 3,310 potential admissions a month at €5,500 each. Its abstract reports €1,720 per qualifying trainee.",
+  "reconstruction": "The model gives €18,205,000 in a month against an investment of €20,055,235. Recovering that amount takes about 33 days, as Table 4 shows. Dividing the investment by 12,086 qualifying trainees gives €1,659.38 each.",
+  "scope": "The time needed to cover training costs, the value assigned to greater capacity and the cost per qualifying trainee.",
+  "implications": "Even using the study’s value per stay, the first month falls €1,850,235 short. The hospital’s actual cash return remains unknown.",
+  "limitations": "The study does not establish extra admissions, patient outcomes or cash receipts. Its separate probability analysis answers a different question.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1007/s00134-025-08033-6"
+    }
+  ],
+  "work": "Return on investment of rapid ICU workforce upskilling, Intensive Care Medicine 51, 1453–1461 (2025), DOI 10.1007/s00134-025-08033-6. Methods, Tables 1–4, Discussion and Conclusion.",
+  "id": "AFV-2026-211",
+  "version": 4,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The authors say intensive care training pays for itself within a month, even in their least favourable scenario.",
+      "Training may increase capacity. How many patients would have received intensive care anyway under other staffing arrangements? A stay’s average cost tells us little about its value.",
+      "To cover the €20,055,235 investment in 30 days through admissions alone, every extra stay must contribute enough to cover its share of that cost. Even if all 3,310 admissions were additional, the required value exceeds the study’s cost per stay.",
+      "If fewer admissions were additional, the value needed per extra stay would rise. The investment includes €15,534,685 for trainees’ time. To establish financial payback, we would need the hospital’s actual cash outlays and receipts."
+    ],
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Required net value",
+      "Implication"
+    ],
+    "comparison": [
+      [
+        "Average treatment cost used by the study",
+        "€5,500"
+      ],
+      [
+        "Required if all 3,310 stays are extra",
+        "€6,058.98"
+      ]
+    ],
+    "caption": "Value per intensive care admission"
+  }
+}

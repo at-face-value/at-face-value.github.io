@@ -1,0 +1,50 @@
+{
+  "id": "AFV-2026-050",
+  "version": 5,
+  "release_date": "2026-12-26",
+  "title": "Programme costs and break-even savings in a Chilean prehabilitation appraisal",
+  "work": "Berríos-Arvey et al., Cost Effectiveness and Resource Allocation 24:57 (2026), DOI 10.1186/s12962-026-00745-w, Methods and Tables 2–5.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The Chilean hospital expects prehabilitation to save money by shortening stays. The study gives two different costs for treating one patient.",
+  "reported_result": "Table 2 lists CLP 435,500 per patient. Table 3 budgets CLP 243,158 per patient for 380 people. At that lower cost, projected annual savings of CLP 109.06 million leave CLP 16.66 million after programme costs.",
+  "reconstruction": "The two budgets differ by CLP 192,342 per patient. If every patient receives the full Table 2 package at the listed cost and savings stay the same, the annual gain becomes a loss of CLP 56.43 million. Over five years the net present value would be about negative CLP 238.69 million.",
+  "scope": "The cost of the full programme compared with the hospital budget, and how much spending must fall over five years to cover each.",
+  "implications": "The lower budget requires 90.72% of projected savings to break even. The full package requires 157.73%, more than the study projects.",
+  "limitations": "The article does not reconcile the two budgets. Neither the local reduction in length of stay nor the cash the hospital would save is known.",
+  "sources": [
+    {
+      "label": "Berríos-Arvey et al. 2026, final article, Tables 2–4",
+      "url": "https://doi.org/10.1186/s12962-026-00745-w"
+    },
+    {
+      "label": "Europe PMC final full-text XML",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML"
+    }
+  ],
+  "author_response": "An author confirmed the discrepancy between the per-patient costs in Tables 2 and 3.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The appraisal assumes that prehabilitation shortens hospital stays by three days compared with usual care. It values each day at CLP 95,000.",
+      "Would three fewer days in hospital save three days of spending? The hospital could use the bed for another patient while still paying the same staff. The study does not measure how much stays or spending actually fell at this hospital.",
+      "If other savings are CLP 2,000 per patient, the lower budget requires CLP 86,119 per day for three avoided days. We assume 380 patients each year, five equal year-end flows, a 10% discount rate and CLP 24,773,549 invested up front.",
+      "Three days at full value would cover the lower budget. The full package would require the equivalent of 4.74 days at CLP 95,000 a day, assuming the same other savings. The choice of budget changes the conclusion."
+    ],
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Break-even requirement",
+      "Implication"
+    ],
+    "comparison": [
+      [
+        "Lower budget in Table 3",
+        "CLP 260,356"
+      ],
+      [
+        "Full package in Table 2",
+        "CLP 452,698"
+      ]
+    ],
+    "caption": "Total saving needed per patient to break even over five years"
+  }
+}

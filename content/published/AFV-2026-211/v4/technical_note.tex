@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-211}{4}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-211/v4/}
+\begin{document}
+\AFVTitle{ICU training costs, patient capacity and the claim of financial recovery}
+\AFVAbstract{A European study estimates that newly trained staff could support 3,310 intensive care admissions a month. Valuing each stay at its average treatment cost gives about 33 days to recover the investment. Recovery in 30 days would require 6,059 euros in net value per stay even if every admission were additional. The study does not establish cash recovery. Its figures also give 1,659 euros per qualifying trainee compared with 1,720 euros in the abstract.}
+
+\AFVSection{Timing and cost per worker}
+Ebm and colleagues evaluate rapid workforce training for intensive care units (ICUs). Table~3 includes EUR~15,534,685 for trainees' time in the total societal cost of EUR~20,055,235. The five items sum to this total. Dividing by the 12,086 trainees who met the competency criterion gives EUR~1,659.38 per quality-adjusted healthcare worker, matching the table at whole-euro precision. The abstract's EUR~1,720 would imply about 11,660 qualifying trainees at the same total cost. \cite{study}
+
+The least favourable scenario in Table~4 credits \(3{,}310\times 5{,}500=\) EUR~18,205,000 per month. This falls EUR~1,850,235 short of the investment, a return of \(-9.23\%\). With uniform accrual, recovery takes \(30(20{,}055{,}235/18{,}205{,}000)=33.05\) days. Table~4 and the results agree at whole-day precision. The discussion says recovery occurs within one month. \cite{study}
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The authors say intensive care training pays for itself within a month, even in their least favourable scenario.
+
+\textbf{Causal problem.} Training may increase capacity. How many patients would have received intensive care anyway under other staffing arrangements? A stay's average cost tells us little about its value. The model uses shifts, staffing ratios, utilisation and length of stay. \cite{study}
+
+\textbf{Required net value.} Let \(f\) be the fraction of 3,310 admissions made possible by training and \(v\) the average net value after treatment costs and displaced care. To cover training in 30 days, \(3{,}310fv\) must reach EUR~20,055,235.
+
+\begin{center}\small
+\emph{Value per intensive care admission}\par\smallskip
+\begin{tabular}{@{}p{0.55\linewidth}p{0.36\linewidth}@{}}\toprule
+Average treatment cost used by the study & EUR~5,500\\
+Required if all 3,310 stays are extra & EUR~6,058.98\\
+\bottomrule\end{tabular}\end{center}
+
+\textbf{Implication.} Even at full volume the cost proxy falls short. Fewer extra admissions would raise the requirement. Cash recovery depends on actual payments and receipts.
+
+\begin{thebibliography}{1}
+\bibitem{study} Ebm C, Istrate M, Van Gelder F, Szőllősi GJ, Alexandre J, Azoulay E, Kesecioglu J, Cecconi M. Return on investment of rapid ICU workforce upskilling: An economic and cost-effectiveness analysis. \emph{Intensive Care Medicine}. 2025;51:1453--1461. Methods, Tables 1--4, Discussion and Conclusion. \href{https://doi.org/10.1007/s00134-025-08033-6}{DOI}.
+\end{thebibliography}
+\end{document}

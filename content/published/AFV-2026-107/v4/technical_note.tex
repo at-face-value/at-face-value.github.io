@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-107}{4}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-107/v4/}
+\begin{document}
+\AFVTitle{Quality of life and hospital admissions in the New Zealand hospice appraisal}
+\AFVAbstract{A New Zealand hospice appraisal reports NZ\$1.59 in benefits per dollar of government funding. The cited health trial does not establish the gain in life satisfaction used to value wellbeing. Leaving out that valuation reduces the ratio to 1.11. With other benefits fixed, 69.1\% of a NZ\$35 million estimate of hospital savings must then hold for benefits to cover funding. The fall in hospital visits after hospice care began does not tell us how many visits the care prevented.}
+
+\AFVSection{The valuation step}
+MartinJenkins attributes a 24\% quality-of-life improvement to an EQ-5D result in the trial cited on page 35 \cite{report}. Table 8 treats that percentage as an increase of 2.4 points, valued for four months at NZ\$5,539 per point-year across 10,880 patients. That arithmetic gives NZ\$4,431.20 per patient, or approximately NZ\$48.2 million. The Treasury guidance defines the value's unit as a one-point change in life satisfaction on a 0--10 scale sustained for one year \cite{treasury}.
+
+\AFVSection{What the trial measures}
+The cited Swedish heart failure trial reports a within-intervention improvement from 49.5 to 61.3 on the Kansas City Cardiomyopathy Questionnaire quality-of-life subscale, a relative change of 23.84\% \cite{trial}. The paper reports this as 24\% and separately reports EQ-5D self-rated health. Its EQ-5D results describe paired within-group gains of about 28\% at six months and 20\% when earlier follow-up measurements are included. The reported six-month between-arm comparison of changes favours the intervention after age adjustment. Even if the report's 24\% were intended as an average of the two reported EQ-5D percentages, the conversion to an absolute improvement in life satisfaction would still require evidence linking the measures. The four-month duration is a separate report assumption.
+
+\AFVSection{Contribution to the reported return}
+The Table 1 gross benefit-to-funding ratio is 1.58584, including health-system savings of NZ\$108.525 million and additional benefits of NZ\$51.261 million against NZ\$100.758 million of funding. Omitting just the NZ\$48.2 million quality-of-life line gives 1.10747. This calculation shows the line's contribution and does not estimate the underlying value.
+
+\newpage
+\AFVSection{Causal attribution}
+\textbf{Claim.} The appraisal credits hospice care with about NZ\$35 million in avoided hospital visits for two groups of patients.
+
+\textbf{Causal problem.} Among 73 patients with advanced lung disease, hospital visits fell from 267 before hospice care to 97 afterwards. How many visits would they have made over the same period without hospice care? The figures cannot tell us. The appraisal also applies the same reduction per person to 2,091 recipients with a wider range of needs.
+
+\textbf{How the estimate was built.} The 73 patients had advanced lung disease. Applying their average fall in visits to the wider group gives about 4,869 fewer visits at NZ\$7,235 each. Freeing resources may help other patients without reducing spending by the same amount. This amount is part of NZ\$102.018 million in admission savings. \cite[pp.~38 and 66, footnote 95]{report}
+
+\textbf{Break-even requirement.} Leave out the NZ\$48.2 million wellbeing valuation because the trial does not establish the change in life satisfaction. That leaves a surplus of NZ\$10.828 million. With other figures fixed, about NZ\$24.2 million of the NZ\$35 million hospital saving must still count for benefits to cover funding.
+
+\begin{center}\small
+\emph{Benefits per NZ\$1 of government funding}\par\smallskip
+\begin{tabular}{@{}p{0.55\linewidth}p{0.36\linewidth}@{}}\toprule
+Published appraisal & NZ\$1.59\\
+Without the wellbeing valuation & NZ\$1.11\\
+Without that valuation and the NZ\$35 million saving & NZ\$0.76\\
+\bottomrule\end{tabular}\end{center}
+
+\textbf{Implication.} The appraisal needs 69.1\% of that hospital saving to hold under this calculation. We do not know how much hospice care actually saved. Counting only direct savings gives a smaller surplus of NZ\$7.767 million and raises the requirement to 77.8\%. Omitting only the NZ\$35 million leaves benefits above funding. Other benefits may lie outside the reported totals.
+
+\begin{thebibliography}{3}
+\bibitem{report} MartinJenkins. \emph{Sustainable Funding for Hospice Services}. Final report. 5 September 2024, pp. 35, 38--39 and 65--67. \href{https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices}{Publisher page}.
+\bibitem{treasury} New Zealand Treasury. \emph{CBAx Tool User Guidance}. December 2023, entry on subjective wellbeing valuations. \href{https://www.treasury.govt.nz/sites/default/files/2023-12/cbax-tool-user-guidance-dec23.pdf#page=31}{Guidance}.
+\bibitem{trial} Brännström M, Boman K. Effects of person-centred and integrated chronic heart failure and palliative home care. PREFER: a randomized controlled study. \emph{European Journal of Heart Failure}. 2014;16:1142--1151. \href{https://doi.org/10.1002/ejhf.151}{DOI}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,58 @@
+{
+  "title": "Net benefit of IMRT in Greece and the supportive-care estimate attributed to QUARTZ",
+  "work": "Cost-Effectiveness of Radiotherapy and Its Impact on Patient Quality of Life, Current Oncology (2026), DOI 10.3390/curroncol33040220, Tables 1–2, section 7.2 and Supplementary Table S1.",
+  "outcome": "method_discrepancy",
+  "claim": "The Greek study judges intensity-modulated radiotherapy (IMRT) unlikely to be cost-effective. It compares patients who received treatment with estimates of what care without radiotherapy would cost and achieve.",
+  "reported_result": "Over six months IMRT saves €826.73 per patient with a loss of 0.006 quality-adjusted life years (QALYs) in the model.",
+  "reconstruction": "At €30,000 per QALY, the model values the health loss at €180. The savings exceed that loss by €646.73. Using the ratio printed in the study gives a similar margin of about €643.73.",
+  "scope": "The six-month comparison with care without radiotherapy and the trial cited for one lung cancer estimate.",
+  "implications": "The study’s own figures favour IMRT on average. One trial result used to describe the alternative is misstated. Its impact on the whole group is unknown.",
+  "limitations": "The study does not show how the different cancer groups contribute to the overall estimate. We cannot calculate a revised result or rank treatments. The probability of cost-effectiveness is a separate question.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.3390/curroncol33040220"
+    },
+    {
+      "url": "https://www.mdpi.com/article/10.3390/curroncol33040220/s1",
+      "label": "Supplementary Tables S1 and S2"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599/",
+      "label": "QUARTZ trial, Results and Figure 2C"
+    }
+  ],
+  "id": "AFV-2026-081",
+  "version": 4,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The study estimates what would have happened to 152 patients treated with intensity-modulated radiotherapy (IMRT) if they had received care without radiotherapy.",
+      "The authors use other studies. Can results from QUARTZ, a trial in people with brain metastases unsuitable for surgery or stereotactic radiotherapy, represent the wider Greek group?",
+      "The supplement says its estimate of 0.30 quality-adjusted life years (QALYs) for supportive care in non-small cell lung cancer is lower than the QUARTZ mean. Dividing the trial’s 41.7 quality-adjusted days by 365.25 shows the opposite.",
+      "The published comparison favours IMRT by €646.73 per patient on average. Simply substituting the trial mean would mix results from different populations. We cannot establish how correcting the trial comparison would change that margin."
+    ],
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Source check",
+      "Implication"
+    ],
+    "comparison": [
+      [
+        "Trial mean as quoted in the supplement",
+        "About 0.38"
+      ],
+      [
+        "Estimate chosen by the authors",
+        "0.30"
+      ],
+      [
+        "Trial mean converted from days",
+        "About 0.114"
+      ]
+    ],
+    "caption": "Quality-adjusted life years for supportive care"
+  }
+}

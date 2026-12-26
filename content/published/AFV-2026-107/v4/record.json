@@ -1,0 +1,52 @@
+{
+  "title": "Quality of life and hospital admissions in the New Zealand hospice appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal credits hospice care with about NZ$35 million in avoided hospital visits for two groups of patients. It also values improved wellbeing at NZ$48.2 million.",
+  "reported_result": "The appraisal counts NZ$1.59 in benefits for every dollar of government funding. It treats a 24% improvement in a health score as a 2.4-point gain in life satisfaction.",
+  "reconstruction": "The cited trial reports a 24% improvement on a heart failure questionnaire within the treated group. It measures self-rated health separately. Neither measure tells us how many points people gained on a 0–10 life satisfaction scale.",
+  "scope": "How the appraisal valued wellbeing and estimated hospital visits avoided among 2,091 hospice recipients.",
+  "implications": "Leaving out the wellbeing valuation reduces benefits to NZ$1.11 per dollar of funding. A further fall of NZ$10.828 million in benefits would use up the remaining surplus.",
+  "limitations": "We do not know how many hospital visits hospice care prevented or what the improvement in wellbeing was worth.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices"
+    }
+  ],
+  "work": "Sustainable funding for hospice services: Health and social impacts of specialist hospice palliative care and an economic case for investment. Final Report 2024-09-05, verified on cover; exact retrieved 74-page PDF hash locked. Report p35; Table1 p39 (PDF44); Table8 p67 (PDF72); Brannstrom and Boman2014 Table2 and KCCQ results.",
+  "id": "AFV-2026-107",
+  "version": 4,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "paragraphs": [
+      "The appraisal credits hospice care with about NZ$35 million in avoided hospital visits for two groups of patients.",
+      "Among 73 patients with advanced lung disease, hospital visits fell from 267 before hospice care to 97 afterwards. How many visits would they have made over the same period without hospice care? The figures cannot tell us. The appraisal also applies the same reduction per person to 2,091 recipients with a wider range of needs.",
+      "The 73 patients had advanced lung disease. Applying their average fall in visits to the wider group gives about 4,869 fewer visits at NZ$7,235 each. Freeing resources may help other patients without reducing spending by the same amount.",
+      "Leave out the NZ$48.2 million wellbeing valuation because the trial does not establish the change in life satisfaction. That leaves a surplus of NZ$10.828 million. With other figures fixed, about NZ$24.2 million of the NZ$35 million hospital saving must still count for benefits to cover funding.",
+      "The appraisal needs 69.1% of that hospital saving to hold under this calculation. We do not know how much hospice care actually saved. Counting only direct savings gives a smaller surplus of NZ$7.767 million and raises the requirement to 77.8%."
+    ],
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "How the estimate was built",
+      "Break-even requirement",
+      "Implication"
+    ],
+    "comparison": [
+      [
+        "Published appraisal",
+        "NZ$1.59"
+      ],
+      [
+        "Without the wellbeing valuation",
+        "NZ$1.11"
+      ],
+      [
+        "Without that valuation and the NZ$35 million saving",
+        "NZ$0.76"
+      ]
+    ],
+    "caption": "Benefits per NZ$1 of government funding"
+  }
+}

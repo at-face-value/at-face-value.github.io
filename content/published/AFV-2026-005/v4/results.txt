@@ -1,0 +1,13 @@
+Training EUR 122,200.00; cost EUR 420,014.00; return 2.305995; net EUR 548,536.00
+Implied common within-period productivity value EUR 43,786.1664 per avoidable death
+2.00%: survivor 11.2000, all recipients 2.3800; productivity EUR 490,405.06, 104,211.08
+      net after stated corrected programme cost EUR +70,391.06, -315,802.92
+3.95%: survivor 22.1200, all recipients 13.4755; productivity EUR 968,550.00, 590,040.48
+      net after stated corrected programme cost EUR +548,536.00, +170,026.48
+6.00%: survivor 33.6000, all recipients 25.1400; productivity EUR 1,471,215.19, 1,100,784.22
+      net after stated corrected programme cost EUR +1,051,201.19, +680,770.22
+10.00%: survivor 56.0000, all recipients 47.9000; productivity EUR 2,452,025.32, 2,097,357.37
+      net after stated corrected programme cost EUR +2,032,011.32, +1,677,343.37
+Break-even under the survivor interpretation 1.7129%
+Break-even under the all-recipient interpretation 3.2676%
+Pooled assumptions only; no identified causal effect or lifetime/welfare comparison.

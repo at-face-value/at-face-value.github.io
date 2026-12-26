@@ -3816,6 +3816,103 @@
         "status": "matched",
         "work_key": "doi-10-1186-s12962-026-00745-w"
       }
+    ],
+    "AFV-2026-107/v4": [
+      {
+        "url": "https://www.martinjenkins.co.nz/what-we-think/sustainable-funding-for-hospice-services-report-for-a-collective-of-five-hospices",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "martinjenkins-sustainable-hospice-funding"
+      }
+    ],
+    "AFV-2026-211/v4": [
+      {
+        "url": "https://doi.org/10.1007/s00134-025-08033-6",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1007-s00134-025-08033-6",
+        "locator": "Printed pp.1453,1455-1458; Results and Discussion worst-case statements"
+      }
+    ],
+    "AFV-2026-005/v4": [
+      {
+        "url": "https://www.drugsandalcohol.ie/36455/1/HSE_Naloxone_Drug_Insights_Report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "hse-naloxone-drug-insights-2"
+      }
+    ],
+    "AFV-2026-080/v5": [
+      {
+        "url": "https://doi.org/10.2147/OPTH.S599816",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-2147-opth-s599816",
+        "locator": "Table 4, Results and Supplement 1"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13101813/",
+        "label": "Archived full text and supplement",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-2147-opth-s599816",
+        "locator": "Table 4 and Supplement 1"
+      }
+    ],
+    "AFV-2026-081/v4": [
+      {
+        "url": "https://doi.org/10.3390/curroncol33040220",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3390-curroncol33040220",
+        "edition": "Journal version of record",
+        "locator": "Table 1 and section 7.2"
+      },
+      {
+        "url": "https://www.mdpi.com/article/10.3390/curroncol33040220/s1",
+        "label": "Supplementary Tables S1 and S2",
+        "role": "supplement",
+        "format": "html",
+        "status": "cited",
+        "locator": "Table S1, non-small cell lung cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599/",
+        "label": "QUARTZ trial",
+        "role": "corroborating",
+        "format": "html",
+        "status": "cited",
+        "locator": "Results and Figure 2C"
+      }
+    ],
+    "AFV-2026-050/v5": [
+      {
+        "url": "https://doi.org/10.1186/s12962-026-00745-w",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00745-w"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13112648/fullTextXML",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "xml",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00745-w"
+      }
     ]
   },
   "works": {

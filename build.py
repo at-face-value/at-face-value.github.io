@@ -38,13 +38,23 @@ def validate_links(links,required=False):
         if u.scheme!="https" or not u.hostname or u.username or u.password or u.hostname in {"localhost","127.0.0.1"}:
             raise ValueError("Only public HTTPS evidence links allowed")
 def validate_attribution(section):
-    if not isinstance(section,dict) or "paragraphs" not in section or set(section)-{"paragraphs","comparison"}:
+    if not isinstance(section,dict) or "paragraphs" not in section or set(section)-{"paragraphs","comparison","signposts","caption"}:
         raise ValueError("Invalid causal attribution fields")
     paragraphs=section["paragraphs"]
     if not isinstance(paragraphs,list) or not paragraphs:
         raise ValueError("Causal attribution needs at least one paragraph")
     for text in paragraphs:
         validate_text(text)
+    if "signposts" in section:
+        labels=section["signposts"]
+        if not isinstance(labels,list) or len(labels)!=len(paragraphs) or len(labels)<2:
+            raise ValueError("Each paragraph needs a signpost, including the final implication")
+        for label in labels:
+            validate_text(label)
+    if "caption" in section:
+        if "comparison" not in section:
+            raise ValueError("A comparison caption requires a table")
+        validate_text(section["caption"])
     if "comparison" in section:
         rows=section["comparison"]
         if not isinstance(rows,list) or not rows:
@@ -230,13 +240,22 @@ def related_cases(records, source_groups):
 def attribution_section(section):
     parts=['<section class="record-section" aria-labelledby="causal-attribution">',
            '<h2 id="causal-attribution">Causal attribution</h2>']
+    labels=section.get("signposts")
+    if labels:
+        signed=[f'<p><strong>{esc(label)}.</strong> {esc(body)}</p>'
+                for label,body in zip(labels,section["paragraphs"])]
+        parts.extend(signed[:-1])
     if "comparison" in section:
-        parts.append('<table class="attribution-comparison"><caption>Comparison under the stated assumptions</caption>'
+        caption=esc(section.get("caption","Comparison under the stated assumptions"))
+        parts.append(f'<table class="attribution-comparison"><caption>{caption}</caption>'
                      '<thead><tr><th scope="col">Quantity</th><th scope="col">Value</th></tr></thead><tbody>')
         for label,value in section["comparison"]:
             parts.append(f'<tr><th scope="row">{esc(label)}</th><td>{esc(value)}</td></tr>')
         parts.append('</tbody></table>')
-    parts.extend(paragraph(text) for text in section["paragraphs"])
+    if labels:
+        parts.append(signed[-1])
+    else:
+        parts.extend(paragraph(text) for text in section["paragraphs"])
     parts.append('</section>')
     return "".join(parts)
 
@@ -307,6 +326,8 @@ def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
         if "causal_attribution" in r:
             attribution=r["causal_attribution"]
             fields.extend(["Causal attribution", *attribution["paragraphs"]])
+            fields.extend(attribution.get("signposts",[]))
+            if "caption" in attribution:fields.append(attribution["caption"])
             for row in attribution.get("comparison",[]):
                 fields.extend(row)
         attrs+=f' data-search="{esc(" ".join(fields))}"'
