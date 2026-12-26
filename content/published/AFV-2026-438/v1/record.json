@@ -1,0 +1,32 @@
+{
+  "title": "The departmental subtotal in Australia's Escaping Violence Payment costing",
+  "work": "Australian Parliamentary Budget Office, ECR-2025-3222, May 2025, Tables 1 and A1.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table A1 reports a departmental subtotal of A$3 million across the budget forward estimates.",
+  "reported_result": "The four annual departmental amounts are each A$1 million. The headline fiscal cost is A$251.1 million.",
+  "reconstruction": "The annual departmental figures total A$4 million. Adding A$247.1 million of administered costs yields the reported A$251.1 million.",
+  "scope": "The departmental subtotal and headline budget comparison in the May 2025 costing.",
+  "implications": "The headline already includes A$4 million in departmental costs. The inconsistency is confined to the bold subtotal.",
+  "limitations": "The costing projects budget amounts under specified assumptions about payments and administration. It does not evaluate programme outcomes.",
+  "id": "AFV-2026-438",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Official costing, Tables 1 and A1",
+      "url": "https://www.pbo.gov.au/sites/default/files/2025-05/PBO-ECR-2025-3222-End%20Australia%27s%20epidemic%20of%20violence%20against%20women%20and%20children%20-%20increase%20the%20Escaping%20Violence%20Payment.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The budget proposal raises the maximum existing payment from A$5,000 to A$10,000. The costing compares this proposal with the current payment rules.",
+      "The costing starts from 12,000 beneficiaries and assumes 1.4% growth. It includes payments to households and administration. Transfers enter the budget irrespective of any change in safety or wellbeing.",
+      "The budget cost is recoverable from the reported annual lines. The model gives no estimate of changes in safety, wellbeing or economic benefits under the proposal."
+    ]
+  }
+}
