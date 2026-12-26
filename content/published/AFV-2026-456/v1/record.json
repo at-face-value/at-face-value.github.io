@@ -1,0 +1,32 @@
+{
+  "title": "The assigned-group service costs in Finland's KOTO social impact bond evaluation",
+  "work": "Finland Ministry report 2024:34, KOTO social impact bond evaluation, pp. 44–45 and Tables 3–4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The evaluation text says services for people assigned the KOTO intervention cost about €80 more per person than ordinary services.",
+  "reported_result": "The published table assigns €8,087 to controls and €8,011 to people assigned the intervention.",
+  "reconstruction": "The tabulated intervention cost is €76 lower per person. Combining it with the stated €2,670 fiscal difference yields €2,746 per assigned person, whereas prose gives €2,590.",
+  "scope": "The displayed assignment-group costs, related table-based fiscal comparison and separate contract-accounting scope.",
+  "implications": "The modeled fiscal direction remains positive under either presentation, but the service-cost difference has the opposite sign from the prose.",
+  "limitations": "The difference does not replace the report's separate direct contract-cost comparison or measure total social value.",
+  "id": "AFV-2026-456",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final ministry evaluation, Tables 3–4",
+      "url": "https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/917c1b0b-080b-44e2-85ef-02af3aa0e106/content"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The randomized comparison offers a bundle of integration services against ordinary service provision.",
+      "The intervention and control rows capture assigned groups. Service days are valued with imputed rates, and the fiscal contrast includes taxes and transfers. These costs and payments do not all correspond to released economic resources.",
+      "The correct assignment labels determine the direction of the table's modeled cost difference. That scoped numerical change does not choose a financing model or establish a social return."
+    ]
+  }
+}
