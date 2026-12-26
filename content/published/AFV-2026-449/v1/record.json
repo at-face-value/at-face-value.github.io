@@ -1,0 +1,36 @@
+{
+  "title": "The court-cost unit in Northern Ireland's civil legal-aid evaluation",
+  "work": "Rocket Science, The Value of Legal Aid in Northern Ireland, January 2025, Tables 12–13 and Appendix 4; Greater Manchester unit cost database CR5.0 and National Audit Office technical paper Figure 8.",
+  "outcome": "method_discrepancy",
+  "claim": "The evaluation counts £47.77 million of benefit from fewer court appearances in the civil legal-aid model.",
+  "reported_result": "The civil model applies a court-cost proxy of £17,148 over an assumed two-year duration. Its civil benefit-cost ratio is about 4.55.",
+  "reconstruction": "The underlying proxy values a criminal court event in an adult violence-against-the-person case. Case duration does not specify how many comparable civil events were avoided. Counting one event instead of two under otherwise unchanged assumptions gives a civil ratio of 3.71.",
+  "scope": "Civil legal aid's fewer-court-appearances line and one conditional change to its event count.",
+  "implications": "The reported model remains above a ratio of one with this conditional change. The avoided-court line is sensitive to an event count and resource value that the evidence does not establish for these civil cases.",
+  "limitations": "The comparison does not supply a Northern Ireland civil hearing unit cost, the number of avoided hearings, or released cash spending.",
+  "id": "AFV-2026-449",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Northern Ireland evaluation, Tables 12–13 and Appendix 4",
+      "url": "https://lawsoc-ni.org/assets/general/files/Our-agenda-for-justice/Value-of-Legal-Aid-in-Northern-Ireland-January-2025.pdf"
+    },
+    {
+      "label": "National Audit Office original court cost, Figure 8",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2010/12/1011663_technical_paper.pdf#page=18"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares cases receiving civil legal aid with a counterfactual based on records and solicitor judgments about what would have happened without legal aid.",
+      "The model does not observe comparable civil cases under both routes. A two-year period can involve different numbers and kinds of hearings, and the criminal proxy cannot identify their resource consequences.",
+      "The event-count reconstruction shows how this reporting and costing choice affects the modeled civil ratio. It does not estimate a corrected ratio for actual court use."
+    ]
+  }
+}

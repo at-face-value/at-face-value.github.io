@@ -1,0 +1,3 @@
+as reported: ratio 4.5471
+one event: ratio 3.7106
+exclude line: ratio 2.8740

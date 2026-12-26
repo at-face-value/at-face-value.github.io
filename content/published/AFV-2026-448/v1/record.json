@@ -1,0 +1,32 @@
+{
+  "title": "The modeled fiscal effect of removing Germany's long-term care cash option",
+  "work": "Kesternich, Romahn, Van Biesebroeck and Van Damme, Cash or Care? Insights from the German Long-Term Care System, CESifo Working Paper 11875, Table 6 Panel B and §7.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The working paper describes a reduction in public spending when its long-term care model removes the cash option.",
+  "reported_result": "Table 6 reports monthly expenditure changes of minus €24 million, plus €32 million and minus €0.05 million across the three levels of care.",
+  "reconstruction": "The displayed changes sum to a monthly increase of €7.95 million. Ordinary rounding of the published terms leaves the modeled increase positive.",
+  "scope": "The full removal of the cash option versus the 2015 equilibrium, as modeled in Table 6 Panel B.",
+  "implications": "The aggregate sign matches the paper's conclusion that expenditure would rise. It conflicts with the savings description in the abstract and main analysis.",
+  "limitations": "Separate budget-neutral redistribution simulations are different policies. There is no observed comparison that identifies actual expenditure after full removal.",
+  "id": "AFV-2026-448",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "CESifo Working Paper 11875",
+      "url": "https://www.econstor.eu/bitstream/10419/320096/1/cesifo1_wp11875.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares the system with the existing cash option in 2015 with a simulated equilibrium in which that option is removed.",
+      "Service substitution depends on the model's assumptions about care availability, household preferences and unpaid support. The exercise does not observe abolition or all distributional effects.",
+      "The model's own rows can resolve the fiscal sign without treating the result as an empirical effect or adjudicating whether to remove the option."
+    ]
+  }
+}

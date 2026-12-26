@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-449}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-449/}
+\begin{document}
+\AFVTitle{The court-cost unit in Northern Ireland's civil legal-aid evaluation}
+\AFVAbstract{The evaluation counts \pounds{}47.77 million of benefit from fewer court appearances in the civil legal-aid model. The underlying proxy values a criminal court event in an adult violence-against-the-person case. Case duration does not specify how many comparable civil events were avoided. Counting one event instead of two under otherwise unchanged assumptions gives a civil ratio of 3.71. The reported model remains above a ratio of one with this conditional change. The avoided-court line is sensitive to an event count and resource value that the evidence does not establish for these civil cases.}
+
+\AFVSection{Published comparison and reconstruction}
+The civil model applies a court-cost proxy of \pounds{}17,148 over an assumed two-year duration. Its civil benefit-cost ratio is about 4.55. The underlying proxy values a criminal court event in an adult violence-against-the-person case. Case duration does not specify how many comparable civil events were avoided. Counting one event instead of two under otherwise unchanged assumptions gives a civil ratio of 3.71. \cite{base}
+
+The original criminal cost source is for England and Wales and reports costs per court event. The modeled legal-aid line is about 37\% of civil benefits. Holding other values constant, halving only that line gives civil benefits of about \pounds{}105.95 million over costs of \pounds{}28.55 million. Removing it entirely gives a conditional ratio of 2.87.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The model compares cases receiving civil legal aid with a counterfactual based on records and solicitor judgments about what would have happened without legal aid.
+
+\textbf{Causal problem.} The model does not observe comparable civil cases under both routes. A two-year period can involve different numbers and kinds of hearings, and the criminal proxy cannot identify their resource consequences.
+
+\textbf{Implication.} The event-count reconstruction shows how this reporting and costing choice affects the modeled civil ratio. It does not estimate a corrected ratio for actual court use.
+
+\begin{thebibliography}{3}
+\bibitem{base} Rocket Science, The Value of Legal Aid in Northern Ireland, January 2025, Tables 12--13 and Appendix 4; Greater Manchester unit cost database CR5.0 and National Audit Office technical paper Figure 8. \href{https://lawsoc-ni.org/assets/general/files/Our-agenda-for-justice/Value-of-Legal-Aid-in-Northern-Ireland-January-2025.pdf}{Northern Ireland evaluation, Tables 12--13 and Appendix 4}
+\bibitem{source1} \href{https://www.nao.org.uk/wp-content/uploads/2010/12/1011663_technical_paper.pdf\#page=18}{National Audit Office original court cost, Figure 8}
+\end{thebibliography}
+\end{document}

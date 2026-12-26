@@ -1,0 +1,3 @@
+Modeled monthly public cost change EUR 7.95 million
+Rounding interval EUR 6.945 to 8.955 million
+Monthly modeled patient compensating variation EUR -168.11 million

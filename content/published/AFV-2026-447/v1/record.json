@@ -1,0 +1,36 @@
+{
+  "title": "The direction of national fertilizer subsidy spending in Sri Lanka's 2025 report",
+  "work": "Sri Lanka Treasury, Final Budget Position Report 2025, §5.9.4 and Tables 4.10, 5.24 and 9.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The report says national fertilizer subsidy expenditure increased to about LKR36.8 billion in 2025 following an increase in the paddy subsidy rate.",
+  "reported_result": "The comparable national series shows expenditure of LKR39.579 billion in 2024 and provisional expenditure of LKR36.815 billion in 2025.",
+  "reconstruction": "The reported national series falls by LKR2.764 billion, or 6.98%. The per-hectare subsidy rate rises from LKR15,000 to LKR25,000.",
+  "scope": "The two comparable national fiscal expenditure figures in the 2025 Treasury report.",
+  "implications": "The 2025 amount and per-hectare increase stand. The national aggregate moved in the opposite direction from the text's description.",
+  "limitations": "The narrower cash-only spending series and composition of total costs are not reconstructed. The 2025 total is provisional.",
+  "id": "AFV-2026-447",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final Budget Position Report 2025",
+      "url": "https://treasury.gov.lk/api/file/078b4101-6964-4b72-b271-2cf60e3b56a1#page=164"
+    },
+    {
+      "label": "Development Finance 2024 report",
+      "url": "https://www.parliament.lk/uploads/businessdocs/english/22045_english_2025-07-08.pdf#page=34"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The Treasury report compares fiscal payments in successive years during a change in the per-hectare subsidy schedule.",
+      "Subsidized area, coverage, prior commitments, debt or spending timing can differ across years. Comparing totals does not isolate what the higher rate caused. Cash-only payments need a separate matched series.",
+      "The comparable national fiscal figures correct the direction of the descriptive claim. They do not identify changes in fertilizer use or farm output."
+    ]
+  }
+}
