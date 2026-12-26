@@ -1,0 +1,32 @@
+{
+  "title": "Discounting dated carbon flows in Liberia's forest sector completion report",
+  "work": "World Bank, Liberia Forest Sector Project P154114, Implementation Completion and Results Report ICR00006291, 19 December 2023, paragraph 41, Annex 4 Tables 4.9–4.10.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The completion report values delayed modeled carbon benefits at 77% of the retrospective appraisal scenario.",
+  "reported_result": "Annex 4 reports US$972.94 million for the appraisal timing and US$747.32 million for the delayed completion scenario, at a 10% discount rate.",
+  "reconstruction": "Putting each cash flow in its displayed year gives US$1,070.23 million and US$464.50 million at a shared valuation date. The latter is about 43% of the former.",
+  "scope": "The alternative discounted carbon stream in Annex 4, with its own management costs and stated dates.",
+  "implications": "With stated dates the modeled loss of value under delayed implementation is larger. These amounts cannot be added to the completion report's separate original-method benefits.",
+  "limitations": "The annual series values assumed avoided future carbon. The calculation neither estimates realized mitigation nor identifies the original worksheet operation.",
+  "id": "AFV-2026-441",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "World Bank completion report, paragraph 41 and Annex 4",
+      "url": "https://documents1.worldbank.org/curated/en/099010524153554410/pdf/BOSIB1930574ca0321952a14e8182868e9b.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The two scenarios compare potential avoided biomass losses from gazettement at different dates against the model's reference biomass loss rate.",
+      "The model assumes protected designation changes biomass loss. The gazettement packages were prepared at project end, and monitoring through 2021 did not establish a project reduction in forest degradation.",
+      "The reconstruction estimates the consequences of delay under the published carbon assumptions. It does not establish actual changes in forest use, carbon emissions or all programme returns."
+    ]
+  }
+}
