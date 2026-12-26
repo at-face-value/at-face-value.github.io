@@ -1,0 +1,32 @@
+{
+  "title": "Repeated baseline costs in the Balearic labour analgesia comparison",
+  "work": "Cost-effectiveness analysis of water immersion vs. epidural analgesia during labour. A ten-year study in the Balearic Islands, Midwifery, 2026, 104840, Tables 3–4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports EUR479,924 lower cost for the initial water-immersion cohort after charging related investment and baseline costs.",
+  "reported_result": "Table 3 includes EUR10,359 and EUR34,762 of baseline cost in the two total expenditure figures. Table 4 uses those totals and lists the baseline values again.",
+  "reconstruction": "Counting each baseline amount once and retaining the EUR40,950 investment gives EUR455,521 lower cost on the observed cohort inputs. Separately, the water-immersion items in Table 4 total EUR1,261,532, which is EUR1,000 below that table's printed total.",
+  "scope": "Observed births from June 2009 to May 2019, valued at 2023 tariffs, and published one-time equipment and installation costs.",
+  "implications": "The analysis remains lower-cost for the observed initial water-immersion group under this accounting. Neither cost difference establishes what would happen if patients changed their initial analgesia.",
+  "limitations": "The analysis uses observed cohort case mix and public tariffs rather than directly measured incremental cash costs.",
+  "id": "AFV-2026-475",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher-layout version, Tables 3–4",
+      "url": "https://repositori.uib.cat/server/api/core/bitstreams/20acf83b-8570-44b9-8e1a-2bec00eefdf0/content"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Women selected their initial analgesia. The comparison uses 567 women in each cohort, with parity used to select the epidural cohort. Thirty women in the water-immersion cohort switched after initial selection.",
+      "Differences in patient characteristics and care pathways can affect observed outcomes and use of resources. The tariff calculation is an accounting comparison and does not isolate a treatment effect.",
+      "Removing the repeated amounts gives a conditional cohort cost difference. Neither savings from changing treatment nor an updated cost-effectiveness decision is established."
+    ]
+  }
+}

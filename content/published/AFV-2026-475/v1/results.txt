@@ -1,0 +1,3 @@
+Water-immersion component sum EUR: 1,261,532
+Component-based displayed difference EUR: 479,924
+One baseline per cohort, capital once, EUR: 455,521

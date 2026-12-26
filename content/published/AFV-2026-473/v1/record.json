@@ -1,0 +1,36 @@
+{
+  "title": "Reported log-link cost ratios in the Japanese frailty check study",
+  "work": "Tanaka et al., Long-term impact of a senior volunteer-driven frailty check programme on care dependency and expenditures, Age and Ageing, June 2026, DOI 10.1093/ageing/afag161, Statistical analysis and Table 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The study says it presents ratios obtained by exponentiating the reported log-link model coefficients.",
+  "reported_result": "Table 3 pairs coefficients of minus 0.52 and minus 1.19 with ratios of 0.66 and 0.35.",
+  "reconstruction": "Exponentiating the coefficients gives approximately 0.595 and 0.304. Even at the limits of two-decimal rounding, the reported ratios cannot be obtained from those coefficients. The once-only row agrees at the published precision.",
+  "scope": "Reported formal long-term care expenditure ratios from the Table 3 model.",
+  "implications": "The coefficients cannot be read as the displayed ratios under the stated conversion. The report does not identify an alternative bridge or a corrected ratio and interval.",
+  "limitations": "The model includes a participation by year interaction. The intervals are centered near the displayed ratios, which could reflect another contrast requiring model output.",
+  "id": "AFV-2026-473",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher version, Statistical analysis and Table 3",
+      "url": "https://doi.org/10.1093/ageing/afag161"
+    },
+    {
+      "label": "Published full text on PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245724/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The cohort compares measured attendance in volunteer frailty checks with nonattendance among matched eligible older people, accounting for recorded characteristics and attendance over time.",
+      "Attendance and repeat participation were not randomized. The analysis includes formal care expenditures, and it does not price the volunteer program and associated informal support.",
+      "The transformation mismatch can be identified without inferring causal prevention savings, revised uncertainty or an adoption decision."
+    ]
+  }
+}
