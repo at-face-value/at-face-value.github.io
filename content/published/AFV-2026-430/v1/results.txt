@@ -1,0 +1,9 @@
+Ten-year scenario at 5%, US dollars per enrolled student
+Gross benefit PV: 4.246954
+Net present value: -0.553046; benefit-cost ratio: 0.884782
+Simple payback: 8.727 years; discounted recovery: year 12
+Break-even annual savings: 0.621622
+Undiscounted ten payments: 5.50; gross PV implied by printed net: 7.85
+Net with US$1.80 per student for workbook development: -2.353046
+Interest assumed from displayed gap: 7.06 soles per active borrower-year
+Conditional net using that amount: -1.801650

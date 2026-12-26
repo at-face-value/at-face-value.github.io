@@ -1,0 +1,38 @@
+{
+  "id": "AFV-2026-430",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "title": "Cost recovery in Peru's school financial education evaluation",
+  "work": "Frisancho, García, Ventura and Chong, Lasting Lessons: The Long-Term Impacts of School-Based Financial Education. Working paper dated 26 October 2026, §§5.1 and 5.4, Table 6.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The working paper reports a net gain of US$3.05 and a benefit–cost ratio of 1.64 per enrollee over ten years at a 5% discount rate.",
+  "reported_result": "The paper assumes US$0.55 a year in household interest savings per enrolled student and charges US$4.80 upfront for programme delivery.",
+  "reconstruction": "The stated savings are worth US$4.25 over ten years. Subtracting the stated cost gives a net loss of US$0.55 and a benefit–cost ratio of 0.885. The stated 8.7-year payback uses undiscounted savings. At 5%, the first year-end discounted recovery is year 12.",
+  "scope": "The ten-year per-enrollee calculation at the stated 5% discount rate and the interest-savings input in the 26 October 2026 working paper.",
+  "implications": "Under the paper's assumptions, ten years of savings fall short of the delivery cost. Break-even requires annual savings of about US$0.62 per enrollee. Including the original workbook development cost at the study scale raises the reconstructed net loss to about US$2.35.",
+  "limitations": "The table does not explain how its net value was calculated from the stated cost and annual saving. The causal household saving and the full social value remain uncertain.",
+  "sources": [
+    {
+      "label": "Working paper, 26 October 2026, §§5.1, 5.4 and Table 6",
+      "url": "https://veronicafrisancho.net/wp-content/uploads/2026/11/frisancho-et-al-2026-lasting-lessons.pdf"
+    },
+    {
+      "label": "Original trial costing, Appendix B.3",
+      "url": "https://veronicafrisancho.net/wp-content/uploads/2022/11/ms20200697_manucript_rev4.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Interest-savings input",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The paper values a shift in the mix of debt as recurring interest savings and uses them to assess whether the programme recovers its cost.",
+      "The trial compared schools randomly assigned to financial education with schools that continued usual schooling. It supports a change in borrowing composition. The savings calculation applies the control group's rate to the treated group's balance. The trial did not establish a fall in total implied interest spending or measure ten years of recurring savings.",
+      "Applying the stated 0.50 percentage-point difference in weighted interest rates to a balance of 1,412 soles gives 7.06 soles per active borrower each year. Section 5.1 reports about 7 soles. Section 5.4 and Table 6 use 10 soles, a gap that rounding cannot explain. Holding the other inputs fixed, using 7.06 soles gives a ten-year net loss of about US$1.80 per enrollee.",
+      "The stated savings fall below the US$0.62 annual break-even requirement. Lower household interest can reduce lender receipts. A social valuation also needs evidence about changes in lender resources, credit risk, other household outcomes and any displaced classroom time."
+    ]
+  }
+}
