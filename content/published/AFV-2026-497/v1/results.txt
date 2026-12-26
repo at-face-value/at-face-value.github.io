@@ -1,0 +1,3 @@
+Current: cost per success USD 31.78, cost per patient USD 20.34, success 63.99%, modeled cost reduction USD 0
+Centralised: cost per success USD 20.01, cost per patient USD 13.00, success 64.94%, modeled cost reduction USD 69,120
+Decentralised: cost per success USD 20.20, cost per patient USD 13.47, success 66.70%, modeled cost reduction USD 64,634

@@ -1,0 +1,32 @@
+{
+  "title": "The food and medical supply amounts in Chile’s CENABAST yearbook",
+  "work": "CENABAST, Anuario 2024, pp. 60–61, Table 27 and Figure 44.",
+  "outcome": "source_discrepancy",
+  "claim": "The yearbook breaks down public intermediation savings into medicines, food, and supplies and serums.",
+  "reported_result": "The prose assigns about CLP9,669 million to supplies and serums. Figure 44 labels the similarly sized CLP9,669,864,960 amount as food.",
+  "reconstruction": "Figure 44 displays CLP59,994,741,216 for supplies and serums and CLP572,555,346,781 for medicines. The three categories total CLP642,219,952,957.",
+  "scope": "Figure 44 category allocation in the 2024 public procurement channel.",
+  "implications": "The chart’s food and supplies categories differ by CLP50,324,876,256. The figure’s aggregate remains the same.",
+  "limitations": "The published aggregates do not establish the prices and quantities possible under direct purchasing.",
+  "id": "AFV-2026-496",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer yearbook, Table 27 and Figure 44",
+      "url": "https://www.cenabast.cl/wp-content/uploads/2025/10/Anuario-2024_CENABAST.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The yearbook compares intermediated procurement with published direct prices from Mercado Público for matched quantities.",
+      "Public aggregation, timing and logistics can change achievable prices and purchase volumes. The comparison does not observe what the same agencies would pay for the same volumes if intermediation ceased.",
+      "The category assignment affects which class appears to account for the benchmark difference. The chart cannot establish realised fiscal savings from intermediation."
+    ]
+  }
+}

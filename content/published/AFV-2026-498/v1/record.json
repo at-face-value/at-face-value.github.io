@@ -1,0 +1,32 @@
+{
+  "title": "Gross and net benefits in the Dutch Legal Counter evaluation",
+  "work": "SEO Economisch Onderzoek, De waarde van het Juridisch Loket, February 2026, p. 40 and note 14, and Table 8.1 on p. 41.",
+  "outcome": "source_discrepancy",
+  "claim": "The report says the Legal Counter’s social benefits exceed costs by EUR 150 to 270 million.",
+  "reported_result": "The table reports EUR98 million and EUR219 million in net social benefits and EUR54 million in programme operating cost.",
+  "reconstruction": "The note shows gross benefits of EUR152m to EUR272m before operating cost, consistent with the rounded prose range.",
+  "scope": "Two modeled scenarios and the operating-cost boundary in Table 8.1.",
+  "implications": "The sentence uses the gross range for net benefits. The reported monetised net range is EUR98m to EUR219m.",
+  "limitations": "The projection depends on modeled alternative provision and health effects.",
+  "id": "AFV-2026-498",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer report, p. 40 and Table 8.1",
+      "url": "https://www.seo.nl/wp-content/uploads/2026/03/2026-02-De-waarde-van-het-Juridisch-Loket.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation compares observed Legal Counter activity in 2024 with modeled routes without the service, including other providers, self-help and unresolved cases.",
+      "The analysis assigns costs and possible health and well-being effects to the changed case paths. The alternative paths are modeled and an actual suspension was unobserved.",
+      "The gross-to-net distinction affects the amount reported over programme costs. The health sensitivity shows dependence on projected effects when interpreting the investment."
+    ]
+  }
+}

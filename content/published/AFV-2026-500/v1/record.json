@@ -1,0 +1,32 @@
+{
+  "title": "Classification counts in Nepal’s school vision screening comparison",
+  "work": "Kathmandu University Medical Journal, issue 90, pp. 222–228, Tables 1 and 3, p. 225.",
+  "outcome": "source_discrepancy",
+  "claim": "The study compares screening accuracy and cost for programmes using all class teachers or selected teachers.",
+  "reported_result": "Table 1 lists 3,713 and 2,064 teacher-screened pupils. Table 3 calculates costs per case from 182 and 97 reference diagnoses using separately labelled screening counts.",
+  "reconstruction": "The reported matrix cells sum to 3,988 and 2,404, exceeding screened pupils by exactly the 275 and 340 reported false positives. Reported cost per case uses reference diagnoses, which include pupils the screening missed.",
+  "scope": "Final article’s screening and examination counts for two delivery models.",
+  "implications": "The counts cannot be cells in two mutually exclusive screening matrices. Cost per detected case gives a different amount in each group, with the ranking preserved.",
+  "limitations": "Pupil-level classifications and examination coverage are needed to resolve specificity.",
+  "id": "AFV-2026-500",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final journal article, Tables 1 and 3",
+      "url": "https://kumj.com.np/issue/90/222-228.pdf#page=4"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study allocates schools to use either all class teachers or selected teachers. It compares screening and subsequent clinical examination between those delivery models.",
+      "Examination counts differ from screening counts. Neither long-term treatment nor vision benefit was measured in this comparison.",
+      "The study informs how to compare screening delivery. The table does not give a reproducible estimate of specificity or identify the health gains of either approach."
+    ]
+  }
+}

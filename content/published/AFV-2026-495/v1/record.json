@@ -1,0 +1,32 @@
+{
+  "title": "Chile’s regulated pharmacy price comparison uses delivered quantities",
+  "work": "CENABAST, Anuario 2025, p. 11, Figure 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The yearbook reports that households paid nearly half the ordinary retail cost for drugs supplied under the regulated programme.",
+  "reported_result": "It reports CLP26,252 million in estimated savings on a retail benchmark basket of CLP49,876 million.",
+  "reconstruction": "The monthly values add to CLP26,251.6 million. Subtracting the rounded regulated basket of CLP23,625 million from the ordinary benchmark gives CLP26,251 million, or 52.63%.",
+  "scope": "Private-market medicines under Chile’s CENABAST price regulation and the yearbook’s delivery-based revaluation.",
+  "implications": "The calculation supports a difference between two benchmark baskets on delivered quantities. The share paid by households is unmeasured.",
+  "limitations": "The yearbook does not give matched dispensing quantities, actual checkout prices or substitutions at ordinary retailers.",
+  "id": "AFV-2026-495",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer yearbook, p. 11",
+      "url": "https://www.cenabast.cl/wp-content/uploads/2026/06/Anuario-2025-FP-08062026-1.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The benchmark prices the delivered quantity at weighted ordinary retail prices and at the allowed regulated maximum. This keeps the medicine mix and delivery quantities fixed.",
+      "Without the regulation, households may change which medicines they buy, where they buy them and how much they buy. Delivery data do not capture these choices or verify quantities dispensed.",
+      "The estimated basket difference provides a price comparison. Evaluating realised household savings requires matched sales and evidence about purchases without the programme."
+    ]
+  }
+}
