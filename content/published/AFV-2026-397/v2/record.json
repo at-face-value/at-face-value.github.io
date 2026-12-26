@@ -1,0 +1,29 @@
+{
+  "id": "AFV-2026-397",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "Discount-rate assignments in the UK nutrient profile model consultation appraisal",
+  "work": "Department of Health and Social Care. Applying an updated Nutrient Profile Model to promotions and advertising restrictions. Consultation impact assessment, DHSC OA 9696, March 2026.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The March 2026 consultation appraisal claims Green Book consistency while listing 3.5% for health and 1.5% for the other benefits.",
+  "reported_result": "The contemporaneous standard rate for years 1–30 was 3.5%, and the health and life rate was 1.5%.",
+  "reconstruction": "Swapping the two rates stated in paragraph 210 would align the wording with the Treasury guidance in effect in March 2026. For the same year-25 flow, present value at 1.5% is 1.62876 times present value at 3.5%.",
+  "scope": "Published rate assignments in paragraph 210, the Annex C method and the contemporaneous Treasury edition.",
+  "implications": "The cash-flow factor demonstrates why component assignments matter for appraisal. The aggregate direction and magnitude remain unresolved.",
+  "limitations": "The public documents do not establish which rates the model used. Annual component flows and model rate flags were unavailable. The original February download now redirects to the later Treasury edition. The Treasury transition response confirms the prior rates.",
+  "sources": [
+    {
+      "label": "Consultation impact assessment",
+      "url": "https://assets.publishing.service.gov.uk/media/69c1494cd588c92c483e4b9e/NPM-consultation-stage-impact-assessment.pdf#page=52"
+    },
+    {
+      "label": "HM Treasury 2022 Green Book cited by Annex C, archived copy",
+      "url": "https://library2.nics.gov.uk/pdf/dof/2022/220081.pdf"
+    },
+    {
+      "label": "HM Treasury October 2026 response, Box 1.A on the prior rates",
+      "url": "https://www.gov.uk/government/publications/green-book-discount-rate-review-2026/green-book-discount-rate-review-hm-treasury-response"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}
