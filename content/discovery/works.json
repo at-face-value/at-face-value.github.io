@@ -672,6 +672,25 @@
         "work_key": "doi-10-3389-fpubh-2026-1774155"
       }
     ],
+    "AFV-2026-048/v2": [
+      {
+        "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1774155/full",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-3389-fpubh-2026-1774155",
+        "locator": "Methods and Tables 7–8"
+      },
+      {
+        "url": "https://doi.org/10.3389/fpubh.2026.1774155",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3389-fpubh-2026-1774155"
+      }
+    ],
     "AFV-2026-049/v1": [
       {
         "url": "https://www.oregon.gov/odot/Get-Involved/OTCSupportMaterials/Agenda_C_IBR_STIP_Amendment_PACKET.pdf",
@@ -1934,6 +1953,17 @@
         "edition": "Journal version of record"
       }
     ],
+    "AFV-2026-135/v2": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s40258-025-00976-7",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1007-s40258-025-00976-7",
+        "edition": "Journal version of record"
+      }
+    ],
     "AFV-2026-137/v1": [
       {
         "url": "https://www.nature.com/articles/s41746-025-02209-6",
@@ -2589,6 +2619,25 @@
         "status": "matched",
         "work_key": "adb-51335-001-ea",
         "locator": "p.5 Table4 and para10/Table5"
+      }
+    ],
+    "AFV-2026-235/v2": [
+      {
+        "url": "https://www.adb.org/sites/default/files/linked-documents/51335-001-ea.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "adb-51335-001-ea",
+        "locator": "p.5 Table4 and para10/Table5"
+      },
+      {
+        "url": "https://www.susana.org/_resources/documents/default/3-2780-125-1494258180.pdf",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "cited",
+        "locator": "Printed p.19, sanitation evidence"
       }
     ],
     "AFV-2026-236/v1": [

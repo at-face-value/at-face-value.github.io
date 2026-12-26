@@ -1,0 +1,38 @@
+{
+  "id": "AFV-2026-281",
+  "version": 2,
+  "title": "Consultation denominators in an English pharmacy study",
+  "work": "Streptococcus A Rapid Diagnostic Testing in England Community Pharmacies: Clinical and Economic Impact of Empowering Pharmacists in Management of Sore Throat (DOI 10.1177/21501319251340836)",
+  "release_date": "2026-12-26",
+  "outcome": "reproduced",
+  "claim": "Table 5 and the Results give national eligible consultations and a survey-based estimate of intended GP appointments that may have been avoided .",
+  "reported_result": "The table’s projected consultation count reproduces with a 67% avoidance assumption. The study also gives 23 out of 34 and a different total in its Results prose.",
+  "reconstruction": "Applying the published national eligible share gives 14,931,864 consultations. At 67 percent this rounds to 10,004,349, matching the table; the prose gives 10,002,348. At the exact published sample share of 23 out of 34, it is approximately 10,100,967. At the stated GBP21.51 per visit the latter assumption would add about GBP2.08 million to the table-style extrapolation.",
+  "scope": "England pharmacy rapid-testing resource analysis. Results and Table 5.",
+  "implications": "The whole-percentage assumption reproduces the projected consultation count. The exact survey fraction and alternative cost boundaries give conditional illustrations.",
+  "limitations": "A conservative integer assumption explains the table. The national estimate is modeled from 34 respondents who intended to make a GP appointment. Actual national utilisation and comparative costs may differ materially. The exact sample fraction is a conditional sensitivity rather than a validated national correction.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1177/21501319251340836",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188055/",
+      "label": "Linked primary evidence 2"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Costs across pathways",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study illustrates about £215 million of annual NHS resource savings in England at 2018/19 prices from pharmacy testing for streptococcal sore throat.",
+      "Among 34 people who said they would have visited a GP, the study counted 23 potential substitutions. The denominator for people tested was different. The study did not measure completed GP contacts with and without the pharmacy service, including later visits.",
+      "The table values a GP visit avoided after charging one pharmacy consultation and test. Screening, testing and referral can also use pharmacy time when a GP visit still occurs. Keeping the study’s 67% diversion assumption, charging every starting-cohort encounter £7.30 for consultation and £2.16 for a swab gives about £169 million rather than £215 million on the same text-price basis.",
+      "The £169 million is a conditional illustration assuming all that pharmacy activity is additional. Actual resource savings depend on completed GP visits, pharmacy activity already provided under usual care, costs across pathways and resources freed. The calculation does not measure NHS cash released."
+    ]
+  }
+}

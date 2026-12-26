@@ -816,6 +816,20 @@
         "scenario"
       ]
     },
+    "AFV-2026-048/v2": {
+      "topic": [
+        "social"
+      ],
+      "evaluation": [
+        "sroi"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
     "AFV-2026-049/v1": {
       "topic": [
         "transport"
@@ -2083,6 +2097,20 @@
         "deterministic"
       ]
     },
+    "AFV-2026-135/v2": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
     "AFV-2026-137/v1": {
       "topic": [
         "health-other"
@@ -2910,6 +2938,20 @@
       ]
     },
     "AFV-2026-235/v1": {
+      "topic": [
+        "water"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "scenario"
+      ]
+    },
+    "AFV-2026-235/v2": {
       "topic": [
         "water"
       ],

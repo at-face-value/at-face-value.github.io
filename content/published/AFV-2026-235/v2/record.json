@@ -1,0 +1,39 @@
+{
+  "title": "Sanitation sensitivity in the Luganville economic appraisal",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal describes whether its sensitivity tests pass the economic hurdle.",
+  "reported_result": "The narrative says all tested returns exceed the 6% benchmark.",
+  "reconstruction": "When sanitation benefits are reduced by 10%, the Table 5 sanitation return is 5.8% and its net present value at 6% is negative. The combined project still passes.",
+  "scope": "Published aggregate values and the comparison identified in the technical note.",
+  "implications": "The narrative overstates robustness for the sanitation component.",
+  "limitations": "The appraisal’s combined project is distinct from the component comparison.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/51335-001-ea.pdf"
+    },
+    {
+      "label": "Mills and Cumming, UNICEF/SHARE 2016, printed p. 19",
+      "url": "https://www.susana.org/_resources/documents/default/3-2780-125-1494258180.pdf"
+    }
+  ],
+  "work": "Luganville Resilient Urban Water Supply and Sanitation Project. August 2024; RRP VAN 51335-001. p.5 Table4 and para10/Table5.",
+  "id": "AFV-2026-235",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Health benefit needed",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The Luganville appraisal assigns US$7.2 million of present value to household medical spending avoided by the sanitation component.",
+      "The baseline includes household tanks and private desludging. The appraisal applies a 44.5% reduction to household waterborne-disease spending and allocates three quarters to the project. The cited review measures disease outcomes under different sanitation interventions. The evidence does not establish how much household spending the Luganville project would avoid.",
+      "At 6%, the appraisal’s sanitation table shows US$0.6 million of net benefits. Holding other entries fixed, lowering the separately reported US$7.2 million health benefit by roughly 8% uses up that margin. The comparison is approximate because the rounded component and aggregate tables differ.",
+      "The sanitation component’s economic case therefore depends on the local link between diseases avoided and medical costs. This conditional calculation cannot estimate the actual effect. The published combined project result is a separate comparison."
+    ]
+  }
+}

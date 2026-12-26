@@ -1,0 +1,4 @@
+6123.00864 61230.0864 18153177.33999 18546103.25644
+All-age base: BRL 78,585,183.29; age 11+: BRL 17,153,466.85
+Literal aggregate: BRL 18,153,177.34; proportional matched-cost illustration: BRL 23,606,212.41
+On the remaining age base alone: BRL 14,190,726.50 literal and BRL 18,453,480.49 proportional

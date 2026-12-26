@@ -1,0 +1,6 @@
+14931864.000000002 10004348.880000003 10100966.823529413 2078251.9653176472
+England modelled starting consultations 14931864.00; projected substitutions 10004348.88
+One-for-one replacement: 2018/19 pounds 215,493,674.88
+Starting cohort consulted and swabbed: 2018/19 pounds 168,879,381.84
+Starting cohort consulted with pilot swab share: 2018/19 pounds 181,452,517.49
+Directly prorating the £44 hourly wage leaves £21.506667 per replacement

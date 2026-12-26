@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-270}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-270/}
+\begin{document}
+\AFVTitle{Prevalence scale and cost proportions in Brazilian fortification estimates}
+\AFVAbstract{The economic evaluation labels baseline prevalence as a percentage. Its underlying primary study explicitly reports the equivalent values per thousand births. Two further checks distinguish costs in the modelled birth cohort from all-age reimbursements and identify the denominator required under a proportional cost scenario.}
+\AFVSection{Original claim and source}
+The evaluation's Table 4 gives 0.21 and a baseline case count of 6,123 using 29,157,184 live births. Santos and colleagues name cases per thousand births in their primary epidemiological table \cite{audited,supplink}.
+\AFVSection{Independent reconstruction}
+The cited unit yields $29157184\times0.21/1000 = 6123.01$. The literal printed heading would imply 61,230.09. The live-birth spina bifida savings match 23.1 percent of reported costs rather than the displayed 23.6 percent.
+\AFVSection{Economic interpretation and limits}
+The count agrees with the source rate. Correcting the heading does not scale down the counts or the computed savings. The modeled program attribution and the costing basis remain separate questions.
+\newpage
+\AFVSection{Causal attribution}
+
+\textbf{Claim.} The study estimates R\$18.15 million in federal spina bifida reimbursements avoided in Brazil in 2010–2019. It transfers a historical decline in prevalence at birth to the later national population.
+
+\textbf{Causal problem.} The study treats the difference between births projected from historical pre- and post-fortification rates as cases prevented. The comparison does not separate the mandate from other changes over time. It then uses reimbursements for people of all ages. At least R\$17.15 million of the underlying base was for people aged 11 or older, outside the 2010–2019 birth cohort. Rodrigues Methods and Tables 1 and 4; Santos et al. Methods and Tables 1–3.
+
+\textbf{Reimbursement calculation.} The 23.1\% decline is relative to pre-fortification prevalence. The reimbursements are observed after fortification. Under matched cohorts and constant reimbursements per case, the equivalent multiplier on post-fortification costs is 23.1\% divided by 76.9\%. On the same full base that illustrates R\$23.61 million, while restricting the age scope would lower the base.
+
+\textbf{Implication.} The choices affect the calculation in different directions. The historical data and aggregate reimbursement tables leave the number of births actually prevented and the corresponding federal reimbursement savings unresolved.
+
+\begin{thebibliography}{1}
+\bibitem{audited} Prevented cases and economic burden of neural tube defects after folic acid fortification of flour in Brazil. PLOS ONE Table 4. \url{https://europepmc.org/articles/PMC9946232?pdf=render}
+\bibitem{supplink} Santos et al., published prevalence comparison and Table 2. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC4709794/}{Source}.
+\end{thebibliography}
+\end{document}

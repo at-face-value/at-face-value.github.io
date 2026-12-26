@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-135}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-135/}
+\begin{document}
+\AFVTitle{The annual home-dialysis cost in a UK economic model}
+\AFVAbstract{Hill et al. report an annual home-dialysis cost of GBP~47,894 in the article and GBP~42,477 in Supplementary Text S2. Both describe a weighted average of annual peritoneal and home haemodialysis costs. The supplementary amount is below the lower component cost of GBP~44,414. Plausible rounding of the stated modality weights yields values close to the main table. The publications do not establish which value entered the executable model. The paper gives different descriptions of the simulated starting population. A published equal-cost sensitivity also falls below the stated net-benefit threshold.}
+
+\AFVSection{Published weighted average}
+Hill et al. compare initiating dialysis at home with initiating it in centre \cite{paper}. Their Table 3 reports annual costs of GBP~44,414 for peritoneal dialysis and GBP~57,641 for home haemodialysis. The composite home-dialysis amount is GBP~47,894. The table attributes it to a weighted average of the two modalities, with proportions of 73.7\% and 26.2\%, respectively.
+
+Supplementary Text S2 describes the same weighted average but gives GBP~42,477 annually, GBP~5,417 below the main table and lower than either component. Normalising the printed proportions, which sum to 99.9\%, gives
+\[
+\frac{0.737(44{,}414)+0.262(57{,}641)}{0.737+0.262}
+=\text{GBP }47{,}882.94.
+\]
+Using 26.3\% as the complement to 73.7\% gives GBP~47,892.70. Using the percentages as written without normalising gives GBP~47,835.06. These interpretations of the reported shares all give a higher amount than Supplementary Text S2.
+
+\AFVSection{Related labels}
+The routine and additional care costs in Table 3 sum to GBP~57,641 for home haemodialysis and GBP~70,857 for in-centre haemodialysis. Table 3 reports the latter total as GBP~70,856. Text S2 places the GBP~57,641 figure under in-centre haemodialysis and GBP~70,857 under home dialysis. This is consistent with a reporting or labelling problem. A different definition of the composite would require its own component values. The main and supplementary figures alone cannot establish the model input, revised incremental costs or cost-effectiveness.
+
+\newpage
+\AFVSection{Causal attribution}
+
+\textbf{Claim.} The study estimates about 0.30 extra QALYs and \pounds15,272 lower lifetime costs per patient from starting dialysis at home instead of in a centre.
+
+\textbf{Causal problem.} One methods paragraph describes running both starting options for a cohort of 2,000. Another describes drawing characteristics for each option from people who actually started on that modality. Those source groups differ in age and transplant-list status, factors the model uses to predict outcomes and treatment time. Hill et al. Methods pp. 921–922, Tables 1, 4–5, Results and Discussion; Supplementary Table S3.
+
+\textbf{Published sensitivity.} The paper says home starts remained cost-effective at \pounds20,000 per QALY across its sensitivity analyses. Supplementary Table S3 reports \pounds18,458 more cost and 0.345 extra QALY with annual costs set equal. At that threshold the incremental net monetary benefit is \ensuremath{-}\pounds11,558 per patient.
+
+\textbf{Implication.} The equal-cost scenario tests an input assumption. Resolving the effect of patient selection requires knowing whether both arms used the same eligible starting population and recalculating costs and effects jointly if they did not.
+
+\begin{thebibliography}{1}
+\bibitem{paper} Hill H, Fotheringham J, Potts J, et al. The cost-effectiveness of initiating patients on home dialysis compared with in-centre haemodialysis. \emph{Applied Health Economics and Health Policy}. 2025;23:919--929. \href{https://doi.org/10.1007/s40258-025-00976-7}{DOI and publisher supplement}.
+\end{thebibliography}
+\end{document}

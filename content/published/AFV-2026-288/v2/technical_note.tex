@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-288}{2}{26 December 2026}{https://at-face-value.github.io/records/AFV-2026-288/}
+\begin{document}
+\AFVTitle{Mortality risk in a Malaysian ambulance appraisal}
+\AFVAbstract{Malaysian ambulance appraisal methods specify a mortality risk of 4 percent for missed trips. Both strategy columns in Table 4 imply about 3.5 percent, as does the reported incremental cost per life saved. The cited range for non-conveyance refers to repeat emergency-service contacts. The published costs give a conditional joint requirement for additional effective responses and net mortality reduction.}
+\AFVSection{Original claim and source}
+Methods and Table 4 report 235,140 and 202,080 missed trips and corresponding modeled deaths of 8,230 and 7,073 \cite{audited}.
+\AFVSection{Independent reconstruction}
+Dividing deaths by trips yields 3.500 and 3.500 percent after rounding. The incremental cost of MYR13,049,859.42 divided by the reported MYR11,276.61 per life implies 1,157.25 fewer deaths, close to 1,157.10 from multiplying 33,060 fewer missed trips by 3.5 percent. At 4 percent the same trips and costs give about MYR9,868 per life.
+\AFVSection{Economic interpretation and limits}
+A risk change could account for the discrepancy if the table drew on an alternate model version or undisclosed calibration. Both reconstructions remain below the study's approximately MYR40,000 threshold. The intended parameter is unresolved.
+\AFVSection{Causal attribution}
+
+\textbf{Claim.} The Malaysian Ministry of Health model attributes about 1,157 fewer deaths annually to replacing ambulances every 10 years instead of every 15 years.
+
+\textbf{Causal problem.} The model treats lower trip counts in older ambulances as missed responses that earlier replacement would restore. It then treats mortality after non-conveyance as deaths prevented. The cited review's 2.5–6.1\% range concerns repeat contacts with emergency services. It does not measure how many deaths restoring a response would prevent in the study population. Mohd Hassan et al. Methods and Tables 2, 4; Ebben et al. abstract, Results and Table 3.
+
+\textbf{Break-even requirement.} At the published extra annual provider cost, the model needs about 326.25 fewer expected deaths annually to meet MYR 40,000 per life. If all 33,060 projected extra responses change care, that requires an absolute mortality reduction of about 0.987 percentage points. With fewer effective responses the required reduction is larger.
+
+\textbf{Implication.} Testing the economic conclusion requires evidence on both the number of additional responses that change care and the net mortality difference for those patients. Costs here are held fixed. The calculations do not estimate the actual change in either trips or mortality.
+
+\begin{thebibliography}{1}
+\bibitem{audited} Malaysian ambulance fleet cost-effectiveness evaluation. Methods and Table 4. \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC10848625/}
+\bibitem{supplink} Ebben et al., non-conveyance systematic review, Table 3 and Results. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC5513207/}{Source}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,42 @@
+{
+  "id": "AFV-2026-270",
+  "version": 2,
+  "title": "Prevalence scale and cost proportions in Brazilian fortification estimates",
+  "work": "Prevented cases of neural tube defects and cost savings after folic acid fortification of flour in Brazil (DOI 10.1371/journal.pone.0281077)",
+  "release_date": "2026-12-26",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation's Table 4 gives 0.21 and a baseline case count of 6,123 using 29,157,184 live births. Santos and colleagues name cases per thousand births in their primary epidemiological table.",
+  "reported_result": "The economic evaluation labels baseline prevalence as a percentage. Its underlying primary study explicitly reports the equivalent values per thousand births.",
+  "reconstruction": "The cited unit yields 29157184×0.21/1000 = 6123.01. The literal printed heading would imply 61,230.09. The live-birth spina bifida savings match 23.1 percent of reported costs rather than the displayed 23.6 percent.",
+  "scope": "Prevented cases and economic burden of neural tube defects after folic acid fortification of flour in Brazil. PLOS ONE Table 4.",
+  "implications": "The source supports the printed case counts under the per-thousand unit and reproduces the printed proportional spending arithmetic at 23.1%. The causal and cohort linkage needed for the cost estimate remains open.",
+  "limitations": "The count agrees with the source rate. Correcting the heading does not scale down the counts or the computed savings. The modeled program attribution and the costing basis remain separate questions.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0281077",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://europepmc.org/articles/PMC9946232?pdf=render",
+      "label": "Linked primary evidence 2"
+    },
+    {
+      "label": "Santos et al., published prevalence comparison and Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4709794/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Reimbursement calculation",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study estimates R$18.15 million in federal spina bifida reimbursements avoided in Brazil in 2010–2019. It transfers a historical decline in prevalence at birth to the later national population.",
+      "The study treats the difference between births projected from historical pre- and post-fortification rates as cases prevented. The comparison does not separate the mandate from other changes over time. It then uses reimbursements for people of all ages. At least R$17.15 million of the underlying base was for people aged 11 or older, outside the 2010–2019 birth cohort.",
+      "The 23.1% decline is relative to pre-fortification prevalence. The reimbursements are observed after fortification. Under matched cohorts and constant reimbursements per case, the equivalent multiplier on post-fortification costs is 23.1% divided by 76.9%. On the same full base that illustrates R$23.61 million, while restricting the age scope would lower the base.",
+      "The choices affect the calculation in different directions. The historical data and aggregate reimbursement tables leave the number of births actually prevented and the corresponding federal reimbursement savings unresolved."
+    ]
+  }
+}

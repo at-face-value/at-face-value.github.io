@@ -1,0 +1,5 @@
+0.03500042527855746 0.035000989707046716 1157.250221476135
+1157.1000000000001 9868.314745916514
+Effective responses modelled: 33,060; annual lives needed: 326.246486
+At all modelled trips, required net risk difference: 0.986831 percentage points
+At illustrative fixed 3.5% net risk difference, effective responses needed: 9,322

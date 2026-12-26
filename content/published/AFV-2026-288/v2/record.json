@@ -1,0 +1,42 @@
+{
+  "id": "AFV-2026-288",
+  "version": 2,
+  "title": "Mortality risk in a Malaysian ambulance appraisal",
+  "work": "Modelling cost-effectiveness of replacement strategies for ambulance services in the Ministry of Health Malaysia (DOI 10.1186/s12913-024-10557-4)",
+  "release_date": "2026-12-26",
+  "outcome": "conditional_incompatibility",
+  "claim": "Methods and Table 4 report 235,140 and 202,080 missed trips and corresponding modeled deaths of 8,230 and 7,073 .",
+  "reported_result": "Malaysian ambulance appraisal methods specify a mortality risk of 4 percent for missed trips. Both strategy columns in Table 4 imply about 3.5 percent, as does the reported incremental cost per life saved.",
+  "reconstruction": "Dividing deaths by trips yields 3.500 and 3.500 percent after rounding. The incremental cost of MYR13,049,859.42 divided by the reported MYR11,276.61 per life implies 1,157.25 fewer deaths, close to 1,157.10 from multiplying 33,060 fewer missed trips by 3.5 percent. At 4 percent the same trips and costs give about MYR9,868 per life.",
+  "scope": "Malaysian ambulance fleet cost-effectiveness evaluation. Methods and Table 4.",
+  "implications": "The mortality assumption changes the point estimate without an established threshold crossing.",
+  "limitations": "A risk change could account for the discrepancy if the table drew on an alternate model version or undisclosed calibration. Both reconstructions remain below the study's approximately MYR40,000 threshold. The intended parameter is unresolved.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1186/s12913-024-10557-4",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10848625/",
+      "label": "Linked primary evidence 2"
+    },
+    {
+      "label": "Ebben et al., non-conveyance systematic review, Table 3 and Results",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5513207/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Break-even requirement",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The Malaysian Ministry of Health model attributes about 1,157 fewer deaths annually to replacing ambulances every 10 years instead of every 15 years.",
+      "The model treats lower trip counts in older ambulances as missed responses that earlier replacement would restore. It then treats mortality after non-conveyance as deaths prevented. The cited review’s 2.5–6.1% range concerns repeat contacts with emergency services. It does not measure how many deaths restoring a response would prevent in the study population.",
+      "At the published extra annual provider cost, the model needs about 326.25 fewer expected deaths annually to meet MYR 40,000 per life. If all 33,060 projected extra responses change care, that requires an absolute mortality reduction of about 0.987 percentage points. With fewer effective responses the required reduction is larger.",
+      "Testing the economic conclusion requires evidence on both the number of additional responses that change care and the net mortality difference for those patients. Costs here are held fixed. The calculations do not estimate the actual change in either trips or mortality."
+    ]
+  }
+}

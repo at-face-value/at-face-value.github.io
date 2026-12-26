@@ -1,0 +1,39 @@
+{
+  "id": "AFV-2026-048",
+  "version": 2,
+  "release_date": "2026-12-26",
+  "title": "A positive SROI ratio is printed for a negative-benefit Barcelona displacement scenario",
+  "work": "Papon et al., Frontiers in Public Health 2026;14:1774155, Methods §§2.4–2.6, Results §3.6 and Tables 7–8.",
+  "outcome": "method_discrepancy",
+  "claim": "Table 8 and Results report a positive 0.83:1 SROI for the 5% displacement scenario; the abstract presents the sensitivity range as positive.",
+  "reported_result": "The same Table 8 gives Friends in Nature minus usual-care social value −€154 per participant and incremental cost +€186.",
+  "reconstruction": "Under the paper's stated incremental ratio, −154/186 = −0.82796, or −0.83:1, with incremental net social value −€340. The base 276/186=1.48 and other sensitivity ratios reproduce. A gross benefit/cost interpretation does not yield 0.83.",
+  "scope": "This is a sign presentation discrepancy for one scenario. The printed +0.83 is the absolute magnitude of the signed incremental ratio, but the Methods do not identify an absolute-value convention.",
+  "implications": "At 5% displacement the reported value falls and costs increase. The issuer’s 3.2% crossing is for gross social value. Including the reported extra cost gives a crossing near 1.05%, with other values fixed.",
+  "limitations": "The reported social values depend on financial proxies, three-month trial outcomes and the assumed displacement rate. The underlying trial or valuation model was not independently rerun. No applicable correction or substantive author response was found as of release; the source article is linked, not redistributed.",
+  "sources": [
+    {
+      "label": "Papon et al. 2026 final publisher article, Methods and Tables 7–8",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1774155/full"
+    },
+    {
+      "label": "DOI 10.3389/fpubh.2026.1774155",
+      "url": "https://doi.org/10.3389/fpubh.2026.1774155"
+    }
+  ],
+  "author_response": "No substantive author response verified for this release.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Break-even displacement",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The Barcelona trial evaluation says Friends in Nature is favoured over usual-care signposting if displacement is below 3.2%. The three-month analysis applies displacement to the intervention participants’ valued outcomes.",
+      "The 3.2% point compares gross social value. An economic choice also counts the reported €186 extra cost per participant. The trial compared outcomes with usual care, while its displacement scenario asks what participants may have given up outside the programme.",
+      "The participant benefits subject to the deduction total about €8,586 per person. Holding other stakeholder values and costs fixed, gross benefits are equal at about 3.2% displacement. Net value after costs is equal at about 1.05%.",
+      "Between those crossings, Friends in Nature can have higher valued outcomes and lower net value. The published 5% scenario remains negative on the study’s signed ratio. The data do not establish actual displacement or a changed policy decision."
+    ]
+  }
+}
