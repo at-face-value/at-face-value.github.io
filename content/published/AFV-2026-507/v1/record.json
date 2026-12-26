@@ -1,0 +1,32 @@
+{
+  "title": "Budget denominators for Rwanda’s modeled fertilizer subsidy bills",
+  "work": "Spielman et al., Food Policy 133, 102823, Table 5 and section 5.3, DOI 10.1016/j.foodpol.2025.102823.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The article reports that the modeled fertilizer subsidy bill ranges from 9% to 14% of the agriculture ministry budget under the current price and subsidy regime.",
+  "reported_result": "The corresponding model estimates are RWF 10.8 billion and RWF 20.9 billion in 2017 prices.",
+  "reconstruction": "Even allowing for rounding of both inputs, the lower endpoint implies a budget of at most RWF 127.65 billion and the higher endpoint a budget of at least RWF 143.79 billion.",
+  "scope": "The denominator needed to reconcile two shares of the same reported ministry budget.",
+  "implications": "A common denominator cannot produce both displayed shares. The RWF bill estimates themselves are unaffected by this check.",
+  "limitations": "The underlying budget reference for each endpoint was not reported. A different fiscal year or budget perimeter could change the shares.",
+  "id": "AFV-2026-507",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Version of record, Table 5 and section 5.3",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306919225000272"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The microsimulation applies different demand elasticities under the same market prices and subsidy rates. Different quantities purchased change the calculated fiscal subsidy bill.",
+      "The model uses assumed demand responses and does not observe both trajectories or measure wider production and welfare effects.",
+      "The discrepancy affects the description of the fiscal stakes. A policy comparison needs a consistently dated budget denominator and separate evidence for household and output effects."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "The return on extending street lighting to previously unlit roads in Tashkent",
+  "work": "Islamic Development Bank, Project Performance Evaluation Report UZB-0068, sections 2.2.5 and 2.3.1–2.3.3.",
+  "outcome": "insufficient_information",
+  "claim": "The evaluation says that including 18,000 additional lights on previously unlit streets would further raise the estimated economic return.",
+  "reported_result": "It reports a post-evaluation economic internal rate of return of 11.6%, excluding the extra lights because the required economic data were unavailable.",
+  "reconstruction": "The reported electricity change from 62.2 to 18.4 GWh is 43.8 GWh per year, or 70.4%. This comparison supplies no separate energy, installation, maintenance or benefit stream for newly lit streets.",
+  "scope": "The direction of the change in the return when the additional lighting is included.",
+  "implications": "With a single downward zero crossing for the combined cash flows, the return rises if the added lighting has positive net present value at the original return, reported as 11.6%. The report supplies insufficient data to establish the sign.",
+  "limitations": "Neither a revised programme return nor realised incremental safety effects can be estimated from the displayed comparison.",
+  "id": "AFV-2026-506",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer evaluation, sections 2.2 and 2.3",
+      "url": "https://www.isdb.org/sites/default/files/media/documents/2026-11/Evaluation%20of%20Efficient%20Outdoor%20Lighting%20for%20Tashkent%20City%20Project%20%28UZB-0068%29%20Uzbekistan.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The lighting conversion compares upgraded service with existing illumination. In previously unlit streets the relevant alternative starts without comparable lighting.",
+      "New service can add electricity usage and operating costs as well as benefits from visibility. The reported aggregate electricity change cannot isolate those outcomes or establish causally avoided crashes.",
+      "The report documents the stated 11.6% for the evaluated scope. An expanded investment comparison needs dated resource costs and an estimate of new-service benefits."
+    ]
+  }
+}

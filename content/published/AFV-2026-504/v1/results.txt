@@ -1,0 +1,5 @@
+Literal displayed ZMW 400 in USD: 22.49
+Full contribution allocated per 50 kg, ZMW 66.67, USD 3.75
+Target-equivalent tonnes: 307,330.2
+Displayed ratio from components: 0.5131
+Conditional ratio from upper full-pack allocation: 0.5397

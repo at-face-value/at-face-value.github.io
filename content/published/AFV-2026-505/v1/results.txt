@@ -1,0 +1,2 @@
+Displayed component sum: USD 83.29 million
+Gap versus displayed total: USD 20.04 million

@@ -1,0 +1,36 @@
+{
+  "title": "The component and total net present values in Ethiopia’s One WASH appraisal",
+  "work": "World Bank, One WASH Consolidated Water Supply, Sanitation, and Hygiene Account Project P167794, original appraisal, Table 1 and Annex 3 Table A3.2.",
+  "outcome": "source_discrepancy",
+  "claim": "The original appraisal reports aggregate net present value for seven rural water supply technologies.",
+  "reported_result": "The two appraisal tables give US$63.25 million in total and a 24.2% economic internal rate of return.",
+  "reconstruction": "The seven displayed net present values sum to US$83.29 million, exceeding the stated total by US$20.04 million.",
+  "scope": "The original appraisal’s reported rural water technology components and aggregate net present value.",
+  "implications": "The displayed entries need an allocation or adjustment bridge to reconcile with the total. The sum does not revise the reported rate of return.",
+  "limitations": "The common-scope valuation streams and any adjustments across the seven categories are unavailable.",
+  "id": "AFV-2026-505",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original World Bank appraisal, Table 1 and Annex 3",
+      "url": "https://documents1.worldbank.org/curated/en/577341560737014064/pdf/Ethiopia-Consolidated-Water-Supply-Sanitation-and-Hygiene-Account-Project.pdf"
+    },
+    {
+      "label": "World Bank additional-financing appraisal, section 32",
+      "url": "https://documents1.worldbank.org/curated/en/099010325082523797/pdf/P167794-3a35dd94-02e4-4c24-82bc-8f5246844e6d.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The original appraisal compares modeled project access with a without-project scenario. Benefits include travel time, productive use and reduced illness.",
+      "The valuation depends on usage, sustained water service and the cost of alternative provision. The appraisal does not observe welfare outcomes under both alternatives.",
+      "The aggregation difference affects the interpretation of the original appraisal’s NPV. Neither the displayed sum nor the reported rate establishes realised net benefits."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Recruitment costs and study time in South Australia’s allied health programme",
+  "work": "Rural and Remote Health, article 8557, Results, Table 1 and Discussion.",
+  "outcome": "clarified",
+  "claim": "The evaluation describes AUD376,290 as a return on investment from reduced recruitment costs over three years.",
+  "reported_result": "The programme cost AUD563,985, including AUD257,710 for protected study time. It estimates AUD317,610 and AUD58,680 in recruitment savings for the two training levels.",
+  "reconstruction": "The modeled savings total AUD376,290, equal to 66.72% of total cost. On an outlay restricted to AUD306,275 for managing the programme and tuition, the same savings equal 122.86%.",
+  "scope": "Three-year recruitment-cost estimate and two explicit programme cost boundaries.",
+  "implications": "The estimated saving falls AUD187,695 short of total resource cost. It exceeds the narrower management and tuition outlay if the same modeled savings apply.",
+  "limitations": "The comparison does not isolate the programme’s effect on staff retention or value changes to skills and quality.",
+  "id": "AFV-2026-502",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final journal article, Results and Discussion",
+      "url": "https://www.rrh.org.au/journal/article/8557"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation compares participating staff with staff in six regional health networks matched by pay classification and period.",
+      "Staff joining the training may differ in expected tenure and work circumstances. The estimated recruitment savings follow from the comparison and the assumed cost of replacing staff, while actual avoided hires were not observed.",
+      "The choice of whether to include study time changes the balance between estimated savings and costs. The comparison does not settle a workforce investment decision without estimates of incremental retention and care benefits."
+    ]
+  }
+}

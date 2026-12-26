@@ -1,0 +1,2 @@
+Reported annual electricity change: 43.8 GWh lower (70.42%)
+Return-direction threshold for conventional combined streams: incremental NPV at 11.6% = 0
