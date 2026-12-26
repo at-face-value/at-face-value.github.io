@@ -1,0 +1,4 @@
+10 years, private BRL 7990.67, government BRL 2718, ratio 2.94, switching income share 41.22%
+15 years, private BRL 13193.00, government BRL 1932, ratio 6.83, switching income share 23.71%
+Years 11 to 15, 5% factor: 2.65792
+Years 11 to 20, 5% factor: 4.74048

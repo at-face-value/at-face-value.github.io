@@ -1,0 +1,40 @@
+{
+  "title": "Flood-damage assumptions in the Mozambique estuary restoration appraisal",
+  "work": "IISD, Sustainable Asset Valuation of Mangroves and Wetlands for Coastal Resilience in Mozambique, October 2025, Table 2 and Appendix A.",
+  "outcome": "method_discrepancy",
+  "claim": "The appraisal assumes that restoring wetlands and mangroves cuts the same benchmark flood damage by a combined 80%.",
+  "reported_result": "The model adds a 30% wetland reduction and a 50% mangrove reduction. The conservative model reports a benefit-cost ratio of 1.72.",
+  "reconstruction": "The ratio reproduces using US$29.03 million other benefits and US$42.64 million in assumed flood benefits against US$41.73 million in costs. Under its proportional damage calculation and fixed other inputs, break-even requires about 23.8% less flood damage.",
+  "scope": "The conservative scenario for three Mozambique estuaries over the report horizon and the cited evidence for the combined incremental damage assumption.",
+  "implications": "The cited comparisons do not establish an 80% reduction from local restoration. Applying the percentages in sequence gives 65% and a ratio of about 1.53 under the model, as a conditional illustration.",
+  "limitations": "The evidence supplies no measured combined reduction or alternative point estimate for the project.",
+  "id": "AFV-2026-470",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer appraisal, Table 2 and Appendix A",
+      "url": "https://nbi.iisd.org/wp-content/uploads/2025/09/mangroves-wetlands-coastal-resilience-mozambique.pdf"
+    },
+    {
+      "label": "Cited watershed model",
+      "url": "https://doi.org/10.1016/j.ecoleng.2022.106696"
+    },
+    {
+      "label": "Cited mangrove comparison",
+      "url": "https://doi.org/10.1038/s41598-020-61136-6"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The local comparison concerns restoration versus continued current and potentially declining vegetation under similar storm and exposure conditions. Restoration and maintenance costs are projected.",
+      "A modeled change in stream flow from another location does not directly specify monetary damage here. Complete mangrove removal is a different exposure from incremental restoration. The sources do not identify whether wetlands and mangroves avert overlapping losses.",
+      "The arithmetic and model sensitivity can be checked. A different economic decision would require evidence for actual incremental monetary damage avoided by the two measures together."
+    ]
+  }
+}

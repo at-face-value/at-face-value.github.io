@@ -1,0 +1,4 @@
+Net USD millions: 29.94
+Conservative base BCR: 1.7175
+Conditional sequential BCR: 1.5259
+Conditional break-even damage reduction: 23.83%

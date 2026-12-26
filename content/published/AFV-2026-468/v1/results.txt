@@ -1,0 +1,4 @@
+Sum from displayed inputs, USD per dose: 0.47
+Sum from displayed inputs, USD per dose: 0.51
+Table less prose, USD: 2,175
+Table less prose, USD: 2,175

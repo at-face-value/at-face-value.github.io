@@ -1,0 +1,36 @@
+{
+  "title": "Income assumptions and fiscal calculations in the Brazil cisterns study",
+  "work": "Barreto et al., Cisterns for Life: Climate Adaptation Policies for Water Provision and Rural Lives, IZA Discussion Paper 18250, November 2025, Figure 6, Section 6 and Table 3.",
+  "outcome": "method_discrepancy",
+  "claim": "The paper reports ratios of modeled private value to net government cost of 2.94 at ten years and 6.83 at fifteen years.",
+  "reported_result": "The Table 3 totals combine income, reduced transfers and payroll taxes. Several displayed formula labels and the time interval in the extension differ from the assumptions that reproduce the totals.",
+  "reconstruction": "Using the stated incidence for taxes and transfers gives approximately BRL7,991 relative to BRL2,718 at ten years, and BRL13,193 relative to BRL1,932 at fifteen years. The extension matches five additional years at 5%.",
+  "scope": "The reported private and government present values and modeled income input in the November IZA and December UNU-WIDER 2025 editions.",
+  "implications": "The stated accounting reproduces both ratios. Holding the other displayed inputs fixed, private value equals government cost at about 41% of the modeled income increment at ten years or 24% at fifteen years.",
+  "limitations": "The study's reduced transfer receipt does not establish the magnitude of total household earnings gains. The ratios depend on how the study values benefits and allocates payer costs.",
+  "id": "AFV-2026-469",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "IZA discussion paper, Figure 6 and Table 3",
+      "url": "https://docs.iza.org/dp18250.pdf"
+    },
+    {
+      "label": "UNU-WIDER companion working paper, Section 6 and Table 3",
+      "url": "https://doi.org/10.35188/UNU-WIDER/2025/656-8"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation compares areas receiving cisterns against areas awaiting the rollout using administrative outcomes and an event-study design.",
+      "The staggered comparison depends on identification assumptions, and recorded formal earnings cover part of household resources. An 18% relative fall in cash-transfer receipt probability does not identify an 18% increase in total household income. Reporting and eligibility can also affect whether a household receives a transfer.",
+      "The ratios can be reproduced under the original accounting. The conditional break-even values show sensitivity to the modeled income assumption, without estimating the actual longer-term private value or a new decision."
+    ]
+  }
+}
