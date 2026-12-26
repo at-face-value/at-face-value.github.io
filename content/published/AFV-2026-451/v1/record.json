@@ -1,0 +1,32 @@
+{
+  "title": "The scope of the cash-flow table in the Papua New Guinea Highlands road completion report",
+  "work": "Asian Development Bank, project 40173-044, Highlands Region Road Improvement Investment Program completion report, December 2022, Appendix 9 Tables A9.6–A9.8.",
+  "outcome": "source_discrepancy",
+  "claim": "Table A9.8 labels its discounted flow comparison as Project 3.",
+  "reported_result": "The adjacent summary gives the combined programme an 11.8% economic return and minus US$3.2 million NPV, with materially different Project 3 estimates.",
+  "reconstruction": "The A9.8 cash flows give an 11.84% return and a net present value of minus US$3.17 million at a 12% discount rate, matching the combined programme. They do not reproduce the separately reported Project 3 results.",
+  "scope": "Twenty-two displayed net flows and the summary values assigned to combined programme and project.",
+  "implications": "The table is arithmetically consistent with the facility-wide comparison. Both the combined and separately summarized Project 3 estimates are below 12%.",
+  "limitations": "Separate annual Project 3 flows are unavailable. The check does not substitute a Project 3 return or resolve the other reported component estimates.",
+  "id": "AFV-2026-451",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "ADB completion report, Appendix 9",
+      "url": "https://www.adb.org/sites/default/files/project-documents/40173/40173-044-pcr-en.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal compares rehabilitated Highlands roads against continued use with minimal maintenance. The completion study recalculates the modeled economic comparison.",
+      "The cash flows value travel times and vehicle operating costs under projected traffic. Post-opening traffic and road condition do not on their own identify who traveled differently or what would have happened under continued maintenance.",
+      "Reconstructing the numbers identifies which modeled scope the cash-flow display supports. It does not identify causal or realized travel savings for Project 3."
+    ]
+  }
+}

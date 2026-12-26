@@ -1,0 +1,4 @@
+Annualized cost CAD 14,519,747.57
+Last year benefit sum CAD 15,077,886; difference vs printed 69,999
+Net monetary PV with reporting savings CAD -13,523,888
+Net monetary PV without displaced filings CAD -14,390,291

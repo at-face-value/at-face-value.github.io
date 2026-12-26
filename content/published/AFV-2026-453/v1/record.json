@@ -1,0 +1,32 @@
+{
+  "title": "Avoided fillings in the modeled cost of school dental sealants in Tatarstan",
+  "work": "Shaymieva et al., Kazan Medical Journal (2021), DOI 10.17816/KMJ2021-545, Tables 1–2 and results equations.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The evaluation reports RUB6.00 million in modeled net savings from school dental sealants.",
+  "reported_result": "The model values each of 50,532 completely retained sealants as having prevented a paid filling. The cohort had 63,242 sealed teeth.",
+  "reconstruction": "With the stated treatment prices and displayed costs, about 43,688 fillings would have to occur without the programme to break even. This is about 69.1% of sealed teeth.",
+  "scope": "The cohort's recorded sealant retention and the model translating it into counterfactual filling expenditure.",
+  "implications": "The printed components give RUB6.04 million modeled savings under the full-retention assumption, still favorable under that assumption. The corresponding number of paid fillings without sealing was not established.",
+  "limitations": "No matched teeth under routine care were followed and no historical cash expenditure was measured from the tariff calculation.",
+  "id": "AFV-2026-453",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, Tables 1–2",
+      "url": "https://doi.org/10.17816/KMJ2021-545"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The records describe sealed teeth followed after receiving the programme. The model compares them against untreated teeth assumed to receive fillings as often as seals were fully retained.",
+      "An intact seal records retention. It does not reveal whether the same tooth without sealing would develop caries, receive funded treatment, or follow the same timing.",
+      "The numerical break-even states how many counterfactual fillings are needed for the modeled cost saving. It does not establish an economic return or budget reduction without credible evidence on untreated risk and access."
+    ]
+  }
+}

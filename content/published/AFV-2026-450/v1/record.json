@@ -1,0 +1,40 @@
+{
+  "title": "Annual values and the reporting baseline for Canada's EI adoption benefit",
+  "work": "Government of Canada, Canada Gazette Part II, 2 December 2026, joint Regulatory Impact Analysis Statement for SOR/2026-250 and companion SOR/2026-251, Tables 1–3 and Benefit 2.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The regulatory analysis compares an adoption-benefit package with baseline policy and reports its ten-year present values and annual equivalents.",
+  "reported_result": "Table 3 shows a C$15,519,747 annualized cost and a C$15,007,887 aggregate benefit in the final year.",
+  "reconstruction": "The cost present value of C$101,980,631 gives about C$14,519,748 annually over ten years at 7%. The two benefit components in the final year sum to C$15,077,886.",
+  "scope": "The joint final Gazette analysis in English and French, annualized costs, final-year benefit and the reporting exemption comparator.",
+  "implications": "The original modeled net present cost of C$13,523,888 still reconciles. The final-year display difference alone does not establish a different present value without the annual stream.",
+  "limitations": "The monetized comparison omits qualitative impacts on children and families. The reporting-time estimate specifically assumes a comparator in which the benefit requires biweekly reports.",
+  "id": "AFV-2026-450",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final English regulatory analysis, Tables 1–3",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors250-eng.html"
+    },
+    {
+      "label": "Final French regulatory analysis",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors250-fra.html"
+    },
+    {
+      "label": "Companion final regulation",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors251-eng.html"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The package introduces the adoption benefit and associated rules against current legislation, where those new claims and reports do not exist.",
+      "The reporting exemption is compared with an intermediate scenario where the new benefit already exists and requires routine filings. The package-level baseline does not contain those new filings. Transfer payments and contributor charges have incidence even when they cancel at the combined cash-flow level.",
+      "The displayed annualized cost and final-year benefit should use consistent components and timing. Baseline choice changes whether the report-time value is credited; unvalued family effects and future adoption outcomes remain outside this arithmetic."
+    ]
+  }
+}

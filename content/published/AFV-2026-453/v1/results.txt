@@ -1,0 +1,3 @@
+Displayed component costs RUB 38,560,922.75
+Net under one-filling assumption RUB 6,041,147.05
+Break-even fillings 43,687.67 (69.08% of sealed teeth)

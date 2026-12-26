@@ -1,0 +1,2 @@
+IRR 11.840122%
+NPV at 12 percent USD -3.17033 million

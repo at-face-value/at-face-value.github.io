@@ -1,0 +1,3 @@
+690 entries: allocated AUD 4,898.55; spent AUD 4,033.84
+570 entries: allocated AUD 5,929.82; spent AUD 4,883.07
+Allocation premium over spend: 21.44%
