@@ -1,0 +1,36 @@
+{
+  "id": "AFV-2026-432",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "title": "Cumulative savings in Portugal's midwifery-led care model",
+  "work": "Gonçalves et al., Economic evaluation and budget impact analysis of midwifery-led care for low-risk pregnancies in Portugal. Women and Birth 38 (2025), 102109, Tables 3–4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The budget model reports €47.42 million in cumulative savings from five years of adopting midwife-led antenatal care for low-risk pregnancies.",
+  "reported_result": "The five annual figures increase with uptake, from €5.27 million in year one to €26.34 million at full uptake in year five.",
+  "reconstruction": "The annual figures sum to €79.03 million in 2022 euros. The reported €47.42 million is within €1 of the total for the final two years.",
+  "scope": "The five-year cumulative totals and full-uptake annual projection in the published Portugal budget impact analysis.",
+  "implications": "Under the same uptake and cost inputs, five-year modeled savings are €31.61 million higher than the amount reported. The full-uptake annual figure still reproduces.",
+  "limitations": "The study uses comparative outcomes from a British Columbia observational cohort and assumes they apply in Portugal. Local workforce, transition costs and realized savings remain uncertain.",
+  "sources": [
+    {
+      "label": "Published evaluation, Tables 3–4",
+      "url": "https://doi.org/10.1016/j.wombi.2025.102109"
+    },
+    {
+      "label": "Open journal PDF",
+      "url": "https://uu.diva-portal.org/smash/get/diva2%3A2008118/FULLTEXT01.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares midwife-led antenatal care with standard doctor-led care through birth for low-risk pregnancies in Portugal.",
+      "Portuguese tariffs price the specified visits and birth pathways. The model uses differences observed in a British Columbia provider cohort to estimate changes in birth outcomes. Referral patterns, patient selection and staffing can differ between the settings.",
+      "The five-year arithmetic follows from the published model. It does not measure realized savings or the training, workforce and transition resources needed to implement midwife-led care."
+    ]
+  }
+}

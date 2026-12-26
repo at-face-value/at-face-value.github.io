@@ -1,0 +1,36 @@
+{
+  "id": "AFV-2026-433",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "title": "Gross and incremental spending in South Africa's asthma rollout model",
+  "work": "South African National Department of Health, December 2025 final economic evaluation of ICS/formoterol for asthma, Tables 6–7. Table 7 is repeated in the December 2026 respiratory chapter.",
+  "outcome": "accounting_discrepancy",
+  "claim": "Table 7 reports first-year net spending increases of R212.36 million at 20% uptake and R206.11 million at 10% uptake for the mild intermittent asthma population.",
+  "reported_result": "Both figures add the modeled spending on patients who continue standard care to the spending on those who switch. The modeled cohort costs R199.85 million if everyone stays on standard care.",
+  "reconstruction": "Subtracting the same-cohort standard-care budget yields net increases of R12.50 million at 20% uptake and R6.25 million at 10% uptake.",
+  "scope": "Year-one PICO 1 payer spending in the December 2025 evaluation, with the same focal rows in the December 2026 compilation.",
+  "implications": "Under the published uptake and costing assumptions, both scenarios still increase spending. The increase is roughly R199.85 million less than each figure labeled as net.",
+  "limitations": "The comparative service-use input remains uncertain for this population. The check does not recalculate later years or establish an effect on the committee recommendation.",
+  "sources": [
+    {
+      "label": "Final economics report, Tables 6–7",
+      "url": "https://www.health.gov.za/wp-content/uploads/2025/12/Economic-evaluation-ICS-formoterol-for-asthma_final-December-2025.pdf"
+    },
+    {
+      "label": "December 2026 chapter and supporting reports",
+      "url": "https://www.health.gov.za/wp-content/uploads/2026/12/Primary-Healthcare-Chapter-17-Respiratory-Conditions-with-supporting-NEMLC-Report-and-Reviews-2025-9-Review-Version-1.3-10-December-2026.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares switching to as-needed budesonide/formoterol with continued as-needed separate inhaled corticosteroid and short-acting reliever inhalers in the same mild intermittent asthma cohort.",
+      "The report rates the direct comparative evidence very low certainty and assumes comparable efficacy and safety. Its first-year costs include medicine savings and modeled increases in healthcare use. Evidence from other asthma regimens or severity groups does not establish this cohort's service-use difference.",
+      "The recalculation gives the budget change under the study's prices and use assumptions. It does not identify healthcare use caused by switching or explain the committee's decision."
+    ]
+  }
+}

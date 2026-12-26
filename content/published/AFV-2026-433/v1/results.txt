@@ -1,0 +1,2 @@
+Rapid: gross R212,357,703, baseline R199,853,531, incremental R12,504,172
+Slow: gross R206,105,617, baseline R199,853,531, incremental R6,252,086
