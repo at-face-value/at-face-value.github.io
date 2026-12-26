@@ -1,0 +1,32 @@
+{
+  "title": "Earnings assumptions and payment timing in the Paraguay tutoring appraisal",
+  "work": "Rebolledo et al., Remote tutoring in language: Evidence from Paraguay, IDB Working Paper 01798, February 2026, Section 4.2, Table A.5 and notes 11–13.",
+  "outcome": "method_discrepancy",
+  "claim": "The working paper projects a lifetime earnings benefit of about US$6,597 against an estimated US$190 tutoring cost per participant.",
+  "reported_result": "The valuation uses a rounded 0.12-standard-deviation learning estimate among treated pupils and a 40-year working life at a 5% discount rate.",
+  "reconstruction": "Using the reported US$363.29 annual earnings increment, the headline is consistent with 41 payments from years zero to 40. Forty payments starting in year one give about US$6,234 and a ratio of 32.8.",
+  "scope": "The earnings projection and timing convention in the February 2026 IDB appraisal.",
+  "implications": "The projected net remains positive with 40 payments. The text describes the schooling value as based on the offer effect. The observed 0.113 offer estimate corresponds to about 0.706 equivalent years using the stated conversion. The appendix instead uses the rounded 0.12 estimate among treated pupils to give 0.75.",
+  "limitations": "A lifetime earnings effect and scaled operating costs are not observed in the trial.",
+  "id": "AFV-2026-481",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "February 2026 issuer working paper, Section 4.2 and Table A.5",
+      "url": "https://doi.org/10.18235/0013975"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The randomized pilot offers phone tutoring to eligible pupils against ordinary instruction without that offer. It measures endline performance in the evaluated language tests.",
+      "The trial does not measure adult earnings or the persistence of skills. Converting an endline learning contrast into lifetime earnings depends on the chosen population, a schooling-to-earnings assumption and the start of work.",
+      "The dated earnings scenarios illustrate the dependence on assumptions. They do not establish a revised realized return or a change to the adoption decision."
+    ]
+  }
+}

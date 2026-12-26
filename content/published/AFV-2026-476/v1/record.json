@@ -1,0 +1,32 @@
+{
+  "title": "Currency conversion in the Rwanda taxpayer training comparison",
+  "work": "Mascagni, Santoro and Mukama, Teach to comply? Evidence from a taxpayer education program in Rwanda, International Tax and Public Finance 32, pp. 120–162, Section 5 and Table 2.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation converts a modeled RWF10,500 per new taxpayer to US$8.30 in its illustrative comparison with training costs.",
+  "reported_result": "Adjacent conversions in the same paragraph put RWF28,000 at US$24.50 and RWF19,450 at US$17.00.",
+  "reconstruction": "The two adjacent conversions each imply approximately RWF1,144 per US dollar. At those rates RWF10,500 is about US$9.18 to US$9.19. US$8.30 would require approximately RWF1,265 per dollar.",
+  "scope": "Displayed conversions for the training cost, control group liability and estimated additional declared liability.",
+  "implications": "The difference is confined to the illustrated conversion unless a distinct exchange rate or date is specified. It does not identify additional tax cash collected.",
+  "limitations": "The paper's illustrative liability conversion and third-year extrapolation do not price all delivery time or observe collection at the stated rate.",
+  "id": "AFV-2026-476",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, Section 5 and Table 2",
+      "url": "https://doi.org/10.1007/s10797-023-09809-6"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares eligible new taxpayers who attended training with those who did not, with robustness checks including random survey assignment used as an instrument.",
+      "The observed outcome includes declared liability and the illustrative totals use a fitted model and control-group mean. The instrumental comparison needs additional assumptions and neither the liability estimate nor extrapolated persistence measures cash receipts.",
+      "The displayed currency conversions can be checked without recasting the tax effect or changing the training decision."
+    ]
+  }
+}

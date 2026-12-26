@@ -1,0 +1,4 @@
+Implied RWF/USD: 1142.86; RWF10500 in USD: 9.19
+Implied RWF/USD: 1144.12; RWF10500 in USD: 9.18
+Implied RWF/USD at stated USD8.30: 1265.06
+Illustrative collected fraction: 88.89%

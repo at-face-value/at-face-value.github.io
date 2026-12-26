@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-483}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-483/}
+\begin{document}
+\AFVTitle{Compatibility of the paired acute-service cost test in the SANE evaluation}
+\AFVAbstract{The evaluation reports a two-sided paired-test p-value of 0.762 for the acute care cost change among 20 completers. The paired differences cannot have a standard deviation above A\$6,797 given those marginal values. Under the stated paired test, that implies a two-sided p-value no higher than about 0.488 after allowing rounding. The shown data and the named analysis cannot jointly produce the reported p-value. The compatible range still implies no significance at 5\%. No exact replacement p-value is identified.}
+
+\AFVSection{Published comparison and reconstruction}
+Table 20 gives an average paired change of minus A\$1,076, and marginal standard deviations A\$6,040 and A\$757. The paired differences cannot have a standard deviation above A\$6,797 given those marginal values. Under the stated paired test, that implies a two-sided p-value no higher than about 0.488 after allowing rounding. \cite{base}
+
+A different statistical test, sample or marginal input could reconcile the output, but none is described for this row. The subtraction of displayed mean costs differs from the displayed change by A\$1, which rounding could explain.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} Table 20 compares a group of completers with themselves before and after use of SANE. A separate matched comparison elsewhere addresses a different outcome.
+
+\textbf{Causal problem.} Before-after costs can change with other care, patient selection and time. The cost table does not include an untreated alternative in that analysis.
+
+\textbf{Implication.} The arithmetic constrains a test using the stated summaries. It does not identify attributable acute costs avoided or the economic return from the program.
+
+\begin{thebibliography}{3}
+\bibitem{base} Australian Government, Evaluation services for the SANE pilot for people with complex mental health needs, final revision 1.1, Section 5.2 and Table 20. \href{https://www.health.gov.au/sites/default/files/2024-04/evaluation-services-for-the-sane-pilot-for-people-with-complex-mental-health-needs-final-report_0.pdf}{Australian Government evaluation, Section 5.2 and Table 20}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,32 @@
+{
+  "title": "Modeled morbidity units in the Zimbabwe water safety appraisal",
+  "work": "Mbiza et al., Evaluating economic and public health justifications for water safety plans, Journal of Water, Sanitation and Hygiene for Development 15(11), 907–925, Sections 3.5–3.9 and Table 5.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The appraisal projects 21,710 urban and 16,260 rural disability-adjusted life years averted from shorter-term morbidity over ten years.",
+  "reported_result": "Its calculation section gives 2,217.6 and 1,663.2 using the assumed numbers of annual cases avoided, a 0.11 weight, and a duration of 0.014 years.",
+  "reconstruction": "The calculation section values reproduce from those inputs. Dividing the reported US$2 million and US$710,000 costs by those quantities gives about US$902 and US$427 per modeled DALY, against US$92.16 and US$43.68 in Table 5.",
+  "scope": "The stated ten-year modeled morbidity horizon and the reported cost-effectiveness calculation.",
+  "implications": "The alternate internal calculations remain below the article's illustrative US$1,500 threshold under the same assumed incidence reduction. Neither verifies the relevant local opportunity cost or actual health improvement.",
+  "limitations": "No documented difference in horizon, mortality or case duration reconciles the two sets of displayed morbidity values.",
+  "id": "AFV-2026-479",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published IWA article, calculation sections and Table 5",
+      "url": "https://doi.org/10.2166/washdev.2025.092"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal models new water safety plans against existing systems across urban and rural scenarios, pricing infrastructure, monitoring, training and related implementation.",
+      "The incidence reductions are model inputs. The comparison does not directly measure avoided illness under the implemented plans. The monetary valuations and assumed durations depend on local evidence and transferability.",
+      "The internal scale and ratios can be checked without inferring observed morbidity effects or treating the illustrative benchmark as a locally established threshold."
+    ]
+  }
+}

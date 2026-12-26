@@ -1,0 +1,3 @@
+Lower p bound: 0.373786
+Upper p bound: 0.487564
+Upper with rounding p bound: 0.487826

@@ -1,0 +1,32 @@
+{
+  "title": "Compatibility of the paired acute-service cost test in the SANE evaluation",
+  "work": "Australian Government, Evaluation services for the SANE pilot for people with complex mental health needs, final revision 1.1, Section 5.2 and Table 20.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation reports a two-sided paired-test p-value of 0.762 for the acute care cost change among 20 completers.",
+  "reported_result": "Table 20 gives an average paired change of minus A$1,076, and marginal standard deviations A$6,040 and A$757.",
+  "reconstruction": "The paired differences cannot have a standard deviation above A$6,797 given those marginal values. Under the stated paired test, that implies a two-sided p-value no higher than about 0.488 after allowing rounding.",
+  "scope": "The stated test and complete-pair acute-service cost comparison in Table 20.",
+  "implications": "The shown data and the named analysis cannot jointly produce the reported p-value. The compatible range still implies no significance at 5%. No exact replacement p-value is identified.",
+  "limitations": "The original paired observations and any different undocumented test or sample are unavailable.",
+  "id": "AFV-2026-483",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Australian Government evaluation, Section 5.2 and Table 20",
+      "url": "https://www.health.gov.au/sites/default/files/2024-04/evaluation-services-for-the-sane-pilot-for-people-with-complex-mental-health-needs-final-report_0.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Table 20 compares a group of completers with themselves before and after use of SANE. A separate matched comparison elsewhere addresses a different outcome.",
+      "Before-after costs can change with other care, patient selection and time. The cost table does not include an untreated alternative in that analysis.",
+      "The arithmetic constrains a test using the stated summaries. It does not identify attributable acute costs avoided or the economic return from the program."
+    ]
+  }
+}

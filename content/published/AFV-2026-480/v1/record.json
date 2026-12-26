@@ -1,0 +1,32 @@
+{
+  "title": "Seed and treatment inputs in the Tanzania trial-pack comparison",
+  "work": "Maredia et al., Does Providing Free Trial Packs With Demonstration Plots Increase the Adoption of Agricultural Technologies?, Agricultural Economics 56(5), 823–838, abstract, Section 2.2 and note 7.",
+  "outcome": "method_discrepancy",
+  "claim": "The paper describes providing trial packs as raising programme costs by 37.5 times over demonstrations.",
+  "reported_result": "Note 7 gives an additional 60 kilograms of seed and 75 grams of treatment compared with demonstration inputs of 1.6 kilograms and 2 grams.",
+  "reconstruction": "The two increments are each 37.5 times the corresponding demonstration quantity. The combined quantities are 38.5 times the demonstration quantities. The paper does not show a comparable total cost for either delivery mode.",
+  "scope": "Incremental seed and treatment quantities under the trial-pack intervention.",
+  "implications": "The comparison can inform the two material input lines if unit prices are comparable. It does not establish a programme-wide cost multiple or a ranking after full delivery costs.",
+  "limitations": "Transport, staffing, other materials and opportunity costs are outside this calculation.",
+  "id": "AFV-2026-480",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher final issue, Section 2.2 and note 7",
+      "url": "https://doi.org/10.1111/agec.70033"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Matched villages received demonstrations in both groups in 2017. They were assigned either to provision of packs or to withholding packs for that season.",
+      "The estimated difference concerns the incremental pack offer. The study does not randomize communities to demonstrations versus no demonstrations. The observed adoption change across years does not identify their separate effect.",
+      "The material quantities can be reconstructed. A complete cost-effectiveness comparison would need matched delivery costs and causal adoption or other outcomes for the relevant alternative."
+    ]
+  }
+}

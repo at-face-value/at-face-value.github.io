@@ -1,0 +1,3 @@
+Raw incremental EUR -4,923; QALYs 0.003
+Adjusted incremental EUR -5,545; QALYs -0.002
+Conditional incremental net monetary benefit at EUR160000: 5,225.00

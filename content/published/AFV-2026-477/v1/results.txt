@@ -1,0 +1,4 @@
+Log coefficient 2.194, fitted transformed contrast 797.10%
+Log coefficient -2.063, fitted transformed contrast -87.29%
+Log coefficient 1.234, fitted transformed contrast 243.49%
+Log coefficient 0.590, fitted transformed contrast 80.40%

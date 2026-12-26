@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-485}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-485/}
+\begin{document}
+\AFVTitle{HIV-group risk inputs in the Colombia pertussis vaccination budget model}
+\AFVAbstract{The model lists a pertussis relative risk of 14.0 for each HIV age stratum and cites a serology study as the source. The cited study estimates an annual infection percentage in sampled adults with HIV and has no concurrent HIV-negative comparison. Its reported absolute range does not supply the stated relative-risk estimate. The relative effect and its uncertainty cannot be recovered from the disclosed evidence. At published budget inputs, removing only the separate underlying-treatment offset raises modeled additional costs from about US\$137,465 to US\$244,483.}
+
+\AFVSection{Published comparison and reconstruction}
+The listed intervals are 3.9 to 4.3 and 2.7 to 3.9, the same values printed for the asthma groups. Neither interval includes 14.0. The cited study estimates an annual infection percentage in sampled adults with HIV and has no concurrent HIV-negative comparison. Its reported absolute range does not supply the stated relative-risk estimate. \cite{base}
+
+The cited range of 10.5\% to 17.5\% has a midpoint of 14\%, a possible numerical source that is not documented as a conversion. The supplement reports cost inputs and a market-share sensitivity, but provides no additional risk derivation. The conditional fiscal calculation leaves vaccination and modeled pertussis treatment expenses unchanged.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The five-year model compares reimbursement of adult booster use at 10\% uptake with no policy entry, from the payer perspective.
+
+\textbf{Causal problem.} The cited US serology study and the modeled general-population rate represent different measures and populations. The separate modeled underlying-treatment offset also values care with no observed change in such treatment caused by the policy.
+
+\textbf{Implication.} The reporting and source-scope findings can be verified separately from modeling actual uptake, effectiveness and fiscal consequences.
+
+\begin{thebibliography}{3}
+\bibitem{base} Ahmed et al., A budget impact analysis of adult immunization with tetanus, diphtheria, and pertussis vaccination for the prevention of pertussis in at-risk populations in Colombia, Human Vaccines \& Immunotherapeutics 21(1), 2507885, Tables 1--2 and supplement. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC12143721/}{Published model, Tables 1--2 and supplement}
+\bibitem{source1} \href{https://doi.org/10.1097/QAI.0000000000001037}{Cited serology study}
+\end{thebibliography}
+\end{document}

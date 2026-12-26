@@ -1,0 +1,3 @@
+41 payments from time zero: USD present value 6597.01, BCR 34.72
+40 payments from year one: USD present value 6233.72, BCR 32.81
+40 payments from year six: USD present value 4884.29, BCR 25.71

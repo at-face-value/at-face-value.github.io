@@ -1,0 +1,2 @@
+Seed: increment 37.5x, combined 38.5x
+Treatment: increment 37.5x, combined 38.5x
