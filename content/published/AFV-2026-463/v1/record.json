@@ -1,0 +1,32 @@
+{
+  "title": "Net modeled benefits in the Chilean coastal wetland restoration appraisal",
+  "work": "IISD, Sustainable Asset Valuation of Coastal Wetland Restoration in Chile, May and June 2025 issuer editions, Tables ES1 and 3 and p. 15.",
+  "outcome": "source_discrepancy",
+  "claim": "The discussion gives US$40.45 million in net present benefits for the high carbon and high land valuation scenario.",
+  "reported_result": "Both editions give US$42.45 million in Tables ES1 and 3 and US$40.45 million in the scenario discussion on p. 15. The discussion retains the same 1.30 benefit-cost ratio and 9.21% internal rate of return.",
+  "reconstruction": "US$124.13 million plus US$58.74 million less US$140.42 million gives US$42.45 million. The published present values give a benefit-cost ratio of 1.3023.",
+  "scope": "The high carbon and high land valuation scenario, discounted at 5.5% over the modeled 2025 to 2051 period.",
+  "implications": "The display difference does not change the positive central modeled net result. The nearby scenario has distinct estimates and does not explain the discrepancy.",
+  "limitations": "The model does not measure realized benefits from implementing restoration. Overlap among property uplift and the specific benefits already priced elsewhere cannot be quantified from the published model.",
+  "id": "AFV-2026-463",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "June 2025 issuer report, Tables ES1 and 3 and p. 15",
+      "url": "https://nbi.iisd.org/wp-content/uploads/2025/06/coastal-wetland-restoration-chile.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal models restoration against continuing degradation in the Rocuant and Andalien wetland. It includes maintenance and restoration costs, avoided damage and modeled property and other benefits.",
+      "The estimates rely on modeled physical and economic responses. Property uplift may capture some of the same benefits as avoided damage and rent effects. The source does not identify the share of overlap.",
+      "The table arithmetic is reproducible and preserves the reported positive model result. It does not establish realized net social benefits or a changed decision to restore the site."
+    ]
+  }
+}

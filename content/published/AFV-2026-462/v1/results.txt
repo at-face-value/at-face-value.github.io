@@ -1,0 +1,5 @@
+Reconstructed rand total: 34,674,664.36
+Difference from rounded headline: 3,974,664.36
+Subgroup-weighted rand total: 34,674,664.48
+Implied count at reported mean: 54.893
+Implied mean cost for 62 episodes: 495,161.29

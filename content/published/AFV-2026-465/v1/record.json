@@ -1,0 +1,32 @@
+{
+  "title": "Annual steam benefit figures in the Sadara case study",
+  "work": "Clean Energy Ministerial 2024, Sadara Chemical Company ISO 50001 case study, Figure 5 and accompanying prose p. 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The case study cites Figure 5 for annual steam benefits of US$32 million to US$40 million.",
+  "reported_result": "The dollar series in Figure 5 gives US$20.32 million to US$25.61 million for 2020 through 2023. The other series shows steam in tonnes.",
+  "reconstruction": "The chart's highest dollar figure is US$6.39 million below the lowest figure cited in the text. No alternate dollar price or scope is stated for the prose amounts.",
+  "scope": "The four annual heat-recovery steam values attributed to Figure 5.",
+  "implications": "The stated range does not match the chart. The gross value of steam recovered had already reached US$20.32 million in 2020, before the energy management system began.",
+  "limitations": "The available data do not identify extra energy savings or payback caused by the energy management system.",
+  "id": "AFV-2026-465",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer case study, Figure 5 and p. 4",
+      "url": "https://www.cleanenergyministerial.org/content/uploads/2024/08/cem_2024_emla_casestudy_sadara-chemical-company.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The case study tracks recovery from existing equipment before and after the company started its energy management system. For a causal comparison, the alternative includes continued heat recovery with comparable prices, throughput and operating mix.",
+      "The chart values recovered steam. The US$5.29 million endpoint rise can reflect inputs other than the management system. The reported management implementation cost and other project spending refer to different cost scopes.",
+      "The chart and prose difference can be identified without estimating additional energy resources saved or changing a payback estimate."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+Table net, USD million: 42.45
+Table BCR: 1.30231
+Implied BCR with fixed costs: 1.28806
+Implied BCR with fixed benefits: 1.28402

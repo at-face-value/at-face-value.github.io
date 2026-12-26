@@ -1,0 +1,36 @@
+{
+  "title": "Cohort size and total expenditure in the South African XDR-TB costing study",
+  "work": "Mgoqi, McGee and Suleman, South African Family Practice 68(1), a6252, 4 March 2026, Budget impact and Inter-year cost variation, Tables 3–4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study reports R30.7 million for 62 patients who completed the six-month inpatient phase, using an estimated mean cost of R559,268.78.",
+  "reported_result": "The study describes its total as the reported mean multiplied by the number of completed episodes.",
+  "reconstruction": "R559,268.78 multiplied by 62 gives R34.675 million, about R3.975 million above the reported total. The displayed yearly and HIV subgroup figures independently produce approximately R34.67 million.",
+  "scope": "Estimated direct medical costs of 62 completed historical episodes at the study hospital, in actual-year rand.",
+  "implications": "The reported total does not reconcile with the stated calculation and scope. The available figures do not identify incremental expenditure for a change of regimen or a wider adoption decision.",
+  "limitations": "The study did not compare treatment alternatives or include incomplete inpatient episodes in the costing cohort.",
+  "id": "AFV-2026-462",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher version, Methods, Results and Tables 3–4",
+      "url": "https://safpj.co.za/index.php/safpj/article/view/6252/10289"
+    },
+    {
+      "label": "PubMed Central version of record",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13058489/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study describes completed cases at one hospital receiving a meropenem and clavulanate-based regimen. It does not observe the costs or outcomes of an alternative regimen for eligible patients.",
+      "Medicine and laboratory prices are direct costs. Hospital patient-day equivalents allocate wages, overheads and capital costs. They do not isolate marginal spending, and excluding incomplete episodes limits the scope.",
+      "The total can be reconstructed using the reported estimated costs and patient count. It cannot determine avoidable costs, comparative effectiveness or the budget effect of expanding use."
+    ]
+  }
+}
