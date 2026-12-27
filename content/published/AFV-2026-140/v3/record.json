@@ -1,0 +1,25 @@
+{
+  "title": "A Dutch CardioMEMS scenario reports incompatible costs, QALYs and ratio",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Netherlands analysis reports a CardioMEMS scenario based on CHAMPION.",
+  "reported_result": "The scenario ICER is EUR 19,148 per QALY.",
+  "reconstruction": "The shown EUR 20,162 and 1.6 QALYs give EUR 12,601.25 per QALY. Table S16 of the first author’s dissertation gives 1.05 incremental QALYs, €20,162 incremental cost and €19,148 per QALY in the CHAMPION scenario, with matching perspective and discounting. The published cost and ratio imply 1.052956 QALYs, consistent with 1.05 at the shown precision. The Table S16 arm values are 4.54 and 3.48 QALYs at costs of ?99,687 and ?79,525. The table uses a societal perspective and reports 4% cost and 1.5% health discounting. Rounding prevents recovery of exact underlying arm outputs.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The two ratios differ materially and are both below the stated threshold. The supplement resolves the large discrepancy with the 1.6 QALYs in the abbreviated table. Separate smaller differences for the no-mortality and five-year scenarios do not identify exact model outputs. CHAMPION stays below the stated threshold using the supported incremental value.",
+  "limitations": "The underlying model output is unavailable.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejhf.3213"
+    },
+    {
+      "label": "Mokri dissertation, Chapter 6, Table S16 p. 183",
+      "url": "https://pure.eur.nl/files/199021810/proefschrift_hmokri_final_versionembargo_-_6866448d95a1e.pdf#page=184"
+    }
+  ],
+  "work": "Cost-effectiveness of remote haemodynamic monitoring by an implantable pulmonary artery pressure monitoring sensor (CardioMEMS-HF system) in chronic heart failure in the Netherlands. 2024 version of record; first online 1 April; Eur J Heart Fail 26(5):1189-1198. Table 3 CHAMPION mortality HR 0.80; repository publisher-PDF printed p.7 / physical p.8.",
+  "id": "AFV-2026-140",
+  "version": 3,
+  "release_date": "2026-12-27",
+  "author_response": "An author responded to the earlier scenario query. The supplementary table provides independent source evidence for the CHAMPION scenario."
+}

@@ -1,0 +1,12 @@
+Formula PV cost (CNY): 6355641.44
+Printed PV cost (CNY): 69526831.19
+Printed / formula cost: 10.939389
+BCR, conditional on formula cost and printed benefit: 6.179200
+BCR, conditional on printed PV cost and printed benefit: 0.564858
+Net benefit, conditional on printed PV cost and benefit (CNY): -30254049.60
+primary: literal Eq. 9 gross PV CNY 48097307.93
+  annual spending gross PV CNY 45628423.02, costs 6355641.44, net 39272781.59
+  annual spending gross BCR 7.17920032, net/cost 6.17920032
+secondary: literal Eq. 9 gross PV CNY 78862316.40
+  annual spending gross PV CNY 75882472.62, costs 6355641.44, net 69526831.19
+  annual spending gross BCR 11.93938855, net/cost 10.93938855

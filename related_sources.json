@@ -40,6 +40,7 @@
     "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf",
     "cases": [
       {"id": "AFV-2026-138", "version": 1, "locator": "Journal version of record PDF, p. 766 horizon and utilities, p. 767 Table 1, and p. 769 QALY totals"},
+      {"id": "AFV-2026-138", "version": 2, "locator": "Journal version of record PDF, pp. 766–769, Tables 1–2 and Figures 1–2"},
       {"id": "AFV-2026-194", "version": 1, "locator": "Journal version of record PDF, p. 767 Table 4 compared with the abstract and p. 768 results"}
     ]
   }

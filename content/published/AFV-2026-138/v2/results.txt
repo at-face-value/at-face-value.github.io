@@ -1,0 +1,11 @@
+Ten-year survivors from Table 1: 727.60
+Start-of-cycle maximum with published inputs: 6,474.90 QALYs
+Maximum including generous input rounding: 6,656.91 QALYs
+Gap to lower endpoint of reported QALYs: 109.59
+Loose rounding plus an alternate 2.5% discount: 6,776.16 QALYs
+Eleven periods, exponents 0, 0, 1, ... 9: transplant 9957.749880; dialysis 6766.571126; gain 3191.178755
+Eleven periods, exponents 0 through 10: transplant 9702.844544; dialysis 6599.246239; gain 3103.598306
+Ten periods, beginning-cycle rewards: transplant 9061.595322; dialysis 6288.017919; gain 2773.577402
+Ten periods, end-cycle rewards: transplant 8496.844544; dialysis 5577.496239; gain 2919.348306
+Reproduced Figure 2: (184, 386, 627, 900, 1197, 1511, 1837, 2172, 2511, 2851, 3191)
+Transplant upper bound allowing figure and utility rounding: 9508.378848

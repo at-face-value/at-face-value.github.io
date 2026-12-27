@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-140}{2}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-140/}
+\begin{document}
+\AFVTitle{A Dutch CardioMEMS scenario reports incompatible costs, QALYs and ratio}
+\AFVAbstract{A Dutch cost-effectiveness study reports an incremental cost of \texteuro20,162, a gain of 1.6 quality-adjusted life-years and a ratio of \texteuro19,148 per quality-adjusted life-year for the same mortality scenario. The first two figures imply \texteuro12,601 per quality-adjusted life-year. Rounding cannot explain the difference. Table S16 of the first author’s dissertation gives 1.05 incremental QALYs, €20,162 incremental cost and €19,148 per QALY in the CHAMPION scenario, with matching perspective and discounting. The published cost and ratio imply 1.052956 QALYs, consistent with 1.05 at the shown precision.}
+
+\AFVSection{A mortality scenario in the lifetime model}
+Mokri et al.\ model remote haemodynamic monitoring against standard care for chronic heart failure in the Netherlands. They define the incremental cost-effectiveness ratio (ICER) as the difference in costs divided by the difference in quality-adjusted life-years (QALYs). Table~3 lists a scenario using the mortality hazard ratio of 0.80 from the CHAMPION trial. The row reports 1.6 incremental QALYs and \texteuro20,162 in additional costs, with a ratio of \texteuro19,148 per QALY. \cite{study}
+
+\AFVSection{Checking the ratio}
+The displayed cost divided by the displayed QALYs gives \texteuro12,601 per QALY. Allowing rounding to the nearest euro for cost and to one decimal place for QALYs gives a range of approximately \texteuro12,219 to \texteuro13,008. The reported ratio of \texteuro19,148 would require about 1.053 incremental QALYs at the reported cost, or about \texteuro30,637 in costs at the reported 1.6 QALYs. The source does not identify which of these entries should change. \cite{study}
+
+\AFVSection{Scope}
+Both the table's ratio and the displayed-input calculation fall below the study's \texteuro50,000-per-QALY threshold in this scenario. The discrepancy is in one alternative mortality assumption in the Dutch model. It does not identify a revised lifetime base-case result or a different interpretation of the trial. \cite{study}
+
+\newpage
+\AFVSection{The CHAMPION result in the dissertation}
+
+Table S16 of the first author’s dissertation gives 1.05 incremental QALYs, €20,162 incremental cost and €19,148 per QALY in the CHAMPION scenario, with matching perspective and discounting. The published cost and ratio imply 1.052956 QALYs, consistent with 1.05 at the shown precision.
+
+The Table S16 arm values are 4.54 and 3.48 QALYs at costs of ?99,687 and ?79,525. The table uses a societal perspective and reports 4\% cost and 1.5\% health discounting. Rounding prevents recovery of exact underlying arm outputs.
+
+The supplement resolves the large discrepancy with the 1.6 QALYs in the abbreviated table. Separate smaller differences for the no-mortality and five-year scenarios do not identify exact model outputs. CHAMPION stays below the stated threshold using the supported incremental value.
+
+\begin{thebibliography}{2}
+\bibitem{study} Mokri, H. et al. \emph{Cost-effectiveness of remote haemodynamic monitoring by an implantable pulmonary artery pressure monitoring sensor (CardioMEMS-HF system) in chronic heart failure in the Netherlands}. European Journal of Heart Failure 26(5), 1189--1198 (2024), Methods and Table~3. \href{https://doi.org/10.1002/ejhf.3213}{Version of record}.
+\bibitem{thesis} Mokri H. \emph{Beyond the Beat: Unveiling Lifetime Costs and Cost-effectiveness of Remote Patient Monitoring in Heart Failure}. Erasmus University Rotterdam, 2025. Chapter 6, Table S16, p.~183. \href{https://pure.eur.nl/files/199021810/proefschrift_hmokri_final_versionembargo_-_6866448d95a1e.pdf\#page=184}{Public source}.
+\end{thebibliography}
+\end{document}

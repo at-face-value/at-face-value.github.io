@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-031",
+  "version": 3,
+  "release_date": "2026-12-27",
+  "title": "A Jinan education appraisal's stated cost is incompatible with its annual inputs and benefit-cost ratio",
+  "work": "Xie et al. (2026), educational resource allocation efficiency and a hypothetical Jinan primary-education cost-benefit illustration.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The study specifies annual incremental cost of CNY300, 200 and 150 per student over three years, 10,000 students and a 3% discount rate, but prints present-value cost CNY69,526,831.19 and BCR 6.18.",
+  "reported_result": "Printed present-value benefit is CNY39,272,781.59. The printed cost would imply BCR 0.565, not the reported 6.18.",
+  "reconstruction": "Equation (10) gives CNY6,355,641.44 in present-value programme cost. Supplementary Material 7 subtracts those costs before discounting and reproduces the reported CNY39,272,781.59 as primary net benefit and CNY69,526,831.19 as secondary net benefit.",
+  "scope": "Equation (9) describes fixed 2025 spending. The code uses year-specific spending from Tables 12 and 13. The primary and secondary results are hypothetical efficiency-equivalent savings.",
+  "implications": "The code divides net benefit by cost, giving 6.18 for primary and 10.94 for secondary education. Adding cost back to the numerator gives gross benefit–cost ratios of 7.18 and 11.94 under the same inputs.",
+  "limitations": "The reproduced inputs and outputs do not establish realised cash savings or a causal intervention effect.",
+  "sources": [
+    {
+      "label": "Xie et al. 2026, equations (9)–(10) and Jinan paragraph",
+      "url": "https://doi.org/10.1057/s41599-026-06994-7"
+    },
+    {
+      "label": "Publisher Supplementary Material 7, archived MATLAB source",
+      "url": "https://web.archive.org/web/20260324053646id_/https://static-content.springer.com/esm/art%3A10.1057%2Fs41599-026-06994-7/MediaObjects/41599_2026_6994_MOESM7_ESM.m"
+    }
+  ],
+  "author_response": "The authors confirmed the present value of costs calculated from equation (10) and the reporting error in the text."
+}

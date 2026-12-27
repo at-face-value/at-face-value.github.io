@@ -4058,6 +4058,321 @@
         "status": "matched",
         "work_key": "doi-10-1186-s12962-026-00745-w"
       }
+    ],
+    "AFV-2026-031/v3": [
+      {
+        "url": "https://doi.org/10.1057/s41599-026-06994-7",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1057-s41599-026-06994-7"
+      },
+      {
+        "url": "https://web.archive.org/web/20260324053646id_/https://static-content.springer.com/esm/art%3A10.1057%2Fs41599-026-06994-7/MediaObjects/41599_2026_6994_MOESM7_ESM.m",
+        "label": "Publisher Supplementary Material 7, archived MATLAB source",
+        "role": "corroborating",
+        "format": "other",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-047/v2": [
+      {
+        "url": "https://www.nature.com/articles/s41598-025-28263-4",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1038-s41598-025-28263-4",
+        "locator": "Table 2"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12738571/fullTextXML",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "xml",
+        "status": "matched",
+        "work_key": "doi-10-1038-s41598-025-28263-4"
+      },
+      {
+        "url": "https://doi.org/10.1038/s41598-025-28263-4",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1038-s41598-025-28263-4"
+      }
+    ],
+    "AFV-2026-056/v3": [
+      {
+        "url": "https://doi.org/10.3389/fmedt.2026.1800134",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-3389-fmedt-2026-1800134"
+      },
+      {
+        "url": "https://www.frontiersin.org/journals/medical-technology/articles/10.3389/fmedt.2026.1800134/full",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-3389-fmedt-2026-1800134",
+        "locator": "Methods §2.7 and Tables 1 and 3"
+      },
+      {
+        "url": "https://htain.dhr.gov.in/images/pdf/outcome_reports/80.Hearing_aide_device_RMRC-B.pdf#page=21",
+        "label": "HTAIn hearing aid assessment, May 2024, Table 6",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-059/v2": [
+      {
+        "url": "https://www.lawsociety.org.nz/assets/Law-Reform-Submissions/Final-Law-Society-Report-30-July.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "nzls-legal-aid-economic-evaluation"
+      },
+      {
+        "url": "https://www.justice.govt.nz/assets/NZCVS-findings-core-report-2018-fin-v1.3-for-release.pdf",
+        "label": "New Zealand Crime and Victims Survey Cycle 1 Core Report, Figures 5.8 and 5.11",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-064/v2": [
+      {
+        "url": "https://www.mdpi.com/2071-1050/18/2/1115",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-3390-su18021115"
+      },
+      {
+        "url": "https://mdpi-res.com/sustainability/sustainability-18-01115/article_deploy/html/images/sustainability-18-01115-g0A2.png",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "png",
+        "status": "matched",
+        "work_key": "doi-10-3390-su18021115"
+      }
+    ],
+    "AFV-2026-066/v2": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099020926093016668/pdf/BOSIB-842bfb69-7a05-4961-911d-a29fc33b53a2.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-tanzania-rural-water-icr00634"
+      }
+    ],
+    "AFV-2026-067/v2": [
+      {
+        "url": "https://oklahoma.gov/odot/progress-and-performance/federal-grant-awards/mpdg-grants/2022-mpdg/rural/heartland-flyer-northern-extension.html",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "odot-heartland-flyer-2022-mpdg-bca"
+      },
+      {
+        "url": "https://www.transportation.gov/grants/dot-navigator/benefit-cost-analysis-guidance-discretionary-grant-programs",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "usdot-bca-guidance-archive"
+      },
+      {
+        "url": "https://cmfclearinghouse.fhwa.dot.gov/detail.php?facid=8800",
+        "label": "FHWA Crash Modification Factors Clearinghouse, countermeasure 8800",
+        "role": "corroborating",
+        "format": "other",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-068/v2": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099092525165510588/pdf/BOSIB-0b369b31-da7d-4aef-83a4-9c00e968afe2.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-armenia-electricity-icr00256"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099102925090021788/pdf/P146199-735fc142-49a3-4b30-b04c-beb4faa06caa.pdf",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-armenia-electricity-ieg"
+      }
+    ],
+    "AFV-2026-074/v2": [
+      {
+        "url": "https://doi.org/10.1080/13696998.2025.2610060",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1080-13696998-2025-2610060"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41553236/",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1080-13696998-2025-2610060"
+      }
+    ],
+    "AFV-2026-083/v2": [
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099120324155511959/pdf/BOSIB-0ba8f4a1-76f8-45ef-8403-7fb54b40dbe1.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-uganda-agriculture-icr00126"
+      },
+      {
+        "url": "https://documents1.worldbank.org/curated/en/099031325103080456/pdf/P145037-e2280352-d83b-4926-a213-904846a99b05.pdf",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "wb-uganda-agriculture-ieg"
+      }
+    ],
+    "AFV-2026-090/v2": [
+      {
+        "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2019-0178-1557/content.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "epa-oil-gas-ria-2024"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-05/html/2024-05905.htm",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "fr-2024-05905"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-17/html/2026-05167.htm",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "html",
+        "status": "matched",
+        "work_key": "fr-2026-05167"
+      }
+    ],
+    "AFV-2026-127/v2": [
+      {
+        "url": "https://www.adb.org/sites/default/files/linked-documents/45339-002-ea.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "adb-45339-002-ea",
+        "locator": "pp.3-4 Table2 footnotea"
+      }
+    ],
+    "AFV-2026-138/v2": [
+      {
+        "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "doi-10-36740-wlek202404123",
+        "edition": "Journal version of record PDF",
+        "locator": "p. 766 horizon and utilities, p. 767 Table 1, and p. 769 QALY totals"
+      }
+    ],
+    "AFV-2026-140/v3": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejhf.3213",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1002-ejhf-3213",
+        "edition": "Journal version of record",
+        "locator": "Table 3 CHAMPION mortality HR 0.80"
+      },
+      {
+        "url": "https://pure.eur.nl/files/199021810/proefschrift_hmokri_final_versionembargo_-_6866448d95a1e.pdf#page=184",
+        "label": "Mokri dissertation, Chapter 6, Table S16 p. 183",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "cited"
+      }
+    ],
+    "AFV-2026-003/v2": [
+      {
+        "url": "https://doi.org/10.1177/09691413261458098",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1177-09691413261458098",
+        "locator": "Table 2 and Appendix 1"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782445/",
+        "label": "Alternate source format",
+        "role": "alternate",
+        "format": "html",
+        "status": "matched",
+        "work_key": "doi-10-1177-09691413261458098"
+      },
+      {
+        "url": "https://doi.org/10.1097/MD.0000000000041775",
+        "label": "Corroborating source",
+        "role": "corroborating",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1097-md-0000000000041775"
+      }
+    ],
+    "AFV-2026-006/v4": [
+      {
+        "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "kirby-roi3",
+        "locator": "Appendix 1, section A.3, p. 31"
+      },
+      {
+        "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model",
+        "label": "Supplementary material",
+        "role": "supplement",
+        "format": "repository",
+        "status": "matched",
+        "work_key": "kirby-roi3"
+      },
+      {
+        "url": "https://www.unsw.edu.au/content/dam/pdfs/medicine-health/ndarc/research-reports/2024-02-ndarc/National%20IDRS%202024%20-%20Report.pdf#page=112",
+        "label": "National IDRS 2024, Table 23 (printed p. 111)",
+        "role": "corroborating",
+        "format": "pdf",
+        "status": "cited"
+      }
     ]
   },
   "works": {

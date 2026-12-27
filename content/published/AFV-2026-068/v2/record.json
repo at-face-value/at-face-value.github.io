@@ -1,0 +1,25 @@
+{
+  "title": "The published cash flows for Armenia’s transmission project imply a negative net present value at 10 percent",
+  "work": "World Bank, Armenia Electricity Transmission Network Improvement Project P146199, ICR00256, 25 June 2025, Annex 4 ¶7 and Table 4.4, pp. 32–33.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The closing report gives a 10% hurdle, an economic NPV of US$10,427,989 and an economic IRR of 12.30%, with Table 4.4 as its supporting calculation.",
+  "reported_result": "The table prints 46 annual net economic benefits from 2015 to 2060, each reconciling to displayed total benefits less total costs.",
+  "reconstruction": "The printed amounts give a 10% NPV of −US$9,233,863.13 at a 2015 base and an economic IRR of 7.18133%. Rebuilding from the component columns changes the NPV by US$0.14. RES26030 reports an NPV of US$24.3 million at 10% and a 15.2% return for the first restructuring. ICR Table 4.3 and IEG repeat that pair. ICR Table 4.2 instead prints US$7.406 million and 11.72%.",
+  "scope": "This checks the correspondence between one published closing table and the reported metrics. Common timing shifts and the tested O&M variants cannot reconcile both metrics.",
+  "implications": "The printed stream falls below the stated economic hurdle while the headline figures exceed it. The IEG review repeats the headline numbers and rates overall efficiency Modest. Discounting Table 4.2’s own annual net benefits from 2015 gives −US$12.524 million at 10% and a 7.051% return. Moving the valuation one year earlier gives −US$11.385 million and leaves the rate unchanged. Omitting its entire printed O&M cost still gives negative NPV at 10%. The restructuring analysis added Ararat-2 and identified avoided increases in O&M alongside avoided unserved energy. The table does not identify a separate avoided-O&M benefit series. Different run vintages, undisclosed flows or cost definitions remain possible. This check does not adjudicate the earlier approval and is distinct from the closing table.",
+  "limitations": "The unpublished consultant spreadsheet could contain other flows or model conventions. The intended corrected estimates and any wider change to the project assessment are unresolved.",
+  "sources": [
+    {
+      "label": "Official World Bank closing report",
+      "url": "https://documents1.worldbank.org/curated/en/099092525165510588/pdf/BOSIB-0b369b31-da7d-4aef-83a4-9c00e968afe2.pdf"
+    },
+    {
+      "label": "Independent Evaluation Group review",
+      "url": "https://documents1.worldbank.org/curated/en/099102925090021788/pdf/P146199-735fc142-49a3-4b30-b04c-beb4faa06caa.pdf"
+    }
+  ],
+  "id": "AFV-2026-068",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "author_response": "No substantive author response verified for this release."
+}

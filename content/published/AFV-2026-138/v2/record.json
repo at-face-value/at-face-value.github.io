@@ -1,0 +1,21 @@
+{
+  "title": "A bound on discounted dialysis QALYs in a Ukrainian model",
+  "outcome": "conditional_incompatibility",
+  "claim": "The model reports discounted ten-year quality-adjusted life years for haemodialysis.",
+  "reported_result": "The total is 6,767.",
+  "reconstruction": "The stated rate, utility cap and discounting jointly give an upper bound below 6,657 even with expanded rounding. Although the model describes ten cycles, eleven full annual rewards with discount exponents 0, 0, 1 through 9 reproduce both published arm totals and every plotted incremental QALY value. They yield 9,957.75 transplant QALYs and 6,766.57 dialysis QALYs.",
+  "scope": "Published economic figures and the comparison described in the technical note.",
+  "implications": "The total needs a different model input or convention from those displayed. With the same transitions and health utilities, ten beginning-cycle rewards give 9,061.60 and 6,288.02 QALYs. Ten end-cycle rewards give 8,496.84 and 5,577.50. Keeping the published costs fixed gives about US$5,401 and US$5,131 per QALY respectively. The match identifies a possible output convention without the executable model. The earlier dialysis bound and the separate transplant-cost discrepancy are distinct from this timing result.",
+  "limitations": "The test is conditional on the stated follow-up period, survival and utility constraints.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://www.wiadomoscilekarskie.pl/pdf-193683-114676?filename=Cost_effectiveness+of.pdf"
+    }
+  ],
+  "work": "Cost-effectiveness of dialysis and kidney transplantation to treat end-stage renal disease in Ukraine. 2024-04; Wiad Lek 77(4):765-771; VOR. VOR p766 horizon/utilities; p767 Table1; p769 QALY totals.",
+  "id": "AFV-2026-138",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "author_response": "No substantive author response verified for this release."
+}
