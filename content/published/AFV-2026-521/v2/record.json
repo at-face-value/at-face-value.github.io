@@ -1,0 +1,20 @@
+{
+  "title": "Odds and risks in the Burundi medicine procurement comparison",
+  "work": "Burundi medicine procurement study, Research Square version 1, DOI 10.21203/rs.3.rs-8307258/v1, Tables 3–4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes centrally procured medicines as 90% less likely to miss its reference price.",
+  "reported_result": "Table 4 gives an adjusted odds ratio of 0.10. Table 3 gives 7 of 24 and 11 of 14 sampled medicines missing the benchmark.",
+  "reconstruction": "The model gives 90% lower adjusted odds. The displayed unadjusted risks are 29.17% and 78.57%, a difference of 49.40 percentage points.",
+  "scope": "Crude proportions and adjusted odds for sampled tracer items costing over 105% of the international reference price.",
+  "implications": "The reported odds ratio does not yield a 90% lower probability. The relative crude risk is about 62.9% lower and is a separate descriptive comparison.",
+  "limitations": "Adjusted baseline probabilities, comparable basket availability and paid volumes are not reported. Some tracer items were bought locally because central supply lacked them. The adjusted comparison does not establish the effect of moving all purchases to central supply.",
+  "id": "AFV-2026-521",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact version 1, Tables 3 and 4",
+      "url": "https://doi.org/10.21203/rs.3.rs-8307258/v1"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The gross energy total in the Dutch energy investment allowance evaluation",
+  "work": "SEO Economisch Onderzoek and CE Delft, Evaluatie energie-investeringsaftrek 2017–2021, 2023, Tables 6.5–6.7.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The evaluation reports gross and additional energy savings associated with the Dutch energy investment tax allowance.",
+  "reported_result": "Table 6.5 shows five annual gross energy figures but prints a combined figure of 7,648 TJ. The report summary gives about 9.7 PJ a year gross.",
+  "reconstruction": "The five displayed estimates sum to 48,684 TJ and average 9.7368 PJ per year. The total cell repeats the 2017 figure.",
+  "scope": "The combined value of the five gross year-specific estimates, retaining the separate programme additionality range.",
+  "implications": "The row sum supports the reported gross annual average. The study’s separately adjusted estimates of roughly 2.6 to 6.7 PJ a year remain the relevant modeled additionality range.",
+  "limitations": "Summing the five estimates does not measure metered cumulative energy saving or identify effects attributable to the allowance.",
+  "id": "AFV-2026-561",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Official Dutch evaluation, Tables 6.5 to 6.7",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1103191.pdf"
+    }
+  ]
+}

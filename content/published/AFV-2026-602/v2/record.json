@@ -1,0 +1,20 @@
+{
+  "title": "Disability and mortality totals in Cambodia’s tuberculosis case-finding evaluation",
+  "work": "Economic Evaluation of Community Tuberculosis Active Case-Finding Approaches in Cambodia, IJERPH 18:12690, 2021, sections 2.10–2.11 and Table 4.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation compares two outreach approaches to routine passive case finding using estimated disability-adjusted life-years and programme and health-system costs.",
+  "reported_result": "Table 4 gives 620.5 DALYs for seed-and-recruit and 1,001.7 for one-off case finding. The estimated costs per DALY averted are US$257 and US$204, respectively.",
+  "reconstruction": "The listed years of life lost and years lived with disability add to 618.0 and 1,005.4. The two discrepancies exceed rounding at the displayed precision.",
+  "scope": "The two active-case-finding row totals are separate from the economic comparison of 12 selected intervention districts with 12 matched districts using ordinary case finding.",
+  "implications": "The displayed burden subtotals need reconciliation before a reader can reproduce the published comparison from the table alone. The row additions do not establish a different conclusion against the study's threshold.",
+  "limitations": "The programme approaches share sites and state assumptions about undetected cases and deaths. The table alone cannot recover an alternative cost-effectiveness estimate or ranking.",
+  "id": "AFV-2026-602",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original MDPI article, methods and Table 4",
+      "url": "https://www.mdpi.com/1660-4601/18/23/12690"
+    }
+  ]
+}

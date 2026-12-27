@@ -1,0 +1,20 @@
+{
+  "title": "The discounted benefit figures in Romania’s safer schools appraisal",
+  "work": "World Bank, Romania Safer, Inclusive and Sustainable Schools Project P175308, appraisal document, Annex 8 paragraph 30 and Table 8.6.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The World Bank appraisal compares expected earthquake and school improvement benefits with project costs across two appraisal scenarios.",
+  "reported_result": "The narrative gives discounted benefits of EUR190.8 million and EUR117.8 million. Table 8.6 instead reports net present values of EUR41.306 million and EUR8.217 million.",
+  "reconstruction": "With the stated EUR61.7 million cost, the narrative figures would give EUR129.1 million and EUR56.1 million net. The table's net values imply gross benefits about EUR103.006 million and EUR69.917 million and reproduce its benefit-cost ratios of 1.67 and 1.13.",
+  "scope": "The 50-year appraisal at 5% in Annex 8 paragraph 30 and Table 8.6, under a common-cost interpretation.",
+  "implications": "Both table cases have positive modeled net values. The gap needs a bridge before either series is used to quantify the scale of return.",
+  "limitations": "The posted source does not provide the annual hazard, occupancy and cost-perimeter schedules needed to infer revised benefit amounts or economic ratios.",
+  "id": "AFV-2026-581",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original appraisal, Annex 8",
+      "url": "https://documents.worldbank.org/curated/en/101791620007282466/pdf/Romania-Safer-Inclusive-and-Sustainable-Schools-Project.pdf"
+    }
+  ]
+}

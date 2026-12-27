@@ -1,0 +1,20 @@
+{
+  "title": "The period covered by Thames Water’s planned lead pipe replacements",
+  "work": "Thames Water, PR24 Water Quality Lead, sections 4.7 and 4.11, Tables 7 and 9.",
+  "outcome": "source_discrepancy",
+  "claim": "The plan counts lead communication pipe replacements from AMP8 to AMP12 and estimates the programme cost.",
+  "reported_result": "Table 9 gives 1,203,500 replacements in total and about GBP1.819 billion in replacement spending before trials.",
+  "reconstruction": "The five period counts total 1,149,501, which is 53,999 below the stated total. At GBP1,582 per pipe the period count gives GBP1.819 billion.",
+  "scope": "Proposed utility communication pipe work through 2050, excluding later private supply-side replacements.",
+  "implications": "The printed cost is consistent with the staged volumes. The total needs a period or stock bridge. An earlier cohort of about 54,000 is of a compatible size.",
+  "limitations": "The report does not identify the total as including the earlier cohort. Forecast work and actual replacement are distinct.",
+  "id": "AFV-2026-525",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Utility plan, Tables 7 and 9",
+      "url": "https://www.thameswater.co.uk/media-library/ln2jepkm/water-quality-lead.pdf"
+    }
+  ]
+}

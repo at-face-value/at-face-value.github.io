@@ -1,0 +1,4 @@
+Crude matched unit: 0.044305 fewer newly decayed teeth per followed child
+USD 2.30 per child divided by per-child difference gives USD 51.91
+If repricing modeled fillings before rounding: USD 53.51
+Separate endline score comparison: USD 4.60 per point

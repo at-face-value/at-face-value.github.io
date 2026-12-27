@@ -1,0 +1,4 @@
+Total: EUR 1301.26 using table sign, EUR -1301.26 following footnote
+Intermediate: EUR 3343.15 using table sign, EUR -3343.15 following footnote
+High: EUR 3248.71 using table sign, EUR -3248.71 following footnote
+Crude observed readmission gap: 3.70 percentage points

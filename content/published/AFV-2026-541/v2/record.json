@@ -1,0 +1,20 @@
+{
+  "title": "Comparators for the incremental cost of detecting TB in Nigeria’s outreach study",
+  "work": "Garg et al., PLOS Digital Health, DOI 10.1371/journal.pdig.0000894, abstract and Tables 2–4.",
+  "outcome": "source_discrepancy",
+  "claim": "The abstract compares the combined chest X-ray or symptom rule with screening for cough of at least two weeks and describes a US$2,096 cost per extra case.",
+  "reported_result": "The combined rule gives US$65,704 for 85 cases, the any-symptom rule US$48,939 for 77 and cough-only US$40,740 for 34.",
+  "reconstruction": "The combined rule costs about US$2,096 per extra detection compared with any symptom. Direct comparison with cough-only gives about US$489 per extra detection.",
+  "scope": "The study applies different eligibility rules to the same recorded outreach population for stepwise and direct comparisons. The counts measure detections under those rules.",
+  "implications": "The displayed US$2,096 ratio is compatible with the any-symptom comparison, while the abstract associates it with the cough-only reference.",
+  "limitations": "The retrospective comparison does not establish how many people would attend or be detected under a prospective alternative.",
+  "id": "AFV-2026-541",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, abstract and Tables 2 to 4",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000894"
+    }
+  ]
+}

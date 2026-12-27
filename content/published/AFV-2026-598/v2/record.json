@@ -1,0 +1,20 @@
+{
+  "title": "Billing and collection periods in Tulcán’s water utility evaluation",
+  "work": "Carrera-Villacrés and Rodríguez-Espinosa, Applied Water Science 16:207, DOI 10.1007/s13201-026-02869-z, Methods and discussion of Table 4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The analysis relates water-balance and billing indicators and reports an average annual billing-to-collection gap.",
+  "reported_result": "The source reports US$509,802.69 in total and US$63,725.34 annually. One passage specifies 2013–2022, while the Methods and main Results cover 2013–2020.",
+  "reconstruction": "The eight-year period gives US$63,725.34 annually. The ten-year period would give US$50,980.27. The two reported administrative subtotals add to the published total.",
+  "scope": "The reporting horizon and annualization of the billing-to-collection comparison.",
+  "implications": "The stated annual average reproduces for the eight-year period. It describes the accounting gap and does not establish annual recoverable cash or the value of reducing leakage.",
+  "limitations": "Billing allocation, cash timing, unpaid accounts and physical water losses require matching records. The underlying dates for bills and collections are not available to attribute the fiscal gap.",
+  "id": "AFV-2026-598",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original publisher article, Methods and Results",
+      "url": "https://link.springer.com/article/10.1007/s13201-026-02869-z"
+    }
+  ]
+}

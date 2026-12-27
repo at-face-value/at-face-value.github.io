@@ -1,0 +1,24 @@
+{
+  "title": "Cost measures in the Dutch SAFE@HOME maternity monitoring studies",
+  "work": "Van den Heuvel et al., original SAFE@HOME pilot, Table 3, and later Sage multicentre abstract DOI 10.1177/15305627251407897.",
+  "outcome": "source_discrepancy",
+  "claim": "SAFE@HOME evaluations compare home monitoring with an earlier maternity care pathway and report antenatal cost differences.",
+  "reported_result": "The pilot describes approximately eight euros of net difference per euro of eHealth cost. The later report gives mean costs of EUR7,142 and EUR6,756 and a difference of EUR368.",
+  "reconstruction": "The pilot median difference of EUR888 over EUR115 gives 7.72. The later abstract’s displayed means differ by EUR386, or 5.40% of EUR7,142.",
+  "scope": "The pilot compared home monitoring with an earlier conventional care cohort. The later before-and-after comparison supplies separate means for an unadjusted subtraction.",
+  "implications": "The pilot ratio reproduces on the median cost and eHealth charge basis. An explicit basis is needed to reconcile the later abstract’s displayed mean difference.",
+  "limitations": "The later adjusted analysis and costing table were unavailable. The subtraction cannot replace an adjusted estimate or measure programme-wide net resource savings.",
+  "id": "AFV-2026-609",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original SAFE@HOME pilot publication",
+      "url": "https://doi.org/10.1016/j.preghy.2021.03.004"
+    },
+    {
+      "label": "Later Sage multicentre article abstract",
+      "url": "https://journals.sagepub.com/doi/10.1177/15305627251407897"
+    }
+  ]
+}

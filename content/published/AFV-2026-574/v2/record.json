@@ -1,0 +1,20 @@
+{
+  "title": "The QALY interval in China’s pelvic floor stimulation trial evaluation",
+  "work": "Li et al., BJOG (2026), DOI 10.1111/1471-0528.70313, sections 2.6.3 and 3.2.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports higher direct medical cost to add stimulation and biofeedback to pelvic floor exercise, and little difference in quality-adjusted life-years.",
+  "reported_result": "It gives incremental QALYs of 0.012, an interval from minus 0.032 to minus 0.008, and p=0.234. The reported extra cost is CNY2,576 per participant.",
+  "reconstruction": "The positive QALY change lies outside the wholly negative published interval. Dividing by 0.012 reproduces the reported CNY214,666.67 per QALY. The CNY262.86 calculation instead uses a 9.8-percentage-point clinical outcome difference.",
+  "scope": "The two outcome measures reported for the same randomized comparison, including the 24-month anatomical response.",
+  "implications": "The report needs reconciling estimates to interpret the QALY uncertainty. The cost per percentage point cannot be compared directly with its cited threshold per QALY.",
+  "limitations": "Changing one printed sign does not identify the intended effect, variance or statistical contrast. The source nonetheless describes no clear lasting quality-of-life difference.",
+  "id": "AFV-2026-574",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Wiley original economic analysis section",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.70313"
+    }
+  ]
+}

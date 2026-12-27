@@ -1,0 +1,7 @@
+Screened/enrolled: 77.43%
+Screened/consented: 94.42%
+Diagnosed/referred: 43.55%
+Diagnosed/attended: 57.45%
+Later referred/initial failures: 47.84%
+Later referred/retested: 55.52%
+Earlier combined screening, provider USD per child: 5.63

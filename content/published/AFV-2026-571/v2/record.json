@@ -1,0 +1,20 @@
+{
+  "title": "The tooth-count denominator in Iraq’s school fluoride varnish evaluation",
+  "work": "Alautry et al., Global Pediatrics 15 (2026), 100306, Tables 1–3, Figure 1 and publisher supplements 1 and 2.",
+  "outcome": "method_discrepancy",
+  "claim": "The trial-based evaluation reports US$0.28 per newly decayed tooth prevented by adding fluoride varnish to oral health education.",
+  "reported_result": "The paper divides US$2.30 of additional cost per child by eight fewer newly decayed teeth across the whole follow-up groups. Follow-up includes 173 and 179 children.",
+  "reconstruction": "Using the crude event difference per followed child with the cost per child gives about US$51.91 per new decayed tooth difference. This uses a common unit and the displayed follow-up counts.",
+  "scope": "Crude cost arithmetic for newly decayed teeth in four schools over six months. The intervention added varnish to oral health education, which both groups received.",
+  "implications": "The printed 28-cent result mixes an average cost and an arm total. The common-unit illustration differs from the separate estimate per point of the mean dental score and cannot serve as a cluster-adjusted cost-effectiveness result.",
+  "limitations": "The four-school design, attrition and outcome counts leave uncertainty. The supplement reports adjusted quantities but its displayed tooth counts do not establish a common adjusted per-child denominator and uncertainty.",
+  "id": "AFV-2026-571",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published trial, Table 3 and supplements",
+      "url": "https://doi.org/10.1016/j.gpeds.2025.100306"
+    }
+  ]
+}

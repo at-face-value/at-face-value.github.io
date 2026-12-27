@@ -1,0 +1,20 @@
+{
+  "title": "Hours and wage gains in the Dutch ONA integration study",
+  "work": "IZA Discussion Paper 16828 version 2, March 2026, Table 3 and footnote 22.",
+  "outcome": "method_discrepancy",
+  "claim": "The study translates its estimated hourly wage increase into EUR1,397 to EUR1,416 in extra annual earnings.",
+  "reported_result": "Footnote 22 multiplies exponentiated log-wage coefficients by 111.82 monthly working hours and annualises the result.",
+  "reconstruction": "The calculation gives the printed numerical range, but its inputs have units of hours multiplied by a ratio. Using a geometric EUR12.24 hourly reference and fixed hours gives an illustrative EUR674 to EUR912 annual difference.",
+  "scope": "Conversion of the local log hourly wage estimate among employed workers near the permit cutoff. The fixed-hours example does not estimate aggregate earnings.",
+  "implications": "A wage baseline and an incremental multiplier are needed to express an earnings change in euros. The stated local percentage effect is separate.",
+  "limitations": "The comparison does not identify arithmetic mean earnings without aligning employment selection, hours and wage distributions.",
+  "id": "AFV-2026-539",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact March 2026 revision, Table 3 and footnote 22",
+      "url": "https://www.econstor.eu/bitstream/10419/295851.2/1/dp16828-v2.pdf"
+    }
+  ]
+}

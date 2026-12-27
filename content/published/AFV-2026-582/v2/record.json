@@ -1,0 +1,20 @@
+{
+  "title": "The operating margin in a cold-storage case in Uzbekistan",
+  "work": "Asian Development Bank, Horticulture Value Chain Development Project 47305-002, completion report, Appendix 13 Tables A13.11 and A13.13.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The appraisal at completion reports a cold-storage revenue and cost profile for a financed subproject.",
+  "reported_result": "One table shows 564 million so’m revenue, 156.996 million in operating and fixed costs, and 404.004 million as the net amount.",
+  "reconstruction": "Subtracting the displayed total expenses gives 407.004 million so’m. A further 3 million cost or other adjustment would be needed to give the printed net.",
+  "scope": "A single subproject table and its immediate calculation, distinct from the separately modeled stabilized operations. The rental and facility accounts compare a financed cold store with a vacant site that generates no operating revenue or cost. The model does not compare alternative financing.",
+  "implications": "The displayed margin is internally unbridged by 3 million so’m. The separate year-five rental scenario cannot replace the table without confirming utilization and coverage assumptions.",
+  "limitations": "The reported financial cost lines omit sufficient information to infer a corrected project IRR, actual utilization or avoided food losses.",
+  "id": "AFV-2026-582",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original ADB project completion report, Appendix 13",
+      "url": "https://www.adb.org/sites/default/files/project-documents/47305/47305-002-pcr-en.pdf"
+    }
+  ]
+}

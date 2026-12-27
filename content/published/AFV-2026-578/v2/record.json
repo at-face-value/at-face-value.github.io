@@ -1,0 +1,20 @@
+{
+  "title": "The reference construction cost ratio in Vietnam’s railway bridge evaluation",
+  "work": "JICA ex-post evaluation of the Hanoi-HCMC Railway Line Bridges Safety Improvement Project (I-III), pp. 13 to 14 and notes 8 and 9.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The completion report rates the total project at about 145% of planned cost and gives a separate price-adjusted illustration of 113%.",
+  "reported_result": "Published plan and completion amounts are JPY23,868 million and JPY34,606 million. The reference adjustment invokes a 65% market and labour price share for additional costs.",
+  "reconstruction": "Removing 65% of the difference on the same overall cost basis gives about 115.75% of plan. That accounting base would need approximately 71.1% to reproduce the 113% ratio.",
+  "scope": "The appraisal-price illustration using the full project cost amounts, not a revision to the issuer’s official rating.",
+  "implications": "The reported 145% formal assessment reproduces. The comparison illustrates how an undocumented phase or funding perimeter can affect the reference ratio.",
+  "limitations": "The distribution of price, quantities and cancelled scope across project phases is not fully disclosed. A missing real-price cash-flow bridge prevents determining the intended adjusted ratio.",
+  "id": "AFV-2026-578",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original JICA evaluation, pp. 13 and 14",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2022_VN12-P3_4_f.pdf"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Failure costs in a model of ambulance alternatives to emergency transport",
+  "work": "Klassen et al., NEJM Catalyst, July 2026, DOI 10.56068/VMIA7155, abstract and Table 1.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation compares modeled emergency department transport with treatment at the scene or transport to urgent care for selected callers.",
+  "reported_result": "Table 1 gives pathway costs of US$764, US$1,384 and US$2,769, with a failed alternative followed by an emergency visit costing US$3,236. The abstract gives different pathway costs and offsets of 6.5 and 4.7.",
+  "reconstruction": "On Table 1, the extra cost of a failed attempt is US$467. One successful on-scene or urgent-care alternative saves enough to offset the extra spending of about 4.29 or 2.97 failed attempts respectively.",
+  "scope": "Incremental modeled costs of a failed on-scene or urgent-care alternative for the same eligible call under Table 1.",
+  "implications": "The main text calls 4.3 and 3.0 standard emergency transports. Those ratios use the extra spending after a failed attempt. The abstract inputs and ratios still require a cost bridge.",
+  "limitations": "Model prices exclude startup and training. Actual safety outcomes, staffing costs and released emergency capacity are unresolved.",
+  "id": "AFV-2026-547",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation, Table 1 and abstract",
+      "url": "https://doi.org/10.56068/VMIA7155"
+    }
+  ]
+}

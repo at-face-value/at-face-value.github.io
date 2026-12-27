@@ -1,0 +1,24 @@
+{
+  "title": "The outcome unit in a South African school dental cost-effectiveness model",
+  "work": "Boachie et al., BMC Oral Health (2023) 23:814, Tables 2–3. Edoka and Stacey, Health Policy and Planning (2020) 35:546–555.",
+  "outcome": "method_discrepancy",
+  "claim": "The model ranks school caries prevention and treatment strategies by net monetary benefit using a threshold of ZAR38,500.",
+  "reported_result": "The model gives atraumatic restorative treatment 144,035 avoided units of decayed, missing and filled teeth and about ZAR5.5 billion net monetary benefit. Its threshold citation estimates ZAR38,500 per disability-adjusted life-year averted.",
+  "reconstruction": "Multiplying 144,035 by ZAR38,500 and deducting ZAR45.057 million reproduces about ZAR5.50 billion if the amount is valued per dental outcome unit. The citation does not provide that unit value.",
+  "scope": "The cited spending-based threshold and the outcome metric valued in the school model.",
+  "implications": "A ranking based on that threshold would require a documented mapping to disability-adjusted life-years or a separately supported monetary value per dental outcome.",
+  "limitations": "Costs and dental outcomes are model estimates. No health-weight conversion or recipient-level economic benefit can be inferred from the published totals.",
+  "id": "AFV-2026-564",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published school dental evaluation, Tables 2 and 3",
+      "url": "https://doi.org/10.1186/s12903-023-03474-1"
+    },
+    {
+      "label": "Threshold study and DALY unit",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7225568/"
+    }
+  ]
+}

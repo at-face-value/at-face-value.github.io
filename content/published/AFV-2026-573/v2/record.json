@@ -1,0 +1,20 @@
+{
+  "title": "Patient exposure in a Japanese chronic-care prescribing evaluation",
+  "work": "Miyake et al., Drugs Real World Outcomes 13 (2026), 617–628, section 2.7, Table 2 and Figures 5, 7 and 8.",
+  "outcome": "method_discrepancy",
+  "claim": "The study reports annual prescription volume as defined daily doses per 100 patients per day during a phased medication review programme.",
+  "reported_result": "Its formula divides annual doses by cumulative monthly patient observations and the number of days in the year. Table 2 shows monthly means about one-twelfth as large as the cumulative counts.",
+  "reconstruction": "If applied as written, the formula gives a rate one-twelfth as large as using the mean monthly census times days as a proxy. The actual rate would need daily census data.",
+  "scope": "The published normalization rule for volume, conditional on the cited equation and a monthly census proxy.",
+  "implications": "The monthly count appears to enter the reported daily-rate scale as a sum. A true daily exposure rate requires actual patient-days. The separately reported costs are unaffected by this arithmetic check.",
+  "limitations": "The source does not supply daily census totals, individual utilization or a randomized comparison. A common multiplicative change need not change relative differences across years.",
+  "id": "AFV-2026-573",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original version, method equation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815112/pdf/#page=5"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Pilot median differential per eHealth euro: 7.72
+Pilot mean difference EUR 1,338
+Later abstract displayed means: difference EUR 386; proportional difference 5.4046%

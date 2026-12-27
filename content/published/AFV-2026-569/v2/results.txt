@@ -1,0 +1,3 @@
+Investment implied MAD/USD 9.975
+Savings implied MAD/USD 0.997
+At the investment rate, conditional savings equivalent USD 651,604.94

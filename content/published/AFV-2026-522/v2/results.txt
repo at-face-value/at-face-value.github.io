@@ -1,0 +1,3 @@
+Table sector sum EUR 412,907,040.98; gap EUR 277,324.53
+Figure channel sum EUR 412,629,716.44
+Table work units 2,731; gap to prose 165

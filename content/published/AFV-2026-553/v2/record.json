@@ -1,0 +1,20 @@
+{
+  "title": "Struvite revenue and modeled payback for Murcia’s nutrient-recovery project",
+  "work": "LIFE ENRICH public final report, February 2022, Action B4 pp. 42–44 and section 6.4.2 pp. 73–74.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The full-scale Murcia Este forecast projects revenue from 1,100 tonnes a year of recovered struvite at EUR350 per tonne.",
+  "reported_result": "Page 43 displays EUR354,000 for struvite. Pages 73–74 and the lay report give EUR385,000. The report describes a simple payback of about 19 years.",
+  "reconstruction": "The published quantity and price give EUR385,000. With the other annual items unchanged, this gives about 19.16 years of simple payback, compared with about 21.21 years using EUR354,000.",
+  "scope": "Same-report full-scale scenario, keeping the other annual cash lines and capital figure fixed.",
+  "implications": "The higher product line reproduces the stated quantity and price and closely reproduces the report’s payback. The display does not establish actual revenue.",
+  "limitations": "The coarse total revenue line and changing markets cannot establish any realised product price or annual sale quantity.",
+  "id": "AFV-2026-553",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original LIFE ENRICH final report, pp. 42 to 44 and 73 to 74",
+      "url": "https://www.life-enrich.eu/wp-content/uploads/Final-report_LIFE-ENRICH_public.pdf"
+    }
+  ]
+}

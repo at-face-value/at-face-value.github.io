@@ -1,0 +1,20 @@
+{
+  "title": "Case counts and spraying costs in a dengue evaluation in Colima",
+  "work": "Cost-Effectiveness of the Strategies to Reduce the Incidence of Dengue in Colima, Mexico, original published evaluation, Results, Tables 1–3.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation compares dengue control packages using infections, modeled disability-adjusted life-years and programme costs.",
+  "reported_result": "Table 2 shows 20/146 and 14.4% in the combined intervention group. The prose gives 21/146. The prose spray cost is US$60 lower than the printed subtotal.",
+  "reconstruction": "20/146 is 13.70% and 21/146 is 14.38%, which rounds to 14.4%. The printed spray subtotal of US$31,170.47 divided by 6.97 modeled DALYs gives US$4,472.09, close to the printed ratio.",
+  "scope": "The published combined-group numerator and a separate spray-arm cost display, preserving their individual denominators. The study assigned 24 blocks across community participation, spraying, combined intervention and control. Cases were ascertained using incident IgM. The arithmetic does not recover a cluster-adjusted effect.",
+  "implications": "These local inconsistencies affect the reported rates and which cost numerator reproduces a ratio. They do not identify a corrected cost-effectiveness ranking across the packages.",
+  "limitations": "Clustering and case ascertainment affect interpretation. The table counts and modeled disability values cannot independently establish the effect or an incremental resource-cost ratio.",
+  "id": "AFV-2026-584",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original publisher version in PubMed Central, Tables 1 to 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5580594/pdf/#page=6"
+    }
+  ]
+}

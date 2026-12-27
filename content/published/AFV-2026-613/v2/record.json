@@ -1,0 +1,20 @@
+{
+  "title": "The reported operating loss per passenger at Kastoria Airport",
+  "work": "European Court of Auditors Special Report 21/2014, Box 5 and associated financial and airport context.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The audit reports an operating loss per passenger at Kastoria Airport for 2005 to 2012.",
+  "reported_result": "Box 5 gives about EUR7.7 million to keep the airport open, EUR176,000 in revenue, 25,000 passengers and about EUR275 loss per passenger.",
+  "reconstruction": "Subtracting revenue from the stated operating cost gives EUR7.524 million. Divided by the stated passenger count it gives about EUR301, or about EUR275 with 27,360 passengers.",
+  "scope": "The annual-period operating comparison in the exact audit box, separate from the runway investment.",
+  "implications": "The amounts substantiate a large operating shortfall on either display. The published components leave the size of the per-passenger amount unresolved.",
+  "limitations": "The exact passenger counting rule, category of cash expenses and audit adjustments are not disclosed in the box. A different denominator or expense boundary could explain the reported ratio.",
+  "id": "AFV-2026-613",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original European Court of Auditors report, Box 5",
+      "url": "https://eca.europa.eu/lists/ecadocuments/sr14_21/qjab14021enc.pdf#page=29"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+2023: published divisor 1,359,625.0; mean-census daily proxy 113,302.1; conditional rate multiplier 12.0
+2024: published divisor 1,408,002.0; mean-census daily proxy 117,333.5; conditional rate multiplier 12.0
+2025: published divisor 1,423,865.0; mean-census daily proxy 118,655.4; conditional rate multiplier 12.0

@@ -1,0 +1,20 @@
+{
+  "title": "Low and high cost scenarios in the Skye air services business case",
+  "work": "Highland Council, Skye Air Services Business Case, August 2016, option A.2 and executive summary.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The business case tests how low and high capital and maintenance costs affect the ratio of projected benefits to costs for airport option A.2.",
+  "reported_result": "The all-benefits ratio is 2.04 in the base case, and 1.87 in both the low- and high-cost scenarios. The scenarios describe using the base benefits.",
+  "reconstruction": "The reported GBP43.2 million in benefits over GBP19.4 million low costs gives about 2.23. The GBP23.1 million high cost reproduces 1.87.",
+  "scope": "The printed all-benefits ratios under alternative costs, holding the base benefits fixed as the scenario text describes.",
+  "implications": "The same all-benefits ratio in both rows does not reproduce with the printed cost amounts. Both reconstructed ratios exceed one on the study’s assumed benefit boundary.",
+  "limitations": "The full scenario worksheet and treatment of local spending, tourism and displaced visits are unavailable. No replacement forecast of realised passenger or regional benefits follows.",
+  "id": "AFV-2026-612",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Highland Council business case, A.2 scenario table",
+      "url": "https://www.highland.gov.uk/download/meetings/id/71139/Item%252014%253A%2520Skye%2520Air%2520Services%2520Business%2520Case%25202016#page=94"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Currency equivalents in the Africables energy efficiency case",
+  "work": "UNIDO, Energy Management Systems at Africables, original English Morocco bundle p. 2 and July 2025 English case sheet.",
+  "outcome": "source_discrepancy",
+  "claim": "The issuer’s Africables case reports the capital cost and estimated energy-cost savings for an industrial energy management and equipment package in two currencies.",
+  "reported_result": "The original pairs MAD8.10 million with US$0.812 million for investment and MAD6.50 million with US$6.519 million for estimated savings.",
+  "reconstruction": "The investment pair implies 9.975 dirham per dollar, while the savings pair implies about 0.997. Using the investment pair as the example rate, MAD6.50 million would correspond to about US$0.652 million.",
+  "scope": "Displayed currency equivalents for one dated English-language version and its reissue. The English case gives electricity quantities per year but does not specify the monetary period. Photovoltaic self-generation can reduce grid purchases without an equivalent decline in electricity use.",
+  "implications": "The two implied conversion rates differ by about a factor of ten. The source does not establish the intended amount or the monetary savings period.",
+  "limitations": "The later French case describes a different deployment year and package, with a different savings basis. It cannot be used as a cash-flow correction for the English case.",
+  "id": "AFV-2026-569",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original UNIDO Morocco report, p. 2",
+      "url": "https://downloads.unido.org/ot/36/58/36586541/Morocco%20case%20studies%2002%20%28Nexans%2C%20Africable%29.pdf#page=2"
+    },
+    {
+      "label": "July 2025 English case sheet",
+      "url": "https://decarbonization.unido.org/wp-content/uploads/2025/07/morocco-case-study-africable.pdf"
+    }
+  ]
+}

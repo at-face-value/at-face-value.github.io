@@ -1,0 +1,3 @@
+Five printed operating lines USD 38,508
+After seed debit and before recovery USD 18,508
+Five-year IRR with principal recovery: 40.642074%

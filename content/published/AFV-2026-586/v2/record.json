@@ -1,0 +1,20 @@
+{
+  "title": "The programme and incremental costs in Pakistan’s family-planning voucher evaluation",
+  "work": "Broughton et al., Frontiers in Public Health (2017) 5:227, abstract, Results and Tables 1–3.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The voucher evaluation estimates about US$4.28 per additional couple-year of protection compared with business as usual.",
+  "reported_result": "It gives US$3.278 million of programme cost, 168,206 recipients and an estimated 1.66 additional couple-years of protection per recipient.",
+  "reconstruction": "Programme spending averages about US$19.49 per recipient. If that figure is the numerator, dividing by 1.66 gives about US$11.74 per additional couple-year. The printed ratio would require an incremental cost of about US$7.10 per recipient.",
+  "scope": "The programme spending and aggregate modeled couple-year quantities stated in the article. The modeled routine-care branch includes 23.1% existing family-planning use.",
+  "implications": "A different incremental cost numerator may be appropriate against routine delivery. The published values need a bridge before the lower unit cost can be reproduced.",
+  "limitations": "The supplied tables do not identify the required differential cost. Programme cost and the cost of existing care may exclude separately financed contraceptive supplies.",
+  "id": "AFV-2026-586",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation, Results and Tables 1 to 3",
+      "url": "https://doi.org/10.3389/fpubh.2017.00227"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The Option 2 social benefit–cost ratio for England’s Green Heat Network Fund",
+  "work": "Department for Energy Security and Net Zero, Green Heat Network Fund full business case V2, September 2023, section 3.4 and Table 6.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The business case reports a 2.2 social benefit–cost ratio for the £220 million increase in grant funding.",
+  "reported_result": "Option 2 reports £607.7 million and £538.2 million in gross benefits and £598.7 million net present social value.",
+  "reconstruction": "On a common reporting basis, the components imply £1,145.9 million gross benefit, £547.2 million gross cost and a ratio of 2.094, which rounds to 2.1.",
+  "scope": "The Option 2 social ratio, assuming Table 6 values use a common perimeter and convention.",
+  "implications": "The displayed quantities do not reconcile with 2.2 through ordinary rounding. The published net social value and the separate public spending ratios favour the larger option.",
+  "limitations": "Some cost detail is unavailable. A difference in whether items are netted against benefits or shown as gross costs could reconcile the reported ratio.",
+  "id": "AFV-2026-551",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Full business case, Table 6",
+      "url": "https://assets.publishing.service.gov.uk/media/664347d8f34f9b5a56adc6ac/green-heat-network-fund-full-business-case.pdf"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "District coverage of budgeted health service posts in Peru",
+  "work": "OECD Reviews of Health Systems: Peru 2025, printed p. 87, compared with the Ministry of Economy and Finance December 2024 geographic denominator and the two Ministry of Health 2024 offer workbooks.",
+  "outcome": "source_discrepancy",
+  "claim": "The OECD describes the reach of Peru's paid rural and urban marginal health service programme using budgeted positions and a district count.",
+  "reported_result": "The review places 8,048 budgeted positions in facilities in about 2,294 of Peru's poorest districts.",
+  "reconstruction": "The Ministry of Economy and Finance reports 1,891 districts nationwide as of December 2024. The stated subset exceeds that total by 403.",
+  "scope": "The geographic unit attached to reported budgeted positions. The two offer tranches have a separate timing and funding basis. The OECD's 25% one-year public-service retention figure uses earlier evidence. It does not report retention in the same district.",
+  "implications": "The coverage figure cannot support a budget-per-district or geographic coverage calculation as written. The source does not establish a replacement coverage count.",
+  "limitations": "Offers, funded positions, staffed posts and post-service retention differ. The ministry workbooks do not supply a validated crosswalk to nationwide district codes.",
+  "id": "AFV-2026-588",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "OECD health system review, printed p. 87",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/oecd-reviews-of-health-systems-peru-2025_3f7c00aa/f3ddb6a4-en.pdf#page=89"
+    },
+    {
+      "label": "Official national district count, p. 5",
+      "url": "https://www.mef.gob.pe/contenidos/inclusion_financiera/reportes/Reporte_semestral_PNIF_jul_dic_2024.pdf#page=5"
+    },
+    {
+      "label": "Ministry of Health first tranche offers",
+      "url": "https://www.gob.pe/institucion/minsa/informes-publicaciones/5284567-oferta-de-plazas-serums-remuneradas-y-equivalentes"
+    },
+    {
+      "label": "Ministry of Health second tranche offers",
+      "url": "https://www.gob.pe/institucion/minsa/informes-publicaciones/5970113-oferta-de-plazas-serums-remuneradas-y-equivalentes"
+    }
+  ]
+}

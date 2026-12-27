@@ -1,0 +1,20 @@
+{
+  "title": "The public-housing rent offset in New Zealand’s child support impact statement",
+  "work": "New Zealand regulatory impact statement, Child Support Pass-on and Charging of Obligations, 17 November 2022, pp. 9, 28 and 31.",
+  "outcome": "source_discrepancy",
+  "claim": "The impact statement deducts forecast rent changes in estimating the five-year fiscal cost of full child support pass-on.",
+  "reported_result": "The option 2 headline is NZD354.27 million, while p. 28 prints a rent offset of NZD25.58 million.",
+  "reconstruction": "A NZD375.85 million cost before considering rents less NZD25.58 million gives NZD350.27 million. The NZD21.58 million rent offset elsewhere in the statement gives the headline NZD354.27 million.",
+  "scope": "The five-year fiscal forecast for 2021/22 to 2025/26, including the consequential housing rent effect.",
+  "implications": "The headline is compatible with the offset on pp. 9 and 31. The p. 28 version differs by NZD4 million.",
+  "limitations": "The report is a fiscal forecast and does not itself verify realised changes in payments, rents or behaviour.",
+  "id": "AFV-2026-546",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published impact statement, pp. 9, 28 and 31",
+      "url": "https://www.regulation.govt.nz/assets/RIS-Documents/ria-msd-cspoan-nov22.pdf"
+    }
+  ]
+}

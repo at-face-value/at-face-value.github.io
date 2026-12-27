@@ -1,0 +1,20 @@
+{
+  "title": "Two construction cost figures in the M62 smart motorway evaluation",
+  "work": "National Highways, M62 junctions 25 to 30 five-year post-opening project evaluation, September 2023, pp. 44–48, Tables 3 and 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The five-year evaluation identifies two different construction figures for the M62 junctions 25 to 30 improvement.",
+  "reported_result": "The value-for-money summary gives £122 million. Evaluation of costs gives £146 million. Both are described on a 2010 present-value basis.",
+  "reconstruction": "The figures are £24 million apart. Adding the retained £63 million maintenance forecast gives conditional cost totals of £185 million and £209 million respectively.",
+  "scope": "The two construction cost statements in the same evaluation, with the fixed lifecycle maintenance assumption shown separately.",
+  "implications": "Both are below the original construction forecast. Choosing between them would affect economic ratios on the same benefit basis, but the report does not publish a complete updated network benefit total.",
+  "limitations": "Different project cost categories could reconcile the two statements. The evaluation states that its re-estimated journey-time effects cover only the project section.",
+  "id": "AFV-2026-570",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original five-year evaluation, pp. 44 to 48",
+      "url": "https://nationalhighways.co.uk/media/2lwdsh14/m62-junctions-25-to-30-five-year-post-opening-project-evaluation.pdf"
+    }
+  ]
+}

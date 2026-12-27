@@ -1,0 +1,20 @@
+{
+  "title": "Average and incremental costs in Hong Kong’s smoking cessation trial",
+  "work": "Weng et al., Lancet Regional Health Western Pacific 13:100189, Table 3 and Discussion.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The trial reports a 30% lower average operating cost per validated six-month abstinence in the active referral group.",
+  "reported_result": "Table 3 gives US$421.00 per validated abstinence for active referral and US$547.50 for control.",
+  "reconstruction": "The active referral average is 23.11% below control. Using the lower amount as the denominator makes the control average about 30.05% higher.",
+  "scope": "Reported average operating costs, plus an illustration for a cluster-randomized trial comparing referral and a service-use incentive with brief advice.",
+  "implications": "The stated reduction uses the wrong comparison base. The trial reports higher total operating spending for the referral group.",
+  "limitations": "The incremental illustration uses unadjusted point estimates and does not recover trial uncertainty or downstream resource costs.",
+  "id": "AFV-2026-533",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8358160/"
+    }
+  ]
+}

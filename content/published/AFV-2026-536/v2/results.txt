@@ -1,0 +1,3 @@
+Annuity factor divided by 20: 0.7370426
+Change in gross mean across 1000 draws USD -186.88
+Adjusted mean of ratios: 29.7867

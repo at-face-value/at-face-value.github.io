@@ -1,0 +1,2 @@
+Seed and recruit: displayed components total 618.0; difference from listed DALY -2.5
+One-off: displayed components total 1005.4; difference from listed DALY +3.7

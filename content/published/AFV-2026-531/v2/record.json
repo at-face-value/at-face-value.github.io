@@ -1,0 +1,20 @@
+{
+  "title": "Percentage points in the Nigerian cold-storage return illustration",
+  "work": "Takeshima et al., Agricultural Economics, DOI 10.1111/agec.12771, Tables 7 and 12.",
+  "outcome": "method_discrepancy",
+  "claim": "The study carries an estimated improvement in market agents’ net margins into an illustrative return for solar cold storage.",
+  "reported_result": "Table 7 gives a gain of 13.203 percentage points. Table 12 applies about 13.2% to a starting share of 6.9% to give 7.8%.",
+  "reconstruction": "Adding the stated change to the baseline gives 20.103%. Holding the other assumptions fixed gives about US$41,000 in additional annual profits per market after equipment operation and maintenance, compared with about US$8,000 shown.",
+  "scope": "The stated unit of the margin estimate and its use in the illustrative Table 12 projection. The matched market agents chose whether to use cold storage and were observed during a specific trading season. The annual profit calculation projects the stated volume, margin response and other costs rather than observing market-wide profit.",
+  "implications": "The two scale conventions imply materially different projections. The larger conditional figure is not a corrected estimate of attainable market profit.",
+  "limitations": "The estimated margin and sales changes need not combine as simple averages. Seasonal response, selection and operating costs remain uncertain.",
+  "id": "AFV-2026-531",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact published study, Tables 7 and 12",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/agec.12771"
+    }
+  ]
+}

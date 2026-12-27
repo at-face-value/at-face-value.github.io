@@ -1,0 +1,20 @@
+{
+  "title": "Seed capital and the net benefits subtotal in Uganda’s savings group evaluation",
+  "work": "Guzman et al., Journal of Development Effectiveness (2026), DOI 10.1080/19439342.2026.2673884, section 5.3 and Table 4, and the earlier author working paper.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The evaluation projects a five-year investment return from adding external capital to existing savings groups.",
+  "reported_result": "Table 4 prints five annual net operating values and a net benefit subtotal of US$18,508. The narrative gives an estimated return of 40.6% including the return of the initial capital at the end.",
+  "reconstruction": "The five annual lines total US$38,508. Deducting US$20,000 yields the printed subtotal before principal recovery. Using the stated annual net cash flows and recovering principal at year five gives 40.64% with conventional discounting.",
+  "scope": "The table subtotal and separate hypothetical investment stream, preserving the author’s assumptions. The first-year offer was compared with delayed groups and principal was recovered in year one. The five-year scenario assumes the payout difference persists and principal is recovered in year five.",
+  "implications": "The reported 40.6% reconciles with the prose and ordinary discounting. Equation 3 instead prints one minus the rate for annual terms. The subtotal is consistent with counting the seed outlay before its recovery.",
+  "limitations": "The authors use observed programme data and assume steady annual payouts and growing costs. Actual five-year persistence and the combined social value of lending and transfers are uncertain.",
+  "id": "AFV-2026-577",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published savings group evaluation, section 5.3 and Table 4",
+      "url": "https://doi.org/10.1080/19439342.2026.2673884"
+    }
+  ]
+}

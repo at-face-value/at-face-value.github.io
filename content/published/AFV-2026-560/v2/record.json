@@ -1,0 +1,24 @@
+{
+  "title": "The pneumonia-risk input in Hong Kong’s proton pump inhibitor deprescribing model",
+  "work": "Xie and You, PLOS ONE 19 (2024) e0311658, Methods and Tables 1–2. Lambert et al., PLOS ONE 10 (2015) e0128004.",
+  "outcome": "method_discrepancy",
+  "claim": "The model compares pharmacist-led review of long-term proton pump inhibitor use with usual care and estimates associated changes in medical costs and QALYs.",
+  "reported_result": "It labels the pneumonia input 1.49 as an odds ratio at 5.37% baseline annual risk. The cited synthesis describes 1.49 as a pooled relative risk.",
+  "reconstruction": "On the stated baseline, applying 1.49 as a risk ratio gives 8.00% risk. Applying it to baseline odds gives 7.80% risk.",
+  "scope": "The pneumonia input in the one-year Hong Kong decision model and its conditional one-step probability calculation.",
+  "implications": "The labels imply different probabilities. The reported net cost and QALY results cannot be recalculated without knowing how the parameter was implemented and combined with other inputs.",
+  "limitations": "The synthesis uses heterogeneous risk measures and reports substantial heterogeneity. The evidence does not identify the change in pneumonia after stopping or reducing treatment for the modeled patients.",
+  "id": "AFV-2026-560",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Hong Kong model, Tables 1 and 2",
+      "url": "https://doi.org/10.1371/journal.pone.0311658"
+    },
+    {
+      "label": "Original pooled pneumonia analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0128004"
+    }
+  ]
+}

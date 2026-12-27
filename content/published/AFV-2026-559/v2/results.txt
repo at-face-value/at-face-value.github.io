@@ -1,0 +1,3 @@
+Doctors: complete-year count change -173; later partial count 39
+Nurses: complete-year count change -741; later partial count 65
+Retention allowance allocation divided by listed nurses, FJD 1973.85; equal allocation only

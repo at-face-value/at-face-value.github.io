@@ -1,0 +1,20 @@
+{
+  "title": "Case multipliers in the Camino Verde dengue evaluation",
+  "work": "Tschampl et al., International Journal of Infectious Diseases 94, 2020, DOI 10.1016/j.ijid.2020.03.026, Methods and Tables 2–3.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The study converts estimated dengue cases averted in the trial into model-based disability and cost-effectiveness results.",
+  "reported_result": "Table 3 starts with 910 annual cases averted per million in Mexico and 500 in Nicaragua. It lists subsequent-year and other-virus factors of 1.5 and 2.0.",
+  "reconstruction": "Applying both printed factors gives 2,730 and 1,500 cases on the stated bases. The severity-adjusted row gives 27,288 and 15,000, roughly ten times those products.",
+  "scope": "The bridge between the two printed case-count rows. Conversion into disability-adjusted life-years and costing are subsequent operations. The randomized trial compared community mobilisation with control communities. The economic model translated trial measures into symptomatic cases before extrapolating severity, persistence and other-virus outcomes.",
+  "implications": "The case scaling matters to cost-effectiveness because the adjusted figures feed into modeled burden. The printed table does not identify the extra scale and is insufficient to revise the ratios.",
+  "limitations": "Simulation draws, model inputs and any other unit conversion would need to be reconciled to the same population and time base. Neither reconstruction estimates unobserved future effect or other-virus outcomes.",
+  "id": "AFV-2026-606",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original IJID publication and Table 3",
+      "url": "https://www.ijidonline.com/article/S1201971220301454/pdf#page=6"
+    }
+  ]
+}

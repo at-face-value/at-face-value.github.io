@@ -1,0 +1,20 @@
+{
+  "title": "The net cash flows and visible components in Istanbul’s school seismic appraisal",
+  "work": "Asian Infrastructure Investment Bank, Project P000910, Istanbul Seismic Risk Mitigation and Emergency Preparedness 2, Annex 3, Tables 1 and 2.",
+  "outcome": "source_discrepancy",
+  "claim": "The appraisal reports annual costs and benefits for the school seismic resilience investment and calculates its economic return.",
+  "reported_result": "It gives a net present value of about US$70.5 million at 10% and a return of 15%, with a year-six net benefit of US$49,605,887.",
+  "reconstruction": "Using the printed net series gives US$70.498 million at 10% with end-of-year timing and a 15.34% return. The visible year-six components total minus US$13,913,360, leaving US$63,519,247 unbridged.",
+  "scope": "Printed total net series and visible cost and benefit columns in Annex 3.",
+  "implications": "The net column supports the published valuation on the shown timing. The component columns do not independently reproduce it.",
+  "limitations": "The report does not identify all assumptions, additional components or adjustments needed to produce the net column from the displayed entries.",
+  "id": "AFV-2026-528",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published AIIB approval document, Annex 3",
+      "url": "https://www.aiib.org/en/projects/details/2024/_download/Turkiye/AIIB-Approval-Project-Document-P000910-Republic-of-Turkiye-Istanbul-Seismic-Risk-Mitigation-and-Emergency-Preparedness-2-Project.pdf"
+    }
+  ]
+}

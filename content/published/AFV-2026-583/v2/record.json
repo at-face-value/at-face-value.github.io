@@ -1,0 +1,20 @@
+{
+  "title": "The quantified net benefit range in the U.S. cross-state air pollution analysis",
+  "work": "U.S. Environmental Protection Agency, Regulatory Impact Analysis for the final Cross-State Air Pollution Rule, June 2011, section 1.1 and Table 1–1.",
+  "outcome": "source_discrepancy",
+  "claim": "The analysis describes projected monetized benefits and costs for the final rule in 2014.",
+  "reported_result": "At 7% discounting Table 1–1 shows a quantified range of US$110 billion to US$250 billion. The executive text also gives US$270 billion as an upper bound for net benefits.",
+  "reconstruction": "Subtracting the table's estimated US$0.81 billion cost from an upper gross figure of US$250 billion could round back to US$250 billion. On the same gross scope it cannot produce US$270 billion.",
+  "scope": "A same-vintage, same-rate comparison of the quantified upper bound and the rounded gross and net table figures.",
+  "implications": "Identical rounded figures for gross and net are expected at the displayed precision. The higher textual upper bound needs a separate justification. Both reported ranges indicate large benefits relative to modeled compliance costs.",
+  "limitations": "Unquantified health or environmental benefits and alternative model runs are on separate scopes. The executive text and 7% tables do not identify a unified upper bound.",
+  "id": "AFV-2026-583",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original final rule regulatory impact analysis, section 1",
+      "url": "https://www.epa.gov/sites/default/files/2020-07/documents/transport_ria_final-csapr_2011-06.pdf"
+    }
+  ]
+}

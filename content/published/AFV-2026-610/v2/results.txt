@@ -1,0 +1,2 @@
+Cost ratio from displayed points CAD 10,347.83 per QALY
+Point minus printed upper endpoint 0.012 QALY
