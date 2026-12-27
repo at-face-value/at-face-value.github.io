@@ -1,0 +1,5 @@
+2025 modeled gain less loss: -0.15 billion tonne-km
+2026 modeled gain less loss: -0.92 billion tonne-km
+2027 modeled gain less loss: -0.95 billion tonne-km
+2028 modeled gain less loss: +0.17 billion tonne-km
+2025 through 2028: totals 8.34 gain and 10.19 loss

@@ -1,0 +1,2 @@
+Minimum population SD at mean 332 percent: 706.26 percentage points
+Maximum mean with SD 450 points: 247.82 percent

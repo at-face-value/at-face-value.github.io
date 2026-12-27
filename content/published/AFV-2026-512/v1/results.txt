@@ -1,0 +1,3 @@
+PPP USD per detected case: 1,456.44
+Modeled DALYs per 100 children: 7.0140
+PPP USD per modeled DALY: 236.24

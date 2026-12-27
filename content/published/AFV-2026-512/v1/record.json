@@ -1,0 +1,32 @@
+{
+  "title": "Cost per case and cost per DALY in Shiraz school hearing screening",
+  "work": "BMC Pediatrics, DOI 10.1186/s12887-022-03384-1, Tables 1, 5 and 6.",
+  "outcome": "source_discrepancy",
+  "claim": "The study estimates the cost-effectiveness of school hearing screening against no school screening.",
+  "reported_result": "The article gives PPP$16.57 in additional cost per screened child and 260 annual detected cases. It displays seven DALYs and PPP$2.37 per DALY.",
+  "reconstruction": "On the study’s model, dividing the aggregate cost by cases gives about PPP$1,456 per case. Matching aggregate cost and DALYs gives about PPP$236 per DALY.",
+  "scope": "The monetary numerator and the case and disability denominators on the same screened population.",
+  "implications": "The per-child cost and cohort outcomes cannot be divided without matching units. The incremental costs remain positive, and the conditional cost per DALY stays below the study’s stated threshold.",
+  "limitations": "DALYs are modeled with a fixed disability weight and duration. The study does not measure long-term effects of earlier diagnosis.",
+  "id": "AFV-2026-512",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final article, Tables 1, 5 and 6",
+      "url": "https://doi.org/10.1186/s12887-022-03384-1"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares the observed school screening programme with a hypothetical case without school screening and assumes zero diagnoses in that alternative.",
+      "Families and specialist services could detect some cases without school screening. Diagnosed cases do not establish complete prevention of the modeled disability.",
+      "Aligning denominators revises the conditional cost-effectiveness calculation. An actual incremental return requires evidence about alternative diagnosis, treatment and disability outcomes."
+    ]
+  }
+}

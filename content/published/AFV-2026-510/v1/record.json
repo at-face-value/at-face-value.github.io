@@ -1,0 +1,32 @@
+{
+  "title": "Yearly and cumulative rail freight impacts in the Italian incentives forecast",
+  "work": "Fermerci and PwC, Rapporto Annuale 2026, pp. 55–56 and Appendix 11.2.",
+  "outcome": "source_discrepancy",
+  "claim": "The report says that from 2025 worksite disruption outweighs the benefits of planned rail freight incentives.",
+  "reported_result": "The 2028 row reports 1.97 billion additional tonne-kilometres from incentives and 1.80 billion lost to disruption.",
+  "reconstruction": "In 2028 the modeled gain exceeds losses by 0.17 billion tonne-kilometres. From 2025 through 2028 combined, the modeled gains are 8.34 billion and losses 10.19 billion.",
+  "scope": "Planned incentives in the displayed annual freight scenario. The separate high-support scenario is a different comparison.",
+  "implications": "The cumulative comparison supports larger disruption losses. The annual table shows an exception in 2028.",
+  "limitations": "The modeling comparison holds other competitive factors fixed, and the scenario does not measure realised traffic shifts or value the costs of incentives.",
+  "id": "AFV-2026-510",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer annual report, pp. 55 to 56",
+      "url": "https://www.fermerci.it/wp-content/uploads/Fermerci-Rapporto-Annuale-2026_FINALE.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The exercise compares modeled incentives versus no incentives under the same closures and separately compares closures with no closures.",
+      "The conversion from forecast competition to traffic depends on past relationships and an assumed commercial conversion factor. The table does not observe traffic under those alternatives.",
+      "The annual exception qualifies the description of the projections. Choosing an aid budget requires evidence of incremental traffic, programme costs and competing uses of funds."
+    ]
+  }
+}

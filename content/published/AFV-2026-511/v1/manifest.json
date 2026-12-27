@@ -1,0 +1,10 @@
+{
+  "record_sha256": "978a6a8576bd33521b52e1713bd72d8a3a59e60d1701b8868fe73effed6c7eaa",
+  "artifacts": {
+    "technical_note.pdf": "3e2b5414280a8204b2872dd988baff56e4a943bef7a08a2f255a5141ebd72db3",
+    "technical_note.tex": "3b70fe406e32ed5aab14b17f126a725114a2dd2302eb4889de293ecb200e5c49",
+    "afv-note.sty": "022ca326367ea30cd025877792a966da8bbd0fd96957024d6e5dd27d8125de42",
+    "reproduce.py": "8ff05b3e24fd99d225e85a8eb66d41a3c193a6c0aac322d22f864556eec06d4a",
+    "results.txt": "c079ca5fbcec723c068a2f293afda0f822a60716ba5b50395c248899f0b8c848"
+  }
+}

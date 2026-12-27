@@ -1,0 +1,32 @@
+{
+  "title": "Road externality totals and the shift assumption in France’s rail freight assessment",
+  "work": "IGEDD report 015046-01, sections 4.4.1–4.4.2, Tables 12 and 13.",
+  "outcome": "source_discrepancy",
+  "claim": "The report compares external costs of freight by road and rail and estimates emissions attributed to operating aid.",
+  "reported_result": "It gives 4.556 euro cents per tonne-kilometre for road freight, 1.080 for rail and a net difference of 3.456.",
+  "reconstruction": "The road rows sum to 4.536 euro cents per tonne-kilometre, consistent with the printed net difference. The noise and habitat costs in the table are higher for rail, reversing the adjacent prose comparison.",
+  "scope": "Displayed external cost comparisons and the modeled shift of rail freight to road without aid.",
+  "implications": "The road total and descriptions of two categories need reconciliation. The published net difference already matches the sum of the categories.",
+  "limitations": "The all-road comparison and the share of rail traffic assumed to switch answer different questions. Local exposure and actual options for freight differ.",
+  "id": "AFV-2026-509",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer report, Tables 12 and 13",
+      "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0013236/015046-01_rapport_publie.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The external-cost table compares transport by road with transport by rail over the same freight activity. The aid scenario assumes only a share of affected rail traffic moves to road without aid.",
+      "The subsidy share does not measure the traffic that would switch. Some freight may stay on rail, reroute or use other alternatives.",
+      "The net externality units can be reproduced on the displayed inputs. The emissions estimate remains conditional on the shift assumption, and its aid cost per tonne does not measure a net social return."
+    ]
+  }
+}

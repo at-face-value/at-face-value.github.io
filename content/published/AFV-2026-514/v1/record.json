@@ -1,0 +1,32 @@
+{
+  "title": "Discounting the El Prat and Sant Feliu water reuse scenarios",
+  "work": "FAO Water Reports 35, The Wealth of Waste, Table 4.1 and chapter 4, pp. 72–73.",
+  "outcome": "source_discrepancy",
+  "claim": "The FAO report gives net present values for two Llobregat water reuse proposals at a 6% discount rate.",
+  "reported_result": "The report gives EUR114.54 million for El Prat and EUR69.49 million for Sant Feliu.",
+  "reconstruction": "With capital at year end 1 and recurring flows in years 2 to 25, Table 4.1 gives net present values of EUR112.65 million and EUR82.53 million. Subtracting the published PV components gives EUR122.69 million and EUR89.18 million.",
+  "scope": "The two proposed schemes’ reported costs, benefits and discounting conventions.",
+  "implications": "The displayed values differ from the stated schedule and reported components. Both cases remain positive on the stated schedule.",
+  "limitations": "The original spreadsheet is unavailable. The schedule check does not test the physical feasibility or accuracy of the valuations.",
+  "id": "AFV-2026-514",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "FAO report, Table 4.1 and chapter 4",
+      "url": "https://www.fao.org/4/i1629e/i1629e.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal compares reuse with continuing the existing water allocation. It models treatment and conveyance costs, agricultural savings and the value of freshwater released for urban use.",
+      "Most value depends on a tariff proxy for future urban water and on actual substitution and delivery. Salinity and allocation constrain which flows can replace original water.",
+      "The timing results clarify the modeled figures. They do not estimate realised resource savings or establish that the proposed schemes should proceed."
+    ]
+  }
+}

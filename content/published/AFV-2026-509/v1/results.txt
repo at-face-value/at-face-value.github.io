@@ -1,0 +1,4 @@
+Printed road total less rail: 3.476 euro cents per tonne-km
+Road category sum less rail: 3.456 euro cents per tonne-km
+Aggregate difference between those comparisons: EUR 1,746,000
+Conditional avoided CO2e: 32,250 tonnes
