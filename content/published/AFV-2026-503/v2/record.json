@@ -1,0 +1,28 @@
+{
+  "title": "Cash outturn and advance payments in Irish school transport",
+  "work": "Comptroller and Auditor General, 5 November 2026 Public Accounts Committee transcript; audited Vote 26 outturns, subhead A.9 and advance balance notes.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The Comptroller and Auditor General reports lower school transport cash expenditure in 2025 than in 2024.",
+  "reported_result": "The audited cash amounts are EUR512.153m in 2024 and EUR478.720m in 2025.",
+  "reconstruction": "Cash expenditure falls EUR33.433m, or 6.53%. After subtracting each year’s change in Bus Éireann advance balances, the partial timing-adjusted amounts are EUR467.240m and EUR528.697m, an increase of EUR61.457m.",
+  "scope": "Audited school transport cash and the matching Bus Éireann advance balances for 2023 to 2025.",
+  "implications": "The cash comparison reproduces. The advance balances reverse the direction of a partial timing-adjusted comparison.",
+  "limitations": "The calculation does not reconstruct programme-wide accruals or establish which actions caused the expenditure change. The adjustment is specific to the Bus Éireann advance and leaves other accruals outside this comparison.",
+  "id": "AFV-2026-503",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Public Accounts Committee transcript, 5 November 2026",
+      "url": "https://data.oireachtas.ie/ie/oireachtas/debateRecord/committee_of_public_accounts/2026-11-05/debate/mul%40/main.pdf"
+    },
+    {
+      "label": "Audited Vote 26, 2025",
+      "url": "https://www.audit.gov.ie/media/kh4b4slq/26-vote-26-education-and-youth.pdf"
+    },
+    {
+      "label": "Audited Vote 26, 2024",
+      "url": "https://www.audit.gov.ie/media/5d5no2cs/26-vote-26-education.pdf"
+    }
+  ]
+}

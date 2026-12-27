@@ -1,0 +1,20 @@
+{
+  "title": "Implementation cost uncertainty in the outdoor play trial",
+  "work": "Grady et al., Economic evaluation of an implementation intervention to increase outdoor free play in early childhood education, Health Promotion International 41(1), daag011, abstract, Results and Table 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports an adjusted additional cost of A$3,740 per service for the Get Outside Get Active implementation program.",
+  "reported_result": "The abstract gives an upper confidence limit of A$11,218. The Results and Table 4 give A$11,283 for the same adjusted estimate. Both give A$418 as the lower limit.",
+  "reconstruction": "The upper limits differ by A$65. The study's point cost and the reported A$64 per additional minute of daily outdoor play opportunity are the same in the two presentations.",
+  "scope": "The adjusted six-month comparison uses available data from services assigned to the implementation bundle or usual practice. It reports provider costs and minutes offered per service.",
+  "implications": "The two printed limits cannot both describe the same cost interval. The available report does not identify which is intended or a change to a cost-effectiveness decision.",
+  "limitations": "The trial measured daily opportunity minutes at each service, rather than time children actually spent playing. The economic analysis does not establish a willingness-to-pay threshold.",
+  "id": "AFV-2026-478",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, abstract, Results and Table 4",
+      "url": "https://doi.org/10.1093/heapro/daag011"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Effort and yield at the modeled maximum for Namibia's hake fishery",
+  "work": "Nalukaku et al., Frontiers in Marine Science 12 (2025), DOI 10.3389/fmars.2025.1688036, §§2.2–2.3 and 3.3.1, Table 1.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The estimated overall biological maximum is reported at 53,534 fishing hours and 132,832 tonnes of catch.",
+  "reported_result": "The same section describes an overall yield curve with a linear term of 4.6467 and a quadratic reduction term of 0.000069.",
+  "reconstruction": "The printed coefficients imply an unconstrained modeled maximum of 78,231 tonnes at 33,672 hours. Ordinary rounding cannot reconcile the two sets of figures.",
+  "scope": "The reported aggregate biological quadratic and its displayed maximum. Separate economic and vessel-specific endpoints remain outside the recalculation.",
+  "implications": "The displayed coefficients and the reported maximum do not describe a single curve with the stated functional form. A corrected biological or economic fishing target requires the original calibration.",
+  "limitations": "Different samples, gear definitions or aggregations could explain the figures. The printed materials do not establish which applies.",
+  "id": "AFV-2026-444",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 1 and §§2–3",
+      "url": "https://doi.org/10.3389/fmars.2025.1688036"
+    }
+  ]
+}

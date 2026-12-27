@@ -1,0 +1,20 @@
+{
+  "title": "The displayed unit costs in the South African Xpert placement model",
+  "work": "Published Xpert placement study, PMC11249600, Table 3 and comparison text.",
+  "outcome": "source_discrepancy",
+  "claim": "The model compares costs per successful genotypic drug-susceptibility test result for current, centralised and decentralised algorithms.",
+  "reported_result": "In the rifampicin-resistant TB cohort it reports US$70.15, US$21.78 and US$28.57 per successful result.",
+  "reconstruction": "Dividing each total cost by the displayed count of successful results gives US$31.78, US$20.01 and US$20.20. The totals imply US$69,120 and US$64,634 lower costs for centralised and decentralised placement.",
+  "scope": "Table 3 cohort totals and printed costs per patient and per successful genotypic drug-susceptibility test result.",
+  "implications": "The displayed totals and success counts require a different cost or test scope to reconcile with the printed unit costs. The printed values cannot serve as direct comparisons of the displayed totals per success.",
+  "limitations": "The study does not supply a bridge from the displayed cohort totals to the reported unit-cost measures.",
+  "id": "AFV-2026-497",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11249600/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Reported influenced visitor counts in the Irish collecting institutions study",
+  "work": "National Museum of Ireland, The Economic and Social Impact of Ireland’s Collecting Institutions: Beginning a New Conversation, June 2026 Final report, Section 3.6, Figure 12 and p. 65.",
+  "outcome": "source_discrepancy",
+  "claim": "The report estimates overseas visitors whose decision to travel to Ireland was influenced by five collecting institutions.",
+  "reported_result": "The report gives about 64,000 visitors in the estimation discussion and summary, and 74,000 in the same expenditure comparison.",
+  "reconstruction": "The six expenditure lines add to EUR73.10 million. At the two displayed counts this implies about EUR1,142 or EUR988 per visitor. Both are within the range of origin-specific averages in the report.",
+  "scope": "Printed counts and gross spending for estimated overseas visitors whose decision to travel was strongly influenced, based on survey responses. The estimate does not incorporate spending on alternative domestic trips.",
+  "implications": "The report gives two different counts for the same described cohort. The published grouped totals cannot resolve the headcount or establish different aggregate spending.",
+  "limitations": "The original survey weights and unique-visitor adjustments are not disclosed.",
+  "id": "AFV-2026-487",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer Final report, Section 3.6 and Figure 12",
+      "url": "https://source.museum.ie/getmedia/e9b29a45-7dc9-45e1-a817-d4bec7084c8b/The-Economic-and-Social-Impact-of-Ireland%E2%80%99s-Collecting-Institutions-Beginning-a-New-Conversation_Final.pdf"
+    }
+  ]
+}

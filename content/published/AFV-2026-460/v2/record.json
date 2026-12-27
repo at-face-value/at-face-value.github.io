@@ -1,0 +1,20 @@
+{
+  "title": "Reported exclusive electric cooking in the Mahankal study",
+  "work": "PEEDA and Modern Energy Cooking Services, Assessing the impact of appliance subsidies on electric cooking usage in Nepal, March 2024 issuer edition, executive summary and Figure 9.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The report gives 9% for free-induction households that had cooked a meal entirely with electricity by the survey and reports a 35 percentage point difference between groups.",
+  "reported_result": "Figure 9 shows 21 of 202 free-induction households and 14 of 32 ECO households reporting that they had cooked entirely with electricity.",
+  "reconstruction": "The sample proportions are 10.40% and 43.75%, a difference of 33.35 percentage points. The executive summary gives 9% and approximately 35 percentage points. Ordinary rounding cannot give 9% from the displayed counts.",
+  "scope": "Reported exclusive electric cooking by the survey in the two Figure 9 groups.",
+  "implications": "The descriptive results distinguish cooking a meal entirely with electricity from other electric cooking. The figures do not quantify the subsidy effect or change a decision on appliance support.",
+  "limitations": "The survey samples were nonrandom and the programmes differed in equipment, wiring and support. Figure 9 does not specify a pre-intervention cutoff or supply alternate weights or a subgroup for the 9%.",
+  "id": "AFV-2026-460",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer study, executive summary and Figure 9",
+      "url": "https://mecs.org.uk/wp-content/uploads/2024/04/Assessing-the-impact-of-subsidy-interventions-on-electric-cooking-usage-in-Nepal.pdf"
+    }
+  ]
+}

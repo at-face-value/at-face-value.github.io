@@ -1,0 +1,5 @@
+Using printed dates: USD 1,070,231,493.55 and USD 464,499,539.55
+Delayed case as share of appraisal: 43.40%
+Completion cost at year zero instead: USD 459,986,515.31, ratio 42.98%
+Discount appraisal series one year late: USD 972,937,721.41
+Completion after shifting cost and shortening sequence: USD 747,315,037.75

@@ -1,0 +1,5 @@
+Initial modeled shelter households: 439.82 to 527.92
+Repeat modeled shelter episodes using rounded inputs: 167.20 to 200.64
+Repeat episodes if the conflicting 548 figure were used: 208.24
+Scope of implied cost difference at the model unit cost: USD 87,400
+Printed fiscal range over the pilot appropriation: 2.75 to 3.35

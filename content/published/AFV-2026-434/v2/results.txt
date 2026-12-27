@@ -1,0 +1,8 @@
+Original ten-year business NPV: GBP -27.42 million
+Annual business cost: GBP 2.9 million
+Original counts and cost: 880, GBP 7,040
+Literal review counts and cost: 880, GBP 7,040
+Original counts and cost: 990, GBP 8,910
+Literal review counts and cost: 890, GBP 8,010
+Original counts and cost: 1100, GBP 11,000
+Literal review counts and cost: 900, GBP 9,000

@@ -1,0 +1,3 @@
+Coefficient -0.52, exponentiated 0.594521, printed 0.66, rounding range 0.591555 to 0.597501
+Coefficient -1.19, exponentiated 0.304221, printed 0.35, rounding range 0.302704 to 0.305746
+Coefficient -0.55, exponentiated 0.576950, printed 0.58, rounding range 0.574072 to 0.579842

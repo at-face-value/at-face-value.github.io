@@ -1,0 +1,20 @@
+{
+  "title": "Staff compensation and household costs in Shenzhen’s home dialysis comparison",
+  "work": "Fu et al., published article PMC12628638, Tables 4–6 and Discussion.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports monthly family-bed staff compensation and compares routine maintenance peritoneal dialysis with remote management.",
+  "reported_result": "Family-bed staff compensation totals CNY600 in the monthly table. Annual post-insurance expenses are CNY39,383 for standard and CNY34,369 for remote management.",
+  "reconstruction": "The three staff entries add to CNY795 if additive. In the separate comparison, net travel, work and courier savings account for CNY4,560 of the CNY5,014 difference.",
+  "scope": "Monthly staff entries and the reported post-insurance cost contrast for standard and remotely managed patients.",
+  "implications": "The total needs an explanation of what the monthly staff entries cover. Household time and travel explain most of the displayed difference in annual patient costs.",
+  "limitations": "The source does not establish whether the staff fees are additive or make all cost and patient comparability rules clear. The two costing figures cover household expenses and staff compensation separately. The observational patient comparison annualizes six months of data without a clear allocation bridge, so the contrast does not establish savings caused by remote care.",
+  "id": "AFV-2026-508",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Tables 4 to 6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12628638/"
+    }
+  ]
+}

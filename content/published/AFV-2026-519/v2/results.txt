@@ -1,0 +1,2 @@
+Reported comparison: implied QALY gain 0.02973
+Complete-case comparison: implied QALY gain 0.04001

@@ -1,0 +1,20 @@
+{
+  "title": "Annual steam benefit figures in the Sadara case study",
+  "work": "Clean Energy Ministerial 2024, Sadara Chemical Company ISO 50001 case study, Figure 5 and accompanying prose p. 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The case study cites Figure 5 for annual steam benefits of US$32 million to US$40 million.",
+  "reported_result": "The dollar series in Figure 5 gives US$20.32 million to US$25.61 million for 2020 through 2023. The other series shows steam in tonnes.",
+  "reconstruction": "The chart's highest dollar figure is US$6.39 million below the lowest figure cited in the text. No alternate dollar price or scope is stated for the prose amounts.",
+  "scope": "The four annual heat-recovery steam values attributed to Figure 5.",
+  "implications": "The stated range does not match the chart. The gross value of steam recovered had already reached US$20.32 million in 2020, before the energy management system began.",
+  "limitations": "The gross steam value rose by US$5.29 million from 2020 to 2023. Existing recovery predates the management system. Separate system implementation and project spending do not establish extra savings or payback attributable to the system.",
+  "id": "AFV-2026-465",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer case study, Figure 5 and p. 4",
+      "url": "https://www.cleanenergyministerial.org/content/uploads/2024/08/cem_2024_emla_casestudy_sadara-chemical-company.pdf"
+    }
+  ]
+}

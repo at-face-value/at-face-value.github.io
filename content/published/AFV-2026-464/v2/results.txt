@@ -1,0 +1,3 @@
+Approximate EUR millions from rounded benefit rows: 1,889.5
+Illustrative ratio with detailed cost: 130.76
+Assumed warning-attributed annual deaths before displacement: 49.84

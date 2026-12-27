@@ -1,0 +1,20 @@
+{
+  "title": "Reported facility and central delivery costs of Burkina Faso typhoid vaccination",
+  "work": "PLOS One, Cost analysis of a nationwide typhoid conjugate vaccine campaign in Burkina Faso, 10 June 2026, Results and Tables 2–4.",
+  "outcome": "source_discrepancy",
+  "claim": "The nationwide campaign costing reports pooled per-dose facility costs and the central delivery totals.",
+  "reported_result": "The Results narrative gives US$0.39 per dose across facilities, versus US$0.35 in Tables 3 and 4. Both give the same interval of US$0.31 to US$0.40.",
+  "reconstruction": "Adding the displayed district, region and national components to the table facility value gives US$0.47. With the prose facility amount the sum is US$0.51. A separate pair of central cost totals is US$2,175 lower in the prose than in Table 2.",
+  "scope": "Published provider delivery costs for the January 2025 campaign in 2024 US dollars, excluding vaccines and syringes.",
+  "implications": "The narrative and tables differ for two distinct costing quantities. The published values cannot establish a revised national unit cost, a delivery rank or a change to the campaign decision.",
+  "limitations": "The provider perspective excludes vaccine and syringe costs, and the published data do not identify exact cost weights or unrounded central inputs.",
+  "id": "AFV-2026-468",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher article, Results and Tables 2–4",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0351148"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+food: CLP 9,669,864,960 (1.51%)
+supplies and serums: CLP 59,994,741,216 (9.34%)
+medicines: CLP 572,555,346,781 (89.15%)
+Total: CLP 642,219,952,957
+Category gap: CLP 50,324,876,256

@@ -1,0 +1,3 @@
+Difference in upper AUD limits: 65
+Unadjusted AUD per opportunity minute: 124.30
+Rounded adjusted-input quotient AUD: 63.39

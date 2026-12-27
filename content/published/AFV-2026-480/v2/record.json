@@ -1,0 +1,20 @@
+{
+  "title": "Seed and treatment inputs in the Tanzania trial-pack comparison",
+  "work": "Maredia et al., Does Providing Free Trial Packs With Demonstration Plots Increase the Adoption of Agricultural Technologies?, Agricultural Economics 56(5), 823–838, abstract, Section 2.2 and note 7.",
+  "outcome": "method_discrepancy",
+  "claim": "The paper describes providing trial packs as raising programme costs by 37.5 times over demonstrations.",
+  "reported_result": "Note 7 gives an additional 60 kilograms of seed and 75 grams of treatment compared with demonstration inputs of 1.6 kilograms and 2 grams.",
+  "reconstruction": "The two increments are each 37.5 times the corresponding demonstration quantity. The combined quantities are 38.5 times the demonstration quantities. The paper does not show a comparable total cost for either delivery mode.",
+  "scope": "Incremental seed and treatment quantities for the one-season trial-pack offer. In 2017 both groups of matched villages received demonstrations and one group was randomly assigned packs. Common pack distribution resumed later.",
+  "implications": "The comparison can inform the two material input lines if unit prices are comparable. It does not establish a programme-wide cost multiple or a ranking after full delivery costs.",
+  "limitations": "Transport, staffing, other materials and opportunity costs are outside this calculation.",
+  "id": "AFV-2026-480",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher final issue, Section 2.2 and note 7",
+      "url": "https://doi.org/10.1111/agec.70033"
+    }
+  ]
+}

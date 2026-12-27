@@ -1,0 +1,20 @@
+{
+  "title": "The energy volume behind the cost per MWh in a UK demand flexibility study",
+  "work": "Metcalfe et al., November 2023 demand response working paper, Table AT.30 pp. 122–123.",
+  "outcome": "conditional_incompatibility",
+  "claim": "Table AT.30 reports a historical cost of £4,580.09 per actual MWh for the flexibility events it describes.",
+  "reported_result": "The same aggregate column shows £6,186.36 thousand total cost and 1,642.09 MWh using the displayed difference-in-differences estimate.",
+  "reconstruction": "Dividing those two aggregates gives £3,767.37 per MWh. The printed rate implies about 1,350.707 MWh. The event-level rates collectively imply nearly the same alternative volume.",
+  "scope": "The displayed aggregate and event-level values for the thirteen events in the November 2023 table.",
+  "implications": "The published cost-per-MWh figures appear internally consistent with a different volume denominator. The table does not identify how that volume relates to the displayed MWh estimate.",
+  "limitations": "The displayed difference-in-differences estimate measures reductions against expected load without events. Settled payments describe a financial outlay. The report supplies no link to the alternative volume or measure of net balancing resource costs.",
+  "id": "AFV-2026-457",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "November 2023 working paper, Table AT.30",
+      "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/WP4776_Impact-of-demand-response-on-energy-and-welfare_Metcalfe-et-al_Nov2023.pdf"
+    }
+  ]
+}

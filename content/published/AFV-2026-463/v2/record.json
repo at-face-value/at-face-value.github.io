@@ -1,0 +1,20 @@
+{
+  "title": "Net modeled benefits in the Chilean coastal wetland restoration appraisal",
+  "work": "IISD, Sustainable Asset Valuation of Coastal Wetland Restoration in Chile, May and June 2025 issuer editions, Tables ES1 and 3 and p. 15.",
+  "outcome": "source_discrepancy",
+  "claim": "The discussion gives US$40.45 million in net present benefits for the high carbon and high land valuation scenario.",
+  "reported_result": "Both editions give US$42.45 million in Tables ES1 and 3 and US$40.45 million in the scenario discussion on p. 15. The discussion retains the same 1.30 benefit-cost ratio and 9.21% internal rate of return.",
+  "reconstruction": "US$124.13 million plus US$58.74 million less US$140.42 million gives US$42.45 million. The published present values give a benefit-cost ratio of 1.3023.",
+  "scope": "The high carbon and high land valuation scenario, discounted at 5.5% over the modeled 2025 to 2051 period.",
+  "implications": "The display difference does not change the positive central modeled net result. The nearby scenario has distinct estimates and does not explain the discrepancy.",
+  "limitations": "The positive modeled result compares restoration with continued degradation. The appraisal does not quantify any overlap between property uplift and avoided damage or rent effects.",
+  "id": "AFV-2026-463",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "June 2025 issuer report, Tables ES1 and 3 and p. 15",
+      "url": "https://nbi.iisd.org/wp-content/uploads/2025/06/coastal-wetland-restoration-chile.pdf"
+    }
+  ]
+}

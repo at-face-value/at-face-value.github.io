@@ -1,0 +1,20 @@
+{
+  "title": "National Health System and informal care costs in the Brazil salt policy model",
+  "work": "Nilson et al., Estimated health and economic effects of different salt reduction strategies on cardiovascular disease in Brazil: a microsimulation analysis, Scientific Reports 16:20179 (2026), Results and Table 2.",
+  "outcome": "method_discrepancy",
+  "claim": "The Results describe avoided cardiovascular costs of Int$1.7 billion, Int$1.2 billion and Int$2.2 billion as savings from a public healthcare perspective.",
+  "reported_result": "Table 2 gives public payer and informal care costs separately. The SUS medical cost reductions for these three options are Int$1.3 billion, Int$0.88 billion and Int$1.7 billion.",
+  "reconstruction": "The larger figures include estimated informal care. Table 2 separately gives informal-care amounts of Int$0.40 billion, Int$0.28 billion and Int$0.55 billion. These separately rounded estimates need not sum exactly to the combined figures.",
+  "scope": "Modeled cardiovascular treatment and care costs in discounted 2019 international dollars. The three policies are mandatory limits, labeling with voluntary targets and potassium salt with voluntary targets. The study compares them with modeled no intervention.",
+  "implications": "The combined figures describe more than public healthcare spending. Compared with the rounded SUS estimate for continuing voluntary targets, the three extra modeled payer reductions are approximately Int$0.70 billion, Int$0.28 billion and Int$1.10 billion.",
+  "limitations": "The additional payer differences use continuation of voluntary targets as the reference and rounded central values. Avoided treatment and care amounts exclude implementation costs.",
+  "id": "AFV-2026-471",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Version of record, Results and Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13324168/"
+    }
+  ]
+}

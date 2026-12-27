@@ -1,0 +1,4 @@
+Implied whole-project cost USD million: 20.00
+Break-even cost level 286.00%; increase 186.00%
+Whole-project break-even benefit decrease 65.03%
+Restricted-cost break-even benefit decrease 82.69%

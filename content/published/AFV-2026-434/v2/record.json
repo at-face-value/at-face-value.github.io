@@ -1,0 +1,24 @@
+{
+  "title": "Historical net value and vessel counts in the UK inland waterways review",
+  "work": "Maritime and Coastguard Agency, 2025 post-implementation review of the 2017 inland waterways working-time regulations, pp. 8–10 and Tables 1–2. Department for Transport, final 2017 impact assessment DfT00384, pp. 1 and 3, Table 6 and Annex C.",
+  "outcome": "source_discrepancy",
+  "claim": "The 2025 review attributes a positive £27.42 million business net present value to the 2017 assessment.",
+  "reported_result": "The review also shows 300 small passenger vessels in each of its three familiarisation scenarios.",
+  "reconstruction": "The original assessment gives a negative £27.42 million business net present value. Its counts of 300, 400 and 500 small passenger vessels reconcile the familiarisation costs of £7,040, £8,910 and £11,000.",
+  "scope": "The ten-year original appraisal in 2017 prices and its reproduction in the 2025 review. The appraisal costed the amended working-time and leave rules against the prior rules. Its preferred option provided more leave than the minimum required, and the appraisal monetized no benefits.",
+  "implications": "The sign changes the description of the original appraisal. The vessel counts explain the existing cost totals. The original annual business cost estimate of £2.9 million still reconciles.",
+  "limitations": "The estimates do not measure realized changes in costs or safety. Neither mismatch establishes a change to the policy recommendation.",
+  "id": "AFV-2026-434",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "2025 review, pp. 8–10",
+      "url": "https://www.legislation.gov.uk/ukia/2025/176/pdfs/ukia_20250176_en.pdf"
+    },
+    {
+      "label": "Final 2017 impact assessment",
+      "url": "https://www.legislation.gov.uk/ukia/2017/163/pdfs/ukia_20170163_en.pdf"
+    }
+  ]
+}

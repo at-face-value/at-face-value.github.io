@@ -1,0 +1,20 @@
+{
+  "title": "The modeled cost per tonne of avoided gas emissions in Essonne",
+  "work": "Eryzhenskiy and Giraudet, Local Money for Global Climate? Impact of a local energy efficiency subsidy program on energy use and job creation, Energy Evaluation Europe conference paper, §3.2.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The paper reports €44 per tonne of carbon dioxide equivalent avoided from the long-run gas savings associated with Essonne retrofit grants.",
+  "reported_result": "The stated inputs include €16.24 million in subsidies, 471,218 residents, 3.673 discounted MWh in lifetime gas savings per resident and 0.239 tonnes per MWh.",
+  "reconstruction": "Using those inputs yields €39.26 per tonne. Applying the same emissions factor to the short-run gas figures reproduces the reported result of about €220 per tonne.",
+  "scope": "Local grant expenditure relative to avoided emissions from natural gas only. The short-run difference-in-differences compares treated communes with nearby communes where national incentives remained available.",
+  "implications": "The stated-input estimate remains below the paper's €250 reference value. The difference does not establish a reversal of the policy's economic merits.",
+  "limitations": "A different emissions or spending convention could explain the lifetime figure. The calculation projects gas savings to 2038 and counts local grant outlays. It excludes the higher electricity use estimated for treated communes in 2021 and other incremental resources.",
+  "id": "AFV-2026-446",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Conference evaluation, §3.2",
+      "url": "https://energy-evaluation.org/wp-content/uploads/2025/09/eee2025-paper-eryzhenskiy-giraudet.pdf"
+    }
+  ]
+}

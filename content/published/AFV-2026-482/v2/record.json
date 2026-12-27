@@ -1,0 +1,20 @@
+{
+  "title": "Operating cost and payback figures in the industrial effluent treatment study",
+  "work": "Montero-Guadarrama et al., Reverse Osmosis Coupled with Ozonation for Clean Water Recovery from an Industrial Effluent: Technical and Economic Analyses, Membranes 15(1), 33, Section 3.4, Table 7 and equation 8.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes single reverse osmosis as the lowest-operating-cost configuration before adding waste handling costs.",
+  "reported_result": "Table 7 gives about US$174.62 million in annual operating costs for single reverse osmosis, versus about US$129,132 and US$128,484 for the two processes combining ozonation and reverse osmosis.",
+  "reconstruction": "The displayed single-stage operating cost is the highest. Its lowest listed capital cost of US$492,581 divided by its stated annual positive cash flow of US$252,500 gives 1.95 years under the study's simple payback formula, versus more than 3.4 years in the results.",
+  "scope": "The specified modeled commercial scale and the displayed operating, capital and cash-flow quantities. The waste cost is listed separately.",
+  "implications": "The displayed inputs do not support the stated ranking and payback together. A different operating cost basis or disposal scope would require matching expense and revenue components.",
+  "limitations": "The configurations were not audited as actual industrial installations. The published inputs do not identify revised vendor costs or a commercial decision.",
+  "id": "AFV-2026-482",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Publisher version, Section 3.4 and Table 7",
+      "url": "https://doi.org/10.3390/membranes15010033"
+    }
+  ]
+}

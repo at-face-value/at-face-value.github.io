@@ -1,0 +1,4 @@
+Panel A, implied EUR per event: 5398.02
+Panel A, gross EUR per euro: 2.06; net EUR per enrollee: 248.49
+Panel B, implied EUR per event: 5741.04
+Panel B, gross EUR per euro: 2.19; net EUR per enrollee: 279.20

@@ -1,0 +1,20 @@
+{
+  "title": "The distribution of reported spending shares in FEMA flood buyouts",
+  "work": "Curran-Groome et al., Climatic Change 168:3 (2021), section 2.3 and Figure 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The article summarises ratios of summed property-level payment proxies to recorded project costs for 1,037 FEMA flood buyout projects.",
+  "reported_result": "It gives a mean of 332%, standard deviation of 450 percentage points and 101 projects above 100%.",
+  "reconstruction": "If 936 of 1,037 ratios are at or below 100% and the unweighted mean is 332%, the standard deviation must be at least 706 percentage points.",
+  "scope": "The compatibility of the displayed project count, mean and standard deviation for the described data extract.",
+  "implications": "The three statistics require different scopes, weighting or a corrected summary. The displayed information does not identify a unique corrected value.",
+  "limitations": "The project-level joined data and any alternate weighting for the published summary are unavailable. Administrative amounts paid can include spending beyond acquisitions. The extract also omits other government and household costs, so the ratios do not measure the share of recorded project cost spent acquiring properties.",
+  "id": "AFV-2026-511",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, section 2.3 and Figure 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8439368/"
+    }
+  ]
+}

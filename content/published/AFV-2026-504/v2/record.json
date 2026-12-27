@@ -1,0 +1,24 @@
+{
+  "title": "Pack and bag prices in Zambia’s 2022–23 fertilizer subsidy analysis",
+  "work": "Sustain Africa, Causes and consequences of the fertilizer price spike in Sub-Saharan Africa, September 2024, pp. 179–180, Table Z.4.",
+  "outcome": "source_discrepancy",
+  "claim": "The report values the subsidised farmer contribution per fertilizer bag and uses the distributed quantity to estimate the programme’s financial return.",
+  "reported_result": "For 2022–23 Table Z.4 labels ZMW400 and US$5.65 as prices per 50 kg, and reports 307,330 tonnes distributed and a financial benefit-cost ratio of 0.51.",
+  "reconstruction": "The ministerial statement sets ZMW400 for six 50 kg fertilizer bags plus seeds. Allocating the whole payment equally across the bags gives an average maximum of ZMW66.67 or US$3.75 per 50 kg. The 1,024,434-pack target implies 307,330.2 tonnes.",
+  "scope": "The planned 2022–23 direct input package, and the financially modeled quantity and farmer cost in Table Z.4. The contribution sensitivity holds public costs and the maize value modeled versus no subsidy fixed. The model allows for diversion and displacement, and target-equivalent tonnes do not establish delivery.",
+  "implications": "The official pack contribution and target quantity explain the unit and scale needed to interpret the published comparison. The disclosed values do not establish the unit price or delivered tonnage paid and received in practice.",
+  "limitations": "The actual quantities redeemed and how the model converts contributions for fertilizer and other package items are unavailable.",
+  "id": "AFV-2026-504",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original report, Table Z.4",
+      "url": "https://sustainafrica-initiative.org/wp-content/uploads/2024/09/Causes-and-consequences-of-the-fertilizer-price-spike-in-SSA.pdf"
+    },
+    {
+      "label": "Ministerial statement, 29 September 2022",
+      "url": "https://www.parliament.gov.zm/sites/default/files/images/publication_docs/29.09.2022%20MINISTERIAL%20STATEMENT%20ON%20FISP%20STATUS%20OF%20THE%202022-2023%20FARMING%20SEASON.pdf"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The combined budget in Zanzibar’s school eye-care study",
+  "work": "BMJ Open, 15(9), e107348, Table 3.",
+  "outcome": "source_discrepancy",
+  "claim": "Table 3 gives a combined programme budget. The article separately compares pupil access costs with a low-cost screening benchmark.",
+  "reported_result": "The combined school-and-community broadcast column reports US$18,593 for development, preparation and delivery.",
+  "reconstruction": "Those three combined-strategy components add to US$18,393, a difference of US$200. Participant access costs and programme delivery costs yield different per-visit amounts.",
+  "scope": "Table 3 delivery costs and observed access among referred children. Group 1 received school broadcasts first and both groups later received community radio. The per-visit result measures spending per attendee. The comparison does not estimate cost per additional visit caused by the messages.",
+  "implications": "The displayed components do not explain US$200 of the combined amount. This does not establish the total budget or a comparable threshold result.",
+  "limitations": "The source does not identify an additional budget line or a common set of recipients and cost items for the benchmark comparison.",
+  "id": "AFV-2026-499",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458887/"
+    }
+  ]
+}

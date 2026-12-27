@@ -1,0 +1,9 @@
+1.10 one-factor MXN 121,375,800.06; squared MXN 111,893,051.63
+1.20 one-factor MXN 112,755,119.67; squared MXN 92,065,486.73
+1.30 one-factor MXN 104,134,439.28; squared MXN 70,513,785.75
+1.40 one-factor MXN 95,513,758.89; squared MXN 47,237,948.70
+0.90 one-factor MXN 138,617,160.84; squared MXN 146,375,773.19
+0.80 one-factor MXN 147,237,841.23; squared MXN 161,030,929.86
+0.70 one-factor MXN 155,858,521.62; squared MXN 173,961,950.44
+0.60 one-factor MXN 164,479,202.01; squared MXN 185,168,834.95
+Break-even investment increase: one factor 150.80%, squared 58.37%

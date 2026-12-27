@@ -1,0 +1,2 @@
+Displayed coefficients imply 33,671.74 hours and 78,231.24 tonnes
+Coefficients implied by the reported peak: 4.9625285, 0.000046349

@@ -1,0 +1,3 @@
+Mandatory: Int$ millions combined 1700, payer 1300, informal 400, payer difference vs voluntary 700
+Labels plus voluntary: Int$ millions combined 1200, payer 880, informal 280, payer difference vs voluntary 280
+Potassium salt plus voluntary: Int$ millions combined 2200, payer 1700, informal 550, payer difference vs voluntary 1100

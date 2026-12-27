@@ -1,0 +1,20 @@
+{
+  "title": "Raw and adjusted societal comparisons in the InDePendent dementia trial",
+  "work": "Efficacy and cost-effectiveness of extended nursing roles in dementia care: Results of the cluster-randomized trial InDePendent, Alzheimer's & Dementia, 2025, Table 4 and Figure 2.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes the extended nursing intervention as dominant under its societal cost-effectiveness comparison.",
+  "reported_result": "The caregiver-subsample raw figures show both lower societal cost and slightly higher quality-adjusted life years for the intervention. The corresponding adjusted arm means show lower cost and slightly lower quality-adjusted life years.",
+  "reconstruction": "The displayed adjusted amounts give EUR5,545 lower cost and 0.002 fewer quality-adjusted life years. At the paper's illustrative EUR160,000 per quality-adjusted life year, these point figures imply incremental net monetary benefit of EUR5,225.",
+  "scope": "The randomized offer of extended nursing roles versus a six-month wait with usual care. The societal figures cover the caregiver subsample and include valued unpaid support.",
+  "implications": "Raw point dominance and a favorable adjusted cost-effectiveness probability can coexist with a lower adjusted point effect. The study's interval also allows changes in either direction.",
+  "limitations": "The precise adjusted patient-caregiver utility aggregation and unrounded outputs are unavailable. The cost estimates do not establish a realized change in public spending.",
+  "id": "AFV-2026-486",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published version, Table 4 and Figure 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12556587/"
+    }
+  ]
+}

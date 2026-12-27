@@ -1,0 +1,20 @@
+{
+  "title": "Dizziness outcome probabilities in the MobilE-PHY2 economic evaluation",
+  "work": "Health economic evaluation of an interdisciplinary care pathway for older patients with vertigo, dizziness and balance disorders in primary care (MobilE-PHY2), Health Economics Review, 2026, Table 4 and Figure 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The Results give chances of cost-effectiveness of 72% and 74% for the Dizziness Handicap Inventory outcome under the stated threshold.",
+  "reported_result": "The corresponding intention-to-treat table entries at the illustrative EUR50,000 threshold are 68.56% with informal care and 69.43% without it. The figure curves are close to those table values.",
+  "reconstruction": "The prose exceeds the two table entries by 3.44 and 4.57 percentage points. The separate 71% refers to simulations that are both more costly and more effective, rather than net monetary benefit at the stated threshold.",
+  "scope": "DHI outcome probabilities at the same illustrative threshold, with and without informal care, for the trial comparing an offer of interdisciplinary care with optimized routine primary care.",
+  "implications": "Both reported presentations put the chance above one-half. The display inconsistency does not establish different bootstrap probabilities or a change to the decision.",
+  "limitations": "The DHI endpoint measures people attaining the stated clinically relevant improvement. It has no established local willingness-to-pay threshold in this analysis and is distinct from a QALY.",
+  "id": "AFV-2026-489",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, Table 4 and Figure 3",
+      "url": "https://doi.org/10.1186/s12962-026-00779-0"
+    }
+  ]
+}

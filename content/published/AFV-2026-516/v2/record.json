@@ -1,0 +1,20 @@
+{
+  "title": "The denominators in two jointly negotiated SICA medicine price reductions",
+  "work": "Fondo España–SICA 2010–2013, p. 58, joint procurement examples.",
+  "outcome": "source_discrepancy",
+  "claim": "The report presents two changes from earlier reported selling prices to jointly negotiated quotes as percentage reductions.",
+  "reported_result": "The examples compare US$342 with US$43 and US$65 with US$6.30, describing declines on the order of 796% and 1,000%.",
+  "reconstruction": "The declines are 87.43% and 90.31% of the original prices. Dividing original prices by negotiated prices gives 795.35% and 1,031.75%.",
+  "scope": "Two illustrative unit price comparisons in the issuer report.",
+  "implications": "The published percentage magnitudes are consistent with original-to-new price ratios. They overstate reductions when read as the share of the original price removed.",
+  "limitations": "The available comparisons do not match actual paid prices, procurement dates, doses or volumes across purchases.",
+  "id": "AFV-2026-516",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer report, procurement examples",
+      "url": "https://intercoonecta.aecid.es/Documentos%20de%20la%20comunidad/Fondo%20Espa%C3%B1a-SICA_%202010-2013.pdf#page=58"
+    }
+  ]
+}

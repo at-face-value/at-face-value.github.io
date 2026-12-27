@@ -1,0 +1,28 @@
+{
+  "title": "The cost-effectiveness benchmark for family therapy in Singapore probation",
+  "work": "Fang et al., Cost-Effectiveness of Functional Family Therapy for Youth Probationers in Singapore: Findings From a Randomized Controlled Trial, Journal of Marital and Family Therapy 51 (2025), e70017, Methods and Tables 2–3.",
+  "outcome": "method_discrepancy",
+  "claim": "The evaluation uses US willingness-to-pay estimates for preventing specific crimes to judge the cost-effectiveness of Functional Family Therapy in Singapore.",
+  "reported_result": "The evaluation estimates S$807 per additional youth with no recorded reoffence and compares it with values for preventing burglary, serious assault or armed robbery.",
+  "reconstruction": "S$1,183 versus S$1,070 and 79% versus 65% reproduce S$807.14 per additional youth with no recorded reoffence. The US comparisons value preventing individual offences.",
+  "scope": "Programme and training costs and recorded reoffending in the randomized comparison of Functional Family Therapy with supplementary needs-based programming. Both groups were under mandatory probation.",
+  "implications": "The ratio reproduces for the binary outcome, which does not identify the number or mix of offences prevented. The US benchmarks do not establish the decision. Using this comparison to judge cost-effectiveness in Singapore would require a local valuation for the binary outcome or local values matched to incremental counts by offence.",
+  "limitations": "The analysis does not identify Singapore willingness to pay for the trial endpoint or incremental offence counts and costs.",
+  "id": "AFV-2026-435",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Economic evaluation, Methods and Tables 2–3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11962172/"
+    },
+    {
+      "label": "Original randomized trial",
+      "url": "https://doi.org/10.1111/famp.12630"
+    },
+    {
+      "label": "Published US valuation study",
+      "url": "https://www.ojp.gov/library/publications/willingness-pay-crime-control-programs"
+    }
+  ]
+}

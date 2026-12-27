@@ -1,0 +1,20 @@
+{
+  "title": "Cost per reported abuse-related outcome in the Sinovuyo Teen trial",
+  "work": "Redfern et al., BMJ Global Health 4:e001147, Tables 2–4 and pp. 6–7.",
+  "outcome": "source_discrepancy",
+  "claim": "The trial-based evaluation reports costs for reducing abuse-related outcomes and values selected social benefits.",
+  "reported_result": "Table 3 and the abstract give US$1,837 per abuse-related outcome averted. The prose gives about US$1,862 and also differs from Table 4 on two benefit amounts.",
+  "reconstruction": "US$135,954 divided by 74 predicted threshold outcomes gives US$1,837. Using 73 gives US$1,862. The per-case emotional-abuse values sum to US$2,804 in Table 4 and US$2,834 in the prose.",
+  "scope": "Published threshold counts and selected monetary amounts for a cluster-randomized comparison of parenting support with an active handwashing programme and a separate alternative delivery scenario.",
+  "implications": "The group counts can explain the scale of the reported unit-cost difference, potentially through rounding. The benefit components still differ between the table and prose.",
+  "limitations": "Unrounded predictions and the valuation workbook are unavailable. Summing outcomes does not identify the number of unique children or abuse incidents.",
+  "id": "AFV-2026-518",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Tables 2 to 4",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6528756.1/PMC6528756.1.pdf"
+    }
+  ]
+}

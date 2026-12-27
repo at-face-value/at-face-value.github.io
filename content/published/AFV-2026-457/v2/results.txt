@@ -1,0 +1,2 @@
+Cost divided by stated comparison volume GBP 3,767.37/MWh
+Volume implied by published rate 1,350.707 MWh

@@ -1,0 +1,28 @@
+{
+  "title": "The monetary benchmark for avoided school absence in an Italian air-filtration trial",
+  "work": "Resources for the Future Working Paper 25-17, §5.1 and footnote 18. Federici et al., PLOS ONE 2018, DOI 10.1371/journal.pone.0202787.",
+  "outcome": "source_discrepancy",
+  "claim": "The economic calculation compares the cost per avoided school absence day with a monetary value of €102 per day attributed to influenza sources.",
+  "reported_result": "Based on ten years of costs and the attendance effect, the working paper reports approximately €10.61 per avoided day and a favorable benefit-cost ratio.",
+  "reconstruction": "The displayed costs and attendance assumption reproduce €10.61 per avoided day. The cited influenza cost studies estimate healthcare costs per episode, rather than the broad value of one avoided school day from any cause.",
+  "scope": "The value applied to attendance in a randomized classroom comparison of portable air filtration with prevailing practice. The trial counts absences from any cause.",
+  "implications": "Dividing €102 by €10.61 gives about 9.62. The citations do not supply the per-day valuation needed for that comparison. A day would have to be worth around €10.61 to break even under the cost model's assumptions.",
+  "limitations": "The ten-year cost per day assumes the attendance gains persist under the stated equipment and operating costs. The value of avoiding one school day of absence remains unestablished.",
+  "id": "AFV-2026-445",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Air filtration study, §5.1 and footnote 18",
+      "url": "https://media.rff.org/documents/WP_25-17.pdf"
+    },
+    {
+      "label": "Cited direct healthcare cost study",
+      "url": "https://doi.org/10.1371/journal.pone.0202787"
+    },
+    {
+      "label": "Cited Italian influenza study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21414357/"
+    }
+  ]
+}

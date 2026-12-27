@@ -1,0 +1,20 @@
+{
+  "title": "Investment sensitivity in León's phase-two LED lighting appraisal",
+  "work": "Municipality of León, Guanajuato, 2023 simplified cost-benefit analysis of phase two of the LED public lighting expansion, Tables 48–52, especially Table 51, pp. 120–122.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The appraisal shows how its modeled net present value changes when the initial investment rises and the other assumptions are held fixed.",
+  "reported_result": "At a 40% increase in initial investment, Table 51 gives net present value of MXN47.24 million.",
+  "reconstruction": "Changing only the stated initial investment by 40% gives MXN95.51 million on the reported base flows. The published value reproduces when the 1.40 multiplier is squared.",
+  "scope": "The sensitivity rows for the stated first outlay and the unchanged base-case modeled net present value.",
+  "implications": "On the reported base flows, the implied break-even investment increase is 150.8% when varying initial investment once and 58.4% under the published squared response. The base-case MXN130.00 million remains consistent with the underlying zone totals.",
+  "limitations": "The original worksheet is unavailable. A joint change in prices and quantities can also square the factor, but the report describes varying investment with other assumptions fixed.",
+  "id": "AFV-2026-440",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Municipal appraisal, Tables 48–52",
+      "url": "https://leon.gob.mx/modulos/img/documentos/obrapublica/estudios%20costo%20beneficio/Proyectos/Ampliacio%CC%81n%20del%20sistema%20de%20alumbrado%20pu%CC%81blico%202da%20etapa.pdf"
+    }
+  ]
+}

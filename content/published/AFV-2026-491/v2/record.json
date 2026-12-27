@@ -1,0 +1,20 @@
+{
+  "title": "The sales baseline in Poland's sweetened drinks levy audit",
+  "work": "Najwyższa Izba Kontroli, Realizacja zadań związanych z poborem i wydatkowaniem opłat od środków spożywczych oraz od napojów alkoholowych, February 2025, pp. 5, 9 and 14–15.",
+  "outcome": "method_discrepancy",
+  "claim": "The audit describes sweetened drinks sales as having returned to their pre-levy level.",
+  "reported_result": "The later comparisons for five firms use 2021 as the reference. The levy had already begun at the start of 2021.",
+  "reconstruction": "All five firms report higher sales in 2022 than in 2021. In 2023 three are above 2021 and two below it. Those figures do not show their sales before the levy took effect.",
+  "scope": "The five-firm 2021 baseline, the later sales comparison and separate reported levy receipts.",
+  "implications": "The documented comparison cannot determine whether sales returned to pre-levy levels. The total levy receipts of about PLN4.634 billion remain reproducible.",
+  "limitations": "The earlier firms, products and periods and the later sample covering 79% of levy receipts do not supply matched national pre-levy volumes. Levy receipts are distinct from product volume and compliance resources.",
+  "id": "AFV-2026-491",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final government audit, pp. 5, 9, 14–15",
+      "url": "https://www.nik.gov.pl/plik/id,30513,vp,33567.pdf"
+    }
+  ]
+}

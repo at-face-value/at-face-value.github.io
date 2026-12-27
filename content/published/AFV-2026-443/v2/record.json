@@ -1,0 +1,32 @@
+{
+  "title": "Two reporting checks in the Kenya cash-plus scale-up model",
+  "work": "PLOS Global Public Health, DOI 10.1371/journal.pgph.0006822, Tables 4–6, probabilistic-analysis results and deposited workbooks and script.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation reports projected sexual-violence experiences averted and the probability that projected earnings gains exceed the programme cost.",
+  "reported_result": "Table 5 shows 3,910 experiences averted for girls and 2,970 overall. The deterministic budget table and the probabilistic analysis use slightly different cost benchmarks.",
+  "reconstruction": "The deposited health workbook gives 2,969.38 experiences for girls and overall. The deterministic cost workbook gives US$46.121 million. The sensitivity script uses US$46.2 million, as its accompanying Results paragraph reports.",
+  "scope": "The exact deposited workbook row and the scope of the probabilistic earnings comparison in the published version.",
+  "implications": "The girls' row differs materially from the deposited workbook. The reported probabilities use the higher script cutoff. On the same draws a lower cutoff cannot lower exceedance. The probability at the deterministic cost depends on how many draws fall between the cutoffs and remains unverified.",
+  "limitations": "The national health result projects effects using transferred observational estimates and can include repeated victimization. These are modeled experiences for a national scale-up.",
+  "id": "AFV-2026-443",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation",
+      "url": "https://doi.org/10.1371/journal.pgph.0006822"
+    },
+    {
+      "label": "Health workbook",
+      "url": "https://osf.io/download/r9e53/"
+    },
+    {
+      "label": "Cost workbook",
+      "url": "https://osf.io/download/av2gw/"
+    },
+    {
+      "label": "Sensitivity script",
+      "url": "https://osf.io/download/a5q7n/"
+    }
+  ]
+}

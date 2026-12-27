@@ -1,0 +1,20 @@
+{
+  "title": "Standardizing inclusive costs in the STRIPES2 education trial",
+  "work": "Support To Rural India's Public Education System (STRIPES2) and impact on numeracy and literacy scores, PLOS One, DOI 10.1371/journal.pone.0330203, Cost effectiveness and Table 16.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation gives active-period and inclusive costs per 0.1 standard deviation of learning under an alternative standardization.",
+  "reported_result": "The effect is standardized using 14.17 points and a descriptive control-group standard deviation of 25.74. The active cost is INR13,631 and the inclusive cost is INR20,213 per test taker.",
+  "reconstruction": "The active-period calculation gives INR2,476 per 0.1 standard deviation, as reported. Applying the same standardization to the displayed inclusive rupee cost gives INR3,672, compared with INR3,744 reported.",
+  "scope": "Both costing windows use the same 14.17-point endline result from the cluster comparison with the maternal and newborn health programme. The inclusive window adds paid programme resources during interruption. The study's 0.580-standard-deviation primary result uses separate standardization.",
+  "implications": "An unrounded inclusive cost or a dated price and conversion adjustment could reconcile the difference. The available report does not establish a revised program cost or ranking.",
+  "limitations": "The detailed annual cost schedule, paid-cost denominator and full exchange-rate weights are unavailable.",
+  "id": "AFV-2026-492",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, Cost effectiveness and Table 16",
+      "url": "https://doi.org/10.1371/journal.pone.0330203"
+    }
+  ]
+}

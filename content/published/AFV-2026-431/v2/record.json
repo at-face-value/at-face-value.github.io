@@ -1,0 +1,24 @@
+{
+  "id": "AFV-2026-431",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "title": "Net benefits in Chile's fine-particle air standard appraisal",
+  "work": "Ministerio del Medio Ambiente, Chile. Final proposal analysis for revision of the national PM2.5 air quality standard, August 2025. Summary pp. 1–2, Table 2 and accompanying results pp. 7–8, §4 p. 13.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The August 2025 final proposal summary reports net benefits of US$7,639 million for the revised national fine-particle air standard.",
+  "reported_result": "The summary gives US$8,873 million in present-value benefits and US$1,639 million in costs over ten years.",
+  "reconstruction": "Subtracting costs from benefits gives US$7,234 million, which the detailed results also report. Converting the summary sheet's figures from Chile's indexed unit of account gives US$7,233.98 million.",
+  "scope": "The summary and detailed net present benefits of the August 2025 final proposal analysis.",
+  "implications": "The summary is US$405 million higher than the detailed net. Modeled net benefits remain positive and the benefit–cost ratio still rounds to 5.4.",
+  "limitations": "The summary does not identify a separate cost or benefit scope supporting its net value. The appraisal estimates compliance effects before implementation.",
+  "sources": [
+    {
+      "label": "Final Ministry of Environment appraisal, August 2025",
+      "url": "https://planesynormas.mma.gob.cl/archivos/2025/proyectos/_116__AGIES_PD_MP25.pdf"
+    },
+    {
+      "label": "Earlier Ministry of Environment draft appraisal",
+      "url": "https://planesynormas.mma.gob.cl/archivos/2024/proyectos/_90__AGIES_MP_25.pdf"
+    }
+  ]
+}

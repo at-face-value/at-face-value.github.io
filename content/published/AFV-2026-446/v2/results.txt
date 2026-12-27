@@ -1,0 +1,3 @@
+short run: EUR 52.6971/MWh, EUR 220.4898/t
+lifetime: EUR 9.3830/MWh, EUR 39.2596/t
+Emissions factor implied by EUR 44/t: 0.21325 t/MWh

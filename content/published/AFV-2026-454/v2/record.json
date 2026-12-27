@@ -1,0 +1,24 @@
+{
+  "title": "Currency and expenditure figures in Thailand's dialysis budget comparison",
+  "work": "Thailand Universal Coverage Scheme dialysis choice analysis, published article PMC13087778, Methods, Figure 2 and supplementary Table S4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports 2024 kidney replacement therapy spending of about THB15.0 billion and US$452 million.",
+  "reported_result": "The Methods give 0.2945 US dollars per baht. Figure 2 and supplementary Table S4 use 0.02945.",
+  "reconstruction": "The lower rate is consistent with US$452.1 million and THB15.4 billion in Table S4. THB15.0 billion at the figure's rate gives US$441.75 million. The Methods rate is tenfold the rate shown in the figure.",
+  "scope": "2024 Universal Coverage Scheme kidney replacement expenditure and the stated currency conversion.",
+  "implications": "The table's 9.27% share of the relevant scheme budget and the approximate dollar increase since 2018 still reproduce. The spending comparison is not for all Thai healthcare spending.",
+  "limitations": "The local currency and rate figures reflect an accounting conversion of annual data. Annual observations do not isolate the reform's effect on spending.",
+  "id": "AFV-2026-454",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Figure 2 and Methods",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13087778/"
+    },
+    {
+      "label": "Publisher supplement, Table S4",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2468024926026082-mmc1.pdf"
+    }
+  ]
+}

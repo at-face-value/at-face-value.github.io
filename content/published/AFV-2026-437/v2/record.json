@@ -1,0 +1,24 @@
+{
+  "title": "Incremental legal-aid costs in Chile's Mi Abogado evaluation",
+  "work": "Cooper, Doyle and Hojman, Effects of Enhanced Legal Aid in Child Welfare: Evidence from a Randomized Trial of Mi Abogado, American Economic Review 115 (2025), 2306–2342, Table 8 and footnote 37.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The text reports that assignment to the Mi Abogado programme adds about US$199 in legal-aid costs.",
+  "reported_result": "Table 8 gives US$451.87 more spending within Mi Abogado and US$270.09 less on other legal aid.",
+  "reconstruction": "The two components give US$181.78 in additional legal-aid costs. Modeled net savings of US$817.58 yield US$4.50 per additional legal-aid dollar, consistent with the paper.",
+  "scope": "The legal-aid cost line and modeled agency costs over 641 days for assignment to earlier enhanced aid versus ordinary counsel with later rollout access. Both groups received some enhanced aid.",
+  "implications": "The footnote and reported ratio reconcile with the table. The US$199 prose amount does not.",
+  "limitations": "Average placement prices and subsidies do not identify marginal cash savings from the change in placement days.",
+  "id": "AFV-2026-437",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation, Table 8 and footnote 37",
+      "url": "https://doi.org/10.1257/aer.20230947"
+    },
+    {
+      "label": "Journal-version PDF",
+      "url": "https://dspace.mit.edu/server/api/core/bitstreams/c012ac75-1a5b-47ab-8ea6-118564bde179/content"
+    }
+  ]
+}

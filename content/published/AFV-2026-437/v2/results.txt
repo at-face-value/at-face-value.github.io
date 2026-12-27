@@ -1,0 +1,5 @@
+Incremental legal cost USD 181.78
+Placement cost change USD -999.36
+Modeled net saving USD 817.58
+Net saving per incremental legal-aid dollar 4.50
+With prose denominator 4.11

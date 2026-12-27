@@ -1,0 +1,28 @@
+{
+  "title": "Benefit units in the Paris heat warning appraisal",
+  "work": "World Bank and European Commission, Investment in Disaster Risk Management in Europe Makes Economic Sense, 2021 summary Table 9 and Box 17 and detailed report Tables 53–54.",
+  "outcome": "source_discrepancy",
+  "claim": "The summary table gives EUR1.9 million as its subtotal for avoided mortality, hospitalizations and time costs.",
+  "reported_result": "The first-dividend subtotal is stated in millions while the overall total, adjacent case explanation and detailed report give approximately EUR1.9 billion.",
+  "reconstruction": "The three displayed components add to approximately EUR1,889.5 million. At the detailed EUR14.45 million cost, their rounded sum gives a ratio near 131, consistent with the reported detailed base ratio of 130.67.",
+  "scope": "The summary display unit and detailed modeled benefits and costs for heat warnings in France, using Paris mortality evidence.",
+  "implications": "The detailed numbers and the reported ratio support the billion-scale subtotal. The inconsistency does not change the published modeled comparison.",
+  "limitations": "The model compares warnings with similar heat exposure without warnings and assigns 38% of the modeled mortality change to them. The underlying Paris comparison covers temperature-related mortality across two six-summer periods and does not isolate the effect of warnings.",
+  "id": "AFV-2026-464",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer summary, Table 9 and Box 17",
+      "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/952b69ee-57f9-50a5-b6c9-9e0c71fad8ec/content"
+    },
+    {
+      "label": "Detailed appraisal, Tables 53–54",
+      "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/90f2e140-47d4-5b9c-b085-ed510ade12fa/content"
+    },
+    {
+      "label": "Original Paris comparison, Tables 2–3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4690942/"
+    }
+  ]
+}

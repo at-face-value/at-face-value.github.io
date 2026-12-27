@@ -1,0 +1,24 @@
+{
+  "title": "Ingredient cost per quality point in the Brazilian school menu comparison",
+  "work": "Costa et al., Cost-effectiveness of school snacks and meals in a municipality in southern Brazil, DOI 10.1590/0102-311XPT199024, published abstract, Methods, Results and Table 1.",
+  "outcome": "source_discrepancy",
+  "claim": "The abstracts describe snacks as more cost-effective on the study's ingredient-cost-per-quality-point measure.",
+  "reported_result": "The abstracts give R$0.11 per menu-quality point for snacks and R$0.08 for meals. The study defines a lower cost per point as preferred.",
+  "reconstruction": "At the stated values, the prepared meals cost R$0.03 less per calculated point. The abstract wording reverses the order shown by the printed values and the Results.",
+  "scope": "Direct ingredient costs and the study's calculated menu-quality score among scheduled menus in the evaluated municipality.",
+  "implications": "The prepared meals had the lower reported ingredient cost per point. The results do not establish which menu would cost less after including preparation resources or yield better health outcomes.",
+  "limitations": "Labor, energy, gas and water are excluded, as the authors acknowledge. The score measures offered menus.",
+  "id": "AFV-2026-466",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Methods, Results and Table 1",
+      "url": "https://doi.org/10.1590/0102-311XPT199024"
+    },
+    {
+      "label": "SciELO published PDF, abstracts pp. 1 and 20",
+      "url": "https://www.scielo.br/j/csp/a/kghH4YYSGnRtVHJpQZYWpSn/?format=pdf&lang=pt"
+    }
+  ]
+}

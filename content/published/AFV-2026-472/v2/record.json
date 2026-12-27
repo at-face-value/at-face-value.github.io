@@ -1,0 +1,24 @@
+{
+  "title": "Reference costs in the VigilanS economic evaluation",
+  "work": "Gallien et al., Outcomes and Cost-Benefit of a National Suicide Reattempt Prevention Program, JAMA Network Open 8(8), e2525671, published Results and Supplement 1 eTable 1.",
+  "outcome": "source_discrepancy",
+  "claim": "The main Results present avoided healthcare spending and net savings per enrollee for the VigilanS postdischarge programme.",
+  "reported_result": "The main Results give gross avoided costs of EUR5.947 million, a EUR5,398 reference cost per event, EUR2.06 per euro spent and EUR248 net per enrollee.",
+  "reconstruction": "The supplement gives EUR5.592 million gross, 2.06 per euro and EUR248.52 net per enrollee under one price reference. The separately inflation-adjusted panel gives EUR5.947 million gross, 2.19 per euro and EUR279.22 net per enrollee.",
+  "scope": "The two price references for the same 1,035.96 estimated avoided events and EUR2.716 million programme cost. The event estimate comes from a 12-month comparison of follow-up recipients and matched patients under usual pathways.",
+  "implications": "The main Results combine values from the two supplement panels. Both show positive modeled net values. The mismatch does not change their direction.",
+  "limitations": "The exact price-year bridge is unresolved. The modeled avoided events and associated costs do not measure net cash expenditure released.",
+  "id": "AFV-2026-472",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article and Supplement 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12329604/"
+    },
+    {
+      "label": "Santé publique France earlier evaluation, pp. 5–6",
+      "url": "https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00004722.pdf"
+    }
+  ]
+}

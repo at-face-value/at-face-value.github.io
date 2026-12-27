@@ -1,0 +1,20 @@
+{
+  "title": "Annual and cumulative emissions in the Ugljevik desulfurization evaluation",
+  "work": "JICA ex-post evaluation of Bosnia and Herzegovina Ugljevik Thermal Power Plant Flue Gas Desulphurization, BH-P2, Table 4 and accompanying text.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation reports cumulative released and avoided sulfur dioxide emissions for operation of the Ugljevik generating unit and its treatment equipment.",
+  "reported_result": "Table 4 prints cumulative released emissions of 333,413 tonnes, and reports 27,420 tonnes removed across the displayed annual rows.",
+  "reconstruction": "The four released-emissions entries sum to 344,046 tonnes. With 27,420 tonnes removed, the combined share removed is 7.38% using the annual sum or 7.60% using the printed cumulative total.",
+  "scope": "The reported four time-period rows, total and operating-hours scope in Table 4.",
+  "implications": "The two cumulative bases give different shares. Neither establishes a revised cumulative total until the period and adjustment rules are matched.",
+  "limitations": "The device operated during 2,099 of 25,471 generating-unit hours (8.24%) and removed around 99% of sulfur dioxide during operation. Population exposure and health effects are outside this check.",
+  "id": "AFV-2026-455",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Official JICA evaluation, Table 4",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2024_BH-P2_4_f.pdf"
+    }
+  ]
+}
