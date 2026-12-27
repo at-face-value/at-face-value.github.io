@@ -199,6 +199,10 @@ def reader_artifacts(r):
     )
 
 
+def has_attribution(r):
+    return "causal_attribution" in r
+
+
 def outcome_label(r):
     return f'<p class="outcome" data-kind="{esc(r["outcome"])}"><span class="outcome-mark" aria-hidden="true"></span>{esc(OUTCOMES[r["outcome"]])}</p>'
 
@@ -273,7 +277,7 @@ def record_body(r,versions,*,version_page=False,report=None,related=(),classific
         parts.append(f'<p class="small"><a href="v{report["case_version"]}/index.html">Scholarly report, abstract and suggested citation</a></p>')
     parts.append('<div class="record-sections">')
     for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
-        if key=="limitations" and "causal_attribution" in r:
+        if key=="limitations" and has_attribution(r):
             parts.append(attribution_section(r["causal_attribution"]))
         if key in r:
             parts.extend([f'<section class="record-section"><h2 id="{key.replace("_","-")}">{label}</h2>',paragraph(r[key]),'</section>'])
@@ -316,6 +320,10 @@ def record_body(r,versions,*,version_page=False,report=None,related=(),classific
 def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
     cid=esc(r["id"])
     attrs=f' data-outcome="{esc(r["outcome"])}"'
+    badge=""
+    if has_attribution(r):
+        attrs+=' data-causal="1"'
+        badge=f'<a class="causal-badge" href="records/{cid}/index.html#causal-attribution">Causal attribution</a>'
     if search:
         attrs+=f' data-case-version="{esc(discovery.case_key(r))}"'
         fields=[str(r[k]) for k in sorted(REQUIRED) if k!="sources"]
@@ -323,7 +331,7 @@ def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
         fields.extend(source["label"] for source, _ in related)
         fields.extend(identifier["value"] for work in works for identifier in work["identifiers"])
         fields.extend([r.get("author_response",""),r.get("formal_check",""),OUTCOMES[r["outcome"]]])
-        if "causal_attribution" in r:
+        if has_attribution(r):
             attribution=r["causal_attribution"]
             fields.extend(["Causal attribution", *attribution["paragraphs"]])
             fields.extend(attribution.get("signposts",[]))
@@ -338,7 +346,7 @@ def record_summary(r,*,search=False,related=(),taxonomy=None,works=()):
     download=f'<a class="quiet-link" href="records/{cid}/v{r["version"]}/{esc(pdf.name)}">Technical note (PDF)</a>' if pdf else ""
     return (f'<article class="record"{attrs}><div class="eyebrow">{cid} · v{r["version"]} · <time datetime="{esc(r["release_date"])}">{esc(r["release_date"])}</time></div>'
             f'<h2><a href="records/{cid}/index.html">{esc(r["title"])}</a></h2><p class="work">{esc(r["work"])}</p>'
-            +outcome_label(r)+paragraph(r["scope"])+download+'</article>')
+            +'<div class="record-labels">'+outcome_label(r)+badge+'</div>'+paragraph(r["scope"])+download+'</article>')
 
 def report_body(report, family, current, config):
     """A single article landing page, not another scientific case record."""
@@ -422,9 +430,16 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
     notes=[r for r in latest if r["id"] in reports]
     tally="".join(f'<li><span>{esc(label)}</span><strong>{sum(r["outcome"]==key for r in latest)}</strong></li>'
                   for key,label in OUTCOMES.items() if any(r["outcome"]==key for r in latest))
+    causal_count=sum(map(has_attribution,latest))
+    causal_panel=('<section class="causal-panel"><h2>Causal attribution</h2>'
+                  '<p>Does the evidence support the costs and benefits attributed to the intervention? '
+                  'These records examine that question across the outcomes above.</p>'
+                  f'<a href="records.html?causal=1">Explore {causal_count} {"records" if causal_count!=1 else "record"} with causal attribution findings</a></section>') if causal_count else ""
+    causal_filter=(f'<label class="topic-mode causal-filter"><input type="checkbox" id="record-causal"> '
+                   f'With causal attribution ({causal_count})</label>') if causal_count else ""
     overview=(f'<aside class="hero-aside" aria-label="Published research"><p class="eyebrow">Published research</p>'
               f'<p class="tally-title"><strong>{count}</strong> verification {"records" if count!=1 else "record"}</p>'
-              f'<p class="muted">{len(notes)} with downloadable technical notes</p><ul class="tally">{tally}</ul>'
+              f'<p class="muted">{len(notes)} with downloadable technical notes</p><ul class="tally">{tally}</ul>{causal_panel}'
               '<p class="small muted">Evaluations are chosen deliberately. These are counts of public records, not estimates of error prevalence or counts of distinct papers.</p></aside>') if latest else ""
     home=('<section class="hero"><div class="hero-copy"><div class="eyebrow">Independent research initiative</div>'
           f'<h1>{esc(config["descriptor"])}</h1><p class="lead">{esc(config["tagline"])}</p>'
@@ -486,7 +501,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
               '<label class="search-label">Search records <input id="record-search" type="search" autocomplete="off" placeholder="Title, DOI, work or finding"></label>'
               '<label class="outcome-label">Outcome <select id="record-outcome"><option value="">All outcomes</option>'+
               ''.join(f'<option value="{esc(k)}">{esc(v)}</option>' for k,v in OUTCOMES.items() if any(r["outcome"]==k for r in latest))+
-              '</select></label><button id="clear-filters" type="button">Clear</button>'+browse.facet_controls(facets)+'</div>'
+              '</select></label><button id="clear-filters" type="button">Clear</button>'+causal_filter+browse.facet_controls(facets)+'</div>'
               f'<p id="filter-status" role="status" aria-live="polite">{count} of {count} records shown</p><p id="no-results" hidden>No records match the selected filters.</p>') if latest else ""
     discovery_links=[]
     if facets:

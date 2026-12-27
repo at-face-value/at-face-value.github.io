@@ -152,6 +152,23 @@ try {
   assert.deepEqual(await visibleIds(),["AFV-2026-138"]);
   await searchFor("RR1036");
   assert.deepEqual(await visibleIds(),["AFV-2026-121","AFV-2026-169"]);
+  await go(base);
+  const panel=await js("document.querySelector('.causal-panel a')?.textContent");
+  if(panel) {
+    const total=Number(panel.match(/[0-9]+/)[0]);
+    await go(await js("document.querySelector('.causal-panel a').href"));
+    assert(await js("document.querySelector('#record-causal').checked"));
+    assert.equal(await js("document.querySelectorAll('article.record:not([hidden])').length"),total);
+    assert.equal(await js("document.querySelectorAll('article.record:not([hidden]) .causal-badge').length"),total);
+    await js("document.querySelector('#clear-filters').click()");
+    assert.equal(await js("location.search"),"");
+    assert.equal(await js("document.querySelectorAll('article.record:not([hidden])').length"),searchTest.count);
+    await js("document.querySelector('#record-causal').click()");
+    assert.equal(await js("location.search"),"?causal=1");
+    await go(await js("document.querySelector('article.record:not([hidden]) .causal-badge').href"));
+    assert(await js("location.hash==='#causal-attribution' && !!document.getElementById('causal-attribution')"));
+    console.log("Causal attribution link, filter, reset and badge passed for "+total+" records");
+  }
   const bookmarked=base+"records.html?q=MATES&outcome=methodological_sensitivity#main";
   await go(bookmarked);
   assert.equal(await js("document.getElementById('record-search').value"),"MATES");

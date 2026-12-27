@@ -52,6 +52,17 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn('id="causal-attribution"',(family/"v1.html").read_text(encoding="utf-8"))
         self.assertIn('Causal attribution',(out/"records.html").read_text(encoding="utf-8"))
 
+        home=out/"index.html"
+        listing=out/"records.html"
+        self.assertIn('href="records.html?causal=1">Explore 1 record with',home.read_text(encoding="utf-8"))
+        self.assertIn('data-causal="1"',listing.read_text(encoding="utf-8"))
+        self.assertIn('index.html#causal-attribution',listing.read_text(encoding="utf-8"))
+        self.release(3)
+        build.build(out,self.config,build.read_releases(self.channel),self.css)
+        self.assertNotIn('records.html?causal=1',home.read_text(encoding="utf-8"))
+        self.assertNotIn('data-causal=',listing.read_text(encoding="utf-8"))
+        self.assertIn('id="causal-attribution"',(family/"v2.html").read_text(encoding="utf-8"))
+
     def test_signposted_finding_precedes_table_and_implication_follows(self):
         data=dict(signposts=["Claim","Causal problem","Finding","Implication"],
                   paragraphs=["One","Two","Three","Four"],comparison=[["A","1"]],caption="Cost & benefit")

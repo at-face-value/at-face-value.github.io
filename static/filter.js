@@ -1,5 +1,6 @@
 (() => {
   const search = document.getElementById("record-search");
+  const causal = document.getElementById("record-causal");
   const outcome = document.getElementById("record-outcome");
   const status = document.getElementById("filter-status");
   const clear = document.getElementById("clear-filters");
@@ -39,6 +40,7 @@
       const literal = terms.every(term => text.includes(term));
       const topicAlias = topics.some(topic => (node.dataset.topic || "").split(" ").includes(topic));
       const match = (literal || topicAlias) && (!outcome?.value || node.dataset.outcome === outcome.value)
+        && (!causal?.checked || node.dataset.causal === "1")
         && selected.every(({name, values}) => !values.length
           || values.some(value => (node.dataset[name] || "").split(" ").includes(value)));
       node.hidden = !match;
@@ -58,6 +60,7 @@
       outcome.value = params.get("outcome") || "";
       if (outcome.selectedIndex === -1) outcome.value = "";
     }
+    if (causal) causal.checked = params.get("causal") === "1";
     if (topicMode) topicMode.checked = params.get("literal") !== "1";
     for (const {name, inputs} of facets) {
       const values = params.getAll(name);
@@ -70,6 +73,7 @@
     // Static file browsing still works where a browser restricts History API writes.
     const url = new URL(location.href);
     const state = [["q", [search.value.trim()]]];
+    if (causal) state.push(["causal", [causal.checked ? "1" : ""]]);
     if (outcome) state.push(["outcome", [outcome.value]]);
     if (topicMode) state.push(["literal", [topicMode.checked ? "" : "1"]]);
     for (const {name, inputs} of facets) {
@@ -85,6 +89,7 @@
     }
   }
   search.addEventListener("input", updateFilters);
+  causal?.addEventListener("change", updateFilters);
   outcome?.addEventListener("change", updateFilters);
   topicMode?.addEventListener("change", updateFilters);
   for (const {inputs} of facets) {
@@ -92,6 +97,7 @@
   }
   clear.addEventListener("click", () => {
     search.value = "";
+    if (causal) causal.checked = false;
     if (outcome) outcome.value = "";
     if (topicMode) topicMode.checked = true;
     for (const {inputs} of facets) {

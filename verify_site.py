@@ -141,6 +141,12 @@ def audit_discovery(root,pages,records,report_versions,config):
     assert export["events"]==discovery.events(records,report_versions,data["updates"])
     cards=pages[root/"records.html"].cards
     assert set(cards)==current,"Catalogue must contain exactly current case versions"
+    causal={key for key in current if "causal_attribution" in released[key]}
+    assert {key for key,card in cards.items() if card.get("data-causal")=="1"}==causal
+    assert bool(pages[root/"records.html"].ids["record-causal"])==bool(causal)
+    assert ("records.html?causal=1" in pages[root/"index.html"].links)==bool(causal)
+    if causal:
+        assert f"Explore {len(causal)} record" in (root/"index.html").read_text(encoding="utf-8")
     for key,record in released.items():
         projected=export["case_versions"][key]
         exact=discovery.case_path(record)
@@ -153,9 +159,12 @@ def audit_discovery(root,pages,records,report_versions,config):
         case_pages=[pages[root/exact]]
         if key in current:
             case_pages.append(pages[root/current_path/"index.html"])
+            badge=current_path+"index.html#causal-attribution"
+            assert (badge in pages[root/"records.html"].links)==(key in causal),key
             for axis in discovery.FACETS:
                 assert cards[key].get(f"data-{axis}","").split()==assignments.get(key,{}).get(axis,[])
         for page in case_pages:
+            assert bool(page.ids["causal-attribution"])==("causal_attribution" in record),key
             assert bool(page.ids["classifications"])==any(assignments.get(key,{}).values())
             assert bool(page.ids["source-identities"])==any(source["status"]=="matched" for source in sources["cases"].get(key,()))
             for source in sources["cases"].get(key, ()):
