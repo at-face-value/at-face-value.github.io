@@ -1,0 +1,24 @@
+{
+  "title": "Two official funding totals for Mexico City public markets",
+  "work": "Mexico City, second government report for 2025–26, printed p. 84, and city executive public-market announcement of 4 November 2026.",
+  "outcome": "source_discrepancy",
+  "claim": "Two city publications describe investments to improve public markets, including projects financed through the participatory budget.",
+  "reported_result": "The government report lists MXN54.4 million for nine markets and MXN180 million for 180 participatory projects. The later announcement describes MXN234 million for the year and MXN180 million in additional participatory funding.",
+  "reconstruction": "In the first report the participatory amount is included in MXN234.4 million. Adding it to the later announcement's MXN234 million gives about MXN414 million, MXN179.6 million above the first report's total.",
+  "scope": "How the two issuer publications present their headline funding and whether the participatory amount is included.",
+  "implications": "A comparison of budget execution needs matched appropriations, dates and a project ledger to distinguish overlapping funding from later additions.",
+  "limitations": "Both sources describe announced amounts. The difference establishes neither spending twice on the same projects nor an actual overrun.",
+  "id": "AFV-2026-627",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Second Mexico City government report",
+      "url": "https://cdmxassets.s3.us-east-1.amazonaws.com/media/Informes/2do_Informe_Gobierno_2025_2026.pdf"
+    },
+    {
+      "label": "City executive's subsequent announcement",
+      "url": "https://jefadegobierno.cdmx.gob.mx/clara-brugada-destinan-468-mdp-al-mejoramiento-de-mercados-en-2-anos/"
+    }
+  ]
+}

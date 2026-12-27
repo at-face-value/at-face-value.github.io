@@ -1,0 +1,20 @@
+{
+  "title": "Growth assumptions behind Uganda's first MATIP market return",
+  "work": "African Development Bank, Markets and Agricultural Trade Improvement Project I completion report, Annex 1, printed p. 21.",
+  "outcome": "method_discrepancy",
+  "claim": "The completion report calculates a return for investments in seven Ugandan markets.",
+  "reported_result": "The report gives an economic internal rate of return of about 19%. The printed cash flows yield 19.28%.",
+  "reconstruction": "The schedule compounds gross operating benefits at 10% annually for 43 increments. With the original costs and first operating benefit unchanged, 5% growth gives 14.96% and zero growth gives 10.55%.",
+  "scope": "Sensitivity to gross benefit growth in the MATIP-I completion model, using its original construction and operating costs.",
+  "implications": "The zero-growth scenario falls below an illustrative 12% benchmark while the 5% and original scenarios clear it. The ranking depends on a long stream of projected gains.",
+  "limitations": "No observed continuation path or matched evidence about activity moving from other markets was identified. These are conditional model results. The cash-flow scenarios do not establish how much trading was new rather than displaced from other markets.",
+  "id": "AFV-2026-632",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original AfDB MATIP-I completion report and cash-flow schedule",
+      "url": "https://evrd.afdb.org/documents/docs/PR10660_SR_EN.pdf"
+    }
+  ]
+}

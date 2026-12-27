@@ -1,0 +1,20 @@
+{
+  "title": "The denominator for a Pune recycling and landfill-diversion figure",
+  "work": "SWaCH Pune Seva Sahakari Sanstha, Impact, work status at 31 December 2024.",
+  "outcome": "source_discrepancy",
+  "claim": "SWaCH reports how much waste its members collect and how much is recycled or diverted from landfill.",
+  "reported_result": "The impact page places 80,000 tonnes recycled or diverted per year and a 35% caption alongside 547,500 tonnes collected annually.",
+  "reconstruction": "If the two annual tonnages describe the same waste stream, they imply 14.61%. A 35% share of a stream giving 80,000 diverted tonnes would imply about 228,571 tonnes in that stream.",
+  "scope": "The denominator attached to the dated annual impact figures and the daily totals shown on the same page.",
+  "implications": "A reader needs the eligible waste stream, including whether the percentage covers only part of the collection, before using 35% as a collection-wide rate.",
+  "limitations": "A narrower waste stream is possible but unidentified. The figures do not establish a corrected citywide rate or municipal savings.",
+  "id": "AFV-2026-631",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "SWaCH dated operations and impact page",
+      "url": "https://swachcoop.com/about/impact/"
+    }
+  ]
+}

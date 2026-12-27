@@ -1,0 +1,20 @@
+{
+  "title": "Diagnostic verification in Botswana’s school hearing screening pilot",
+  "work": "Moepeng et al., International Journal of Audiology, DOI 10.1080/14992027.2024.2396521, Methods, Results and Tables 1–4.",
+  "outcome": "method_discrepancy",
+  "claim": "The feasibility study reports hearing-screening accuracy and direct screening costs among Grade 1 learners from eight public primary schools.",
+  "reported_result": "The pilot screened 403 children and reports 93.3% sensitivity and 86.4% specificity, at a reported direct cost of US$10.75 per child screened.",
+  "reconstruction": "Diagnostic checks covered 17 of 19 referrals and 20 of the 384 children who passed the screen. The resulting 14 of 15 and 19 of 22 ratios describe the 37 verified records.",
+  "scope": "The reported diagnostic accuracy ratios and the separate direct budget per screened child. Verification fractions differed across positive and negative screens.",
+  "implications": "The clinical accuracy figures describe the verification sample. They cannot be applied to all screened children as pooled cohort estimates without accounting for the sampling and follow-up design.",
+  "limitations": "The one observed missed case in the sampled screen-pass group does not yield a stable replacement estimate. The pilot did not assess long-term benefit or what detection and spending would occur under another delivery pathway. The pilot did not measure detection or spending under another delivery pathway.",
+  "id": "AFV-2026-620",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original journal article, Results and Table 4",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/14992027.2024.2396521#page=6"
+    }
+  ]
+}

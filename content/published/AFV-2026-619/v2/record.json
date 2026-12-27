@@ -1,0 +1,20 @@
+{
+  "title": "Working days and equipment payback in a Kolkata vendor experiment",
+  "work": "IZA Discussion Paper 18328, Quality Upgrading in the Street Food Market, section 5.4, footnote 52 and Table 8.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The paper illustrates how long equipment would take to pay back if a short-run estimated profit effect persisted.",
+  "reported_result": "Equipment costing INR29,117 and an estimated INR36 more profit per day give 809 days, described as just over two years.",
+  "reconstruction": "The 809-day division reproduces. If profits rise on operating days only and vendors open six days per week as reported, 809 operating days correspond to about 944 calendar days, or 2.6 years.",
+  "scope": "Translation of the trial’s illustrative daily profit amount into elapsed time, conditional on its persistence and the observed operating schedule.",
+  "implications": "The working-day basis matters to the financial horizon. A two-year calendar reading understates the conditional time under the reported schedule.",
+  "limitations": "Future profit, working patterns, maintenance and lost trading time are uncertain. The randomized observation window cannot show whether the extra daily profit lasts until payback. The randomized trial does not establish whether the daily profit difference persists until payback.",
+  "id": "AFV-2026-619",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original IZA paper, section 5.4, footnote 52 and Table 8",
+      "url": "https://docs.iza.org/dp18328.pdf#page=28"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Conditional common-pool fraction with positive costs 44.8477%
+Possible mean at the application ceiling under those assumptions EUR 9,030.32
+Relative difference using rounded mean costs 88.89%

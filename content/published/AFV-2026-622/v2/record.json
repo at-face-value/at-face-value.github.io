@@ -1,0 +1,24 @@
+{
+  "title": "Fees and processing times in a Canadian nursing credential evaluation",
+  "work": "Employment and Social Development Canada, Evaluation of the Foreign Credential Recognition Program, 2025, §5.1, and NNAS June 2024 expedited handbook.",
+  "outcome": "method_discrepancy",
+  "claim": "The programme evaluation describes lower application costs and shorter credential-assessment times after supporting the National Nursing Assessment Service.",
+  "reported_result": "Section 5.1 cites three interviewed programme representatives and reports a change from C$1,250 to C$750 and from twelve months to six weeks.",
+  "reconstruction": "The handbook independently identifies a C$750 expedited fee plus applicable taxes for registered and licensed practical nurses. Its five-business-day target starts after the last required document is received and ends with an advisory report.",
+  "scope": "The evaluation’s interview-based change and an independently published expedited fee and processing clock. The expiry period, admissions work and regulator’s stages are separate.",
+  "implications": "A fee and time comparison requires like-for-like services and the same start and end points. The handbook identifies one stage but cannot validate the historical difference as stated.",
+  "limitations": "No like-for-like prior fee schedule or matched records of the time spent across document collection, assessment and regulator processing were identified.",
+  "id": "AFV-2026-622",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original federal programme evaluation, section 5.1",
+      "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/evaluations/foreign-credential-recognition.html"
+    },
+    {
+      "label": "NNAS explanation of its assessment pathways",
+      "url": "https://www.nnas.ca/faqs"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Printed schedule IRR: 19.278763%
+43 gross growth increments at 10%: 60.24 times
+With gross growth 5%: 14.957752%
+With gross growth 0%: 10.553574%

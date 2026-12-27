@@ -1,0 +1,32 @@
+{
+  "title": "Counts and proportions in a Norwegian supported-employment cost comparison",
+  "work": "Andersen et al., International Journal of Public Health, DOI 10.3389/ijph.2026.1609386, Methods and Table 3.",
+  "outcome": "method_discrepancy",
+  "claim": "The study estimates an office-service cost difference alongside a trial of employment support integrated with treatment for substance use disorder.",
+  "reported_result": "The methods describe a comparison of proportions, while Table 3 reports an estimated EUR157,593 reduction across priced welfare-office entries.",
+  "reconstruction": "Multiplying the four priced raw count differences by their unit prices gives exactly EUR157,593. The table combines respondents from either follow-up. The separately reported one-horizon proportions have 58 and 64 respondents.",
+  "scope": "The office-service subtotal in Table 3. That subtotal is separate from the longer-run simulated budgets and modeled job earnings.",
+  "implications": "The total is reproducible as weighted counts. A like-for-like per-participant or annual spending contrast would need matched exposure and treatment of repeat service use.",
+  "limitations": "The printed counts do not identify unique persons, consistent follow-up time or measured spending freed by the intervention.",
+  "id": "AFV-2026-629",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original evaluation, Methods and Table 3",
+      "url": "https://doi.org/10.3389/ijph.2026.1609386"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Comparison",
+      "Service reporting",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial assigned supported employment integrated with substance-use treatment or enhanced usual treatment.",
+      "Table 3 prices service entries from participants who responded at either follow-up. The proportions in the text, 18 of 58 and 9 of 64, describe one follow-up. A participant can contribute multiple service entries, and the table gives no common amount of follow-up time for the two groups.",
+      "Random assignment does not resolve those differences in service reporting. The EUR157,593 subtotal cannot establish the spending effect for groups followed for equal periods."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Additional planting and the reported return in Tamil Nadu’s forestry appraisal",
+  "work": "JICA ex-post evaluation, Tamil Nadu Biodiversity Conservation and Greening Project, section 3.2.3 and Table 3.",
+  "outcome": "method_discrepancy",
+  "claim": "The completion report says the economic return would rise if additional tree cultivation on private land were included.",
+  "reported_result": "The reported return is 10.8% at appraisal and 11.5% ex post using 143,000 hectares. A further 8,600 hectares was planted, and the report says including it would increase the rate.",
+  "reconstruction": "On unchanged conventional base flows, the extra area raises the return only if its additional timber benefits exceed additional expenses and maintenance in present value at 11.5%. The area itself cannot establish that condition.",
+  "scope": "The direction of change under expanded tree cultivation on private land. It is separate from the reported result for the 143,000 hectares.",
+  "implications": "Additional area is an output. Investment and maintenance costs, yield and timber timing determine whether it raises the economic return.",
+  "limitations": "The completion report says the detailed data for the expanded hectares were unavailable. No corrected project return or incremental timber effect can be estimated from area or spare loan funding alone.",
+  "id": "AFV-2026-618",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original JICA completion evaluation, section 3.2.3",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2023_ID-P214_4_f.pdf#page=13"
+    }
+  ]
+}

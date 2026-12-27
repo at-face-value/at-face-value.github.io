@@ -1,0 +1,4 @@
+Ordinary ratio 1.2433; NPV USD 292
+Larger ratio 1.0569; NPV USD 82
+Incremental benefit USD 30; cost USD 240; NPV USD -210
+Shorter scenario incremental NPV USD -116

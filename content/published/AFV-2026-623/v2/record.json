@@ -1,0 +1,20 @@
+{
+  "title": "The cost-increase scenario in an Australian overactive bladder model",
+  "work": "Klein Nulend et al., ANZ Journal of Surgery, DOI 10.1111/ans.71041, Tables 3–4 and results after Table 5.",
+  "outcome": "source_discrepancy",
+  "claim": "The model compares three treatments for overactive bladder and tests whether cost and response assumptions change the preferred treatment.",
+  "reported_result": "Table 4 says bladder injections remain most cost-effective under its cost variations. At a 20% injection-cost increase, the row gives AU$24,507 per response for injections and AU$22,788 for sacral neuromodulation.",
+  "reconstruction": "Under the high-cost case in that row, sacral neuromodulation has the lower reported cost per response, by AU$1,719. The article’s narrative identifies the same switch.",
+  "scope": "Pairwise costs per successful treatment within the high injection-cost sensitivity. The broader burden and QALY comparisons have separate models and inputs.",
+  "implications": "The high-cost scenario row’s preference label should be read alongside the displayed values and the text. It does not overturn the base-case ranking.",
+  "limitations": "Table 4 uses different input costs from Table 3. Without their bridge the two displays should not be combined, and cohort responses are not randomized causal estimates. Table 4 uses different input costs from Table 3. Treatment was selected by patients and clinicians.",
+  "id": "AFV-2026-623",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Australian public hospital study, Table 4",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ans.71041"
+    }
+  ]
+}
