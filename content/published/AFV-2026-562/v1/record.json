@@ -1,0 +1,32 @@
+{
+  "title": "Currency amounts in a proposal for Rwanda’s tourism revenue reserve",
+  "work": "Snyman et al., Frontiers in Sustainable Tourism, DOI 10.3389/frsut.2022.1052052, pp. 4–5 and 12.",
+  "outcome": "source_discrepancy",
+  "claim": "The review recommends a reserve for disbursement during shocks to protected-area tourism income.",
+  "reported_result": "The proposed balance appears as US$150,000 with RWF1.5 million in parentheses.",
+  "reconstruction": "The two amounts imply 10 francs per US dollar. A separate approximate pair in the paper implies around 1,037 francs per dollar, on which the amounts correspond to about RWF156 million or US$1,450 respectively.",
+  "scope": "The two currency labels for the recommended reserve, using the paper’s approximate exchange pair as a reference instead of a dated official rate.",
+  "implications": "The mismatch is materially large for the reserve design. The article does not establish which currency amount the recommendation intends.",
+  "limitations": "The separate currency example is approximate and from a different item. No actual reserve balance, payouts or adequate fund level follows.",
+  "id": "AFV-2026-562",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published review and reserve recommendation",
+      "url": "https://doi.org/10.3389/frsut.2022.1052052"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The proposal would defer some tourism receipts to maintain support to neighbouring communities if visitor income falls.",
+      "A reserve redistributes the timing of transfers. Investment, conservation outcomes and household welfare depend on how funds are generated and used.",
+      "The currency check clarifies the ambiguity before comparing financing options. It does not measure programme losses or establish the reserve’s economic return."
+    ]
+  }
+}

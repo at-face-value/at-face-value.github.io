@@ -1,0 +1,2 @@
+In-kind minus mixed, hours -14.0; published equality test p=.94
+In-kind minus mixed, transfers in RMB 1375.6; published equality test p=.02

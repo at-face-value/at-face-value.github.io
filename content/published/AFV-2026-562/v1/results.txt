@@ -1,0 +1,3 @@
+Reserve currency pair implies 10 RWF/USD
+2018 project example implies 1,037.27 RWF/USD
+At that approximate rate USD 150,000 maps to RWF 155,590,062, and RWF 1,500,000 to USD 1,446

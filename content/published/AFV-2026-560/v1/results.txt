@@ -1,0 +1,2 @@
+Risk ratio applied to baseline: 8.0013%
+Odds ratio applied to baseline: 7.7962%

@@ -1,0 +1,36 @@
+{
+  "title": "The comparator in the United States pharmacist prescribing economic model",
+  "work": "Dixon et al., JAMA Network Open (2023) e2341408, Methods and sensitivity analysis. RxACTION trial, Circulation (2015), DOI 10.1161/CIRCULATIONAHA.115.015464.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The model reports roughly US$10,162 in net healthcare-sector savings over 30 years after intervention cost, using a systolic drop of 18.3 mm Hg against an unchanged trajectory.",
+  "reported_result": "In the trial used for the input, the prescribing arm dropped 18.3 mm Hg and the active comparison dropped 11.8 mm Hg. The adjusted incremental estimate was a 6.6 mm Hg greater reduction.",
+  "reconstruction": "The 18.3 mm Hg is the change in one arm. The trial contrast is smaller and falls in the model’s published range where the intervention improves QALYs at an additional cost.",
+  "scope": "The estimated trial effect, base parameter and separately published one-way model range.",
+  "implications": "The economic dominance result depends on the assumed comparison. The authors’ sensitivity results illustrate how smaller reductions can be cost-effective with higher spending.",
+  "limitations": "A Canadian trial’s active control and a US no-change scenario apply to different circumstances. No exact alternative US financial or health result is available for a trial-consistent bundle and cost comparison.",
+  "id": "AFV-2026-565",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published United States economic model",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10625044/"
+    },
+    {
+      "label": "Original RxACTION trial",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.115.015464"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "RxACTION adds pharmacist assessment, prescribing and follow-up. Both groups receive usual care, and the comparison also receives a blood pressure card, education and regular measurement.",
+      "The within-arm blood pressure change includes any effects from changes that the comparison can also experience. Model persistence, cardiovascular risk, payer charges and treatment costs affect outcomes over 30 years.",
+      "The trial anchors a different intervention contrast from the base scenario. The modeled cost advantage has not been verified for US settings with that active comparator."
+    ]
+  }
+}

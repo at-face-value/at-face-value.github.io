@@ -1,0 +1,32 @@
+{
+  "title": "Cohort counts and cost comparisons in Gothenburg’s urgent care study",
+  "work": "Raidla et al., Sustainability 12 (2020) 8190, sections 2.1–2.2 and Tables 2–4.",
+  "outcome": "method_discrepancy",
+  "claim": "A Gothenburg study compares emergency department care before opening a co-located urgent care centre with care among patients subsequently sent to the new centre.",
+  "reported_result": "The study describes 100 patients in each period, a distribution across five urgency categories and paired statistical comparisons.",
+  "reconstruction": "The printed category counts total 212 rather than 200. The two periods use separately selected patients, and the report does not specify how individuals were paired.",
+  "scope": "The published count and analysis of the 200 described visits, including differences in costs inferred from those cohorts.",
+  "implications": "The cost differences can describe resource use in the sampled visits. A comparable cost effect would need a defined matching rule and a reconciled triage distribution.",
+  "limitations": "Repeated triage or another reporting denominator could account for the extra counts. The published material does not support replacing the counts or test statistics.",
+  "id": "AFV-2026-558",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original publisher article, sections 2.1 and 2.2 and Table 4",
+      "url": "https://www.mdpi.com/2071-1050/12/19/8190"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The comparison is earlier emergency visits against a later set of visits selected after triage for urgent care.",
+      "Case mix, severity and selection into the urgent centre can change simultaneously with treatment location. Different follow-up and staffing requirements also matter to the budget.",
+      "The count and pairing checks limit causal interpretation of the estimated resource differences. The study design does not identify the cost and quality effect of redirecting the same patients."
+    ]
+  }
+}

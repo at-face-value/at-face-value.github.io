@@ -1,0 +1,32 @@
+{
+  "title": "Two monetary scales for the benefits of railway freight in South Korea",
+  "work": "South Korea National Assembly Budget Office, July 2025 analysis of the FY2024 climate-responsive settlement of accounts, printed pp. 138 and 143.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The settlement analysis reports modeled social and environmental cost savings for transferring freight from roads to rail.",
+  "reported_result": "Page 138 shows KRW33.771 billion and 583 million tonnes. Page 143 shows about KRW337.7 billion with the transport figure described in tonne-kilometres.",
+  "reconstruction": "If both monetary amounts are put over 583 million tonne-kilometres as on p. 143, they would give approximately KRW58 and KRW579 per tonne-kilometre. The matching of units is unresolved.",
+  "scope": "The same FY2024 settlement analysis and the two stated amounts. A separate historical coefficient is retained only as a reference.",
+  "implications": "The two figures are nearly a factor of ten apart. The report does not supply a bridge or a current unit value that selects one as the revised total.",
+  "limitations": "One passage calls the activity tonnes and another tonne-kilometres. Earlier road and rail costs do not establish an updated FY2024 marginal value.",
+  "id": "AFV-2026-555",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original FY2024 settlement analysis, pp. 138 and 143",
+      "url": "https://www.nabo.go.kr/board/file/down.do?fid=33318696"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The calculation values observed rail freight relative to the modeled costs of moving freight by road.",
+      "The train shipments do not show which journeys would have stayed on road without the grant. Actual costs also depend on distance, network and load.",
+      "The unit and magnitude comparison leaves the grant’s attributable benefits and net resource return unresolved."
+    ]
+  }
+}

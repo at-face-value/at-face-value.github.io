@@ -1,0 +1,36 @@
+{
+  "title": "Which children count in South Africa’s preschool screening programme?",
+  "work": "Eksteen et al., Bulletin of the World Health Organization 97 (2019) 672–680, Tables 1–2. Odendaal et al., Language, Speech, and Hearing Services in Schools 56 (2025) 325–341, abstract.",
+  "outcome": "source_discrepancy",
+  "claim": "The 3E programme studies describe reach, referrals and diagnoses for preschool children. The earlier study also reports provider costs per child screened.",
+  "reported_result": "The 2019 abstract reports 94.4% with a fraction of 8,023/10,362. Results reports 54 hearing diagnoses as 43.5% in a sentence about 94 attendees.",
+  "reconstruction": "Screening reached 77.43% of the 10,362 enrolled and 94.42% of the 8,497 consented. Hearing diagnoses were 43.55% of 124 referrals and 57.45% of 94 attendees. Programme cost per child screened was US$5.63.",
+  "scope": "The earlier combined hearing-and-vision cohort and a separately identified later hearing-only follow-up comparison.",
+  "implications": "Each denominator answers a different programme question. The cost per screened child applies to the combined outreach programme, which differs from the cost of reaching everybody enrolled or finding an additional case.",
+  "limitations": "The study does not report a controlled detection or health advantage over routine care. A later cohort’s retest and referral counts do not change the earlier economic denominator.",
+  "id": "AFV-2026-556",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original combined programme study, Tables 1 and 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6796667/"
+    },
+    {
+      "label": "Later hearing study abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40029740/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Community workers provided mobile hearing and vision screening. Outcomes are observed along attendance, consent and referral stages.",
+      "Selection into screening and follow-up affects the denominators. The costs describe the provider’s delivery resources, while families’ travel and any health gains depend on the subsequent pathway.",
+      "The reconstructed rates help interpret programme reach and follow-up workload. They cannot estimate gains from screening relative to ordinary diagnosis."
+    ]
+  }
+}

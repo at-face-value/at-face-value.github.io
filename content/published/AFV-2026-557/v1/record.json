@@ -1,0 +1,36 @@
+{
+  "title": "Land registration time and the tourism investment assumption in Cabo Verde",
+  "work": "Millennium Challenge Corporation, Cabo Verde Compact II Star Report, p. 26, and 2022 final independent evaluation brief, pp. 3–5.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The signed land-management appraisal projects an economic return of 22% and US$62 million net benefits over 20 years, including a mechanism tied to tourism investment.",
+  "reported_result": "The evaluation finds that the median registrar stage was faster in Sal and São Vicente. It reports no improvement in the time taken for tourism-zone sales.",
+  "reconstruction": "The median registrar stage fell from 21 to 5 days in Sal and from 12 days to under one day in São Vicente. Most tourism-zone land sales required separate approval, and their overall transaction time did not improve.",
+  "scope": "The projected channel through tourism-zone land approval and the actual administrative sequence examined by the independent evaluation.",
+  "implications": "Faster routine registration provides evidence on the registry process. It cannot substantiate faster approval for a tourism-zone land sale or update the signed economic rate of return.",
+  "limitations": "The appraisal and evaluation measure different quantities. A closure economic rate, attributable tourism investment and the full opportunity costs of the parallel reforms are not reported on the same basis.",
+  "id": "AFV-2026-557",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Compact II Star Report, land investment economic return table",
+      "url": "https://assets.mcc.gov/content/uploads/report-2018001220002-cabo-verde-ii-star-report.pdf"
+    },
+    {
+      "label": "Final independent evaluation brief, pp. 3 to 5",
+      "url": "https://www.mcc.gov/resources/doc/evalbrief-111022-cvp-ii-land-investment/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The programme added cadastral and registration tools and operated alongside changes to land law, against earlier incomplete records.",
+      "Administrative timings can improve without changing the route used by tourism investors. Site conditions and wider investment opportunities also affect development.",
+      "The evaluation narrows the evidence available for the signed economic mechanism. The full net benefit depends on actual incremental investment and costs that the timing indicators do not capture."
+    ]
+  }
+}

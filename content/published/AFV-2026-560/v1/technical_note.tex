@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-560}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-560/}
+\begin{document}
+\AFVTitle{The pneumonia-risk input in Hong Kong’s proton pump inhibitor deprescribing model}
+\AFVAbstract{The model compares pharmacist-led review of long-term proton pump inhibitor use with usual care and estimates associated changes in medical costs and QALYs. On the stated baseline, applying 1.49 as a risk ratio gives 8.00\% risk. Applying it to baseline odds gives 7.80\% risk. The labels imply different probabilities. The reported net cost and QALY results cannot be recalculated without knowing how the parameter was implemented and combined with other inputs.}
+
+\AFVSection{Published comparison and reconstruction}
+It labels the pneumonia input 1.49 as an odds ratio at 5.37\% baseline annual risk. The cited synthesis describes 1.49 as a pooled relative risk. On the stated baseline, applying 1.49 as a risk ratio gives 8.00\% risk. Applying it to baseline odds gives 7.80\% risk. \cite{base}
+
+The cited synthesis’s duration subgroup odds ratios are 2.10 for less than one month, 1.51 for one to six months and 1.37 after six months (CI 0.85 to 2.20). Those associations do not quantify the effect of withdrawal in established users.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The comparison is a pharmacist-led option to stop, reduce or switch treatment versus usual care for older patients.
+
+\textbf{Causal problem.} The pneumonia evidence compares exposed and unexposed patients across studies and populations. It is not an individual randomized withdrawal effect.
+
+\textbf{Implication.} The input classification should be documented before testing its decision sensitivity. A corrected treatment ranking does not follow from this conversion alone.
+
+\begin{thebibliography}{3}
+\bibitem{base} Xie and You, PLOS ONE 19 (2024) e0311658, Methods and Tables 1--2. Lambert et al., PLOS ONE 10 (2015) e0128004. \href{https://doi.org/10.1371/journal.pone.0311658}{Original Hong Kong model, Tables 1 and 2}
+\bibitem{source1} \href{https://doi.org/10.1371/journal.pone.0128004}{Original pooled pneumonia analysis}
+\end{thebibliography}
+\end{document}

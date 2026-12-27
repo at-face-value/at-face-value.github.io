@@ -1,0 +1,4 @@
+Sum of five gross figures: 48,684 TJ
+Average of gross figures: 9.7368 PJ/year
+Separate net estimate averaged over the display: 2.559 PJ/year
+Separate net estimate averaged over the display: 6.692 PJ/year

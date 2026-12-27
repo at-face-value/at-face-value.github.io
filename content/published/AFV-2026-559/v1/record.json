@@ -1,0 +1,36 @@
+{
+  "title": "Reporting periods and funding in Fiji’s health worker retention statement",
+  "work": "Fiji Minister for Health and Medical Services, parliamentary statement, 5 March 2025, pp. 9–10, and parliamentary budget debate, 10 July 2023, printed p. 1140.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The minister cites fewer doctors and nurses leaving the public service and attributes the shift largely to changes in retirement age, salaries and allowances.",
+  "reported_result": "The two completed fiscal years show resignations from the ministry falling from 221 to 48 doctors and 982 to 241 nurses. The latest count is explicitly partial, with 39 doctors and 65 nurses.",
+  "reconstruction": "The complete-year counts are comparable by duration. The latest counts cover fewer months. The separate July 2023 budget debate reports a FJD4.83 million allowance allocation for 2,447 nurses.",
+  "scope": "Reported fiscal-year departures and the separate nominal appropriation for one policy component.",
+  "implications": "The records show lower reported departures in the two complete years. They do not isolate how much any policy caused or establish savings from avoided turnover.",
+  "limitations": "Annual and partial-year staff headcounts and matched months or another comparator are unavailable. Appropriations are not actual payouts or the cost of replacing staff.",
+  "id": "AFV-2026-559",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Minister’s March 2025 parliamentary statement, pp. 9 and 10",
+      "url": "https://www.health.gov.fj/wp-content/uploads/2025/03/MHMS-Parliamentary-Statement-Response-to-H.E-President-2025-Opening-of-Parliament-final.pdf"
+    },
+    {
+      "label": "Budget Hansard, printed p. 1140",
+      "url": "https://www.parliament.gov.fj/wp-content/uploads/2023/07/Daily-Hansard-Monday-10th-July-2023.pdf#page=98"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The comparison is health worker exits across years when retirement age, salaries and nursing allowances changed.",
+      "The latest period is incomplete, and staff mix, migration and hiring can change without the policy. These before-and-after counts do not isolate the bundle from those changes.",
+      "The figures support a descriptive staffing trend. The effect and value of funding retention require matched exposure periods, a comparable workforce and measured resource use."
+    ]
+  }
+}

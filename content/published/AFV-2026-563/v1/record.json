@@ -1,0 +1,32 @@
+{
+  "title": "Twenty and twenty-five period returns in Senegal’s Delta irrigation workbook",
+  "work": "Millennium Challenge Corporation, published Senegal Delta Irrigation Activity economic workbook, cover, Cost-Benefit Summary and Baseline.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The workbook cover describes an economic return of about 15.9% over twenty years for the Delta irrigation activity.",
+  "reported_result": "The Baseline worksheet calculates 15.90% using 25 net cash flow entries. The Cost-Benefit Summary calculates 14.85% using the first 20 entries.",
+  "reconstruction": "The first 20 entries match across the two calculations. Adding the final five modeled benefit entries raises the solved rate from 14.85% to 15.90%.",
+  "scope": "Two exact formulas within the same published workbook, preserving their year bases and separate subsequent evaluation.",
+  "implications": "Project implementation plus twenty subsequent years could explain the cover’s meaning. The displayed summary and detailed sheets nevertheless use different ranges, and both modeled results exceed the 10% illustrative benchmark.",
+  "limitations": "The additional years are a modeled extrapolation. The extract cannot establish the exact cover intent or that the additional benefits materialized.",
+  "id": "AFV-2026-563",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original MCC workbook",
+      "url": "https://assets.mcc.gov/content/uploads/mcc-err-senegal-delta-irrigation.xlsx"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The workbook models cropping benefits and irrigation and operating costs with the activity against the conditions expected without it.",
+      "Extending the window retains the model’s counterfactual and projects benefits beyond the shorter schedule. Water availability, crop choice, and farmers’ adoption affect the gains.",
+      "The range comparison quantifies the horizon sensitivity of this workbook. It does not identify the activity’s realised net income or substitute for the later evaluation."
+    ]
+  }
+}

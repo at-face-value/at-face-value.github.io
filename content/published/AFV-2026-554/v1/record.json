@@ -1,0 +1,32 @@
+{
+  "title": "Family care hours under two long-term care pilot designs in China",
+  "work": "Guo, Li, Wu and Cheng, Services and Cash, Monash Centre for Health Economics Working Paper 2024-13, section 5.4 and Table 5.",
+  "outcome": "method_discrepancy",
+  "claim": "The working paper compares pilot designs that offer in-kind care with designs allowing mixed support or a choice including cash.",
+  "reported_result": "Table 5 estimates 94.1 and 80.1 fewer family-care hours a year respectively compared with the study’s control households. The direct design comparison gives p=0.94.",
+  "reconstruction": "The difference between the point estimates is 14.0 hours. The study’s equality test provides little evidence of a between-design difference in care hours. Its p=0.02 comparison concerns financial transfers.",
+  "scope": "The full-sample Table 5 effects for offers of in-kind care or a choice of cash and in-kind against the paper’s control households.",
+  "implications": "The difference in the point estimates and their separate significance do not establish which design reduces family care time more. Household transfers quantify a different outcome.",
+  "limitations": "The analysis compares pilot locations and their observed trends. It does not isolate receipts of cash or value unpaid caregiving at the household level.",
+  "id": "AFV-2026-554",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original working paper, section 5.4 and Table 5",
+      "url": "https://monash-ch-econ-wps.s3-ap-southeast-2.amazonaws.com/RePEc/mhe/chemon/2024-13.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares pilot households offered in-kind care or a choice between cash and in-kind with control households. Controls can include households failing insurance or disability eligibility.",
+      "Local selection into the pilots, parallel-trend assumptions and eligibility rules affect the contrast. A mixed package is not individual assignment to cash.",
+      "The equality test does not distinguish the two estimated family-care responses. Policy costs and benefits require evidence on actual take-up, care quality and household resource use."
+    ]
+  }
+}
