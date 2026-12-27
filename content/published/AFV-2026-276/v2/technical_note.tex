@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-276}{2}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-276/}
+\begin{document}
+\AFVTitle{Gross and net savings in a Croatian retinal screening model}
+\AFVAbstract{An economic model for diabetic retinal screening reports net annual savings of about \texteuro14.22 million at 60\% modeled uptake. The amount equals the number of prevented cases multiplied by treatment cost. Subtracting the screening costs shown in the same table gives about \texteuro13.76 million. All three annual scenarios remain positive conditional on the authors'\ other assumptions. The study projects recurrent annual savings from fewer cases of proliferative diabetic retinopathy under a national screening and management programme.}
+\AFVSection{Original claim and source}
+Table 3 models 3,000, 6,000 or 9,000 people screened in a hypothetical Croatian cohort with young-onset type 1 diabetes \cite{audited}. Section 2.1 gives \texteuro7,207.45 as the annual treatment cost per case. Table 3 gives standalone screening costs.
+\AFVSection{Independent reconstruction}
+The middle scenario values 1,973 cases prevented. Multiplying by \texteuro7,207.45 produces \texteuro14,220,298.85, exactly the reported value. The listed screening cost is \texteuro461,220, so this arithmetic yields a net \texteuro13,759,078.85. Gross avoided treatment cost similarly reproduces both other annual scenarios within \texteuro0.09. The printed footnote instead multiplies cases by two separate prices and has monetary units squared.
+\AFVSection{Economic interpretation and limits}
+The reconstruction uses the stated cost basis and holds the estimated prevented cases fixed. If the four annual visits mentioned in the methods each incur the full stated screening cost, the middle result would instead be \texteuro12.38 million. The model uses an assumed prevention effect from observational evidence. The arithmetic corrects the gross-to-net bridge and does not establish actual realised savings.
+\newpage
+\AFVSection{Causal attribution}
+
+\textbf{Claim.} The study projects recurrent annual savings from fewer cases of proliferative diabetic retinopathy under a national screening and management programme.
+
+\textbf{Clinic comparison.} The clinic sample included 58 selected referrals with type 1 diabetes. Proliferative disease was present in 5 of 32 people with regular prior examinations and 22 of 26 with irregular examinations. The combined 27 of 58 mixes different attendance histories and is not a national estimate without screening.
+
+\textbf{Annual savings calculation.} The scenario uses 47\% of 6,000 people and assumes a 70\% reduction, giving about 1,973 fewer cases over time. The savings calculation values those cases at the annual €7,207.45 charge per treated patient. It supplies no annual differences in treated patient-years to support a recurring annual total.
+
+\textbf{Implication.} The association cannot measure the causal benefit of offering national screening. Recurring savings would require an annual comparison of treatment use and costs with and without the programme. The existing gross-minus-screening check remains an arithmetic comparison conditional on the reported inputs.
+
+\begin{thebibliography}{1}
+\bibitem{audited} Borjan et al. Proliferative Diabetic Retinopathy in Young-Onset Type 1 Diabetes in Croatia: Risk Factors and a Predictive Economic Model for National Screening. \emph{Medicina}. 2025;61:2168. \url{https://doi.org/10.3390/medicina61122168}
+\end{thebibliography}
+\end{document}

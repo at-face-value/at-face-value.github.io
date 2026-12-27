@@ -1,0 +1,21 @@
+{
+  "title": "Discounted survivor QALYs in an economic model",
+  "outcome": "numerical_discrepancy",
+  "claim": "The economic model reports a discounted QALY amount per survivor.",
+  "reported_result": "The reported model value is 9.83.",
+  "reconstruction": "The stated annuity with utility 0.80 gives 10.04888 QALYs under the printed years and discount rate. The four ward and ICU QALY totals exceed what the stated acute utilities and durations can support, even using the corrected survivor annuity and giving every patient the full survival reward.",
+  "scope": "Published aggregate economic figures and stated assumptions tested in the technical note.",
+  "implications": "The published methods and reported QALY input do not agree on the stated timing. Ten point four days at utility 0.92, or 14.2 days at 0.61, gives a ward maximum of 0.0262 acute QALYs. The 16.4-day ICU stay gives at most 0.0413 at utility 0.92. Adding these to 10.0489 survivor QALYs gives upper bounds of 10.0751 and 10.0902. Even 50 ICU days at utility one gives a bound of 10.1859. The reported ward values are 10.483 and 10.521 and the ICU values 10.505 and 10.525. The printed expression can produce this scale by adding the acute utility weight without multiplying by years. The underlying implementation and change in incremental cost-effectiveness are unknown. The author-confirmed annuity correction is separate.",
+  "limitations": "The underlying timing or model setting remains unresolved.",
+  "sources": [
+    {
+      "label": "Primary publication",
+      "url": "https://doi.org/10.1186/s12962-026-00805-1"
+    }
+  ],
+  "work": "Cost-effectiveness of empirical ceftazidime-avibactam for hospital-acquired urinary tract infections: a modeling study identifying key beneficiary subgroups. 2026; published 30 July 2026; publisher current VoR metadata 27 October 2026; Cost Eff Resour Alloc 24:131; frozen retrieved bytes 14 December 2026. Table1 footnote c PDF p4; QALY_survivor equation p5; Table2 footnote p6.",
+  "id": "AFV-2026-199",
+  "version": 3,
+  "release_date": "2026-12-27",
+  "author_response": "An author confirmed that the stated assumptions give 10.05 discounted QALYs."
+}

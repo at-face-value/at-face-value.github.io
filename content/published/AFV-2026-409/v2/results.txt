@@ -1,0 +1,10 @@
+90%-basis tonnes 183938.310, unit cost USD 553.878238; sales-basis tonnes 191646.771, unit cost USD 531.600019
+Implicit saleable shares 95.725612%, 89.995321%
+Tandem net USD 558891990; conventional net USD 369599245; difference USD 189,292,745
+Tandem net USD 545650654; conventional net USD 356357909; difference USD 189,292,745
+Mixed treatment USD 101,879,427.3125; spread included stocks USD 88,876,573.2500
+Mixed treatment USD 103,995,557.1250; spread included stocks USD 90,575,702.1250
+Mixed treatment USD 187,176,615.0625; spread included stocks USD 164,126,900.6875
+published (101879427, 103995557, 187176615) net revenue premium 51.2157%
+included stocks (88876573.25, 90575702.12, 164126900.69) net revenue premium 40.8369%
+broader stocks (90052689.81, 91790751.0, 166241017.44) net revenue premium 41.7091%

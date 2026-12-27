@@ -4373,6 +4373,30 @@
         "format": "pdf",
         "status": "cited"
       }
+    ],
+    "AFV-2026-169/v3": [
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/64baa8fa06f78d000d742703/health-led-employment-trials-economic-evaluation-report.pdf",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "pdf",
+        "status": "matched",
+        "work_key": "dwp-rr1036",
+        "edition": "July 2023 PDF and official HTML added 8 April 2024",
+        "locator": "HTML Table 4.4 optimistic WMCA and Figure 4.4, compared with the July 2023 PDF pp. 48 and 51"
+      }
+    ],
+    "AFV-2026-199/v3": [
+      {
+        "url": "https://doi.org/10.1186/s12962-026-00805-1",
+        "label": "Audited source",
+        "role": "audited",
+        "format": "doi",
+        "status": "matched",
+        "work_key": "doi-10-1186-s12962-026-00805-1",
+        "edition": "Journal version of record",
+        "locator": "Table 1 footnote c, QALY_survivor equation and Table 2 footnote"
+      }
     ]
   },
   "works": {

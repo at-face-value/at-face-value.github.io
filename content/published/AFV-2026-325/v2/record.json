@@ -1,0 +1,21 @@
+{
+  "id": "AFV-2026-325",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "title": "The complete-case cost-effectiveness ratio in APOSTEL 8 is about one thousand times larger",
+  "work": "Van der Windt et al. Cost-effectiveness of atosiban versus placebo for threatened preterm birth (APOSTEL 8 trial). PLOS One 21:e0347475 (2026).",
+  "outcome": "numerical_discrepancy",
+  "claim": "The complete-case euro ICER is inconsistent with the stated cost and probability increments.",
+  "reported_result": "Table 3 and Results give EUR 3,030.2 per avoided neonatal composite outcome.",
+  "reconstruction": "Direct division gives approximately EUR 3.07m. The unique inferred integer count pair gives EUR 3.03m, reproducing the published digits in thousands of euros. The Discussion attributes a €5,239.50 within-atosiban cost difference to post-discharge spending. The printed means of €33,199.50 and €27,960.00 instead match observed postpartum admission costs in the complete-case subset and full arm.",
+  "scope": "Complete-case point ratio only, Table 3 and Supplementary Table S6.",
+  "implications": "The units change the magnitude by about three orders. The point ratio does not identify an acceptability-curve threshold. The corresponding post-discharge means are €8,037.10 and €8,035.70, giving a €1.40 difference. Neonatal inpatient care accounts for €5,101.70 of the admission difference. The complete-case group is an overlapping subset of the full treatment arm. Hospital costs were observed and post-discharge costs relied on questionnaires and imputation. The evidence does not identify unobserved costs or the direction of bias. This is separate from the complete-case ICER.",
+  "limitations": "Exact counts and analysis scale need original outputs. The imputed base case and threshold crossing remain separate.",
+  "sources": [
+    {
+      "label": "Version of record",
+      "url": "https://doi.org/10.1371/journal.pone.0347475"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage{textcomp}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-295}{2}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-295/}
+\begin{document}
+\AFVTitle{Condition labels in Ontario pharmacy budget estimates}
+\AFVAbstract{The published province-wide extrapolation assigns the conjunctivitis and contact dermatitis cost estimates to the opposite conditions under both reimbursement variants. Every attached-fee respiratory row above zero uptake reproduces by subtracting the detached usual-care mean of CAD52.21. The attached-fee column gives its own usual-care mean of CAD52.40.}
+\AFVSection{Original claim and source}
+The original Table 2 separates incremental per-case costs by condition and fee variant at 38 percent uptake. The discussion supplies matching estimated provincial volumes cite{audited}.
+\AFVSection{Independent reconstruction}
+For detached fees, 1,000 dermatitis cases at CAD4.08 yield CAD4,080 and 408,064 conjunctivitis episodes at CAD5.15 yield about CAD2.102 million. For attached fees, these become CAD4,890 and CAD3.783 million using CAD4.89 and CAD9.27 respectively.
+\AFVSection{Economic interpretation and limits}
+Swapped condition labels reconcile the printed amount pairs. The respiratory usual-care and annual total comparisons are evaluated below.
+\newpage
+\AFVSection{Respiratory usual-care baseline and annual totals}
+
+Every attached-fee respiratory row above zero uptake reproduces by subtracting the detached usual-care mean of CAD52.21. The attached-fee column gives its own usual-care mean of CAD52.40.
+
+At 38\% uptake, CAD39.95 minus the attached baseline is \ensuremath{-}CAD12.45 per patient versus the printed \ensuremath{-}CAD12.26. The zero-uptake row uses its own comparator, as does the attached conjunctivitis column. Ordinary cent rounding cannot reconcile the CAD0.19 difference.
+
+The printed attached provincial total matches CAD12.26 times 3,179,886 rather than the stated 3,197,886 respiratory episodes. At the stated volume, CAD12.26 gives CAD39.21 million and CAD12.45 gives CAD39.81 million under the matched comparator. The printed numbers do not establish the implemented formula or realised savings.
+
+\begin{thebibliography}{1}
+\bibitem{audited} Original Ontario community pharmacy remuneration study. Table 2 and Discussion. \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC8152214/}
+\bibitem{ontario} Ontario Burden of Infectious Disease Study. 2010. Appendix C, section C.6, p.~160. \href{https://www.publichealthontario.ca/-/media/documents/O/2010/onboid-ices.pdf\#page=160}{Public source}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,9 @@
+4080.0 2101529.6 4890.0 3782753.28
+Attached comparison -6.55; detached baseline comparison -6.36
+Attached comparison -12.45; detached baseline comparison -12.26
+Attached comparison -19.66; detached baseline comparison -19.47
+Attached comparison -26.22; detached baseline comparison -26.03
+Attached comparison -32.77; detached baseline comparison -32.58
+Annual scenario, CAD 39,206,082.36
+Annual scenario, CAD 38,985,402.36
+Annual scenario, CAD 39,813,680.70

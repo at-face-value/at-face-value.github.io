@@ -1,0 +1,25 @@
+{
+  "id": "AFV-2026-409",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "title": "Tandem polycarbonate recycling costs on the reported sales and output bases",
+  "work": "Kong Y, Cheng Y-Z, Wang S-X, et al. Self-driven tandem alcoholysis for full upcycling of waste polycarbonate plastics. Nature Communications. 2026;17:5888.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The reported tandem unit cost and sales receipts imply different annual output masses.",
+  "reported_result": "At 90% of the modeled streams, annual costs give USD 553.88/t.",
+  "reconstruction": "Table 17 implies 191.647 kt and USD 531.60/t on a sales-mass basis. The three annual cost totals reproduce by dividing direct capital cost by 16, then adding full values for indirect capital, land and working capital to annual operating costs. The resulting annual costs are US$101.879 million, US$103.996 million and US$187.177 million for tandem, HMDL and BPA processing.",
+  "scope": "Annual cost, mass, and sales operands in Supplementary Tables 11, 16 and 17.",
+  "implications": "Both tested sales assumptions retain the tandem annual advantage. Spreading all included stocks over 16 years at zero discount and no recovery gives US$88.877 million, US$90.576 million and US$164.127 million. Using the broader reported investment stocks gives US$90.053 million, US$91.791 million and US$166.241 million. Both illustrations hold operating costs and sales fixed. The tandem premium in modelled net revenue falls from about 51.22% to about 40.84% or 41.71% under those illustrations. Ranking persists. Actual capital timing, discounting and recovery are undocumented. This check is separate from the mass denominator.",
+  "limitations": "The precise workbook recovery factors and unit-cost denominator for the benchmark are unresolved.",
+  "sources": [
+    {
+      "label": "Article and Fig. 6g",
+      "url": "https://www.nature.com/articles/s41467-026-71261-x"
+    },
+    {
+      "label": "Supplementary information",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13338425.1/41467_2026_71261_MOESM1_ESM.pdf#page=23"
+    }
+  ],
+  "author_response": "No AFV outreach was made."
+}

@@ -1,0 +1,10 @@
+Net fall prevention, one cost or two and displayed | 16.8 | 8.1 | 8.1
+Net fall prevention, one cost or two and displayed | 12.8 | 9.3 | 9.3
+Net fall prevention, one cost or two and displayed | 19.0 | 15.2 | 15.3
+Net fall prevention, one cost or two and displayed | 4.6 | 1.6 | 1.7
+Net fall prevention, one cost or two and displayed | 11.0 | 4.0 | 4.0
+primary: gross ratio 2.9310; net divided by cost 1.9310
+social: gross ratio 4.6571; net divided by cost 3.6571
+home: gross ratio 6.0000; net divided by cost 5.0000
+informal: gross ratio 2.5333; net divided by cost 1.5333
+integral: gross ratio 2.5714; net divided by cost 1.5714

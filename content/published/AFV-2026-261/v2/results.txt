@@ -1,0 +1,5 @@
+Cost-only NPV USD: 31622231
+Benefit-only NPV USD: -15132796
+Joint NPV USD: -58841837
+Cost-only EIRR: 7.21 benchmark: 6.0
+Common cost effects: USD 21854520.50, 21854521.00; conditional NPV 97185792.50

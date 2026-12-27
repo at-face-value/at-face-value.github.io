@@ -1,0 +1,28 @@
+{
+  "id": "AFV-2026-273",
+  "version": 2,
+  "title": "Screening and treatment counts in the Canadian SAVE citation",
+  "work": "Cost-effectiveness of atrial fibrillation screening in Canadian community practice (DOI 10.1016/j.hroo.2022.11.003)",
+  "release_date": "2026-12-27",
+  "outcome": "source_discrepancy",
+  "claim": "The original SAVE abstract identifies all three counts in the same results paragraph . The later economic model presents a screening-rate summary of that study.",
+  "reported_result": "The economic paper quotes 270 atrial fibrillation detections among 7,585 screened, alongside 6.2 percent. The cited primary SAVE study reports that 471 were detected and 270 began anticoagulation.",
+  "reconstruction": "The primary counts yield 471/7585=6.21 percent detected and 270/471=57.32 percent starting anticoagulation among those detected. Taking the economic paper's 270 as detections instead would give 3.56 percent, thereby conflating separate endpoints. Table 1’s lifetime stroke counts conflict with the incremental column and the abstract’s count of 12,236 prevented strokes. Both table rows include recurrent events.",
+  "scope": "Godin and colleagues. Screening for atrial fibrillation in Canadian primary care, primary abstract.",
+  "implications": "The cited detection share is correct. The economic article's numerator reproduces treatment initiation rather than detection. For ischemic events, subtracting the usual-care count of 544,227 from the screening count of 527,995 gives −16,232, versus −12,326 printed. For hemorrhagic events, 18,208 minus 14,229 gives +3,979, versus +3,472 printed. The overall difference is −12,253 by arm subtraction or −8,854 using the incremental column. The directions agree on fewer ischemic events and more hemorrhagic events with screening. The published inputs do not identify revised model results or alter the interpretation of the separate SAVE reporting check.",
+  "limitations": "The original trial denominator reconciles 6.2 percent. No correction is inferred for the simulation or its decision outcome without verification of the model inputs.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.hroo.2022.11.003",
+      "label": "Published source and checked locator"
+    },
+    {
+      "url": "https://europepmc.org/article/MED/31292082",
+      "label": "Linked primary evidence 2"
+    },
+    {
+      "label": "Canadian atrial fibrillation screening evaluation, Table 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975014/pdf/#page=4"
+    }
+  ]
+}

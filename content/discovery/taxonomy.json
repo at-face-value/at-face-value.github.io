@@ -4623,6 +4623,34 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-169/v3": {
+      "topic": [
+        "employment"
+      ],
+      "evaluation": [
+        "cba"
+      ],
+      "mechanism": [
+        "report"
+      ],
+      "context": [
+        "deterministic"
+      ]
+    },
+    "AFV-2026-199/v3": {
+      "topic": [
+        "infection"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

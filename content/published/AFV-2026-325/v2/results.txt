@@ -1,0 +1,5 @@
+Direct quotient EUR 3,070,578.95; rounding-only range EUR 2,991,820.51 to 3,153,594.59
+Inferred counts 25/262 and 22/226; EUR 3,030,226.04 per event
+Admission difference: EUR 5,239.50
+Post-discharge difference: EUR 1.40
+Neonatal inpatient difference: EUR 5,101.70

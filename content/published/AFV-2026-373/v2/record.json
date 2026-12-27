@@ -1,0 +1,35 @@
+{
+  "id": "AFV-2026-373",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "title": "The carbon benefit entry in the Siem Reap electric bus feasibility assessment",
+  "work": "Cities Development Initiative for Asia. Feasibility Study for the Electric Bus Fleet as Public Service in Siem Reap City, 54128-001. Final Report, version 1, 22 April 2025.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Table 26 shows two daily carbon benefit amounts, USD 8,439.79 and 9,008.64, at one stated price.",
+  "reported_result": "Table 25 gives 169.30379 tonnes avoided daily and Table 26 prices it at USD 49.85 per tonne.",
+  "reconstruction": "The operands give USD 8,439.79 and the other pollutants yield the published USD 9,339.02 total after rounding.",
+  "scope": "Daily 2024-price emissions entries and their first-year escalation.",
+  "implications": "The published aggregate corroborates the lower carbon benefit. An overall project NPV or decision effect was not established.",
+  "limitations": "The annual model and exact escalation base date are unavailable.",
+  "sources": [
+    {
+      "label": "Final report and emissions tables",
+      "url": "https://cdia.asia/wp-content/uploads/2025/05/Final-Report_Siem-Reap-E-Bus.pdf#page=102"
+    }
+  ],
+  "author_response": "No AFV outreach was made.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Passenger and vehicle travel",
+      "Fuel comparison",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The report credits a proposed electric-bus service with avoiding vehicle travel by the people projected to switch from other modes.",
+      "Dividing Table 25’s baseline emissions by the listed per-vehicle factors gives 87,673.50, 8,149.50 and 8,104.50 vehicle-kilometres for the three motorised categories. Each equals its diverted rider count times 4.5 km, including 1,801 riders changing from vans or tour buses. This treats every displaced passenger-kilometre as one fewer vehicle-kilometre.",
+      "The fuel calculation separately treats all 25,000 tickets as replacing 4.5 km in a motor vehicle. Excluding the 1,907 projected walkers and cyclists from that rounded total lowers the conditional fuel saving from US$6,356.25 to US$5,871.40 per day at the printed fuel rate and price.",
+      "A person switching from a shared vehicle does not necessarily displace a vehicle trip. The report does not establish the occupancy and service changes needed to calculate avoided travel, or document the exact source of the small-mode emissions factors. This check does not estimate achievable carbon savings."
+    ]
+  }
+}
