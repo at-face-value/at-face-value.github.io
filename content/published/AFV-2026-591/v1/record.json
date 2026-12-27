@@ -1,0 +1,36 @@
+{
+  "title": "Drug labels and costs in a Thai smoking cessation comparison",
+  "work": "White et al., American Journal of Preventive Medicine, Results, Figure 3 and Appendix A.",
+  "outcome": "source_discrepancy",
+  "claim": "The evaluation compares cost per additional quitter for a Thai team-incentive programme with separately modeled gum and varenicline scenarios.",
+  "reported_result": "The paper gives Int$281 for the team programme. Figure 3 labels the four drug scenarios differently from the Results and Abstract.",
+  "reconstruction": "The figure assigns Int$790 and Int$2,073 to gum and Int$2,260 and Int$1,780 to varenicline. The Results attach those pairs, including their intervals, to the opposite drugs.",
+  "scope": "The drug labels and inputs underlying the shared cost-effectiveness display. The local randomized programme comparison is separate.",
+  "implications": "The team programme's reported point estimate is lower than the four displayed drug estimates. The label and numerator differences prevent a defensible corrected ordering of the two drugs.",
+  "limitations": "Exact matching quantities and costs for the drugs are unresolved. The displayed comparison does not establish comparative effectiveness against the team programme in this setting.",
+  "id": "AFV-2026-591",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original AJPM publication, Figure 3",
+      "url": "https://www.ajpmonline.org/article/S0749379713004492/pdf#page=8"
+    },
+    {
+      "label": "Author's original supplementary appendix",
+      "url": "https://www.justinswhite.com/uploads/1/2/6/7/12674104/supplement_teamcommitment.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The local trial compared counselling with counselling plus team incentives, an offered deposit and text messages. It measured six-month urine-verified seven-day abstinence.",
+      "Gum and varenicline estimates come from other recipients, settings and abstinence definitions. The local trial does not compare either drug with counselling or the team programme.",
+      "The display cannot tell decision-makers which drug has the lower local cost per additional quitter. The randomized counselling comparison supports a separate programme estimate."
+    ]
+  }
+}

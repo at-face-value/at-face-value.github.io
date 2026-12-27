@@ -1,0 +1,5 @@
+Figure ratio Int$ 790; matched effect 0.373: implied cost Int$ 294.67
+Figure ratio Int$ 2,073; matched effect 0.142: implied cost Int$ 294.37
+Figure ratio Int$ 2,260; matched effect 0.130: implied cost Int$ 293.80
+Figure ratio Int$ 1,780; matched effect 0.166: implied cost Int$ 295.48
+12-week drug scenario from daily rate: Int$ 294.91

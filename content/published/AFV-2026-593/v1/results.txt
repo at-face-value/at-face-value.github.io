@@ -1,0 +1,3 @@
+Initial classes 1,101,940 ha; geographic classes 1,132,527 ha; difference 30,587 ha
+Conditional cost per geographic hectare Int$ 9,474.39
+Implementation cost per modeled tonne Int$ 11.49

@@ -1,0 +1,3 @@
+Pathway changes among intenders 73.38%; among all triages 39.72%
+Pharmacy-only among intenders 70.71%
+Counterfactual EUR 210,440.00; post-triage EUR 199,272.50; difference EUR 11,167.50; break-even reduction 5.31%

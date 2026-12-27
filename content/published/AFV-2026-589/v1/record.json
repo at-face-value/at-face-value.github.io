@@ -1,0 +1,32 @@
+{
+  "title": "The medium-vulnerability share in Brazil's Mais Médicos allocation",
+  "work": "Brazil Ministry of Health, Nota Técnica 56/2025 CGPLAD/DGAPS/SAPS/MS, sections 2.1 and 3.1 and Figure 1.",
+  "outcome": "source_discrepancy",
+  "claim": "The ministry compares the allocation of capped Mais Médicos positions by municipal vulnerability tier before and after proposed reallocation.",
+  "reported_result": "Section 3.1.3 gives the medium-vulnerability share as about 31.4% before and 30.09% after. It repeats the same figures for the low tier.",
+  "reconstruction": "Figure 1 gives 28.53% before and 26.37% after for the medium tier, a 2.16 percentage point fall. Its low tier is 31.44% before and 30.10% after.",
+  "scope": "The underlying allocation display for previously authorized positions and the proposed cap. Shares and counts are separate.",
+  "implications": "The figure gives a larger fall for the medium tier than the prose implies. It preserves the reported shift in shares toward the high and very high tiers combined. Their share rises from 31.33% to 35.71%.",
+  "limitations": "The note describes authorizations and active uptake separately. The exhibit does not identify realized staffing, municipal outturn or resulting access.",
+  "id": "AFV-2026-589",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original ministry technical note, sections 2.1 and 3.1",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-56-2025-cgplad-dgaps-saps-ms.pdf/@@download/file"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The note compares a new allocation rule with the previous authorization cap across five vulnerability tiers.",
+      "A cap is not the number of physicians actually working. The allocation depends on uptake and staffing, and public costs depend on the federal and local financing and the resources used.",
+      "The share correction changes the reported size of the allocation shift. It does not establish effects on staffing, municipal spending, service access or health."
+    ]
+  }
+}

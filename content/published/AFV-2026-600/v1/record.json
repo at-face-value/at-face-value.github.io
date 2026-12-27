@@ -1,0 +1,32 @@
+{
+  "title": "Investment labels and health spending in Colombia’s procurement model",
+  "work": "Ávila-Montealegre et al., Inter-American Development Bank IDB-MG-01250, DOI 10.18235/0013308, Tables 2 and 4 and footnote 16.",
+  "outcome": "source_discrepancy",
+  "claim": "The study models lower medicine procurement prices and how redirecting the resulting budget space could affect investment and consumption.",
+  "reported_result": "Table 4 labels two blocks as changes in consumption. The prose distinguishes investment from consumption. The long-run results also describe a 10.8% fall in health spending.",
+  "reconstruction": "In the capital-tax example, the increases of 1.7%, 1.4% and 0.7% in the second block refer to investment. The first block’s values are 0.8%, 0.5% and 0.3% for consumption.",
+  "scope": "The exact Table 4 heading and the separate unit used for 2040 health-benefit spending in Table 2.",
+  "implications": "The second block’s label matters when comparing what the tax scenarios are predicted to change. The long-run 10.8% figure is a relative reduction in the share of GDP, as footnote 16 states.",
+  "limitations": "Both sets of results are model projections. The table reconciliation does not identify attainable procurement savings, the causal effects of tax changes or observed economic gains.",
+  "id": "AFV-2026-600",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original IDB publication and official report",
+      "url": "https://publications.iadb.org/en/macroeconomic-and-fiscal-effects-increased-efficiency-medicine-procurement-general-equilibrium"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares a procurement-efficiency scenario with a baseline and separately simulates alternative tax or spending uses of the released funds.",
+      "Prices actually attainable, market composition and the general-equilibrium assumptions affect spending, investment and consumption. No policy rollout is compared with an observed control.",
+      "Correct reading of the table separates projected investment from consumption and percentage of GDP from spending levels. It does not establish the realised budget effect."
+    ]
+  }
+}

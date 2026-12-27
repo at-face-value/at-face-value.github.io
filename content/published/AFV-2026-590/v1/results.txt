@@ -1,0 +1,4 @@
+Same-cost ratios: executive 4.26600 and table 4.08716
+Difference in reported gross values: USD 930,679.87
+Without inpatient component: gross USD 4,385,916.13, ratio 0.842807, net USD -818,021.63
+Share of reported inpatient value to reach break-even: 4.85%

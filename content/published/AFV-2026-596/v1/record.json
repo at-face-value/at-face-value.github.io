@@ -1,0 +1,32 @@
+{
+  "title": "Programme costs per dollar earned in Hong Kong supported employment",
+  "work": "Wong et al., Hong Kong Medical Journal 13(5 Suppl 5), 2007, pp. 30?34, Tables 1?3 on pp. 31?33.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The trial compares supported employment with conventional vocational rehabilitation over 18 months. Table 3 includes a programme cost per dollar of earnings.",
+  "reported_result": "The earnings row gives HK$1.94 per HK$1 earned for supported employment and HK$3.13 for conventional rehabilitation.",
+  "reconstruction": "The supported mean costs of HK$30,263 divided by mean earnings of HK$17,191 give HK$1.76 per HK$1 earned. The conventional figure reproduces. The neighboring HK$33,403 per competitive job would give 1.94 if used as the numerator.",
+  "scope": "The individual programme cost and earnings means for the two groups. The calculation does not combine job-level costs with participant earnings.",
+  "implications": "The relative ordering of the point estimates remains the same. The mean-cost replay changes the size of the apparent earnings comparison.",
+  "limitations": "Both earnings and programme cost estimates are uncertain. The reported costs exclude inpatient, outpatient and indirect costs, and the calculation does not establish a net social return.",
+  "id": "AFV-2026-596",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original HKMJ supplement, Tables 1 to 3",
+      "url": "https://www.hkmj.org/system/files/hkm0710sp5p30.pdf#page=4"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial assigned participants to supported employment with job coaching or to conventional stepwise vocational training with ordinary job-search channels.",
+      "Random assignment supports comparing observed employment outcomes over 18 months. Earnings and recorded programme spending are not the same as incremental economic value and total resource use.",
+      "The arithmetic changes one average ratio. It does not establish a causal cost per additional dollar earned, or a comprehensive comparison of welfare."
+    ]
+  }
+}

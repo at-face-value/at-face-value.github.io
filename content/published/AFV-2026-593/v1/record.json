@@ -1,0 +1,32 @@
+{
+  "title": "Mapped area and cost per hectare in a global mangrove restoration model",
+  "work": "Goto et al., Implementation costs of restoring global mangrove forests, One Earth 8(7), 101342, Summary, Table 3 and Figure 3.",
+  "outcome": "source_discrepancy",
+  "claim": "The study estimates what it would cost to implement mangrove restoration and its modeled carbon benefits.",
+  "reported_result": "The summary reports about 1.10 million hectares at Int$10.73 billion, or Int$9,739 per hectare. Table 3 gives a total of 1,132,527 hectares.",
+  "reconstruction": "The initial-condition rows sum to 1,101,940 hectares. The geographic classes sum to the printed total, 30,587 hectares more. Using the same rounded cost on the larger area gives about Int$9,474 per hectare.",
+  "scope": "Comparison of the reported area measures in the exact final article. Costs are 2022 purchasing-power-parity dollars for implementation.",
+  "implications": "A cost per hectare depends on which area is covered by the cost. No corrected value follows without a crosswalk between the two area totals.",
+  "limitations": "Acquisition, opportunity and transaction costs are outside the central estimate. Maintenance and monitoring are inconsistently recorded. The model does not identify feasible coverage or verify carbon credits.",
+  "id": "AFV-2026-593",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Version of record, Summary, Table 3 and Figure 3",
+      "url": "https://www.sciencedirect.com/science/article/pii/S259033222500168X"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares modeled restoration with no restoration, combining existing carbon protected from loss and additional regrowth over 40 years.",
+      "Observed implementation project costs inform the forecast. Realized survival, later use of the land, overspill and permanence affect how much additional carbon would remain.",
+      "The area check qualifies the cost per hectare. The modeled tonnes include retained carbon and cannot by themselves establish net measured removal or an all-in cost of credits."
+    ]
+  }
+}

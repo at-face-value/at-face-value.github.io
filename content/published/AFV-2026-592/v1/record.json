@@ -1,0 +1,32 @@
+{
+  "title": "Mileage reimbursement and transport costs in Ghana’s sample referral pilot",
+  "work": "Implementation of an Integrated Sample Referral System (ISRS) in Ghana, PLOS Global Public Health, Methods, Table 1 and Discussion.",
+  "outcome": "method_discrepancy",
+  "claim": "The study compares a mileage rate for its integrated specimen referral pilot with a higher published transport benchmark.",
+  "reported_result": "The study compares US$0.14 per km in the pilot with US$0.60 per km for another transport model, and discusses the difference as evidence of cost efficiency.",
+  "reconstruction": "The US$0.14 rate is an assigned mileage reimbursement applied to mapped round-trip kilometres and trip counts. The two pilot payments sum to US$9,361.10. The paper does not establish what resources the other rate covers.",
+  "scope": "The two reimbursement observations and the cited external rate. The comparison does not treat either rate as a fully costed matched route.",
+  "implications": "The US$0.46 per km gap shows a difference between stated rates. A fiscal or resource savings decision needs costs and services measured on the same basis.",
+  "limitations": "The paper reports no financial before-and-after data and no mode-specific cost breakdown. The cited diagnostic network report has no identifiable public cost exhibit in the source record.",
+  "id": "AFV-2026-592",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original PLOS evaluation, Methods and Table 1",
+      "url": "https://doi.org/10.1371/journal.pgph.0004735"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The pilot describes integrated delivery in Northern and Greater Accra. The US$0.60 estimate comes from a different referral model, without a paired local comparison on the same routes.",
+      "Existing vehicles, travel distances, route volumes and sample mix may affect costs and turnaround. The study did not measure the change in actual resources compared with running the prior services.",
+      "The mileage replay verifies the reported rate comparison. It cannot identify route savings or the effect on delivery performance and patient outcomes."
+    ]
+  }
+}

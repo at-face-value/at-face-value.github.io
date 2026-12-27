@@ -1,0 +1,4 @@
+Matched products 77.91%, unmatched 22.09%
+Order count 14,194; higher matched-price orders 95.74%
+Estimated difference as share of recorded spending 39.45%
+Central-award valuation implied by rounded aggregates S/ 50.8m

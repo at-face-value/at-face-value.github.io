@@ -1,0 +1,36 @@
+{
+  "title": "Inpatient savings in the Springfield Family Connects forecast",
+  "work": "Springfield and Greene County Health, Family Connects: Economic Evaluation, executive summary, Hospital Overnights and Tables 2 to 4, compared with the cited Goodman et al. trial through age five.",
+  "outcome": "method_discrepancy",
+  "claim": "The county forecasts societal savings from offering Family Connects home visits over 2024 to 2027.",
+  "reported_result": "The executive summary gives US$22.2 million in projected savings at 3%. Table 4 gives US$21.269 million in savings and US$5.204 million in programme costs. Inpatient visits contribute US$16.883 million of the table's savings.",
+  "reconstruction": "At the table cost the two savings figures give benefit-cost ratios of 4.27 and 4.09. The cited Durham trial's 73% figure applies to hospital overnights. The forecast applies it to visits and prices them per discharge.",
+  "scope": "Matched 3% display and the transfer of the inpatient outcome into the Missouri model, which uses 2022 U.S. dollars.",
+  "implications": "Holding the rest of the forecast fixed and removing its inpatient component lowers the table ratio to 0.84. This sensitivity shows that the conversion matters to the funding case.",
+  "limitations": "The source provides no matching local admission effect or bridge from nights to admissions and costs. The sensitivity does not estimate a revised value for inpatient savings.",
+  "id": "AFV-2026-590",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer economic evaluation, pp. 5 and 9 to 12",
+      "url": "https://familyconnects.org/wp-content/uploads/2024/03/Springfield-MO-Economic-Evaluation.pdf#page=5"
+    },
+    {
+      "label": "Cited Durham five-year randomized trial",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2781681"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The county model compares a rollout affecting the forecast completing cohort with no local Family Connects programme. Usual services continue in the comparison. Durham randomized the offer against usual care and followed children to age five.",
+      "The trial reported 95 versus 25 hospital overnights per 100 children, not a discharge count. Admissions and lengths of stay can both change. Local ages, usual services and unit costs affect the value under rollout.",
+      "The inpatient assumption drives most of the modeled savings. The original trial and forecast do not identify the incremental number or costs of Missouri admissions avoided."
+    ]
+  }
+}

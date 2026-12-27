@@ -1,0 +1,36 @@
+{
+  "title": "Private distribution costs in Kenya’s fertilizer subsidy appraisal",
+  "work": "Tegemeo Institute Working Paper 73/2024, executive summary, section 4.8.2, Tables 9 and 10 and Question 6.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The assessment compares financial benefit-cost ratios for public and modeled private distribution of subsidized fertilizer.",
+  "reported_result": "The executive summary describes the private ratio as about double the public one. Question 6 reports that private distribution retains only 6% of the supplier losses under public distribution.",
+  "reconstruction": "The table ratios rise from 1.113 to 1.225, about 10.1%. The return above one nearly doubles, as the discussion describes. On the disclosed loss totals, private losses are 10.23% of public losses.",
+  "scope": "The modeled ratios on the common farmgate benefit and stated financial costs. The report’s separate economic ratio has different output valuation and fiscal assumptions.",
+  "implications": "The same published model shows a modest proportional rise in the ratio. The 6% result needs its own denominator before it is used to describe residual losses.",
+  "limitations": "Private retail participation, margins and delivery changes are assumed. Historical procurement numbers use a separate perimeter and do not identify the alternative supplier loss or observed fiscal savings.",
+  "id": "AFV-2026-594",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Tegemeo working paper 73/2024",
+      "url": "https://tegemeo.egerton.ac.ke/images/Evaluating_Kenyas_National_Fertilizer_Subsidy_Program_Implementation__Crowding-out__and_Benefit-Cost_Assessment_2.pdf"
+    },
+    {
+      "label": "Earlier cited procurement assessment",
+      "url": "https://tegemeo.egerton.ac.ke/images/_tegemeo_institute/downloads/publications/technical_reports/fak_report_published_.pdf#page=1"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The calculation compares government distribution over three seasons with a private alternative that holds modeled maize benefits fixed.",
+      "Farm demand, commercial purchases, stock losses and dealer participation could change with the delivery channel. Lost margins can include transfers as well as costs to suppliers.",
+      "The arithmetic reconciles the claim of doubling for excess return and identifies a separate loss denominator gap. It does not establish net fiscal savings or greater social welfare under private delivery."
+    ]
+  }
+}

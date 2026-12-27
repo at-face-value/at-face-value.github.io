@@ -1,0 +1,3 @@
+Technology sensitivity implied change PHP -430,342.22; effective year-zero base PHP 4,303,422.16
+If the full machinery subtotal is affected at year zero, NPV PHP -390,719.00
+Rounded level-flow illustration NPV PHP 2,773,883.04
