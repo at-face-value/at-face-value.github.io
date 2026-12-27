@@ -1,0 +1,36 @@
+{
+  "title": "Production revenue and project costs in a Karnataka water reuse appraisal",
+  "work": "Manisha et al., Groundwater for Sustainable Development 26 (2024) 101284, section 3.4 and Table 4.",
+  "outcome": "method_discrepancy",
+  "claim": "The study estimates the economic return to reusing treated water for groundwater recharge in Kolar.",
+  "reported_result": "The 2018–42 table compares discounted gross sector revenue of US$207.87 million with treatment and pumping costs of US$47.90 million. The abstract separately gives a 3.14 ratio using production costs.",
+  "reconstruction": "The project-cost table gives US$159.97 million in net present value and a 4.34 ratio. Its revenue and cost boundaries differ from the producer comparison.",
+  "scope": "Projected gross incremental crop, raw cocoon and fish revenue versus the specified treatment and pumping costs.",
+  "implications": "A joint resource return would need matched incremental production and water-supply costs, classified and discounted on the same basis.",
+  "limitations": "The displayed comparisons do not identify a single combined welfare ratio or a causal programme effect.",
+  "id": "AFV-2026-628",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original journal publication",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352801X24002078"
+    },
+    {
+      "label": "Exact publication annexed to Karnataka's legislative answer",
+      "url": "https://kla.kar.nic.in/council/Replies/unstarred/19122024/usq1222%2819122024%29.pdf#page=38"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation contrasts reuse-linked production against a projection of earlier production trends.",
+      "Concurrent production changes, inputs and demand can alter gross sales. There is no concurrent external site through which to isolate what reuse caused.",
+      "The project model arithmetic reproduces. Its ratio is conditional on the projected production counterfactual and the included treatment and pumping costs."
+    ]
+  }
+}

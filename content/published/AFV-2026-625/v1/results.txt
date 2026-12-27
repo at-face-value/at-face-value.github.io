@@ -1,0 +1,3 @@
+Chinese tariff-scale gain conditional on unchanged handling: 0.08346
+Equivalent cutoff per normalized gain CNY 149,852.43
+Mean point savings provider CNY 3,710, societal CNY 6,878

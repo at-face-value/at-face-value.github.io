@@ -1,0 +1,32 @@
+{
+  "title": "The spending comparison behind a French supported-employment projection",
+  "work": "Agence nouvelle des solidarités actives, Les coûts évités par le déploiement du dispositif Emploi accompagné, 2023, pp. 4–6 and Appendix 1.",
+  "outcome": "method_discrepancy",
+  "claim": "The report extrapolates an estimated EUR7.3 million reduction in selected spending across about 9,300 supported-employment participants.",
+  "reported_result": "The survey comparisons report EUR802 less in the first year and EUR411 less again in the second year for selected payments and psychiatric stays.",
+  "reconstruction": "The second-year difference is EUR1,213 versus before entry. A full first and second year therefore adds to EUR2,015 in the reported arithmetic. Different lengths of participation enter the national projection.",
+  "scope": "Reported changes in allowances, sick leave and psychiatric inpatient spending, with duration-based extrapolation across the programme.",
+  "implications": "Treat EUR7.3 million as a gross projection for these spending categories. A net programme return needs operating costs and a comparison with usual support.",
+  "limitations": "There are 462 first-wave and 136 second-wave responses. Exact within-year national weights and spending for a matched comparison group are unavailable.",
+  "id": "AFV-2026-630",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Ansa quantitative report",
+      "url": "https://www.solidarites-actives.com/sites/default/files/2023-10/ANSA_DGCS_Emploi_accompagne%CC%81_Cou%CC%82ts%20e%CC%81vite%CC%81s_Rapport%202023_vF.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The comparison observes people before and after entering supported employment, without observing matched people on usual support.",
+      "Spending around entry may reflect acute needs. Follow-up response and the timing of psychiatric stays may also affect the differences.",
+      "The projection establishes its approximate gross scope. It cannot establish savings attributable to the programme or net welfare after costs and transfers."
+    ]
+  }
+}

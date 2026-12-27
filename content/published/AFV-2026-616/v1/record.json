@@ -1,0 +1,32 @@
+{
+  "title": "Participation and spending denominators in a Finnish R&D subsidy model",
+  "work": "Takalo, Toivanen and Wahlberg, Welfare Effects of R&D Support Policies, 30 December 2025 research paper, Tables 6–7.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The simulation compares project subsidies with a tax credit and reports application probabilities and public costs.",
+  "reported_result": "Table 7 reports a 15.2% average subsidy application probability, EUR59,410 conditional public subsidy cost and EUR26,644 unconditional mean public subsidy cost.",
+  "reconstruction": "If the cost means pool the same units and public subsidy cost is zero outside subsidized projects, their ratio implies that 44.85% of units had positive cost. This exceeds the 15.2% applicant share on that reading.",
+  "scope": "The displayed conditional and unconditional public cost means and the application probability. The source describes pooling firms and simulation rounds unless otherwise stated.",
+  "implications": "The reported costs cannot be combined with the application figure under a common pooling assumption. A disclosed firm, project or simulation weighting bridge is needed before using the costs for a participation-based budget comparison.",
+  "limitations": "The figures may aggregate the recipient and unconditional populations differently. The reconstruction does not identify a corrected receipt rate, fiscal cost or welfare comparison.",
+  "id": "AFV-2026-616",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original research paper with appendices, Table 7",
+      "url": "https://aalto-econ.fi/toivanen/TTW_2026_maintext_appendix.pdf#page=43"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The structural model compares selective project subsidies and a research tax credit with a simulated no-support regime, using project data from Finland’s subsidy era.",
+      "Applying firms, approved projects, application costs and research spillovers determine public costs and modeled welfare. The tax credit is not an observed comparative intervention in these data.",
+      "The conditional arithmetic identifies an apparent denominator gap. It does not change the ranked welfare effects or establish future budget requirements."
+    ]
+  }
+}

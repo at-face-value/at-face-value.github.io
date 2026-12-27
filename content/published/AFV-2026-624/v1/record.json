@@ -1,0 +1,36 @@
+{
+  "title": "What the Nepal school resilience appraisal's return covers",
+  "work": "Asian Development Bank, Nepal Disaster Resilience of Schools Project 51190-001, Economic and Financial Analysis Report, sections D and E and Table 3.",
+  "outcome": "method_discrepancy",
+  "claim": "The appraisal estimates the economic return from rebuilding, retrofitting and improving disaster management across schools.",
+  "reported_result": "The combined programme has a projected economic internal rate of return of 7.8% and net present value of NRs4,924 million.",
+  "reconstruction": "Projected wages from the quantity and quality of education contribute NRs67,992.4 million, or 92.1% of the table's undiscounted benefits. The value assigned to lives saved contributes 0.08%.",
+  "scope": "The three-part programme compared with temporary learning centres renewed every four years. Benefit shares use the printed undiscounted totals.",
+  "implications": "The combined return informs that programme comparison. Appraising retrofits on their own would need costs and benefits incremental to a comparable rebuilt school.",
+  "limitations": "The report discusses conventional reconstruction qualitatively and provides no monetized comparison between equally restored schools with and without the additional seismic protection.",
+  "id": "AFV-2026-624",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original ADB economic and financial analysis",
+      "url": "https://www.adb.org/sites/default/files/linked-documents/51190-001-sd-03.pdf"
+    },
+    {
+      "label": "Project and appraisal documents",
+      "url": "https://www.adb.org/projects/documents/nep-51190-001-rrp"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The modeled alternatives deliver different classroom capacity, quality and protection. The temporary-centre baseline has facilities replaced every four years.",
+      "Differences in access and education account for much of the projected long-run wages. A comparison between the full programme and temporary facilities cannot isolate the value of physical protection.",
+      "The printed model supports the reported benefit shares and establishes the scope of the combined return. Standalone retrofit effects would need a matched alternative with comparable school provision."
+    ]
+  }
+}

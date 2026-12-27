@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-625}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-625/}
+\begin{document}
+\AFVTitle{Utility units in a Chinese stroke home-care evaluation}
+\AFVAbstract{The evaluation in Harbin reports lower mean costs and a 0.06 difference between groups in quality-adjusted gains from baseline. With unchanged time weights and outcome handling, 0.060 on the normalized gain scale equals 0.08346 on the original tariff gain scale. A CNY107,730 threshold per tariff-scale unit corresponds to about CNY149,852 per normalized unit. A threshold and the outcome measure need matching units. The two favorable point cost differences are unaffected by this conversion.}
+
+\AFVSection{Published comparison and reconstruction}
+The analysis integrates changes from baseline after rescaling the Chinese EQ-5D utility tariff. Mean costs are CNY3,710 lower from the provider perspective and CNY6,878 lower from the societal perspective. With unchanged time weights and outcome handling, 0.060 on the normalized gain scale equals 0.08346 on the original tariff gain scale. A CNY107,730 threshold per tariff-scale unit corresponds to about CNY149,852 per normalized unit. \cite{base}
+
+The groups gain 0.15 and 0.09 normalized units. Adding 0.391 and dividing by 1.391 rescales utilities, but the baseline difference cancels the added term on a common living-time scale. Published provider costs are CNY4,686 and CNY8,396, and societal costs CNY12,885 and CNY19,763, each intervention then control. Rounded means cannot reconstruct joint bootstrap draws.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The trial compares enhanced post-discharge home care against standard discharge care with a short social-control call. The evaluation accrues measured changes from participants' own baseline over follow-up.
+
+\textbf{Causal problem.} A trial contrast does not resolve which unit should be paired with a tariff-based decision threshold. Separately anchored deaths or changes in integration can affect the conversion.
+
+\textbf{Implication.} The unit comparison conditions interpretation of the reported gain and its threshold. It leaves the point cost differences and the trial's intervention comparison intact.
+
+\begin{thebibliography}{3}
+\bibitem{base} Wong et al., Economic Evaluation of an Enhanced Post-Discharge Home-Based Care Program for Stroke Survivors, Value in Health, 2024, Methods and cost results. \href{https://doi.org/10.1016/j.jval.2024.01.012}{Original study and utility methods}
+\end{thebibliography}
+\end{document}

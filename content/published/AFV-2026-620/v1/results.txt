@@ -1,0 +1,3 @@
+Verified referrals 89.47%; verified passes 5.21%
+Sensitivity in 37 verified records 93.33%; specificity 86.36%
+Direct screening cost USD 10.76 per child

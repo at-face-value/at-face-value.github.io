@@ -1,0 +1,32 @@
+{
+  "title": "The local-currency cost in Mexico’s automotive supplier programme",
+  "work": "JICA ex-post evaluation, Project for Automotive Supply Chain Development in Mexico, Table 3 and sections 3.3.1.1–3.3.1.2.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The evaluation reports Japanese and Mexican contributions when comparing programme delivery costs with the planned budget.",
+  "reported_result": "Table 3 gives 8.220 million pesos as about JPY6.43 million. The same table states an exchange rate of 7.82 yen per peso.",
+  "reconstruction": "At that printed exchange rate, 8.220 million pesos gives JPY64.28 million, about ten times the printed yen equivalent.",
+  "scope": "The displayed conversion of the Mexican contribution. The Japanese planned amount and actual outlay have their own scope.",
+  "implications": "The contribution needs a unit or exchange basis check before it can be combined with Japanese outlays or used to calculate a total cost per supported company.",
+  "limitations": "The detailed cost schedule needed to distinguish a misplaced digit from an amount or classification change is unavailable. The arithmetic conditions on the printed peso amount and rate.",
+  "id": "AFV-2026-617",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original JICA report, Table 3 and project costs",
+      "url": "https://www2.jica.go.jp/en/evaluation/pdf/2023_201200154_4_f.pdf#page=19"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The evaluation describes training, in-plant advice and national coordination for selected supplier firms. Its expenditure comparison is actual resource inputs against project plans.",
+      "No equivalent unsupported firms or expansion scenario are identified for attributing output to the programme. Costs per supported company depend on which expert time and local inputs are counted.",
+      "The conversion check qualifies programme accounting. It does not establish a resulting economic gain or an alternative all-payer overrun."
+    ]
+  }
+}
