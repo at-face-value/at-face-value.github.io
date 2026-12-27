@@ -1,0 +1,32 @@
+{
+  "title": "Percentage points and delivery time in essential medicine procurement",
+  "work": "Wang and Zahur, Journal of Health Economics 101, 102996, Tables 1–2 and section 4.1.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes adjusted reductions of 28% for the Pooled Procurement Mechanism and 35% for domestic Central Medical Stores.",
+  "reported_result": "In the linear delay regression, the coefficients against direct manufacturer purchases are minus 0.28 and minus 0.35.",
+  "reconstruction": "For a binary late-delivery indicator these are absolute differences of 28 and 35 percentage points. The separate lead time coefficient is an increase of 113.8 days for pooled procurement.",
+  "scope": "Transaction-level changes in delay relative to the scheduled date, with order-to-delivery time as a separate outcome.",
+  "implications": "The coefficients require a comparable adjusted baseline to express a relative percentage change. The crude direct-purchase delay share of 59% does not supply that baseline.",
+  "limitations": "The records do not establish effects on all medicine orders, stockouts, patient access or total resources used.",
+  "id": "AFV-2026-520",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Version of record, Tables 1 and 2",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016762962500030X"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares Global Fund transactions purchased through international pooled procurement or domestic Central Medical Stores with direct manufacturer transactions, adjusting for recorded characteristics.",
+      "Orders are late when delivery is after schedule. Longer lead time can coexist with lower late-delivery probability if the schedule or ordering practice differs. The models and sensitivity comparisons do not observe both procurement routes for the same transaction.",
+      "Correcting the outcome unit clarifies the empirical comparison. Decisions about procurement routes also depend on urgent supply needs, attainable prices and stock availability."
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Base EUR 0.103 per cubic metre; without nutrient-saving line EUR -0.055
+Base EUR 0.155 per cubic metre; without nutrient-saving line EUR -0.003
+Base EUR 0.109 per cubic metre; without nutrient-saving line EUR -0.049

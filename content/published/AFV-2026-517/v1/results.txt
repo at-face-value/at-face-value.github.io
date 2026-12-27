@@ -1,0 +1,3 @@
+Modeled mortality value share: 92.63%
+Ratio on displayed amounts: 4.685
+Conditional ratio excluding mortality valuation: 0.345

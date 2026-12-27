@@ -1,0 +1,32 @@
+{
+  "title": "The QALY denominator in Australia’s right@home economic evaluation",
+  "work": "BMJ Open economic evaluation, e052156, Tables 3–5 and Figure 3.",
+  "outcome": "conditional_incompatibility",
+  "claim": "The evaluation reports an incremental cost-effectiveness ratio for sustained nurse home visiting versus usual maternal and child health care.",
+  "reported_result": "It reports AUD7,685 in incremental cost and AUD258,476 per QALY. Table 5 shows an adjusted gain of 0.01 QALYs, with confidence interval minus 0.01 to 0.02.",
+  "reconstruction": "If the reported cost and ratio use the same analysis set, they imply a gain of about 0.0297 QALYs. The separately reported complete-case cost and ratio imply 0.0400 QALYs.",
+  "scope": "Reconciliation of reported costs, QALYs and ratios. Complete-case and adjusted estimates have separate scopes.",
+  "implications": "The displayed adjusted cost and effect do not reproduce the ratio without a matched analysis set or model-output bridge.",
+  "limitations": "Unrounded inputs, imputed observations and bootstrap draws for the displayed ratio are unavailable.",
+  "id": "AFV-2026-519",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation, Tables 3 to 5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8650480.1/PMC8650480.1.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial randomises offered sustained home visits against established usual maternal-child health services, following families through child age three.",
+      "The economic outcome concerns maternal utility and payer expenditure. Missing data and adjustment affect compatible estimates and the ratio. Long-term child utility was outside this calculation.",
+      "A matched denominator would make the printed ratio reproducible. The observed contrast does not establish lifetime benefits or justify a different funding decision by itself."
+    ]
+  }
+}

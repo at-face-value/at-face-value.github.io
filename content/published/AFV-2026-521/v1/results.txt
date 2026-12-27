@@ -1,0 +1,4 @@
+Crude risks: 29.17% and 78.57%
+Crude absolute difference: 49.40 percentage points
+Crude relative risk reduction: 62.88%
+Crude odds ratio: 0.112; adjusted odds reduction: 90%

@@ -1,0 +1,36 @@
+{
+  "title": "What counts as a Medicaid benefit in South Carolina’s nurse visiting model",
+  "work": "Sorenson Impact Institute, The Impact of Nurse-Family Partnership on At-Risk Families and Children in South Carolina, March 2023, Figure A2 and Appendix.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The model reports about US$91.8 million in economic value to federal and state Medicaid.",
+  "reported_result": "Figure A2 assigns US$85.058 million of that total to avoiding deaths. The comparison uses US$19.6 million in programme costs.",
+  "reconstruction": "On the displayed values the ratio is about 4.685. Removing only the modeled mortality valuation leaves about 0.345 with the rest of the comparison held fixed.",
+  "scope": "The label and role of mortality valuation in the published Medicaid-labeled comparison.",
+  "implications": "A payer budget reading would count a social valuation of avoiding deaths as money available to Medicaid. Removing only that valuation puts the modeled ratio below one.",
+  "limitations": "The remaining values are also modeled. The published valuation cannot establish realised programme or reimbursement savings.",
+  "id": "AFV-2026-517",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original economic appraisal, Figure A2",
+      "url": "https://sorensonimpactinstitute.com/wp-content/uploads/2023/03/The-Impact-of-Nurse-Family-Partnership-on-At-Risk-Families-and-Children-in-SC-3-27-23.pdf"
+    },
+    {
+      "label": "Later local randomised trial",
+      "url": "https://doi.org/10.1001/jamapediatrics.2025.1600"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal models expanding home visiting to teenage Medicaid-eligible mothers relative to standard and community services, using effects from earlier studies.",
+      "A later trial randomised a broader population and measured a different composite outcome. It cannot validate the specific modeled infant mortality gain or tell us that the gain is zero.",
+      "The accounting sensitivity distinguishes expected social valuations from a payer budget case. Both depend on effects and resource changes applicable to the intended programme."
+    ]
+  }
+}

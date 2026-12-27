@@ -1,0 +1,32 @@
+{
+  "title": "Odds and risks in the Burundi medicine procurement comparison",
+  "work": "Burundi medicine procurement study, Research Square version 1, DOI 10.21203/rs.3.rs-8307258/v1, Tables 3–4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes centrally procured medicines as 90% less likely to miss its reference price.",
+  "reported_result": "Table 4 gives an adjusted odds ratio of 0.10. Table 3 gives 7 of 24 and 11 of 14 sampled medicines missing the benchmark.",
+  "reconstruction": "The model gives 90% lower adjusted odds. The displayed unadjusted risks are 29.17% and 78.57%, a difference of 49.40 percentage points.",
+  "scope": "Crude proportions and adjusted odds for sampled tracer items costing over 105% of the international reference price.",
+  "implications": "The reported odds ratio does not yield a 90% lower probability. The relative crude risk is about 62.9% lower and is a separate descriptive comparison.",
+  "limitations": "Adjusted baseline probabilities, comparable basket availability and paid volumes are not reported.",
+  "id": "AFV-2026-521",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact version 1, Tables 3 and 4",
+      "url": "https://doi.org/10.21203/rs.3.rs-8307258/v1"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares medicine items acquired centrally with items acquired through decentralised channels against its price benchmark.",
+      "Some medicines were bought outside the central supply when unavailable centrally. Selection into purchasing routes and the small product sample limit a policy comparison assuming all medicines go through the same route.",
+      "The odds language can be corrected within the model. The results do not identify fiscal savings or whether the same medicines could be supplied through the alternative."
+    ]
+  }
+}

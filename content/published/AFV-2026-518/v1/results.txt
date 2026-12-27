@@ -1,0 +1,3 @@
+Count 74: USD 1,837.22 per predicted threshold outcome
+Count 73: USD 1,862.38 per predicted threshold outcome
+Table component sum USD 2,804; prose components USD 2,834
