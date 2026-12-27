@@ -1,0 +1,6 @@
+Urban: DALYs 2217.60, USD per DALY 901.88
+Urban: DALYs 2169.86, USD per DALY 921.72
+Rural: DALYs 1663.20, USD per DALY 426.89
+Rural: DALYs 1627.40, USD per DALY 436.28
+Urban scenario: 240,000 baseline cases -> 96,000 after an assumed 60% reduction.
+Rural scenario: 180,000 baseline cases -> 72,000 after an assumed 60% reduction.

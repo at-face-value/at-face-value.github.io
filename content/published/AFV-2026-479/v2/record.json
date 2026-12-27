@@ -1,0 +1,44 @@
+{
+  "title": "Modeled morbidity and the incidence assumption in Zimbabwe's water safety appraisal",
+  "work": "Mbiza et al., Journal of Water, Sanitation and Hygiene for Development 15 (2025), 907–925, Methods, Table 5, section 4.6 and Conclusion.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The appraisal projects urban and rural morbidity benefits over ten years and says implementation yielded a 60% reduction in disease incidence.",
+  "reported_result": "Table 5 gives 21,710 and 16,260 urban and rural DALYs averted, and US$92.16 and US$43.68 per DALY. The calculation section instead gives 2,217.6 and 1,663.2 DALYs. The assumed 60% decline is the upper end of the 40 to 60% range.",
+  "reconstruction": "The calculation-section inputs give about US$902 and US$427 per modeled DALY. Exact five-day duration instead gives about 2,170 and 1,627 DALYs. The 60% scenario models declines from 240,000 to 96,000 and 180,000 to 72,000 annual cases. Three references cited for the magnitude do not substantiate it.",
+  "scope": "The source's internal ten-year morbidity calculation, defined intervention and comparator, and references cited for the assumed incidence reduction.",
+  "implications": "The calculation-section ratios remain below the article's illustrative US$1,500 per DALY threshold under the same assumed decline. The cited evidence does not establish that the plans achieved it or identify actual local economic return.",
+  "limitations": "No documented difference in horizon, mortality or duration reconciles the two sets of morbidity values. No local incidence effect or fiscal return has been verified.",
+  "id": "AFV-2026-479",
+  "version": 2,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original IWA appraisal and cited bibliography",
+      "url": "https://doi.org/10.2166/washdev.2025.092"
+    },
+    {
+      "label": "Article at the Trang reference locator",
+      "url": "https://doi.org/10.3390/ijerph13121190"
+    },
+    {
+      "label": "Article at the DOI listed for Peletz 2018b",
+      "url": "https://doi.org/10.1016/j.ijheh.2018.04.010"
+    },
+    {
+      "label": "Monitoring study matching the Peletz 2018a title",
+      "url": "https://doi.org/10.3390/ijerph13030275"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal evidence",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal compares infrastructure, monitoring and training for new water safety plans with continuing existing systems. The analysis assumes a reduction in cases and uses secondary data.",
+      "Section 4.6 describes 60% as the upper end of the modeled 40 to 60% range. Two reference locators point to papers on other topics. The third describes water-quality monitoring without estimating a reduction in diarrhoea. The article's Conclusion describes the reduction as achieved.",
+      "The appraisal does not measure an incidence change caused by the plans. A cost per modeled DALY depends on assumptions about local incidence, duration, costs and treatment alternatives."
+    ]
+  }
+}
