@@ -352,6 +352,10 @@
     "AFV-2026-050/v5": {
       "kind": "report_revision",
       "summary": "Edition 4 presents the causal claim, evidence and economic implications with inline labels and a comparison table."
+    },
+    "AFV-2026-550/v3": {
+      "kind": "report_revision",
+      "summary": "The record and technical note now cite Annex 3, Tables 4 and 5, of the World Bank appraisal. The calculations and interpretation are unchanged."
     }
   }
 }
