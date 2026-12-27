@@ -1,0 +1,43 @@
+{
+  "id": "AFV-2026-006",
+  "version": 4,
+  "release_date": "2026-12-27",
+  "title": "Hospitalisation costs in an Australian needle and syringe programme evaluation",
+  "work": "Kwon et al. (2026), Return on Investment 3 evaluation of Australian needle and syringe programmes.",
+  "outcome": "numerical_discrepancy",
+  "claim": "Appendix 1, section A.3 (p. 31) calculates the upper cost per episode of injection-related injury or disease.",
+  "reported_result": "The text gives A$1,580 per episode. The calculation in parentheses reads A$13,809 x 0.11 = A$1,867.",
+  "reconstruction": "A$13,809 x 0.11 gives A$1,518.99. Using the 2024 cost of A$14,361 gives A$1,579.71, which rounds to the stated A$1,580. The separate median of A$912 reproduces using 3.1%.",
+  "scope": "The multiplication error is confined to the displayed calculation. The choice of hospitalisation share for the median remains a methodological sensitivity.",
+  "implications": "The HIV/HCV base ratio of 2.02 excludes these costs. The displayed error alone establishes no change to the supplementary ratio of 2.33 or its uncertainty interval.",
+  "limitations": "The calculation uses the rounded 11% share. The two underlying rates may describe different populations. The intended model input cannot be inferred from the parenthesis alone.",
+  "sources": [
+    {
+      "label": "Kwon et al. 2026 ROI3 report, Appendix 1",
+      "url": "https://www.kirby.unsw.edu.au/sites/default/files/documents/Return-on-Investment-3_report.pdf"
+    },
+    {
+      "label": "Public NSP ROI model repository",
+      "url": "https://github.com/The-Kirby-Institute/NSP-ROI-model"
+    },
+    {
+      "label": "National IDRS 2024, Table 23 (printed p. 111)",
+      "url": "https://www.unsw.edu.au/content/dam/pdfs/medicine-health/ndarc/research-reports/2024-02-ndarc/National%20IDRS%202024%20-%20Report.pdf#page=112"
+    }
+  ],
+  "author_response": "An author disagreed with the earlier concern about the median denominator. That response concerned the median assumption only.",
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Incidence input",
+      "Modelled benefit",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The supplementary evaluation credits current needle and syringe programme coverage with avoiding episodes of injection-related injury or disease compared with its modelled alternative without coverage.",
+      "The 2024 National Illicit Drug Reporting System survey reports that 29% of 877 respondents had at least one issue in the previous month (Table 23). ROI3 Appendix 1 uses 0.29 episodes per person-year at current coverage. The number of people affected in one month does not identify the number of new episodes in a year.",
+      "With its coverage, effectiveness and price inputs held fixed, the workbook’s use of this rate yields about 13,572 episodes avoided and A$12.38 million in additional benefits. The workbook’s benefit–cost ratio goes from 2.02 with this benefit excluded to 2.33 with it included.",
+      "The monthly survey proportion cannot determine the annual rate or the causal effect of coverage. Changing the rate could also affect the linked cost per episode. These checks identify the dependence of the supplementary comparison without giving a corrected ratio. The main HIV and hepatitis C analysis excludes this benefit."
+    ]
+  }
+}
