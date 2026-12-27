@@ -1,0 +1,32 @@
+{
+  "title": "Lagged wealth results in an Uzbekistan crop-insurance experiment",
+  "work": "Moritz, Kuhn and Bobojonov, Australian Journal of Agricultural and Resource Economics 69:598–610, 2025, sections 4 and 5.2.2 and Table 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes how insurance payouts affect end-of-season wealth across simulated post-drought seasons.",
+  "reported_result": "The prose highlights wealth differences of UZS147,310 for lag 1 and UZS123,513 for lag 3, with p-values of 0.032 and 0.044.",
+  "reconstruction": "The estimates are below 0.10 before adjustment. Applying the stated five-outcome Bonferroni treatment gives adjusted p-values of 0.16 and 0.22. Table 4 does not give either wealth estimate a significance star.",
+  "scope": "Two wealth estimates for lagged payouts in the post-drought subsample. Other outcomes and full-sample results are distinct comparisons.",
+  "implications": "The estimates are positive, but the stated multiple-testing convention does not support treating these two estimates as statistically established gains.",
+  "limitations": "The analysis uses framed decisions with insured and uninsured simulated seasons, followed by instrumented estimates. It does not measure realised long-run farm wealth or the economics of programme uptake.",
+  "id": "AFV-2026-605",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Wiley article, Table 4 and section 5.2.2",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1467-8489.70023"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Rainfed farmers made insurance and resource choices in repeated framed scenarios. The estimations compare economic decisions with and without coverage or payouts under the experiment.",
+      "Payout timing, simulated drought and prior choices affect the comparison. Actual terms, weather and access to credit may differ for a real programme.",
+      "The multiple-testing check changes how strongly the two wealth results can be stated. It does not identify a lasting field return to adopting the insurance."
+    ]
+  }
+}

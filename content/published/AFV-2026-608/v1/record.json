@@ -1,0 +1,36 @@
+{
+  "title": "Antenatal and total costs in the Netherlands HoTeL maternity trial",
+  "work": "Bekker et al., HoTeL randomized non-inferiority trial, Lancet Digital Health, abstract, Table 4, Discussion and original appendix.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The trial compares home telemonitoring with hospital admission for selected complicated pregnancies and reports lower healthcare costs.",
+  "reported_result": "The abstract reports an 18% reduction in antenatal costs and the Discussion also cites 18%. Table 4 reports several different cost measures.",
+  "reconstruction": "Mean antenatal costs of EUR3,115 versus EUR5,889 imply 47.1% lower. Total mean costs of EUR18,691 versus EUR26,084 imply 28.3% lower. Total median costs imply 21.0% lower.",
+  "scope": "The published 2020-euro group costs. Total and antenatal amounts, and means and medians, use different denominators.",
+  "implications": "The 18% figure needs its own stated estimator before publication readers can reproduce it from Table 4. The national funding extrapolation additionally depends on eligibility and use.",
+  "limitations": "The table and original supplement do not identify a matching adjusted 18% comparison. The national projection cannot determine adoption or marginal cash costs.",
+  "id": "AFV-2026-608",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Lancet Digital Health article, Table 4",
+      "url": "https://www.sciencedirect.com/science/article/pii/S258975002200231X"
+    },
+    {
+      "label": "Original trial supplement",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S258975002200231X-mmc1.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial randomized clinically selected pregnancies to home telemonitoring with daily review or hospital care.",
+      "The trial assesses non-inferiority for a composite outcome. National changes in caseload, hospital capacity and costs depend on which patients use home monitoring and which hospital resources can be reduced.",
+      "The group cost calculations identify the published scopes. They do not establish a corrected 18% estimate, equivalent results for every outcome or national cash savings."
+    ]
+  }
+}

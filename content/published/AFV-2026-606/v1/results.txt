@@ -1,0 +1,2 @@
+Mexico: printed factors give 2,730 vs adjusted row 27,288; ratio 9.9956
+Nicaragua: printed factors give 1,500 vs adjusted row 15,000; ratio 10.0000

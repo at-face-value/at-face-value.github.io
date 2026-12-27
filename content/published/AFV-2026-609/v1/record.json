@@ -1,0 +1,36 @@
+{
+  "title": "Cost measures in the Dutch SAFE@HOME maternity monitoring studies",
+  "work": "Van den Heuvel et al., original SAFE@HOME pilot, Table 3, and later Sage multicentre abstract DOI 10.1177/15305627251407897.",
+  "outcome": "source_discrepancy",
+  "claim": "SAFE@HOME evaluations compare home monitoring with an earlier maternity care pathway and report antenatal cost differences.",
+  "reported_result": "The pilot describes approximately eight euros of net difference per euro of eHealth cost. The later report gives mean costs of EUR7,142 and EUR6,756 and a difference of EUR368.",
+  "reconstruction": "The pilot median difference of EUR888 over EUR115 gives 7.72. The later abstract’s displayed means differ by EUR386, or 5.40% of EUR7,142.",
+  "scope": "The published pilot calculation and the separate unadjusted subtraction of the later abstract values.",
+  "implications": "The pilot ratio reproduces on the median cost and eHealth charge basis. An explicit basis is needed to reconcile the later abstract’s displayed mean difference.",
+  "limitations": "The later adjusted analysis and costing table were unavailable. The subtraction cannot replace an adjusted estimate or measure programme-wide net resource savings.",
+  "id": "AFV-2026-609",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original SAFE@HOME pilot publication",
+      "url": "https://doi.org/10.1016/j.preghy.2021.03.004"
+    },
+    {
+      "label": "Later Sage multicentre article abstract",
+      "url": "https://journals.sagepub.com/doi/10.1177/15305627251407897"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The original pilot compares women in a home maternity monitoring pathway with an earlier conventional care cohort. The later multicentre comparison has its own before-and-after populations.",
+      "Patient eligibility, case severity, admissions and bed availability can change over time. Costs recorded for care cannot be treated as released capacity or resources without knowing what would otherwise have occurred.",
+      "The text and arithmetic clarify reported cost scopes. They do not identify a causal saving or an updated ratio for the later cohort."
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-608}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-608/}
+\begin{document}
+\AFVTitle{Antenatal and total costs in the Netherlands HoTeL maternity trial}
+\AFVAbstract{The trial compares home telemonitoring with hospital admission for selected complicated pregnancies and reports lower healthcare costs. Mean antenatal costs of EUR3,115 versus EUR5,889 imply 47.1\% lower. Total mean costs of EUR18,691 versus EUR26,084 imply 28.3\% lower. Total median costs imply 21.0\% lower. The 18\% figure needs its own stated estimator before publication readers can reproduce it from Table 4. The national funding extrapolation additionally depends on eligibility and use.}
+
+\AFVSection{Published comparison and reconstruction}
+The abstract reports an 18\% reduction in antenatal costs and the Discussion also cites 18\%. Table 4 reports several different cost measures. Mean antenatal costs of EUR3,115 versus EUR5,889 imply 47.1\% lower. Total mean costs of EUR18,691 versus EUR26,084 imply 28.3\% lower. Total median costs imply 21.0\% lower. \cite{base}
+
+Table 4 antenatal bootstrap bounds of EUR1,641 to EUR3,933 per participant, applied to the paper’s assumed 34,000, give EUR55.8m to EUR133.7m. That population comes from applying a 20\% adverse-outcome assumption to 170,000 pregnancies, rather than observing telemonitoring eligibility and use.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The trial randomized clinically selected pregnancies to home telemonitoring with daily review or hospital care.
+
+\textbf{Causal problem.} The trial assesses non-inferiority for a composite outcome. National changes in caseload, hospital capacity and costs depend on which patients use home monitoring and which hospital resources can be reduced.
+
+\textbf{Implication.} The group cost calculations identify the published scopes. They do not establish a corrected 18\% estimate, equivalent results for every outcome or national cash savings.
+
+\begin{thebibliography}{3}
+\bibitem{base} Bekker et al., HoTeL randomized non-inferiority trial, Lancet Digital Health, abstract, Table 4, Discussion and original appendix. \href{https://www.sciencedirect.com/science/article/pii/S258975002200231X}{Original Lancet Digital Health article, Table 4}
+\bibitem{source1} \href{https://ars.els-cdn.com/content/image/1-s2.0-S258975002200231X-mmc1.pdf}{Original trial supplement}
+\end{thebibliography}
+\end{document}

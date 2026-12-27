@@ -1,0 +1,32 @@
+{
+  "title": "The cost difference in Sweden’s FRAMM dental prevention scenario",
+  "work": "Long-Term Cost-Effectiveness through the Dental-Health FRAMM Guideline for Caries Prevention, IJERPH 19:1954, Results, Tables 1–2 and discount-rate sensitivity.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The economic evaluation reports lower costs and fewer modeled decayed or filled tooth surfaces for its school dental guideline across three modeled scenarios.",
+  "reported_result": "Scenario C shows EUR1,060.10 for FRAMM and EUR1,081.20 for controls at 3%, a EUR21.10 saving. The article also reports dominance at discount rates from zero to 5%.",
+  "reconstruction": "On a common scope, the stated EUR60.30 intervention cost, EUR7.70 lower check-up cost and EUR7 lower filling cost give EUR45.60 higher undiscounted costs.",
+  "scope": "Conditional same-scope comparison of the prose cost components for scenario C with the table and stated discount-rate sensitivity.",
+  "implications": "The opposite signs need a clear bridge. A discount rate alone cannot explain a difference that persists at zero if the components refer to the same cost perimeter.",
+  "limitations": "The age-specific cost flows published for scenario A cannot be assumed for C. The article does not provide the matching C schedule needed to assign a corrected incremental cost or decision.",
+  "id": "AFV-2026-614",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original MDPI article, Results and Table 2",
+      "url": "https://www.mdpi.com/1660-4601/19/4/1954"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares the school guideline with an older cohort receiving routine dental care and extrapolates outcomes to age 23.",
+      "Earlier cohorts can have different background care and risk. Forecast decay, fillings and their timing depend on model assumptions and provider prices.",
+      "The cost-scope check affects interpretation of modeled dominance. It does not estimate causal clinical effects or realised health service savings."
+    ]
+  }
+}

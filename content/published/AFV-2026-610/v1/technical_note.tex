@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-610}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-610/}
+\begin{document}
+\AFVTitle{The reported QALY estimate and interval in Ontario group CBT}
+\AFVAbstract{The study estimates the cost per quality-adjusted life-year for adding nurse-led group cognitive behavioural therapy to usual postpartum care. C\$238 divided by 0.023 is about C\$10,348 per QALY, consistent with the stated rounded ratio. The published point lies beyond the printed upper endpoint. The published decision estimate depends on the uncertainty around joint costs and outcomes. The displayed interval requires an explanation before it can be reused as the uncertainty around the stated positive effect.}
+
+\AFVSection{Published comparison and reconstruction}
+The paper reports a gain of 0.023 QALYs and C\$238 of additional cost. The interval printed beside the gain is minus 0.058 to plus 0.011. C\$238 divided by 0.023 is about C\$10,348 per QALY, consistent with the stated rounded ratio. The published point lies beyond the printed upper endpoint. \cite{base}
+
+The reported acceptability probability at C\$50,000 per QALY is 75\%. It uses joint costs and outcomes and does not identify the orientation or values of the separate effect interval. The paper compares costs from a public payer perspective.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The underlying 35-week trial randomizes group therapy with care as usual against usual care alone.
+
+\textbf{Causal problem.} The economic comparison uses measured utility and payer costs in the trial. Non-starts, missing observations and the pairing of estimated costs and utilities affect uncertainty.
+
+\textbf{Implication.} The point ratio reproduces but the printed interval cannot be interpreted reliably without its calculation details. This check supplies no revised treatment effect or probability of cost-effectiveness.
+
+\begin{thebibliography}{3}
+\bibitem{base} Cost-utility of public health nurse-delivered group cognitive behavioural therapy for postpartum depression, Journal of Affective Disorders 379:673--679, 2025, publisher abstract and Discussion. \href{https://www.sciencedirect.com/science/article/abs/pii/S0165032725004240}{Original publisher abstract and Discussion}
+\end{thebibliography}
+\end{document}

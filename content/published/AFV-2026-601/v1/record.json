@@ -1,0 +1,32 @@
+{
+  "title": "Detection and treatment costs in an Israeli tuberculosis screening study",
+  "work": "Mor et al., Israel Medical Association Journal 17(1):11–13, 2015, abstract, Methods, Results and Discussion.",
+  "outcome": "method_discrepancy",
+  "claim": "The article calls chest radiography screening cost-saving after comparing case-finding costs with an average tuberculosis treatment cost.",
+  "reported_result": "The study reports NIS17,970 in direct screening costs per case detected and NIS28,745 per treatment course.",
+  "reconstruction": "At the printed counts and rates, 1,078 radiographs at NIS98 plus 62 clinic evaluations at NIS1,434 cost NIS194,552. Divided by 11 cases, that is about NIS17,687.",
+  "scope": "Direct screening sums and the boundary between detecting and treating a case. Identifying people who need care can leave treatment costs in both alternatives.",
+  "implications": "Screening costs being lower than treatment costs does not establish savings. An economic comparison would need the treatment, transmission or other costs that early detection changes.",
+  "limitations": "The listed rates do not identify the exact discrepancy in actual costs. The analysis does not estimate prevented treatment courses, clinical progression or community health resources attributable to screening.",
+  "id": "AFV-2026-601",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original IMAJ article, pp. 11 to 13",
+      "url": "https://www.ima.org.il/FilesUploadPublic/IMAJ/0/103/51910.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study observes screening at entry and later diagnoses among formerly detained migrants. The later 88 cases come from a different follow-up comparison.",
+      "People detected by screening can still need treatment. Previously undetected illness, new infection or later reactivation can change later diagnoses. The study did not compare screening with an otherwise equivalent unscreened population.",
+      "The calculation separates diagnostic and treatment costs. Later case findings do not establish the number of treatments or resources that screening prevented."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Rehabilitation spending per functional point in Taiwan",
+  "work": "Tung et al., IJERPH 18:4129, 2021, sections 2.1 and 2.4, Table 4 and Discussion.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The article compares billed rehabilitation costs after stroke at home and in hospital. Its discussion describes about one-third lower expenses for the home group at the same functional outcome.",
+  "reported_result": "Table 4 gives NTD1,445.51 and NTD4,574.21 per Barthel point in the home and inpatient groups, respectively.",
+  "reconstruction": "The home value is 31.6% of the inpatient value, or 68.4% lower. Mean total spending is 61.0% lower in the home group. These are separate comparisons.",
+  "scope": "The displayed cohort costs and functional-score ratios at each group’s discharge. The table reports the observed care pathways.",
+  "implications": "The relative point estimates favour the home group on the reported charge basis. The figures do not establish equivalent outcomes or the actual savings of moving comparable patients to home care.",
+  "limitations": "Care options were selected with patients and families, and the groups differed in duration and who completed care. The billed costs exclude some household costs and later services.",
+  "id": "AFV-2026-603",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original MDPI paper, Table 4 and Discussion",
+      "url": "https://www.mdpi.com/1660-4601/18/8/4129"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The retrospective study compares home-based and inpatient post-acute rehabilitation among 59 and 138 completers.",
+      "Choice, baseline status, duration and differential dropout can affect the comparison. Groups are assessed at discharge when their rehabilitation durations differ.",
+      "The two comparisons establish what the published values imply on their stated cost bases. They do not establish equivalent recovery or identify the causal savings from home rather than inpatient rehabilitation."
+    ]
+  }
+}

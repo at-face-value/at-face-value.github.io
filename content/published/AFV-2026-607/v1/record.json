@@ -1,0 +1,32 @@
+{
+  "title": "Household spending and comparison groups in a cataract surgery study in Kenya",
+  "work": "Kuper et al., PLOS ONE, DOI 10.1371/journal.pone.0015431, Abstract, Results and Table 3, Kenya.",
+  "outcome": "source_discrepancy",
+  "claim": "The three-country study interprets higher per-capita household spending after cataract surgery as evidence relevant to poverty.",
+  "reported_result": "For Kenya, the abstract compares operated cases with controls using US dollars and pounds sterling in the same display. The Results use U.S. dollars and report an increase of US$8 for operated cases.",
+  "reconstruction": "The Kenya Results also report an increase of US$8 for the unoperated cases. The p-values of 0.07 and 0.05 are from separate within-group comparisons. They do not test a difference between the two changes.",
+  "scope": "The Kenyan household monthly per-capita expenditure outcome and the operation-uptake comparison. Controls without cataract and unoperated participants with cataract are different groups.",
+  "implications": "Readers can resolve the inconsistent currency symbol from the table and Results. The two before-and-after changes do not establish how much surgery changed household spending in Kenya.",
+  "limitations": "Surgery uptake and follow-up can differ by baseline circumstances and access. Household expenditure does not measure earnings or directly establish net benefits or changes in poverty.",
+  "id": "AFV-2026-607",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original PLOS article, Abstract and Results",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015431"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "People with cataract could receive the offered surgery or remain unoperated. The study additionally followed matched controls without cataract.",
+      "Operation uptake was not randomized. Health, travel and household resources affect the chance of surgery and can also affect spending.",
+      "The printed within-group changes and their uncertainty cannot isolate the effect of operating. The check does not establish changes in income, welfare or the economic value of expanding surgery."
+    ]
+  }
+}
