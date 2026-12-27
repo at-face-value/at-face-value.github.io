@@ -1,0 +1,3 @@
+Active referral cost reduction relative to control: 23.11%
+Control cost premium relative to referral: 30.05%
+Conditional extra cost per additional verified six-month abstinence: USD 225.35

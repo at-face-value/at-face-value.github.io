@@ -1,0 +1,3 @@
+Log change: 0.3834; geometric illustration 46.73%
+Approximate income illustration MXN 2.141bn; same scale with geometric response MXN 2.610bn
+9 rows: insured MXN 12.002865bn, premiums 2.331310bn, claims 1.347693bn; spread 72.99%

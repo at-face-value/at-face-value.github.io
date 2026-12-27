@@ -1,0 +1,4 @@
+Intervention risk implied by printed difference: 0.00356
+Risk difference if printed intervention value were literal: -0.03031
+Unaligned household cost divided by reported probability change: USD 12,080.92
+Nine-month linear illustration: 0.00356 intervention and 0.00529 control

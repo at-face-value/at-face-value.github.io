@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-527}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-527/}
+\begin{document}
+\AFVTitle{The sign of modeled readmission savings in a Spanish pharmacist study}
+\AFVAbstract{The study estimates net costs saved per avoided readmission after a pharmacist-led discharge intervention. Subtracting the modeled intervention cost per readmission avoided from EUR4,392.45 per admission gives the three positive table entries. Following the footnote gives negatives of the same amounts. The table’s positive amounts use the reverse of its footnote. The abstract’s intermediate-risk saving also has a malformed number.}
+
+\AFVSection{Published comparison and reconstruction}
+Table 4 gives positive estimates of EUR1,301.26, EUR3,343.15 and EUR3,248.71. Its footnote specifies the costs in the reverse subtraction order. Subtracting the modeled intervention cost per readmission avoided from EUR4,392.45 per admission gives the three positive table entries. Following the footnote gives negatives of the same amounts. \cite{base}
+
+Observed readmissions were 61 of 303 historically and 47 of 286 with the intervention. The adjusted odds ratio was 0.760, with 95\% confidence interval 0.495 to 1.166.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The study compares the same ward’s historical 2014 patients with patients receiving pharmacist support between 2017 and 2018.
+
+\textbf{Causal problem.} Differences in risk, caseload or treatment across periods can change readmission rates. The adjusted estimate remains imprecise.
+
+\textbf{Implication.} The accounting sign can be checked. It cannot establish causally avoided readmissions or savings relative to routine discharge practice.
+
+\begin{thebibliography}{3}
+\bibitem{base} BMC Health Services Research, DOI 10.1186/s12913-022-07582-6, Methods and Table 4. \href{https://link.springer.com/article/10.1186/s12913-022-07582-6}{Published version with euro units, Table 4}
+\end{thebibliography}
+\end{document}

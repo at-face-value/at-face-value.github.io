@@ -1,0 +1,32 @@
+{
+  "title": "Average and incremental costs in Hong Kong’s smoking cessation trial",
+  "work": "Weng et al., Lancet Regional Health Western Pacific 13:100189, Table 3 and Discussion.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The trial reports a 30% lower average operating cost per validated six-month abstinence in the active referral group.",
+  "reported_result": "Table 3 gives US$421.00 per validated abstinence for active referral and US$547.50 for control.",
+  "reconstruction": "The active referral average is 23.11% below control. Using the lower amount as the denominator makes the control average about 30.05% higher.",
+  "scope": "Reported average operating costs, plus an illustration using the displayed trial totals and enrollment.",
+  "implications": "The stated reduction uses the wrong comparison base. The trial reports higher total operating spending for the referral group.",
+  "limitations": "The incremental illustration uses unadjusted point estimates and does not recover trial uncertainty or downstream resource costs.",
+  "id": "AFV-2026-533",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8358160/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The cluster trial compares active referral plus a service-use incentive with brief cessation advice, measuring six-month validated abstinence.",
+      "The operating cost covers programme resources and incentives. Treatment uptake and delivery in other settings can change costs. Cluster adjustment and outcome uncertainty matter when comparing the extra cost to extra outcomes.",
+      "The average percentage can be corrected from Table 3. The conditional incremental comparison does not establish overall healthcare or budget savings."
+    ]
+  }
+}

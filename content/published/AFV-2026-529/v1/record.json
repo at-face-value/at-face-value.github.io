@@ -1,0 +1,36 @@
+{
+  "title": "The aggregate multiplier and capture rate in Palazzo Strozzi’s impact report",
+  "work": "Fondazione Palazzo Strozzi, Annual Report Integrato 2025, section 5.4, p. 144, and 2024 counterpart.",
+  "outcome": "source_discrepancy",
+  "claim": "The annual report gives an aggregate multiplier for direct spending and a capture rate for spending retained in Tuscany.",
+  "reported_result": "For 2025 the total column gives a multiplier of 0.6 and a capture rate of 2.4. It reports EUR96.0 million of direct spending, EUR164.2 million of indirect spending and EUR67.9 million retained.",
+  "reconstruction": "The amounts imply a multiplier of 1.71 and a capture rate of 0.414 using the direction shown in the category columns. Their rounded reciprocals match the two printed aggregate coefficients.",
+  "scope": "The aggregate ratios used to describe modeled spending and regional retention in 2024 and 2025.",
+  "implications": "The total column displays the coefficient in the reciprocal direction to the category columns. Direct spending plus retained indirect spending still adds to the printed EUR163.9 million.",
+  "limitations": "The report does not specify whether its multiplier is intended to exclude initial spending, which matters for interpreting the total economic footprint.",
+  "id": "AFV-2026-529",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Issuer’s 2025 report, section 5.4",
+      "url": "https://www.palazzostrozzi.org/wp-content/uploads/2026/06/Annual-Report-Integrato_2025_Fondazione-Palazzo-Strozzi_web.pdf"
+    },
+    {
+      "label": "Issuer’s 2024 report",
+      "url": "https://www.palazzostrozzi.org/wp-content/uploads/2026/01/Annual-Report-Integrato_2024_Fondazione-Palazzo-Strozzi_web.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model uses visitor spending attributed to exhibitions and estimates the share of modeled supplier activity retained in Tuscany.",
+      "Visitors might take other trips or make other purchases without the exhibitions. A relationship between spending classifications does not identify spending displaced elsewhere.",
+      "The coefficient labels affect how readers reconstruct the published indicators. The resulting gross expenditure is not a measure of regional net welfare."
+    ]
+  }
+}

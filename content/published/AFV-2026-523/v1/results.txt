@@ -1,0 +1,5 @@
+USD per additional couple-year: 12.47; inverting rounded effect per USD: 12.50
+USD per additional couple-year: 2.59; inverting rounded effect per USD: 2.56
+USD per additional couple-year: 8.58; inverting rounded effect per USD: 8.33
+Pooled all arms: USD 7.55
+Pooled last two arms: USD 4.77

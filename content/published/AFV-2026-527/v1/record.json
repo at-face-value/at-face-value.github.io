@@ -1,0 +1,32 @@
+{
+  "title": "The sign of modeled readmission savings in a Spanish pharmacist study",
+  "work": "BMC Health Services Research, DOI 10.1186/s12913-022-07582-6, Methods and Table 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study estimates net costs saved per avoided readmission after a pharmacist-led discharge intervention.",
+  "reported_result": "Table 4 gives positive estimates of EUR1,301.26, EUR3,343.15 and EUR3,248.71. Its footnote specifies the costs in the reverse subtraction order.",
+  "reconstruction": "Subtracting the modeled intervention cost per readmission avoided from EUR4,392.45 per admission gives the three positive table entries. Following the footnote gives negatives of the same amounts.",
+  "scope": "Modeled cost per avoided admission for the full cohort and two readmission risk groups.",
+  "implications": "The table’s positive amounts use the reverse of its footnote. The abstract’s intermediate-risk saving also has a malformed number.",
+  "limitations": "A median cost and estimated changes in admissions do not establish hospital cash that could be released.",
+  "id": "AFV-2026-527",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published version with euro units, Table 4",
+      "url": "https://link.springer.com/article/10.1186/s12913-022-07582-6"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares the same ward’s historical 2014 patients with patients receiving pharmacist support between 2017 and 2018.",
+      "Differences in risk, caseload or treatment across periods can change readmission rates. The adjusted estimate remains imprecise.",
+      "The accounting sign can be checked. It cannot establish causally avoided readmissions or savings relative to routine discharge practice."
+    ]
+  }
+}

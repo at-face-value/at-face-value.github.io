@@ -1,0 +1,36 @@
+{
+  "title": "Costs per couple-year of protection in the Kenya pharmacy trial",
+  "work": "EClinicalMedicine 103789, published Table 3, Discussion and supplement.",
+  "outcome": "source_discrepancy",
+  "claim": "The trial reports implementer costs per additional couple-year of contraceptive protection for three pharmacy interventions and an average cost across interventions.",
+  "reported_result": "The arm figures are US$12.50, US$2.56 and US$8.33. The discussion gives US$4.67 on average.",
+  "reconstruction": "Using the cost and outcome entries gives US$12.47, US$2.59 and US$8.58. Pooling all three entries gives US$7.55. Pooling only the last two gives US$4.77.",
+  "scope": "The displayed arm costs and additional estimated couple-years of protection relative to the study controls.",
+  "implications": "The reported arm amounts follow from reversing rounded effects per dollar, with the ranking unchanged. The displayed entries do not reproduce the Discussion average.",
+  "limitations": "The source provides no weighting or outcome definition to tie US$4.67 to a reproducible aggregate.",
+  "id": "AFV-2026-523",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study, Table 3 and Discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12973697/"
+    },
+    {
+      "label": "Published methods supplement",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2589537026000362-mmc1.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Pharmacies were randomised to consumer, stocking or provider incentives or usual operations using the shared pharmacy data platform.",
+      "The data track products sold. Converting sales to estimated protection does not measure individual continuation or actual pregnancy prevention. Costs concern programme implementation.",
+      "The arm ranking is stable under the arithmetic check. Aggregation and decisions about rollout require clearly weighted outcomes, implementation costs and evidence beyond trial purchases."
+    ]
+  }
+}

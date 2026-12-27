@@ -1,0 +1,3 @@
+Base: 2015 NPV USD 320.489m, IRR 41.729%
+No time benefits: 2015 NPV USD 271.889m, IRR 38.409%
+20 percent less vehicle savings: 2015 NPV USD 251.870m, IRR 36.715%

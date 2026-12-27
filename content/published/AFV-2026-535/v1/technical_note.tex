@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-535}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-535/}
+\begin{document}
+\AFVTitle{Event risks and observation time in Girardot’s dengue control evaluation}
+\AFVAbstract{The evaluation compares standard dengue vector control with adding a household intervention and reports an incremental cost per modeled case averted. A reduction of 0.00173 from 0.00529 gives 0.00356. Dividing the cost by the reported probability change gives about US\$12,100. The printed 0.0356 would imply higher risk. The displayed intervention probability appears to omit a zero. The modeled risk also depends on how the study combines areas observed over different periods.}
+
+\AFVSection{Published comparison and reconstruction}
+Table 2 shows event risks of 0.00529 and 0.0356 and a reduction of 0.00173 for the intervention. It displays US\$20.90 in incremental cost per household. A reduction of 0.00173 from 0.00529 gives 0.00356. Dividing the cost by the reported probability change gives about US\$12,100. The printed 0.0356 would imply higher risk. \cite{base}
+
+The surveillance study reports 12 and 6 months of follow-up in different sectors. The printed risks can be approximated by treating nine months as the common period and applying a simple 12/9 multiplier, though the economic model describes a constant-hazard formula.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The comparison adds household measures to the regular programme and uses surveillance outcomes from intervention and comparison areas.
+
+\textbf{Causal problem.} Sequential follow-up, differing area populations and variable transmission limit what can be attributed to the intervention. The economic and health evaluations use different household and resident denominators.
+
+\textbf{Implication.} The arithmetic identifies the probability consistent with the reported ratio. Interpreting the ratio economically requires aligning the units of costs and risk as well as comparing population exposure.
+
+\begin{thebibliography}{3}
+\bibitem{base} Taborda et al., American Journal of Tropical Medicine and Hygiene, DOI 10.4269/ajtmh.20-0669, Table 2. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC9294672/}{Published article, Table 2}
+\bibitem{source1} \href{https://doi.org/10.1371/journal.pone.0230486}{Cited Girardot follow-up study}
+\end{thebibliography}
+\end{document}

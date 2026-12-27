@@ -1,0 +1,32 @@
+{
+  "title": "Present values in Cambodia’s rural road sensitivity tests",
+  "work": "Asian Development Bank, Cambodia Rural Roads Improvement Project II completion report, September 2024, Appendix 9, Tables A9.9–A9.10.",
+  "outcome": "source_discrepancy",
+  "claim": "The completion report removes travel-time savings and separately reduces vehicle operating savings to test the whole-project return.",
+  "reported_result": "It reports US$301.96 million in net present value and a 38.4% return without time savings. A 20% reduction in vehicle operating cost savings is shown as US$312.96 million and a 37.4% return.",
+  "reconstruction": "Removing the displayed time streams gives 38.41% and US$271.89 million at 12% and a 2015 base. Reducing the vehicle operating cost savings by 20% gives a 36.72% return and US$251.87 million.",
+  "scope": "Two whole-project economic sensitivities holding the other printed annual inputs fixed.",
+  "implications": "The no-time return reproduces, while the two reported sensitivity net present values require a scope, timing or cash-flow bridge. The base and tested scenarios remain positive.",
+  "limitations": "The exact scenario worksheet is unavailable, and the report uses distinct valuation bases for some project scopes.",
+  "id": "AFV-2026-524",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "ADB completion report, Appendix 9",
+      "url": "https://www.adb.org/sites/default/files/project-documents/42334/42334-014-pcr-en.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The programme models road upgrades relative to maintaining periodically graded unsealed roads, assigning vehicle operating, travel time and generated traffic benefits.",
+      "Travel, tariffs and routing can respond to service, and modeled generated traffic and time savings do not observe outcomes on the same routes under both alternatives.",
+      "The scenario discrepancy affects reproducibility of the reported monetary tests. The remade scenarios are conditional on the published bases and do not identify actual project benefits."
+    ]
+  }
+}

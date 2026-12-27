@@ -1,0 +1,4 @@
+Incremental displayed cost USD -1226.07; modeled readmissions averted per patient 0.04
+Cost difference divided by readmissions averted: USD -30,651.75
+Maximum QALYs for one patient alive at utility one: 14 days 0.03836, one year 1.00
+Abstract threshold USD 2987.92, Table 3 USD 2486.89; difference USD 501.03

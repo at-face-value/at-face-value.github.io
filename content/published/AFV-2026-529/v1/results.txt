@@ -1,0 +1,4 @@
+2025: spending multiplier 1.7104, capture 0.4135, displayed-direction reciprocals 0.6 and 2.4
+Direct plus retained spending EUR 163.9m
+2024: spending multiplier 1.7127, capture 0.4082, displayed-direction reciprocals 0.6 and 2.4
+Direct plus retained spending EUR 62.7m
