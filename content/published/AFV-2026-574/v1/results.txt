@@ -1,0 +1,4 @@
+Printed QALY point within printed interval: False
+Conditional CNY per QALY on point: 214,666.67
+Conditional CNY per percentage point: 262.86
+Cited QALY valuation basis: CNY 128,082.24

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-567}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-567/}
+\begin{document}
+\AFVTitle{Which appliance replacements inform the projected return from a California efficiency subsidy?}
+\AFVAbstract{A later synthesis uses about 75\% eligible refrigerators when estimating the energy effect and values replacement with an average price comparison across efficiency categories. Within 4,976 verified cases, 74.66\% met the model-year rule. That weighting gives about 3,984 kWh using the synthesis's inputs. The original study uses a separate method to put the ineligible share across 41,529 replacements at just under half. Moving the weights from verified cases to a programme population requires a representative count. Comparing average list prices of different models also answers a different cost question from advancing the same purchase.}
+
+\AFVSection{Published comparison and reconstruction}
+The California study reports 3,715 verified eligible and 1,261 verified ineligible units in the analysis subset and an implemented benefit--cost ratio of 0.93. Within 4,976 verified cases, 74.66\% met the model-year rule. That weighting gives about 3,984 kWh using the synthesis's inputs. The original study uses a separate method to put the ineligible share across 41,529 replacements at just under half. \cite{base}
+
+The original models advancing an eventual purchase and counts installation labour. The synthesis applies unweighted list prices for separate Energy Star and non-Energy Star models. Its fiscal metrics and emissions cost ratios differ from the original 0.93 BCR.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} The original contrasts verified replaced refrigerators with audited households that did not replace, using electricity use and appliance characteristics.
+
+\textbf{Causal problem.} Replacement eligibility and verification may select different households. Without the subsidy some households would later have bought an efficient appliance anyway.
+
+\textbf{Implication.} The source data identify a sample-weighting issue and a difference in resource comparators. They do not yield a causal effect or welfare valuation for another roll-out.
+
+\begin{thebibliography}{3}
+\bibitem{base} Blonz, American Economic Journal: Economic Policy (2023), Tables 2--3 and section V.B. Hahn et al., American Economic Review, appendix E.5.3 and I.4.8. \href{https://doi.org/10.1257/pol.20210208}{Original California study, Tables 2 and 3}
+\bibitem{source1} \href{https://doi.org/10.1257/aer.20250166}{Later synthesis and appendix}
+\end{thebibliography}
+\end{document}

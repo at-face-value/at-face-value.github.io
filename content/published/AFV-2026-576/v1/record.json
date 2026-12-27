@@ -1,0 +1,32 @@
+{
+  "title": "The data collection baseline in Canada’s proposed insolvency levy",
+  "work": "Canada Gazette Part I, Volume 160 Number 40, 3 October 2026, Regulations Amending the Companies’ Creditors Arrangement Regulations, cost-benefit analysis and Tables 1–3.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The proposal projects about C$140,000 net benefit from a new levy and filing-form changes over 20 years.",
+  "reported_result": "Levy receipts and reductions in creditor assets each total C$14,539,465. Projected time savings from data collection are C$209,702, against C$69,901 additional monitor costs.",
+  "reconstruction": "The levy transfer cancels in the combined accounting. The modeled resource balance is C$139,801 if the full assumed cost of gathering the same data is avoided. Actual savings break even at about one-third of that hypothetical activity.",
+  "scope": "The Canadian proposal’s 20-year present-value model and its alternative conception of the comparison.",
+  "implications": "The analysis describes collecting the same information more easily, while the baseline says some information was not collected because manual work was infeasible. New information could be valuable, but that value differs from measured resources freed.",
+  "limitations": "The time displaced is not observed. New oversight, data availability and distributional effects remain outside this arithmetic exercise.",
+  "id": "AFV-2026-576",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "October 2026 proposed regulatory assessment",
+      "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-03/html/reg2-eng.html"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The proposal compares a monitor levy and amended forms with the prior no-levy rules and filing process.",
+      "Monitors may compile data that the office otherwise would not collect. More usable data and avoided existing work describe different counterfactual outcomes.",
+      "The break-even check shows how much existing work would need to be saved. No actual office capacity gain or economic return after adoption follows from the proposal."
+    ]
+  }
+}

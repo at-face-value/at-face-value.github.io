@@ -1,0 +1,32 @@
+{
+  "title": "Return figures in Bangladesh’s coastal town infrastructure completion report",
+  "work": "Asian Development Bank, Coastal Towns Environmental Infrastructure Project 44212-013, August 2025 completion report, paragraphs 31–33 and 40 and Appendix 15 Tables A15.2–A15.3.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The completion report assesses economic returns for a coastal infrastructure portfolio and its water projects.",
+  "reported_result": "The overall assessment prints 30.8%. It also reports 31.64%, while Barguna water supply is described at 5% in the main text and 11.04% in Appendix 15.",
+  "reconstruction": "All listed portfolio net flows give 31.6445%. The economic table reports Barguna at 11.04%, while a separate financial table gives 4.76%, which rounds to the main text’s 5%.",
+  "scope": "The printed completion-vintage portfolio flows, and a separate named subproject sensitivity under the report’s distinct benchmarks.",
+  "implications": "The portfolio clears 9% and 12% on either number. Barguna’s 11.04% clears the revised 9% economic threshold but falls below 12%. The main text’s 5% would clear neither.",
+  "limitations": "The Barguna annual schedule and differences in subproject coverage are not resolved. No revised subproject risk or programme outcome follows.",
+  "id": "AFV-2026-568",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "ADB original completion report and Appendix 15",
+      "url": "https://www.adb.org/sites/default/files/project-documents/44212/44212-013-pcr-en.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The completion model compares infrastructure costs and modeled changes in travel, health, time and avoided losses with pre-project or no-project conditions.",
+      "The model relies on recorded capital costs, survey measures and projections for continued service. Changes in town conditions and use without the project are not observed at each site.",
+      "The numerical check clarifies the portfolio calculation and where threshold interpretation is sensitive. It does not attribute realised social benefits to the investment."
+    ]
+  }
+}

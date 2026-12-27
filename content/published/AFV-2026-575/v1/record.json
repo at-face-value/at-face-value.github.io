@@ -1,0 +1,32 @@
+{
+  "title": "A participant QALY interval in Canada’s group pelvic floor training trial",
+  "work": "Cacciari et al., Journal of Physiotherapy (2022), DOI 10.1016/j.jphys.2022.06.001, Tables 3 and 4.",
+  "outcome": "source_discrepancy",
+  "claim": "The one-year economic evaluation compares group and individual exercise for older women with urinary incontinence.",
+  "reported_result": "Table 3 gives a participant QALY difference of minus 0.00006 with interval minus 0.00080 to minus 0.00056. The provider point is minus 0.0006 with the same printed interval.",
+  "reconstruction": "The participant point lies outside its displayed interval. The descriptive means differ by about minus 0.0005, which does not resolve the participant model’s intended value.",
+  "scope": "The published participant and provider QALY contrasts and the separate net-benefit decision table.",
+  "implications": "The participant entry needs reconciliation. The published cost differences and higher group net benefit at the illustrative threshold remain separately interpretable.",
+  "limitations": "Different fitted models and bootstrap results can differ from rounded means. Neither an intended estimate nor a replacement interval can be recovered.",
+  "id": "AFV-2026-575",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published economic analysis, Tables 3 and 4",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1836955322000510"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Participants were randomly offered group exercise or individual delivery of the same training programme.",
+      "Differential attendance, travel and time contribute to participant costs, while staffing and group size affect provider costs. The economic sample reflects completers.",
+      "The tabulated inconsistency limits what can be inferred about the precise QALY contrast. It does not erase the observed programme cost comparison or establish identical outcomes."
+    ]
+  }
+}

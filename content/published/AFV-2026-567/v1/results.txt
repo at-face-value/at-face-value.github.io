@@ -1,0 +1,3 @@
+Eligible share of verified analytic subset: 74.6584%
+74.6584% weighting: 3,983.91 modeled kWh
+50.0000% weighting: 3,572.22 modeled kWh

@@ -1,0 +1,40 @@
+{
+  "title": "A disability outcome and a QALY threshold in Thailand’s stroke rehabilitation evaluation",
+  "work": "Sritipsukho et al., Journal of the Medical Association of Thailand, 2010, Table 2 p. S266 and Discussion p. S267. Chaiyawat et al., Neurology International (2009), trial report.",
+  "outcome": "method_discrepancy",
+  "claim": "The paper compares a home rehabilitation programme with conventional care and uses a threshold stated per quality-adjusted life-year to interpret a disability outcome.",
+  "reported_result": "Table 2 gives THB470,333 versus THB129,243 in hospital costs and 14 versus zero patients reaching the no-disability Barthel category.",
+  "reconstruction": "The THB341,090 difference divided by 14 reproduces about THB24,364 per additional observed Barthel success. To compare that amount with THB100,000 per QALY would require a modeled gain of about 0.244 QALYs per additional success at break-even.",
+  "scope": "The cost and outcomes in the 58-person follow-up and the historical QALY benchmark stated in the paper.",
+  "implications": "The result per Barthel success does not directly establish value at the paper’s cost-per-QALY benchmark. The two outcome scales need a documented link.",
+  "limitations": "The published abstract reverses the follow-up arm sizes relative to Table 2. Deaths, unequal follow-up and care use affect estimates. No corrected incremental QALY or societal cost-effectiveness result is inferred.",
+  "id": "AFV-2026-572",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Economic original, Table 2",
+      "url": "https://www.thaiscience.info/journals/Article/JMAT/10657805.pdf#page=5"
+    },
+    {
+      "label": "Economic original, benchmark discussion",
+      "url": "https://www.thaiscience.info/journals/Article/JMAT/10657805.pdf#page=6"
+    },
+    {
+      "label": "Original clinical trial report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093230/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial assigns post-discharge home rehabilitation or conventional care. Hospital services remain available in both groups.",
+      "Receipt and intensity of hospital care, death and quality of life matter. Reaching one Barthel category differs from gaining a year of full health.",
+      "The economic finding is an outcome-unit difference. It does not overturn the stated disability comparison or establish the cost of creating an additional QALY."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Which appliance replacements inform the projected return from a California efficiency subsidy?",
+  "work": "Blonz, American Economic Journal: Economic Policy (2023), Tables 2–3 and section V.B. Hahn et al., American Economic Review, appendix E.5.3 and I.4.8.",
+  "outcome": "methodological_sensitivity",
+  "claim": "A later synthesis uses about 75% eligible refrigerators when estimating the energy effect and values replacement with an average price comparison across efficiency categories.",
+  "reported_result": "The California study reports 3,715 verified eligible and 1,261 verified ineligible units in the analysis subset and an implemented benefit–cost ratio of 0.93.",
+  "reconstruction": "Within 4,976 verified cases, 74.66% met the model-year rule. That weighting gives about 3,984 kWh using the synthesis's inputs. The original study uses a separate method to put the ineligible share across 41,529 replacements at just under half.",
+  "scope": "Verified model-year replacement subset, broader roll-out, and the alternative cost concepts used in the synthesis.",
+  "implications": "Moving the weights from verified cases to a programme population requires a representative count. Comparing average list prices of different models also answers a different cost question from advancing the same purchase.",
+  "limitations": "The two studies are not directly harmonized in appliance choice, replacement timing, prices or population. No revised synthesis return or sign is identified.",
+  "id": "AFV-2026-567",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original California study, Tables 2 and 3",
+      "url": "https://doi.org/10.1257/pol.20210208"
+    },
+    {
+      "label": "Later synthesis and appendix",
+      "url": "https://doi.org/10.1257/aer.20250166"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The original contrasts verified replaced refrigerators with audited households that did not replace, using electricity use and appliance characteristics.",
+      "Replacement eligibility and verification may select different households. Without the subsidy some households would later have bought an efficient appliance anyway.",
+      "The source data identify a sample-weighting issue and a difference in resource comparators. They do not yield a causal effect or welfare valuation for another roll-out."
+    ]
+  }
+}
