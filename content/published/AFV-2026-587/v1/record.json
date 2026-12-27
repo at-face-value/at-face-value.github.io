@@ -1,0 +1,32 @@
+{
+  "title": "The funding and caseload calculation for Glasgow’s allowance uplift",
+  "work": "Glasgow City Integration Joint Board, Scottish Recommended Allowances for Kinship and Fostering Services, Item 09, 25 November 2026, sections 2.6, 2.9, 3.4–3.5 and direction section 9.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The paper estimates the cost and funding gap for implementing Scotland’s recommended kinship and fostering allowance rates in Glasgow.",
+  "reported_result": "The main case gives £971,441 total cost, a £949,000 grant and a £22,441 gap. The direction prints £949,0000 in the grant line.",
+  "reconstruction": "The main cost lines and grant reproduce the gap. An illustration applying all listed rates and headcounts for 52 weeks plus four additional payments gives about £875,824 in direct payments, compared with the paper's £867,188 direct subtotal.",
+  "scope": "A narrow fiscal comparison within the exact dated proposal, with conditional caseload application and distinct commissioned services.",
+  "implications": "The direction’s grant display can be reconciled by the other financial figures. The direct-payment illustration remains sensitive to age bands, qualifying cases and timing.",
+  "limitations": "Actual payments, eligibility across the budget year and existing local payment schedules are not available for a whole-year outturn comparison.",
+  "id": "AFV-2026-587",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original board paper, Item 09",
+      "url": "https://glasgowcity.hscp.scot/sites/default/files/publications/Item%20No%2009%20-%20Scottish%20Recommended%20Allowances%20for%20Kinship%20and%20Fostering%20Services_0.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The board forecasts the fiscal cost of changing allowances relative to prior Glasgow rates.",
+      "The calculation combines transfers and purchased services. Caseload, eligibility and how long children remain in care affect the actual charge.",
+      "The reconciliation identifies the expected grant and an unresolved rate-application difference. It does not measure effects on placements or child welfare."
+    ]
+  }
+}

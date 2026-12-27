@@ -1,0 +1,32 @@
+{
+  "title": "Days at home and hospital bed-days in Mexico’s home hospitalisation evaluation",
+  "work": "BMJ Open (2025), DOI 10.1136/bmjopen-2024-093056, abstract, Methods and pp. 5–7.",
+  "outcome": "method_discrepancy",
+  "claim": "The study’s abstract describes a 40% reduction in hospitalisation days resulting from home hospitalisation.",
+  "reported_result": "The results display a median 40% share of time spent in hospital-at-home rather than the hospital. The retrospective programme review contains 49 eligible records.",
+  "reconstruction": "The 40% is a median share of days recorded at home. It does not compare the programme patients' conventional hospital days with an estimate of the days they would otherwise have used.",
+  "scope": "The recorded care periods and the median patient-level share reported for the home programme. The separate generic conventional cost comparison is descriptive.",
+  "implications": "The share can describe how care was provided. Quantifying hospital days avoided or money saved requires an aligned alternative care pathway.",
+  "limitations": "A median share cannot be reconstructed from separate medians. The parallel general cohort aged over 70 differs from patients selected for the home programme.",
+  "id": "AFV-2026-580",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original programme report, abstract and programme results",
+      "url": "https://doi.org/10.1136/bmjopen-2024-093056"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The patients selected for home hospitalisation receive part of their care at home. The evaluation separately describes a broader conventional hospital population.",
+      "The decision to use home treatment depends on clinical need and suitability. Severity, medical follow-up and contributions from family members affect costs across pathways.",
+      "The recorded home-day share does not measure bed-days released or equivalent health outcomes under a comparable inpatient alternative."
+    ]
+  }
+}

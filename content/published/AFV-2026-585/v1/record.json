@@ -1,0 +1,44 @@
+{
+  "title": "The continuation comparisons in the Lafiya Nigeria economic model",
+  "work": "Rethink Priorities, Cost-effectiveness analysis of Lafiya Nigeria, 2025, self-injection section and Table 1, with original Burke and Cover evaluations.",
+  "outcome": "method_discrepancy",
+  "claim": "The evaluation uses continuation results to model support for contraceptive self-injection in Nigeria. It reports an expert’s recollection that three underlying comparisons were randomized.",
+  "reported_result": "The displayed continuation figures for provider and self-injection are 45% versus 73% in Malawi, 65% versus 81% in Uganda and 70% versus 80% in Senegal.",
+  "reconstruction": "The Malawi trial randomizes self-administration against provider administration of the same formulation. The Uganda and Senegal cohorts allow participants to choose and compare a subcutaneous self-injection with an intramuscular provider injection.",
+  "scope": "Design and actual comparator of the cited Africa continuation evidence, considered separately from the named Nigeria intervention.",
+  "implications": "The paired percentages are not three randomized administration contrasts. The reported conditional workbook results do not establish which continuation assumption applies to Nigeria.",
+  "limitations": "Baseline access, clinical routes, prices and follow-up differ. No adjusted Nigerian effect, cost-effectiveness estimate or model replacement follows from comparing designs alone.",
+  "id": "AFV-2026-585",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original Lafiya report and workbook",
+      "url": "https://rethinkpriorities.org/research-area/cost-effectiveness-analysis-of-lafiya-nigeria-intervention/"
+    },
+    {
+      "label": "Malawi randomized comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29526707/"
+    },
+    {
+      "label": "Uganda original cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29654751/"
+    },
+    {
+      "label": "Senegal original cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30439358/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The Nigeria evaluation models supporting self-injection against the usual care channels available to local patients.",
+      "Choice of administration mode and formulation changes the meaning of the two observational comparisons. Population access and follow-up also matter to transportability.",
+      "The source check qualifies the evidence behind modeled continuation. Neither the foreign studies nor the workbook replay directly measure resulting Nigerian pregnancies, costs or health outcomes."
+    ]
+  }
+}

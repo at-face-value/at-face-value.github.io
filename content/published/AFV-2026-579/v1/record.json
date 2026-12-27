@@ -1,0 +1,32 @@
+{
+  "title": "Emergency-return statistics in Barcelona’s hospital-at-home evaluation",
+  "work": "Hernández et al., Cost Effectiveness and Resource Allocation (2024), DOI 10.1186/s12962-024-00536-1, Methods and Table 2.",
+  "outcome": "method_discrepancy",
+  "claim": "The evaluation reports lower post-discharge emergency care use after home treatment, citing a p-value of 0.044.",
+  "reported_result": "Table 2 counts and percentages are consistent with 28 of 441 and 34 of 422 survivors. It lists 441 people per group before 0 and 19 in-episode deaths.",
+  "reconstruction": "The available proportions differ by about 1.71 percentage points. An unpaired Pearson test on those margins gives p=0.331. A matched test may use patient pairs or a different subset that the published margins do not show.",
+  "scope": "Reproduction of an unpaired test from the displayed margins, respecting the paper’s matched cohort and missing joint table.",
+  "implications": "The displayed margins do not reproduce the headline value in an unpaired application of the stated chi-square approach. An unreported pairing or estimation convention could change the result.",
+  "limitations": "Unknown pairing, differential survival and observed-case analysis leave the original statistical result and generalizability unresolved. No revised significance claim follows.",
+  "id": "AFV-2026-579",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original paper, Table 2 and methods",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017527/pdf/#page=5"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study matches home treatment with conventional acute inpatient care on observed characteristics.",
+      "Assignment and survival selection can differ after matching. The published counts do not show agreement and discordance within complete pairs.",
+      "The reproducibility check narrows the evidence for return visits. The episode cost differences do not demonstrate resources released or a causal savings estimate."
+    ]
+  }
+}
