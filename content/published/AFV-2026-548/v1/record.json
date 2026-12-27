@@ -1,0 +1,32 @@
+{
+  "title": "The cost denominator in Yorkshire’s specialist paramedic evaluation",
+  "work": "Pilbery, Young and Hodge, British Paramedic Journal 7(1), 9–18 (2022), SPRAINED study and linked economic analysis.",
+  "outcome": "method_discrepancy",
+  "claim": "The study presents a cost-effectiveness calculation for a specialist paramedic rotation and appropriate non-conveyance.",
+  "reported_result": "The controlled level shift is 35.0 percentage points. The study divides a £748.40 reduction in average cost per achieved appropriate non-conveyance by 0.34965, then describes £2,140.43 as per percentage increase.",
+  "reconstruction": "Dividing those inputs gives about £2,140 per unit of probability, or £21.40 per percentage point. The numerator is already an average per achieved successful case.",
+  "scope": "The reported economic calculation and controlled time-series outcome, retaining their original denominators.",
+  "implications": "An incremental cost per additional appropriate non-conveyance requires cost changes for a common set of eligible incidents and an aligned outcome comparison.",
+  "limitations": "Dispatch mix, staffing and outcome recording can change over time. The study uses a 72-hour outcome window.",
+  "id": "AFV-2026-548",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published study and linked analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9662143/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Specialist paramedics in one group rotated through primary care. The outcome analysis compares time trends with a nonrotating group.",
+      "The groups may respond to a changing mix of calls. Return transport and other downstream care beyond the study’s window remain relevant to resource use and safety.",
+      "The controlled probability change and the descriptive cost change answer different questions. Their ratio does not identify the cost of causing one extra appropriate non-conveyance."
+    ]
+  }
+}

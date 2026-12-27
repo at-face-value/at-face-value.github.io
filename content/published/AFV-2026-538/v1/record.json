@@ -1,0 +1,32 @@
+{
+  "title": "The hiring denominator in Uganda’s refugee job-matching experiment",
+  "work": "Matching with the Right Attitude, May 2025 working paper, Table 2 and section 7, footnote 33.",
+  "outcome": "method_discrepancy",
+  "claim": "The study values the employer intervention at around US$85.50 per additional refugee hire.",
+  "reported_result": "The calculation uses US$6,413 of costs and a difference of 118 hires minus 43 hires.",
+  "reconstruction": "Those totals come from 247 and 160 endline firms. Scaling both rates to 247 firms gives about 51.62 excess hires and a conditional cost of US$124.24 per excess hire.",
+  "scope": "The unadjusted endline firm rates and what the cost-per-hire arithmetic uses as its denominator.",
+  "implications": "Subtracting the totals treats unequal reporting cohorts as if they were the same size. A same-size descriptive comparison gives a smaller difference.",
+  "limitations": "Neither hire difference is an attrition-adjusted trial effect or a measure of net employment.",
+  "id": "AFV-2026-538",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact May 2025 working paper, Table 2 and section 7",
+      "url": "https://poverty-action.org/sites/default/files/2025-08/matching_with_the_right_attitude_may25.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The experiment randomises an offer of a refugee-worker internship against no offer and tracks hires for roughly two years after the internship experiment.",
+      "Different endline response counts leave observed hires on unequal denominators. Scaling observed rates alone does not correct missing outcomes, establish persistence or show whether jobs were created overall.",
+      "A cost per attributable hire requires a trial effect for a stated population and a matching resource cost. The displayed rates can still clarify the denominator needed."
+    ]
+  }
+}

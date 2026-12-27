@@ -1,0 +1,4 @@
+Table 5a savings from S2: EUR 91.825
+Table 5b savings from S2: EUR 87.825
+Table 5c S2 literal formula savings EUR 97.475; without additional half factor EUR 83.125
+No-underestimation selected cell using displayed panel pattern: cost difference EUR -100.345

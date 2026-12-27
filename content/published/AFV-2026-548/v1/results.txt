@@ -1,0 +1,2 @@
+GBP per whole unit of probability: 2140.43
+GBP per percentage point: 21.40

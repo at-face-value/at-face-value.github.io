@@ -1,0 +1,32 @@
+{
+  "title": "Household coverage in Spain’s 2024 child supplement figures",
+  "work": "AIReF, Fourth Opinion on the Minimum Income Scheme, July 2025, pp. 20–27 and Graph 9.",
+  "outcome": "source_discrepancy",
+  "claim": "The report gives household coverage for Spain’s child-support supplement at the end of 2024.",
+  "reported_result": "Graph 9 displays 23.5% coverage. The surrounding household counts identify active and potentially eligible groups.",
+  "reconstruction": "The active groups sum to 452,234 households and potential groups to 1,826,667. Their ratio is 24.76%. Applying 23.5% to that same denominator implies about 429,267 households.",
+  "scope": "The December 2024 household stock and count coverage reported for Spain's common fiscal territory.",
+  "implications": "The graph and the displayed count groups need a date or eligibility-scope bridge. The arithmetic difference is about 22,967 households on the shown denominator.",
+  "limitations": "The graph’s underlying linked administrative and modeled eligibility extracts are unavailable.",
+  "id": "AFV-2026-544",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "AIReF Fourth Opinion, Graph 9 and household count tables",
+      "url": "https://www.airef.es/wp-content/uploads/2025/07/IMV_Cuarta_Opinion.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The opinion compares recorded benefit receipt with a modeled eligible caseload. The two groups are not alternative interventions for the same households.",
+      "Incomplete applications, changes in household eligibility and linked data scope affect the denominator. Expenditure on transfers is different from administration or delivery resource costs.",
+      "A reconciled coverage share would help interpret the reported reach. The count comparison does not identify the effect of changing eligibility or delivery."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "The combined stress test for full thermal renovation in Belarus",
+  "work": "World Bank, Belarus Sustainable Energy Scale-Up Project P165651, 2019 appraisal PAD2895, paragraphs 69–70 and Annex 4 Tables 4–5.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The appraisal describes positive net economic value under adverse capital cost and heat-saving assumptions.",
+  "reported_result": "The full renovation archetypes show economic internal rates of return from 4.8% to 5.8% when investment cost rises by 20% and heat savings fall by 20%. The appraisal specifies a 6% hurdle.",
+  "reconstruction": "All three stressed returns are 0.2 to 1.2 percentage points below 6%. With an upfront net cost followed by nonnegative net benefits, their net present values at 6% are negative.",
+  "scope": "The three full-renovation building archetypes under the combined Annex 4 downside.",
+  "implications": "The appraisal’s main summary acknowledges the threshold crossing. A positive full-programme result could still reflect lighter renovations or investments in heat supply.",
+  "limitations": "Annual flows and combined-stress portfolio NPVs are unavailable. Net benefits with multiple sign changes could break the link from the reported return to NPV.",
+  "id": "AFV-2026-550",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original appraisal, Annex 4 Tables 4 and 5",
+      "url": "https://documents1.worldbank.org/curated/en/630331572746428465/pdf/Belarus-Sustainable-Energy-Scale-Up-Project.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The models compare full building insulation and separate lighter packages against continued operation of unrenovated housing at comparable heat service.",
+      "Projected engineering losses and investment costs drive the results. Household bills, government heating transfers, capitalised values and real energy savings use different accounting bases.",
+      "The hurdle check limits what follows from the adverse scenario. It leaves observed fuel savings and portfolio net value open."
+    ]
+  }
+}

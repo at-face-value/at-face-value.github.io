@@ -1,0 +1,36 @@
+{
+  "title": "Separate cost scenarios and a sign reversal in the CORE cataract follow-up study",
+  "work": "Van der Zee et al., PLOS Digital Health, DOI 10.1371/journal.pdig.0001617, Table 5 and Supplementary Table S2.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports potential savings of EUR83 to EUR92 per patient from modeled remote self-assessment after cataract surgery.",
+  "reported_result": "The three table panels give separate base-case values of about EUR92, EUR88 and EUR83 in savings. Table 5c contains a positive EUR100 cell coloured as savings.",
+  "reconstruction": "Supplementary Table S2 gives savings of EUR91.825 and EUR87.825. Its literal third calculation gives EUR97.475. Removing the extra half factor on the larger societal term gives EUR83.125.",
+  "scope": "Published threshold panel values, worked examples and interpretation for a combined remote follow-up pathway.",
+  "implications": "The reported range of EUR83 to EUR92 reflects separate scenarios. The third worked example and the positive cell coloured as savings need reconciliation.",
+  "limitations": "Methods describes one base case with all four assumptions. Results, the three starred Table 5 cells and S2 display separate scenarios. No displayed result combines all four.",
+  "id": "AFV-2026-543",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published article, Table 5",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001617"
+    },
+    {
+      "label": "Supplementary Table S2 worked examples",
+      "url": "https://doi.org/10.1371/journal.pdig.0001617.s002"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "Both trial arms were requested to attend an in-person follow-up. The model separately considers replacing or repeating visits and imputes complications from other evidence.",
+      "A modeled avoided visit does not show staffing released. Detection timing, consequences of delayed assessment and repeat rates matter when remote care substitutes for a routine clinic visit.",
+      "The arithmetic can clarify the paper’s threshold examples. It cannot establish safety, clinical equivalence or budgets under a different pathway."
+    ]
+  }
+}

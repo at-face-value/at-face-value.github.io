@@ -1,0 +1,3 @@
+Option 2 gross benefit GBP 1145.9m, implied gross cost GBP 547.2m
+BCR on the same base: 2.0941
+NPSV needed for 2.15 at unchanged gross benefit, GBP 612.9m

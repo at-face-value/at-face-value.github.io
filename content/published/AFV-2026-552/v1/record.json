@@ -1,0 +1,32 @@
+{
+  "title": "Job start probabilities and timing in England’s employment partnership evaluation",
+  "work": "Hulse et al., Mental Health and Employment Partnership final evaluation for DCMS, 2025, executive summary, job-start models and technical appendix.",
+  "outcome": "method_discrepancy",
+  "claim": "The final report describes job starts as 21% more likely and 17% faster at higher outcome payments.",
+  "reported_result": "The models associate an extra £1,000 in the potential combined engagement and job-start fee with an odds ratio of about 1.21 and a hazard ratio of about 1.17.",
+  "reconstruction": "An odds ratio of 1.21 changes an illustrative baseline probability of 30% to 34.15%. A hazard ratio of 1.17 compares instantaneous job-start rates. It does not specify a time difference without a baseline hazard.",
+  "scope": "The measures in the two fitted job-start models and the executive summary’s descriptions.",
+  "implications": "The findings describe associations with payments. The executive summary’s translations do not yield a percentage change in the number of starts or time to start.",
+  "limitations": "No funding regime was randomly assigned. Site, pandemic arrangements and changes in selection and labour markets can affect both measures.",
+  "id": "AFV-2026-552",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Final DCMS evaluation and technical appendix",
+      "url": "https://assets.publishing.service.gov.uk/media/68b1aedc3f3e5483efdba815/Finalised_-_MHEP_final_report_accessible_v2.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The report compares observed job starts across service participants exposed to different site and contract incentives.",
+      "Higher incentives and job outcomes may both reflect participant mix, providers, local conditions and pandemic guarantees. Provider revenue and economic resources are separate.",
+      "The two reported ratios remain interpretable on their own model scales. Neither isolates jobs or social value that the payment design caused."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Currency and outcome denominators in India’s eyeglasses trial evaluation",
+  "work": "Angell et al., BMJ Open Ophthalmology 3:e000123, abstract and Tables 3–6.",
+  "outcome": "source_discrepancy",
+  "claim": "The trial-based evaluation reports costs in rupees and dollars and models sensitivity to an alternative mix of spectacles.",
+  "reported_result": "It gives costs of INR203.54 and INR791.98 in the trial, and dollar amounts of US$2.42 and US$11.22 in the abstract. A follow-on scenario reports INR479 per unit of visual improvement.",
+  "reconstruction": "At the stated INR47.89 per US dollar the device-related programme costs give US$4.25 and US$16.54. The INR479 scenario uses an outcome change of 0.56; on 0.50 the same mixed numerator gives INR536.54.",
+  "scope": "Currency conversions and the outcome basis of the sensitivity checks for two spectacle pathways.",
+  "implications": "The abstract’s currency pairs do not use the stated rate. The scenario’s point estimate depends on which observed change or modeled outcome is used.",
+  "limitations": "The sensitivity pathways do not establish the same visual benefit for all patients or the cost of replacing unusable glasses.",
+  "id": "AFV-2026-537",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Published evaluation, Tables 3 to 6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895972/"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The trial randomises a ready-made pair against individually made spectacles. The comparison with unchanged vision is instead a modeled or before-and-after reference.",
+      "Changes for the two arms need not be interchangeable. Long-term utility inputs and the extra purchases for people who need a custom pair are assumptions outside the trial comparison.",
+      "The displayed price advantage survives the currency check. The result does not establish equivalent outcomes, and the sensitivity must identify a consistent visual improvement denominator."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "The airport investment subtotal in Dominica’s connectivity appraisal",
+  "work": "World Bank, Dominica Caribbean Regional Air Transport Connectivity Project P171224, PAD3460, Annex 4 Table 4.2.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The appraisal sets out proposed navigation, lighting and fire-response investments at Dominica’s two airports.",
+  "reported_result": "Table 4.2 reports Douglas–Charles at US$3.0 million, Canefield at US$1.5 million and both airports at US$5 million.",
+  "reconstruction": "Douglas–Charles has three displayed lines of US$2.5 million, US$0.5 million and US$0.5 million. Their US$3.5 million sum also reconciles the printed US$5 million combined amount.",
+  "scope": "The dated publicly disclosed appraisal and the components explicitly listed in Table 4.2.",
+  "implications": "The subtotal understates its displayed lines by US$0.5 million. The combined airport amount and full US$13 million appraisal remain consistent.",
+  "limitations": "The table lists potential benefits without a monetary schedule or estimated changes in flight interruptions or incidents.",
+  "id": "AFV-2026-549",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original appraisal, Annex 4 Table 4.2",
+      "url": "https://documents1.worldbank.org/curated/en/310741590976846731/pdf/Dominica-Caribbean-Regional-Air-Transport-Connectivity-Project.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The appraisal compares adding navigation and emergency equipment with continued service under existing infrastructure.",
+      "Changes in approach procedures, equipment downtime and use of the upgraded systems would affect diversions, service reliability and accident risk.",
+      "The accounting finding changes only the displayed Douglas–Charles subtotal. Appraisal figures do not measure actual spending or improvements in safety."
+    ]
+  }
+}

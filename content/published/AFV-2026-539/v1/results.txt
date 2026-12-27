@@ -1,0 +1,2 @@
+Coefficient 0.0402: printed-formula numerical result 1396.88 scaled hours; fixed-hour illustrative annual wage gain EUR 673.70
+Coefficient 0.0540: printed-formula numerical result 1416.29 scaled hours; fixed-hour illustrative annual wage gain EUR 911.29

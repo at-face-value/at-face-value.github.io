@@ -1,0 +1,32 @@
+{
+  "title": "Public costs and societal net benefits in the CSPED evaluation",
+  "work": "CSPED Final Benefit-Cost Analysis Report, March 2019, Tables 5–6 and 9, plus Appendix B.1.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The report presents more than one estimate of the two-year net cost to society from offering enhanced child-support services.",
+  "reported_result": "Table 9 gives a societal net cost of US$528 per participant. A later discussion gives US$842 per participant for a comparison described as societal.",
+  "reconstruction": "Gross benefits of US$1,663 less US$2,191 societal cost give a net cost of US$528. Subtracting the US$2,505 public increment instead gives US$842 before the US$314 participant cost credit.",
+  "scope": "Two-year modeled cost and benefit accounts using distinct participant and public cost entries.",
+  "implications": "The headline societal calculation includes the participant credit. The larger net cost follows from using the public outlay perimeter.",
+  "limitations": "Broader service-use costs and all nonmarket effects are not fully measured. Neither net amount establishes a general welfare result.",
+  "id": "AFV-2026-545",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Exact issuer report, Table 9 and Appendix B.1",
+      "url": "https://www.irp.wisc.edu/wp/wp-content/uploads/2019/07/CSPED-FINAL-Benefit-Cost-Analysis-Report-2019-Compliant.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The experiment compares a random offer of extra child-support and employment services with regular services.",
+      "Services outside the programme may change in both groups. Payments and arrears change financial incidence, and missing longer-term and nonmarket outcomes limit valuation.",
+      "The numerical comparisons separate the public outlay and participant resource adjustments. They do not turn the transferred amounts into observed government savings."
+    ]
+  }
+}

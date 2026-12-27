@@ -1,0 +1,3 @@
+Additional cost of one failed alternative, USD 467
+On-scene: savings USD 2005; equivalent failed-attempt increments 4.29
+Urgent care: savings USD 1385; equivalent failed-attempt increments 2.97

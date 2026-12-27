@@ -1,0 +1,32 @@
+{
+  "title": "The capital sign in Thessaloniki’s funded shore power scenarios",
+  "work": "Orfeas-Markos Kritikos, National Technical University of Athens thesis, 2017, Table 6.23 and appendix section 7.4.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The thesis varies capital grants and tax treatment for shore-side electricity and photovoltaic alternatives at Thessaloniki.",
+  "reported_result": "For the second photovoltaic option without a tax exemption, the table gives net present losses of EUR85.966m, EUR89.839m and EUR93.712m at 30%, 50% and 70% funding.",
+  "reconstruction": "The three reported values match adding the unfunded capital to the other appendix flows. Keeping capital as a cost gives net present losses of EUR113.077m, EUR109.204m and EUR105.331m.",
+  "scope": "One capital-sign check on three financial scenarios with tax in the published thesis.",
+  "implications": "On the appendix inputs, higher grant coverage makes the financial NPV less negative. All three scenarios remain negative.",
+  "limitations": "No original financial spreadsheet or alternative scenario calculation is available to establish the provenance of the printed values.",
+  "id": "AFV-2026-540",
+  "version": 1,
+  "release_date": "2026-12-27",
+  "sources": [
+    {
+      "label": "Original university thesis, Table 6.23 and finance appendix",
+      "url": "https://dspace.lib.ntua.gr/xmlui/bitstream/handle/123456789/45549/Diploma_Thesis_Kritikos_Orfeas_Markos.pdf?isAllowed=y&sequence=1"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The model compares replacing on-board power at berth with grid electricity, in scenarios with different solar capacity, tax and grant arrangements.",
+      "A grant reduces the port’s financing requirement and is also a payment elsewhere. Environmental gains depend on which vessels connect, the displaced fuel and the electricity mix.",
+      "The financial sensitivity explains how capital grants affect the displayed scenarios. It does not measure realised fuel or social benefits at full uptake."
+    ]
+  }
+}

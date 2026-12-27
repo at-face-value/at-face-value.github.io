@@ -1,0 +1,6 @@
+INR 203.54 at the stated rate equals USD 4.25
+INR 791.98 at the stated rate equals USD 16.54
+INR 407.08 at the stated rate equals USD 8.50
+INR 212.00 at the stated rate equals USD 4.43
+Ready-made INR per logMAR change: 407.08 at own outcome, 363.46 at custom outcome
+Mixed INR per logMAR change: 479.05 at .56 or 536.54 at .50
