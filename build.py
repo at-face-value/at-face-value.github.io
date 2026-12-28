@@ -280,7 +280,7 @@ def record_body(r,versions,*,statements=(),version_page=False,report=None,relate
     for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
         if key=="author_response":
             if not version_page:
-                parts.append(replies.section(r,statements))
+                parts.append(replies.section(r,statements,versions))
             else:
                 if key in r:
                     parts.append('<section class="record-section"><h2 id="author-response">AFV summary of correspondence</h2>'+paragraph(r[key])+'</section>')

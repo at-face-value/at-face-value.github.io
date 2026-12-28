@@ -23,6 +23,15 @@ class ReplyTest(unittest.TestCase):
             self.assertIn(text,body)
         self.assertNotIn("Example", replies.section(dict(self.r,id="other"),entries))
 
+    def test_summary_provenance(self):
+        old = dict(self.r,version=1,author_response="Earlier correspondence")
+        current = dict(old,version=2,causal_attribution={"text":"New analysis"})
+        body = replies.section(current, [], [old,current])
+        self.assertIn('v1.html#author-response',body)
+        self.assertIn('predates the causal analysis',body)
+        self.assertNotIn('first appeared',replies.section(dict(current,author_response="New"),[],[old]))
+        self.assertNotIn('predates',replies.section(dict(current,causal_attribution=None),[],[old]))
+
     def test_reject_invalid(self):
         for change in (dict(version=9), dict(url="javascript:bad"),dict(email="private"),dict(text=""),dict(name=""),dict(record="unknown")):
             with self.assertRaises(ValueError):

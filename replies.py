@@ -31,11 +31,20 @@ def validate(entries, records):
                 raise ValueError("A public HTTPS link is required")
     return entries
 
-def section(record, entries):
+def section(record, entries, versions=()):
     cid = record["id"]
     result = ['<section class="record-section reply"><h2 id="author-response">Right of reply</h2>']
     if record.get("author_response"):
         result.append('<p class="eyebrow">AFV summary of correspondence</p><p>'+escape(record["author_response"])+'</p>')
+        prior = [v for v in versions if v["version"] < record["version"]
+                 and v.get("author_response") == record["author_response"]]
+        if prior:
+            first = min(prior, key=lambda v: v["version"])
+            n = first["version"]
+            note = f'This AFV summary first appeared in <a href="v{n}.html#author-response">Version {n}</a>.'
+            if record.get("causal_attribution") and not first.get("causal_attribution"):
+                note += " It predates the causal analysis added later."
+            result.append('<p class="small">'+note+'</p>')
     for item in entries:
         if item["record"] != cid:
             continue
