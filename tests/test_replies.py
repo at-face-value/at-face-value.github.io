@@ -10,6 +10,9 @@ class ReplyTest(unittest.TestCase):
     def test_no_reply(self):
         body = replies.section(self.r, [])
         self.assertIn("Write a signed reply", body)
+        self.assertIn("verify.html?id=AFV-2026-515",body)
+        self.assertNotIn("www.alexeev.pw",body)
+        self.assertIn("verify.html",replies.policy)
         self.assertNotIn("AFV summary", body)
         self.assertNotIn("Author reply", body)
 
