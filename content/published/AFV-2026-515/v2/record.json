@@ -1,0 +1,33 @@
+{
+  "title": "Nutrient treatment and tariff assumptions in Moldova’s irrigation reuse study",
+  "work": "Stockholm Environment Institute, Study on Treated Wastewater Reuse in Irrigation in Moldova, December 2025, pp. 62–65, Tables 25–27, and pp. 98–99 for regulatory scope.",
+  "outcome": "methodological_sensitivity",
+  "claim": "The study reports positive modeled net values per cubic metre at three locations, including a saving in nutrient treatment.",
+  "reported_result": "In Cahul, Cantemir and Căușeni the combined results are EUR0.103, EUR0.155 and EUR0.109 per cubic metre. Each includes EUR0.158 in modeled nutrient-treatment savings.",
+  "reconstruction": "Removing only that assumed saving gives losses of EUR0.055, EUR0.003 and EUR0.049 per cubic metre. The shown EUR0.25 tariff cancels between providers and farmers in the combined account.",
+  "scope": "A sensitivity for the study’s combined account and the effects of the tariff on distinct parties.",
+  "implications": "All three positive balances depend on enough nutrient-treatment expenditure being displaced under the reuse alternative. Farmer margins in the stated scenarios are negative.",
+  "limitations": "Treatment needs, nutrient discharge effects and farmer choices depend on the site and on the alternative water supply.",
+  "id": "AFV-2026-515",
+  "version": 2,
+  "release_date": "2026-12-28",
+  "sources": [
+    {
+      "label": "Study report, Tables 25 to 27",
+      "url": "https://mediu.gov.md/sites/default/files/Report_Study%20on%20Treated%20Wastewater%20Reuse%20in%20Irrigation%20in%20Moldova%20%28December%202025%29.pdf"
+    }
+  ],
+  "causal_attribution": {
+    "signposts": [
+      "Claim",
+      "Causal problem",
+      "Implication"
+    ],
+    "paragraphs": [
+      "The study compares supplying treated effluent for irrigation with a modeled alternative without that irrigation. It includes potential changes in how the discharge is treated.",
+      "The amount of treatment avoided depends on plant capacity, discharge rules and local nutrient effects. Farmers may have other options, and the tariff shifts cost between households or businesses and providers.",
+      "The reported figures show how much the result depends on nutrient treatment. The sensitivity does not measure realised treatment costs, crop benefits or environmental effects."
+    ]
+  },
+  "author_response": "An author agrees that avoided treatment costs determine the result for Cahul and Căușeni but disputes whether Cantemir would show a loss without those savings."
+}

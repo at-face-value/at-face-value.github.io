@@ -356,6 +356,26 @@
     "AFV-2026-550/v3": {
       "kind": "report_revision",
       "summary": "The record and technical note now cite Annex 3, Tables 4 and 5, of the World Bank appraisal. The calculations and interpretation are unchanged."
+    },
+    "AFV-2026-037/v4": {
+      "kind": "author_response",
+      "summary": "Revised appraisal checked separately from the earlier report."
+    },
+    "AFV-2026-515/v2": {
+      "kind": "author_response",
+      "summary": "Treatment savings clarified for two sites. The Cantemir result remains disputed."
+    },
+    "AFV-2026-526/v3": {
+      "kind": "author_response",
+      "summary": "Full uptake assumption confirmed."
+    },
+    "AFV-2026-536/v3": {
+      "kind": "author_response",
+      "summary": "Blank rate references checked in the original spreadsheet."
+    },
+    "AFV-2026-577/v3": {
+      "kind": "author_response",
+      "summary": "Treatment of recovered capital confirmed."
     }
   }
 }

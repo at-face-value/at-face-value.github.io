@@ -1,0 +1,18 @@
+Full annual stream (USD), rounding error bound for NPV only
+5% NPV 7,065,914.33 +/- 14.0939, BCR 1.452791
+6% NPV 5,209,834.77 +/- 12.7834, BCR 1.343556
+12% NPV -1,308,856.99 +/- 7.8431, BCR 0.900122
+5 mixed ENPV and input rounding radius 70286602.3604 32.1037
+6 mixed ENPV and input rounding radius 84763557.0035 35.4699
+12 mixed ENPV and input rounding radius 244383021.2014 78.5885
+EIRR percent 10.2477772
+Only balances and stated structural assumptions
+2 anchors, 24 tested, 0 meet the 6% sign, best floor -2,560,635.04, years (2027, 2044)
+3 anchors, 276 tested, 26 meet the 6% sign, best floor 565,326.89, years (2027, 2038, 2049)
+8 anchors, 100,947 tested, 0 meet the 12% sign, best ceiling 125,527.66, years (2025, 2026, 2027, 2030, 2034, 2037, 2042, 2049)
+9 anchors, 245,157 tested, 389 meet the 12% sign, best ceiling -154,720.49, years (2025, 2026, 2027, 2030, 2034, 2037, 2040, 2044, 2049)
+Nested nine years (2025, 2026, 2027, 2029, 2032, 2035, 2038, 2042, 2049)
+6% sharp NPV interval: [3,950,821.93, 6,522,805.88]
+12% sharp NPV interval: [-2,369,619.27, -142,316.16]
+Minimum counts under this disclosure menu: 3 for 6% alone, 9 for both signs.
+25 annual PV net entries equal PV benefits. Minimum PV cost 34674

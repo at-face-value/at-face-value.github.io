@@ -1,0 +1,17 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-536}{2}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-536/}
+\begin{document}
+\AFVTitle{Discounting in seven draws of the CalSHAPE school ventilation workbook}
+\AFVAbstract{The analysis reports roughly US\$30 in total benefits per dollar of programme cost from the cached model. Seven draws reference blank inputs in discount formulas for education and infection benefits. Applying the stated 3.1\% rate to those draws reduces mean modeled benefits by about US\$186.88 per enrollment place and the mean ratio to 29.7867. The workbook irregularity can be reproduced. The rounded report ratio of about 30 remains the same after this limited change.}
+
+\AFVSection{Published comparison and reconstruction}
+The workbook gives a mean of 29.8697 across simulated benefit-cost ratios. Seven draws reference blank inputs in discount formulas for education and infection benefits. Applying the stated 3.1\% rate to those draws reduces mean modeled benefits by about US\$186.88 per enrollment place and the mean ratio to 29.7867. \cite{base}
+
+The cached replay uses Total!B7:E13 (draws 2 to 8). ARI columns AB and AJ and Edu column N in rows 14 to 20 reference blank Globals!D6:D12. Applying the 20-year end-of-year annuity factor divided by 20 holds other draws and costs fixed.
+
+\begin{thebibliography}{3}
+\bibitem{base} Richard Bruns for Clean Air Allies, Cost-Benefit Analysis of CalSHAPE School HVAC Upgrades, 2026, published linked workbook Edu, ARI and Total worksheets. \href{https://cleanairallies.org/wp-content/uploads/2026/05/Cost-Benefit-Analysis-of-CalSHAPE-School-HVAC-Upgrades-Richard-Bruns-for-Clean-Air-Allies.pdf}{Published CalSHAPE report}
+\bibitem{source1} \href{https://docs.google.com/spreadsheets/d/1bzhGRupry3_Cb91Tdzrj0BLMP64U6i5E0elB-jQDSck/edit}{Public workbook linked by report}
+\end{thebibliography}
+\end{document}
