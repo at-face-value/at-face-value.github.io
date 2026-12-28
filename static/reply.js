@@ -15,6 +15,7 @@
    article.append(make('h3','Author reply'),meta,text);
    if(r.pdf){const download=make('a','Supporting PDF');download.href=base+'/file?id='+encodeURIComponent(r.id);download.rel='noreferrer';article.append(download)}
    root.append(article);
+   window.prepareStatement?.(article);
   }
   if(data.ready&&data.work.available&&data.work.version===Number(root.dataset.version)){
    document.getElementById('direct-reply').hidden=false;

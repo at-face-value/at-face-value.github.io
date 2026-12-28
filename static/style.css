@@ -142,3 +142,15 @@ main.prose,main.record-page{max-width:830px}
 .reply .statement{padding:1rem 1.2rem;background:var(--surface);margin:1rem 0;overflow-wrap:anywhere}
 .reply .statement h3,.reply .eyebrow{margin:.2rem 0}
 .reply .verbatim{white-space:pre-wrap}
+
+.reply .statement-toggle{display:block;min-height:44px;cursor:pointer;margin:0 0 .6rem;padding:.4rem .8rem;border:1px solid var(--accent);border-radius:5px;background:var(--surface);color:var(--accent);font:600 1rem/1.35 system-ui}
+.reply .statement-toggle:hover{background:var(--wash)}
+.reply .statement-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.reply .statement-toggle::after{content:"";display:inline-block;width:.42em;height:.42em;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.18em) rotate(45deg);margin-left:.7em}
+.reply .statement-toggle[aria-expanded=true]::after{transform:translateY(.05em) rotate(225deg)}
+.reply .verbatim:has(.statement-rest[hidden])::after{content:"…"}
+@media print{
+ .reply .statement-toggle{display:none!important}
+ .reply .statement-rest[hidden]{display:inline!important}
+ .reply .verbatim:has(.statement-rest[hidden])::after{content:none}
+}

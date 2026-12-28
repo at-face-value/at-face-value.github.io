@@ -425,7 +425,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
     (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
-    for asset in ("filter.js","theme.js","citation.js","favicon.svg","reply.js"):
+    for asset in ("filter.js","theme.js","citation.js","favicon.svg","statement.js","reply.js"):
         shutil.copy2(ROOT/"static"/asset,out/"static"/asset)
     index_paths=[]
     def write(path,title,body,base="",**kwargs):

@@ -11,7 +11,7 @@ policy = """<h2 id="right-of-reply">Right of reply</h2>
 <p>If we cannot match you automatically, provide public evidence of your role. We keep the request private for up to 90 days. Return to the same form and verify the same address to check progress. A pending request cannot publish. No statement is posted until you review and explicitly approve it.</p>
 <h3>Verification and privacy</h3>
 <p>Cloudflare runs the reply service and stores the author name, a keyed match for the email address, the statement, date, record version and any submitted pages. For unmatched requests we store the email, proposed byline, role and supporting evidence privately for review. Approved matches retain the byline and a keyed address match. Resend processes the email address to deliver the code. Addresses are not displayed. We limit requests to prevent abuse. Replies are public and may be indexed or copied.</p>
-<p>We publish relevant disagreement verbatim. Further replies preserve earlier statements. Report impersonation, private information, rights concerns or abuse via the contact link. We may restrict such content, explaining why where possible. AFV summaries and follow-ups are labelled separately. Corrections to our own findings require a new record version.</p>"""
+<p>We publish relevant disagreement verbatim. Statements over 600 characters initially show the opening paragraph or an excerpt of a long opening. The same rule applies to author replies and AFV follow-ups. Expand either to read it in full. Supporting files remain visible. Further replies preserve earlier statements. Report impersonation, private information, rights concerns or abuse via the contact link. We may restrict such content, explaining why where possible. AFV summaries and follow-ups are labelled separately. Corrections to our own findings require a new record version.</p>"""
 
 def validate(entries, records):
     if not isinstance(entries, list):
@@ -51,11 +51,11 @@ def section(record, entries, versions=()):
         title = {"reply":"Author reply", "revision":"Revised author reply", "followup":"AFV follow-up"}[item["kind"]]
         stamp = date.fromisoformat(item["date"]).strftime("%d %B %Y").lstrip("0")
         v = item["version"]
-        result.append(f'<article class="statement"><h3>{title}</h3><p class="small"><strong>{escape(item["name"])}</strong> · {stamp} · <a href="v{v}.html">Version {v}</a></p><p class="verbatim">{escape(item["text"])}</p>')
+        result.append(f'<article class="statement" data-kind="{item["kind"]}"><h3>{title}</h3><p class="small"><strong>{escape(item["name"])}</strong> · {stamp} · <a href="v{v}.html">Version {v}</a></p><p class="verbatim">{escape(item["text"])}</p>')
         if item.get("url"):
             result.append(f'<p><a href="{escape(item["url"], quote=True)}">Read the independent statement</a></p>')
         result.append('</article>')
-    result.append(f'<div id="signed-replies" data-id="{escape(cid)}" data-version="{int(record["version"])}"></div><p id="direct-reply" hidden><a href="https://afv-author-replies.sergei-v-alexeev.workers.dev/respond.html?id={escape(cid)}" rel="noreferrer">Write a signed reply</a></p><script src="../../static/reply.js" defer></script>')
+    result.append(f'<div id="signed-replies" data-id="{escape(cid)}" data-version="{int(record["version"])}"></div><p id="direct-reply" hidden><a href="https://afv-author-replies.sergei-v-alexeev.workers.dev/respond.html?id={escape(cid)}" rel="noreferrer">Write a signed reply</a></p><script src="../../static/statement.js" defer></script><script src="../../static/reply.js" defer></script>')
     result.append(f'<p class="small"><a href="../../methodology.html#right-of-reply">How to reply and verify authorship</a> · <a href="https://afv-author-replies.sergei-v-alexeev.workers.dev/verify.html?id={escape(cid)}">Missing address or institutional reply?</a></p></section>')
     return "".join(result)
 

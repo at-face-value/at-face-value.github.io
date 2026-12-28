@@ -32,6 +32,14 @@ class ReplyTest(unittest.TestCase):
         self.assertNotIn('first appeared',replies.section(dict(current,author_response="New"),[],[old]))
         self.assertNotIn('predates',replies.section(dict(current,causal_attribution=None),[],[old]))
 
+    def test_shared_disclosure(self):
+        text = "Opening.\n\n" + ("Details " * 100) + "<end>"
+        items = [dict(self.item, text=text, kind=k) for k in ("reply","revision","followup")]
+        html = replies.section(self.r,items)
+        self.assertEqual(html.count("&lt;end&gt;"), 3)
+        self.assertIn('data-kind="followup"',html)
+        self.assertLess(html.index("statement.js"),html.index("reply.js"))
+
     def test_reject_invalid(self):
         for change in (dict(version=9), dict(url="javascript:bad"),dict(email="private"),dict(text=""),dict(name=""),dict(record="unknown")):
             with self.assertRaises(ValueError):
