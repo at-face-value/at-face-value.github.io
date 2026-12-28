@@ -3,6 +3,7 @@ from pathlib import Path
 from datetime import date
 import argparse, hashlib, html, json, re, shutil, subprocess
 from urllib.parse import urlparse
+import replies
 import browse
 import discovery
 import scholarly
@@ -263,7 +264,7 @@ def attribution_section(section):
     parts.append('</section>')
     return "".join(parts)
 
-def record_body(r,versions,*,version_page=False,report=None,related=(),classification="",work_sources="",timeline=None):
+def record_body(r,versions,*,statements=(),version_page=False,report=None,related=(),classification="",work_sources="",timeline=None):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
     if r["version"]!=latest["version"]:
@@ -277,6 +278,14 @@ def record_body(r,versions,*,version_page=False,report=None,related=(),classific
         parts.append(f'<p class="small"><a href="v{report["case_version"]}/index.html">Scholarly report, abstract and suggested citation</a></p>')
     parts.append('<div class="record-sections">')
     for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
+        if key=="author_response":
+            if not version_page:
+                parts.append(replies.section(r,statements))
+            else:
+                if key in r:
+                    parts.append('<section class="record-section"><h2 id="author-response">AFV summary of correspondence</h2>'+paragraph(r[key])+'</section>')
+                parts.append('<p class="small"><a href="index.html#author-response">Right of reply on the current record</a></p>')
+            continue
         if key=="limitations" and has_attribution(r):
             parts.append(attribution_section(r["causal_attribution"]))
         if key in r:
@@ -392,6 +401,7 @@ def report_body(report, family, current, config):
 
 
 def build(out,config,records,css,source_groups=(),discovery_data=None):
+    statements=replies.validate(read_json(ROOT/"content"/"replies.json"),records)
     reports,report_versions=scholarly.collect_reports(records)
     shared=related_cases(records,source_groups)
     data=discovery_data or {"facets": {}, "assignments": {}, "taxonomy": None, "work_data": None, "updates": {}}
@@ -415,7 +425,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
     (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
-    for asset in ("filter.js","theme.js","citation.js","favicon.svg"):
+    for asset in ("filter.js","theme.js","citation.js","favicon.svg","reply.js"):
         shutil.copy2(ROOT/"static"/asset,out/"static"/asset)
     index_paths=[]
     def write(path,title,body,base="",**kwargs):
@@ -481,7 +491,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
                 for f in v["_artifact_paths"]:
                     shutil.copy2(f,artifact_dir/f.name)
         key=(cid,r["version"])
-        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(r)),"../../",
+        write(f"records/{cid}/index.html",r["title"],record_body(r,versions,statements=statements,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(r)),"../../",
               active="records",canonical_path=canonical,description=r["scope"],page_class="record-page")
         if cid in reports:
             family=reports[cid]
@@ -561,13 +571,14 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
           '<h2>Interpretation</h2><p>Separate numerical and accounting discrepancies, evidence mismatches, conditional results, sensitivity, incomplete information and reproduced claims. A reproduced calculation can still answer a different question from the one claimed. AI can overstate the consequences of a discrepancy. We check whether the revised estimate changes the decision under the stated assumptions and threshold. If the available evidence cannot answer that question, we say so. Cost-benefit, cost-effectiveness and cost-utility analyses are not interchangeable.</p>'
           '<h2>Scientific and formal checking</h2><p>AI-assisted investigation and independent scientific review help test source fidelity, calculations and objections. Human confirmation is distinct from AI-supported checking. A machine-checked proof can establish a precisely specified implication, but not the accuracy of upstream empirical inputs or the fidelity of a translation by itself.</p>'
           '<h2 id="release">Publication and corrections</h2><p>Publish scoped conclusions with their evidence, limitations and reviewed supporting materials. Preserve immutable prior releases and publish explicit revisions where warranted. Our approach is constructive and non-confrontational. We raise findings directly with authors and leave any decision to pursue a formal correction to them. We never contact journals or editors about our findings or ask them to take action. For institutional reports, we may contact the responsible project team. We assess replies on their merits. A record may briefly state whether an author agrees with a specific finding. One reply speaks only for its respondent unless explicitly made on behalf of others. Silence does not imply agreement. We respect confidentiality requests and keep correspondence and attachments private unless their release is authorised.</p>'
+          +replies.policy+
           '<p><a href="about.html#contact">Contact us about a verification or correction.</a></p>',
           active="methodology",canonical_path="methodology.html",page_class="prose")
     write("about.html","About",'<h1>About At Face Value</h1><p class="lead">Independent verification of economic evaluations.</p>'
           '<p>At Face Value covers cost-benefit, cost-effectiveness, cost-utility, cost-consequence and budget impact analyses, returns on investment, and related economic claims. It is a sister project to <a href="https://as-stated.github.io/">As Stated</a>, with a separate scope, audience and record collection. We approach authors in good faith and never contact journals or editors about our findings.</p>'
           '<h2>Scientific independence</h2><p>Our checks are not government advice, institutional endorsements or certifications of entire studies. We use reproducible calculations and independent scientific review; the scope and available evidence determine each conclusion.</p>'
           '<h2 id="contact">Contact, verification requests and corrections</h2><p>For questions, corrections, a request to verify a specific published claim, or collaboration, contact the project founder via <a href="https://www.alexeev.pw/">alexeev.pw</a>. Provide the source or DOI and the precise claim, where possible. Do not send confidential or unpublished material through public channels.</p>'
-          '<p><a href="methodology.html">Read our methodology.</a></p>',
+          '<p><a href="methodology.html">Read our methodology.</a> · <a href="methodology.html#right-of-reply">Submit an author reply</a></p>',
           active="about",canonical_path="about.html",page_class="prose")
     if config.get("base_url"):
         base_url=config["base_url"].rstrip("/")+"/"
@@ -620,6 +631,7 @@ def main():
     records=read_releases(ROOT/"content"/"published")
     source_groups=read_json(ROOT/"related_sources.json")
     catalogue=discovery.load(ROOT/"content"/"discovery",records,validate_text,validate_links)
+    replies.validate(read_json(ROOT/"content"/"replies.json"),records)
     if a.command=="check":
         _,report_versions=scholarly.collect_reports(records)
         discovery.events(records,report_versions,catalogue["updates"])
