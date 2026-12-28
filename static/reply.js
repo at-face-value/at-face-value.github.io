@@ -10,10 +10,10 @@
   for(const r of data.replies){
    const article=document.createElement('article');article.className='statement';
    const meta=make('p',r.name+' · '+r.created.slice(0,10)+' · ');meta.className='small';
-   const link=make('a','Version '+r.version);link.href='v'+Number(r.version)+'.html';meta.append(link);
+   const link=make('a','Reply to Version '+r.version+(r.version<data.work.version?' (earlier version)':''));link.href='v'+Number(r.version)+'.html';meta.append(link);
    const text=make('p',r.body);text.className='verbatim';text.dir='auto';
    article.append(make('h3','Author reply'),meta,text);
-   if(r.pdf){const download=make('a','Supporting PDF (black and white)');download.href=base+'/file?id='+encodeURIComponent(r.id);download.rel='noreferrer';article.append(download)}
+   if(r.pdf){const download=make('a','Supporting PDF');download.href=base+'/file?id='+encodeURIComponent(r.id);download.rel='noreferrer';article.append(download)}
    root.append(article);
   }
   if(data.ready&&data.work.available&&data.work.version===Number(root.dataset.version)){
