@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-565}{1}{27 December 2026}{https://at-face-value.github.io/records/AFV-2026-565/}
+\begin{document}
+\AFVTitle{The comparator in the United States pharmacist prescribing economic model}
+\AFVAbstract{The model reports roughly US\$10,162 in net healthcare-sector savings over 30 years after intervention cost, using a systolic drop of 18.3 mm Hg against an unchanged trajectory. The 18.3 mm Hg is the change in one arm. The trial contrast is smaller and falls in the model’s published range where the intervention improves QALYs at an additional cost. The economic dominance result depends on the assumed comparison. The authors’ sensitivity results illustrate how smaller reductions can be cost-effective with higher spending.}
+
+\AFVSection{Published comparison and reconstruction}
+In the trial used for the input, the prescribing arm dropped 18.3 mm Hg and the active comparison dropped 11.8 mm Hg. The adjusted incremental estimate was a 6.6 mm Hg greater reduction. The 18.3 mm Hg is the change in one arm. The trial contrast is smaller and falls in the model’s published range where the intervention improves QALYs at an additional cost. \cite{base}
+
+The authors disclose omitting the active comparison from the model. Their sensitivity gives cost savings at reductions of 9 mm Hg or greater and added costs at 5 to 9 mm Hg, with US\$500 to US\$16,000 per QALY. No separate 6.6 mm Hg result is provided.
+
+\AFVSection{Causal attribution}
+\textbf{Claim.} RxACTION adds pharmacist assessment, prescribing and follow-up. Both groups receive usual care, and the comparison also receives a blood pressure card, education and regular measurement.
+
+\textbf{Causal problem.} The within-arm blood pressure change includes any effects from changes that the comparison can also experience. Model persistence, cardiovascular risk, payer charges and treatment costs affect outcomes over 30 years.
+
+\textbf{Implication.} The trial anchors a different intervention contrast from the base scenario. The modeled cost advantage has not been verified for US settings with that active comparator.
+
+\begin{thebibliography}{3}
+\bibitem{base} Dixon et al., JAMA Network Open (2023) e2341408, Methods and sensitivity analysis. RxACTION trial, Circulation (2015), DOI 10.1161/CIRCULATIONAHA.115.015464. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC10625044/}{Published United States economic model}
+\bibitem{source1} \href{https://doi.org/10.1161/CIRCULATIONAHA.115.015464}{Original RxACTION trial}
+\end{thebibliography}
+\end{document}

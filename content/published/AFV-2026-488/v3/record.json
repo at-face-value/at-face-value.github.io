@@ -1,0 +1,21 @@
+{
+  "title": "Expanded uncertainty in the Portuguese industrial heat recovery appraisal",
+  "work": "Domingues, Industrial Energy Efficiency and Thermal-Energy Recovery Dynamics: Technologies and Investment-Grade Assessment, TK 2025(4), pp. 23–34, Table 2 and associated discussion.",
+  "outcome": "clarified",
+  "claim": "The appraisal reports expanded uncertainty of approximately 3.6% at a coverage factor of two.",
+  "reported_result": "Table 2 displays combined standard uncertainty of 1.21%. The author clarified that it refers to measurement alone.",
+  "reconstruction": "Doubling 1.21% gives 2.42%. The stated 3.6% expanded uncertainty implies 1.80% overall standard uncertainty at a factor of two. These figures describe different uncertainty scopes.",
+  "scope": "Measurement uncertainty and overall verified energy-savings uncertainty, including baseline modelling.",
+  "implications": "The explanation resolves the apparent numerical conflict. The published component budget does not independently reproduce the overall interval. The gross-benefit simple payback still reproduces.",
+  "limitations": "The baseline-model contribution, weighting and covariance information needed to quantify overall uncertainty are unavailable. No corrected interval is established.",
+  "id": "AFV-2026-488",
+  "version": 3,
+  "release_date": "2026-12-29",
+  "sources": [
+    {
+      "label": "Publisher article, Table 2 and discussion",
+      "url": "https://doi.org/10.71448/tk202542"
+    }
+  ],
+  "author_response": "The author explained that the 1.21% value covers measurement uncertainty and that the 3.6% estimate additionally encompasses baseline modelling. The published components do not permit independent reconstruction of the combined interval."
+}

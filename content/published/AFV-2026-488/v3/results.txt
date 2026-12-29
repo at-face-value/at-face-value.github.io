@@ -1,0 +1,4 @@
+Expanded measurement-only percentage: 2.42
+Implied overall standard uncertainty: 1.80%
+No overall component budget or corrected interval inferred.
+Gross EUR 54558.00; payback 1.741 years; including maintenance 1.788

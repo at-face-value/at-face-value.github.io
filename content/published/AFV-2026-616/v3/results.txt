@@ -1,0 +1,4 @@
+Hypothetical example, not actual simulation:
+Supported-round costs EUR 188,767.391304, 27,070.652174
+Conditional EUR 59,410.00, unconditional EUR 26,644.00, ratio 44.8477%
+Supported firm-rounds 14.8%; applications 15.2%; 2 rejected

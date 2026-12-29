@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-616}{3}{29 December 2026}{https://at-face-value.github.io/records/AFV-2026-616/}
+\begin{document}
+\AFVTitle{Participation and spending denominators in a Finnish R\&D subsidy model}
+\AFVAbstract{Table 7 reports a 15.2\% application probability, conditional mean public subsidy cost of EUR59,410 and unconditional mean of EUR26,644. The cost ratio is 44.85\%. The author clarified that these costs use different within-firm and across-firm averages. A hypothetical example reproduces both cost means and application probability with 14.8\% of firm-rounds supported. The earlier apparent accounting discrepancy is withdrawn. The actual firm-level results remain unavailable.}
+\AFVSection{Why the cost ratio is not a receipt rate}
+Table 7 reports EUR59,410 conditional and EUR26,644 unconditional subsidy costs, with a 15.2\% application probability \cite{base}. Their ratio is 44.85\%. The earlier interpretation assumed a common pooled mean.
+
+The author clarified the aggregation. Let $q_i$ be the proportion of rounds in which firm $i$ receives support and $c_i$ the mean cost over those supported rounds. For $N$ firms and $M$ firms ever supported, the conditional average is $\sum_{i:q_i>0}c_i/M$. The unconditional average is $\sum_{i:q_i>0}q_ic_i/N$. Their ratio is $(M/N)(\sum_i q_ic_i/\sum_i c_i)$, a cost-weighted quantity. In general it is not the unweighted share $\sum_i q_i/N$ of supported firm-rounds.
+\AFVSection{An illustrative compatible example}
+Consider five hypothetical firms over 100 rounds each. One receives support in 70 rounds and the other four each in one. There are 74 supported rounds and 76 applications, so 14.8\% of firm-rounds receive support and 15.2\% apply. Allow two rejected applications. Set the supported-round cost of firm one to EUR188,767.39 and that of each other firm to EUR27,070.65 (rounded). Using full precision, the conditional mean is EUR59,410 and the unconditional mean is EUR26,644. The ratio is 44.85\%, despite the 14.8\% supported-round share.
+
+This is a constructed example demonstrating compatibility, not a reconstruction of the authors' firm-level simulation. The earlier apparent accounting discrepancy is withdrawn. The displayed cost means alone do not identify the actual receipt rate or establish a corrected fiscal cost or welfare ranking.
+\begin{thebibliography}{1}
+\bibitem{base} Takalo, Toivanen and Wahlberg, Welfare Effects of R\&D Support Policies, 30 December 2025 research paper, Tables 6--7. \href{https://aalto-econ.fi/toivanen/TTW_2026_maintext_appendix.pdf\#page=43}{Original research paper with appendices, Table 7}.
+\end{thebibliography}
+\end{document}

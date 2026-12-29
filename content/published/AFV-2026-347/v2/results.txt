@@ -1,0 +1,4 @@
+Implied costs at 4% and 6% JPYbn: 365, 16,783
+6% gross lower bound JPYbn: 17,680.965
+6% cost upper bound JPYbn: 1,042.021
+6% net lower bound JPYbn: 16,638.945

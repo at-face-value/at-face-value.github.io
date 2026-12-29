@@ -376,6 +376,74 @@
     "AFV-2026-577/v3": {
       "kind": "author_response",
       "summary": "Treatment of recovered capital confirmed."
+    },
+    "AFV-2026-298/v2": {
+      "kind": "author_response",
+      "summary": "Author confirmed the aggregate cost comparison."
+    },
+    "AFV-2026-323/v2": {
+      "kind": "author_response",
+      "summary": "Author confirmed the retention unit."
+    },
+    "AFV-2026-324/v2": {
+      "kind": "author_response",
+      "summary": "Abstract comparator figures confirmed."
+    },
+    "AFV-2026-347/v2": {
+      "kind": "author_response",
+      "summary": "Author confirmed the 6% sensitivity-cell error."
+    },
+    "AFV-2026-431/v3": {
+      "kind": "author_response",
+      "summary": "Original net benefit confirmed and later appraisal checked."
+    },
+    "AFV-2026-448/v3": {
+      "kind": "author_response",
+      "summary": "Author confirmed expenditure direction."
+    },
+    "AFV-2026-466/v3": {
+      "kind": "author_response",
+      "summary": "Author confirmed the abstract comparison."
+    },
+    "AFV-2026-481/v3": {
+      "kind": "author_response",
+      "summary": "Year-zero earnings assumption confirmed."
+    },
+    "AFV-2026-488/v3": {
+      "kind": "report_revision",
+      "summary": "Uncertainty scope clarified; note revised."
+    },
+    "AFV-2026-493/v2": {
+      "kind": "author_response",
+      "summary": "Citywide projection scope confirmed."
+    },
+    "AFV-2026-520/v3": {
+      "kind": "author_response",
+      "summary": "Author confirmed percentage-point units."
+    },
+    "AFV-2026-541/v3": {
+      "kind": "author_response",
+      "summary": "Sequential comparator confirmed."
+    },
+    "AFV-2026-565/v2": {
+      "kind": "author_response",
+      "summary": "Active comparator scenario clarified."
+    },
+    "AFV-2026-580/v2": {
+      "kind": "author_response",
+      "summary": "Home-care days measure confirmed."
+    },
+    "AFV-2026-591/v3": {
+      "kind": "author_response",
+      "summary": "Drug labels confirmed; costs remain open."
+    },
+    "AFV-2026-616/v3": {
+      "kind": "report_revision",
+      "summary": "Averaging clarified and accounting discrepancy withdrawn."
+    },
+    "AFV-2026-620/v3": {
+      "kind": "author_response",
+      "summary": "Accuracy subgroup and cost scope confirmed."
     }
   }
 }

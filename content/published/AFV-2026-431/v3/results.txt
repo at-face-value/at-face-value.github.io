@@ -1,0 +1,6 @@
+Detailed net (US$ million): 7,234
+Summary less detailed net: 405; 5.60% of detailed net
+Benefit-cost ratio: 5.41367
+Net converted from summary sheet UF (US$ million): 7,233.98
+Cost required at same gross benefit for summary net: 1,234
+Benefit required at same gross cost for summary net: 9,278

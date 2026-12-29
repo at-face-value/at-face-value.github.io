@@ -1,0 +1,21 @@
+{
+  "title": "Percentage points and delivery time in essential medicine procurement",
+  "work": "Wang and Zahur, Journal of Health Economics 101, 102996, Tables 1–2 and section 4.1.",
+  "outcome": "source_discrepancy",
+  "claim": "The study describes adjusted reductions of 28% for the Pooled Procurement Mechanism and 35% for domestic Central Medical Stores.",
+  "reported_result": "In the linear delay regression, the coefficients against direct manufacturer purchases are minus 0.28 and minus 0.35.",
+  "reconstruction": "For a binary late-delivery indicator these are absolute differences of 28 and 35 percentage points. The separate lead time coefficient is an increase of 113.8 days for pooled procurement.",
+  "scope": "Transaction-level lateness is arrival after the scheduled date. Longer order-to-delivery time can coexist with a lower estimated probability of lateness.",
+  "implications": "The coefficients require a comparable adjusted baseline to express a relative percentage change. The crude direct-purchase delay share of 59% does not supply that baseline.",
+  "limitations": "The records do not establish effects on all medicine orders, stockouts, patient access or total resources used.",
+  "id": "AFV-2026-520",
+  "version": 3,
+  "release_date": "2026-12-29",
+  "sources": [
+    {
+      "label": "Version of record, Tables 1 and 2",
+      "url": "https://www.sciencedirect.com/science/article/pii/S016762962500030X"
+    }
+  ],
+  "author_response": "An author confirmed that the estimated reductions in late delivery are 28 and 35 percentage points."
+}

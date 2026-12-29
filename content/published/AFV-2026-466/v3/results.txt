@@ -1,0 +1,1 @@
+Reported BRL cost difference per quality point: 0.03

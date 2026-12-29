@@ -1,0 +1,11 @@
+6MMD: USD -6.6038 per point; USD -660.38 per patient
+Adolescent group: USD -4.1007 per point; USD -410.07 per patient
+3MMD: USD -18.0769 per point; USD -1807.69 per patient
+Appointment spacing: USD -6.2602 per point; USD -626.02 per patient
+CAG: USD -5.8537 per point; USD -585.37 per patient
+FastTrack: USD -5.0920 per point; USD -509.20 per patient
+Key population: USD -5.1493 per point; USD -514.93 per patient
+MCH: USD -5.1064 per point; USD -510.64 per patient
+Peer led: USD -8.2090 per point; USD -820.90 per patient
+6MMD at observed exact fractions: USD -661.05 per retained patient
+Rescaled 6MMD reported 95% endpoints: USD -920 and -410

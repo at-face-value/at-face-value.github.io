@@ -1,0 +1,21 @@
+{
+  "title": "Participation and spending denominators in a Finnish R&D subsidy model",
+  "work": "Takalo, Toivanen and Wahlberg, Welfare Effects of R&D Support Policies, 30 December 2025 research paper, Tables 6–7.",
+  "outcome": "clarified",
+  "claim": "The simulation reports application probabilities and conditional and unconditional public subsidy costs.",
+  "reported_result": "Table 7 gives application probability 15.2%, conditional mean cost EUR59,410 and unconditional mean EUR26,644.",
+  "reconstruction": "The ratio is 44.85%. With within-firm averaging, it is a cost-weighted quantity rather than the share receiving support. A hypothetical five-firm example reproduces both cost means with 14.8% of firm-rounds supported and 15.2% applying.",
+  "scope": "Conditional averaging among recipient firms over supported rounds and unconditional averaging over all firms and rounds, as clarified after the original check.",
+  "implications": "The figures are compatible with different averaging denominators. The previous apparent accounting discrepancy is withdrawn; no corrected fiscal cost, receipt rate or policy ranking follows.",
+  "limitations": "The underlying firm-level simulation outputs are unavailable. The hypothetical example demonstrates compatibility, not the actual simulation.",
+  "id": "AFV-2026-616",
+  "version": 3,
+  "release_date": "2026-12-29",
+  "sources": [
+    {
+      "label": "Original research paper with appendices, Table 7",
+      "url": "https://aalto-econ.fi/toivanen/TTW_2026_maintext_appendix.pdf#page=43"
+    }
+  ],
+  "author_response": "An author explained that the conditional cost averages supported rounds within recipient firms, and the unconditional cost averages all rounds within all firms. AFV withdraws the apparent accounting discrepancy."
+}
