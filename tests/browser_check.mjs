@@ -40,7 +40,7 @@ if(!liveBase){
 }
 const base=liveBase || "http://127.0.0.1:"+server.address().port+"/";
 const profile=mkdtempSync(join(tmpdir(),"afv-browser-"));
-const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(!liveBase&&!screenshots?["--disable-background-networking","--host-resolver-rules=MAP * ~NOTFOUND"]:[]),...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
+const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(!liveBase&&!screenshots?["--disable-background-networking","--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]:[]),...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 let socket, next=0;
 const pending=new Map();
