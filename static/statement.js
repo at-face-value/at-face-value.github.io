@@ -34,13 +34,7 @@
    button.setAttribute('aria-expanded', String(open));
    button.textContent = open ? 'Show less' : label;
   }
-  button.addEventListener('click', () => {
-   const expanding = rest.hidden;
-   setOpen(expanding);
-   if (!expanding && article.getBoundingClientRect().top < 0) {
-    article.scrollIntoView({block:'start',behavior:'instant'});
-   }
-  });
+  button.addEventListener('click', () => setOpen(rest.hidden));
   setOpen(false);
   body.replaceChildren(document.createTextNode(text.slice(0,cut)),rest);
   body.after(button);

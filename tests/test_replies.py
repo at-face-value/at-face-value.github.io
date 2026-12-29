@@ -11,6 +11,8 @@ class ReplyTest(unittest.TestCase):
         body = replies.section(self.r, [])
         self.assertIn("Write a signed reply", body)
         self.assertIn("verify.html?id=AFV-2026-515",body)
+        self.assertIn("Request author verification",body)
+        self.assertIn("/read?id=AFV-2026-515",body)
         self.assertNotIn("www.alexeev.pw",body)
         self.assertIn("verify.html",replies.policy)
         self.assertNotIn("AFV summary", body)
@@ -19,7 +21,7 @@ class ReplyTest(unittest.TestCase):
     def test_distinct_signed_text(self):
         entries = [self.item, dict(self.item,kind="revision",text="Updated"),dict(self.item,kind="followup",name="AFV",text="Comment")]
         body = replies.section(dict(self.r,author_response="Prior summary"),replies.validate(entries,self.records))
-        for text in ("AFV summary","Prior summary","Author reply","a &lt; b\nsecond line","Revised author reply","AFV follow-up","v2.html"):
+        for text in ("AFV summary","Prior summary","Author reply","a &lt; b\nsecond line","Revised author reply","AFV follow-up","v2.html","Finding unspecified","Predecessor unknown","Answered wording unknown"):
             self.assertIn(text,body)
         self.assertNotIn("Example", replies.section(dict(self.r,id="other"),entries))
 
@@ -38,7 +40,9 @@ class ReplyTest(unittest.TestCase):
         html = replies.section(self.r,items)
         self.assertEqual(html.count("&lt;end&gt;"), 3)
         self.assertIn('data-kind="followup"',html)
-        self.assertLess(html.index("statement.js"),html.index("reply.js"))
+        self.assertLess(html.index("statement.js"),html.index("register.js"))
+        with self.assertRaises(ValueError):
+            replies.validate([self.item, self.item], self.records)
 
     def test_reject_invalid(self):
         for change in (dict(version=9), dict(url="javascript:bad"),dict(email="private"),dict(text=""),dict(name=""),dict(record="unknown")):

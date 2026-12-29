@@ -198,6 +198,13 @@ def audit(root):
         assert not [k for k,v in page.ids.items() if v>1], (rel,"duplicate IDs")
         assert page.meta.get("description") and page.meta.get("color-scheme")=="light dark", (rel,"metadata")
         assert len(page.icons)==1, (rel,"favicon")
+        if len(rel.parts)==3 and rel.parts[0]=="records" and rel.parts[1].startswith("AFV-"):
+            sections=("sources","materials","author-response","versions")
+            assert [key for key in page.ids if key in sections]==list(sections),(rel,"record section order")
+            jumps=["#"+key for key in sections[:3]]
+            assert [link for link in page.links if link in jumps][:3]==jumps,(rel,"record jump link order")
+            assert all(key in page.ids for key in ("signed-replies","plain-replies","direct-reply")),(rel,"register access")
+            assert "../../static/register.js" in page.links and "../../static/register.css" in page.links
         if page.canonicals:
             assert len(page.canonicals)==1, (rel,"canonical")
         for link in page.links:

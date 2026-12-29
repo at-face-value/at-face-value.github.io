@@ -40,7 +40,7 @@ if(!liveBase){
 }
 const base=liveBase || "http://127.0.0.1:"+server.address().port+"/";
 const profile=mkdtempSync(join(tmpdir(),"afv-browser-"));
-const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
+const browser=spawn(chrome,["--headless=new","--disable-gpu","--no-first-run","--no-default-browser-check","--remote-debugging-port=0","--remote-debugging-address=127.0.0.1","--user-data-dir="+profile,...(!liveBase&&!screenshots?["--disable-background-networking","--host-resolver-rules=MAP * ~NOTFOUND"]:[]),...(process.env.CI&&process.platform!=="win32"?["--no-sandbox"]:[]),"about:blank"],{stdio:"ignore",windowsHide:true});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 let socket, next=0;
 const pending=new Map();
@@ -366,12 +366,16 @@ try {
   }
   await go(historicLink);
   assert(await js("document.getElementById('report-citation').readOnly && document.getElementById('report-bibtex').readOnly && document.querySelector('[data-copy]').hidden"));
+  await go(base+"records/AFV-2026-001/");
+  assert(await js("!document.getElementById('plain-replies').hidden && !!document.querySelector('.register-actions a[href*=\"verify.html\"]')"));
   await cdp("Emulation.setScriptExecutionDisabled",{value:false});
   console.log("DOI forms, bookmarked filters, keyboard reset, edition citations, superseded title, reciprocal links, updates and no-script access passed");
   if(hasFacets) console.log("Topic aliases, literal mode, facet combinations, agency CBA, QALY uncertainty and static classifications passed");
   if(hasWorks) console.log("Audited-source search and exact-version work links passed");
   await go(base+"records/AFV-2026-001/");
-  assert(await js("document.getElementById('author-response').nextElementSibling.textContent.includes('An author acknowledged the concern') && document.querySelector('.versions').textContent.includes('Original assessment.') && !document.querySelector('.history-notice')"));
+  assert(await js("document.getElementById('correspondence').nextElementSibling.textContent.includes('An author acknowledged the concern') && document.querySelector('.versions').textContent.includes('Original assessment.') && !document.querySelector('.history-notice')"));
+  assert.deepEqual(await js("[...document.querySelectorAll('.record-actions a')].slice(1).map(a=>a.textContent)"),["Sources","Downloads","Right of reply"]);
+  assert.deepEqual(await js("[...document.querySelectorAll('.record-section h2')].map(h=>h.id).filter(id=>['sources','materials','author-response','versions'].includes(id))"),["sources","materials","author-response","versions"]);
   await go(base+"records/AFV-2026-001/v1.html");
   assert(await js("!!document.querySelector('.history-notice') && document.querySelector('.history-notice a').getAttribute('href')==='index.html'"));
   for(const mode of ["light","dark"]){

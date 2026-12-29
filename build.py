@@ -125,6 +125,7 @@ def read_releases(channel):
                 artifact_paths.append(f)
             r=read_json(record);validate_record(r,case.name,version)
             r["_artifact_paths"]=artifact_paths
+            r["_record_digest"]=manifest["record_sha256"]
             versions.append(r)
         versions.sort(key=lambda r:r["version"])
         if not versions or [r["version"] for r in versions]!=list(range(1,len(versions)+1)):
@@ -164,6 +165,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
 <link rel="icon" href="{base}static/favicon.svg" type="image/svg+xml">
 <script src="{base}static/theme.js"></script>
 <link rel="stylesheet" href="{base}static/style.css">
+{f'<link rel="stylesheet" href="{base}static/register.css">' if page_class=="record-page" else ""}
 </head>
 <body class="{esc(page_class)}">
 <a class="skip" href="#main">Skip to content</a>
@@ -264,6 +266,12 @@ def attribution_section(section):
     parts.append('</section>')
     return "".join(parts)
 
+REPLY_SECTIONS = [("claim","Claim under review"),("reported_result","Reported result"),
+                  ("reconstruction","Independent reconstruction"),("scope","What was checked"),
+                  ("implications","Economic implications"),("limitations","What remains unresolved"),
+                  ("formal_check","Formal verification")]
+
+
 def record_body(r,versions,*,statements=(),version_page=False,report=None,related=(),classification="",work_sources="",timeline=None):
     latest=versions[-1]
     parts=['<p class="back-link"><a href="../../records.html">All verification records</a></p>']
@@ -272,24 +280,19 @@ def record_body(r,versions,*,statements=(),version_page=False,report=None,relate
     parts.extend([f'<div class="eyebrow">{esc(r["id"])} · Version {r["version"]} · <time datetime="{esc(r["release_date"])}">{esc(r["release_date"])}</time></div>',
                   f'<h1>{esc(r["title"])}</h1>',f'<p class="work">{esc(r["work"])}</p>',outcome_label(r)])
     pdf=pdf_artifact(r)
+    parts.append('<div class="record-actions">')
     if pdf:
-        parts.append(f'<div class="record-actions"><a class="action" href="v{r["version"]}/{esc(pdf.name)}">Read technical note (PDF)</a><a class="quiet-link" href="#materials">Verification materials</a></div>')
+        parts.append(f'<a class="action" href="v{r["version"]}/{esc(pdf.name)}">Read technical note (PDF)</a>')
+    parts.append('<a class="quiet-link" href="#sources">Sources</a><a class="quiet-link" href="#materials">Downloads</a><a class="quiet-link" href="#author-response">Right of reply</a></div>')
     if report:
         parts.append(f'<p class="small"><a href="v{report["case_version"]}/index.html">Scholarly report, abstract and suggested citation</a></p>')
     parts.append('<div class="record-sections">')
-    for key,label in [("claim","Claim under review"),("reported_result","Reported result"),("reconstruction","Independent reconstruction"),("scope","What was checked"),("implications","Economic implications"),("limitations","What remains unresolved"),("formal_check","Formal verification"),("author_response","Author response")]:
-        if key=="author_response":
-            if not version_page:
-                parts.append(replies.section(r,statements,versions))
-            else:
-                if key in r:
-                    parts.append('<section class="record-section"><h2 id="author-response">AFV summary of correspondence</h2>'+paragraph(r[key])+'</section>')
-                parts.append('<p class="small"><a href="index.html#author-response">Right of reply on the current record</a></p>')
-            continue
+    for key,label in REPLY_SECTIONS:
         if key=="limitations" and has_attribution(r):
             parts.append(attribution_section(r["causal_attribution"]))
         if key in r:
             parts.extend([f'<section class="record-section"><h2 id="{key.replace("_","-")}">{label}</h2>',paragraph(r[key]),'</section>'])
+    parts.append(classification)
     parts.extend(['<section class="record-section"><h2 id="sources">Sources</h2>',links(r["sources"]),'</section>'])
     parts.append(work_sources)
     if related:
@@ -300,10 +303,14 @@ def record_body(r,versions,*,statements=(),version_page=False,report=None,relate
     if r.get("evidence"):
         parts.extend(['<section class="record-section"><h2>Supporting evidence</h2>',links(r["evidence"]),'</section>'])
     files=reader_artifacts(r)
+    parts.append('<section class="record-section"><h2 id="materials">Downloads</h2>')
     if files:
-        parts.append('<section class="record-section"><h2 id="materials">Download verification materials</h2><ul class="downloads">'+
-                     "".join(f'<li>{artifact_link(r,f)}</li>' for f in files)+'</ul></section>')
-    parts.append(classification)
+        parts.append('<ul class="downloads">'+
+                     "".join(f'<li>{artifact_link(r,f)}</li>' for f in files)+'</ul>')
+    else:
+        parts.append('<p class="small">No verification materials are available for this version.</p>')
+    parts.append('</section>')
+    parts.append(replies.section(r,statements,versions))
     parts.append('<section class="record-section"><h2 id="versions">Version history</h2><ul class="versions">')
     for release in reversed(versions):
         number=release["version"]
@@ -425,7 +432,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
     (out/".generated-afv").write_text("generated output\n",encoding="utf-8")
     (out/"static").mkdir()
     shutil.copy2(css,out/"static"/"style.css")
-    for asset in ("filter.js","theme.js","citation.js","favicon.svg","statement.js","reply.js"):
+    for asset in ("filter.js","theme.js","citation.js","favicon.svg","statement.js","reply.js","register.js","register.css"):
         shutil.copy2(ROOT/"static"/asset,out/"static"/asset)
     index_paths=[]
     def write(path,title,body,base="",**kwargs):
@@ -483,7 +490,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
         canonical=f"records/{cid}/"
         for v in versions:
             key=(cid,v["version"])
-            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(v)),"../../",
+            write(f'records/{cid}/v{v["version"]}.html',v["title"],record_body(v,versions,version_page=True,statements=statements,report=report_versions.get(key),related=shared.get(key,()),**discovery_sections(v)),"../../",
                   active="records",canonical_path=canonical,description=v["scope"],historical=True,page_class="record-page")
             if v.get("_artifact_paths"):
                 artifact_dir=out/"records"/cid/f'v{v["version"]}'

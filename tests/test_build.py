@@ -2,6 +2,7 @@ import hashlib, json, tempfile, unittest
 from pathlib import Path
 import subprocess
 import build
+import targets
 
 class SiteTests(unittest.TestCase):
     def setUp(self):
@@ -34,6 +35,16 @@ class SiteTests(unittest.TestCase):
         self.assertIn('id="record-search"',listing)
         self.assertIn('data-outcome="corrected"',listing)
         self.assertTrue((out/"static/filter.js").is_file())
+        self.assertTrue((out/"static/register.js").is_file())
+        for path in ("index.html", "v1.html", "v2.html"):
+            page=(out/"records/AFV-2026-999"/path).read_text(encoding="utf-8")
+            jumps=['href="#'+key+'"' for key in ("sources","materials","author-response")]
+            self.assertEqual([page.index(link) for link in jumps],sorted(page.index(link) for link in jumps))
+            sections=['id="'+key+'"' for key in ("sources","materials","author-response","versions")]
+            self.assertEqual([page.index(key) for key in sections],sorted(page.index(key) for key in sections))
+        sql=list(targets.catalogue(records,self.channel))
+        self.assertTrue(any("'claim','Claim under review'" in statement for statement in sql))
+        self.assertIn(records["AFV-2026-999"][0]["_record_digest"],sql[0])
     def test_attribution_is_visible_only_on_the_relevant_version(self):
         self.release()
         self.release(2,causal_attribution={
