@@ -141,7 +141,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
     desc=esc(description or config["descriptor"])
     full_title=f'{config["name"]} | {config["descriptor"].rstrip(".")}' if active=="home" else f'{title} | {config["name"]}'
     nav="".join(f'<a href="{base}{url}"'+(' aria-current="page"' if active==key else "")+f'>{label}</a>'
-                for key,url,label in [("records","records.html","Records"),("notes","technical-reports/index.html","Technical reports"),("methodology","methodology.html","Methodology"),("about","about.html","About")])
+                for key,url,label in [("records","records.html","Records"),("collections","collections.html","Collections"),("publications","publications.html","Publications"),("notes","technical-reports/index.html","Technical reports"),("methodology","methodology.html","Methodology"),("about","about.html","About")])
     canonical=config.get("base_url","").rstrip("/")+"/"+canonical_path if config.get("base_url") else ""
     metadata=f'<link rel="canonical" href="{esc(canonical)}">\n<meta property="og:url" content="{esc(canonical)}">' if canonical else ""
     robots='<meta name="robots" content="noindex,follow">' if historical else ""
@@ -166,6 +166,7 @@ def page(config, title, body, base="", *, active="", canonical_path="", descript
 <script src="{base}static/theme.js"></script>
 <link rel="stylesheet" href="{base}static/style.css">
 {f'<link rel="stylesheet" href="{base}static/register.css">' if page_class=="record-page" else ""}
+{f'<link rel="stylesheet" href="{base}static/research.css">' if page_class=="research-page" else ""}
 </head>
 <body class="{esc(page_class)}">
 <a class="skip" href="#main">Skip to content</a>
@@ -442,6 +443,23 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
         if not kwargs.get("historical") and "canonical_path" in kwargs:
             index_paths.append(kwargs["canonical_path"])
 
+    # Only the reviewed register snapshot and public page fragments enter this build.
+    research=ROOT/"research"
+    (out/"data").mkdir(exist_ok=True)
+    for asset in ("uk.csv","uk.json"):
+        shutil.copy2(research/asset,out/"data"/asset)
+    for asset in ("research.css","collection.js"):
+        shutil.copy2(ROOT/"static"/asset,out/"static"/asset)
+    rows=json.loads((research/"uk.json").read_text(encoding="utf-8"))
+    assert len(rows)==len({r["id"] for r in rows})==701
+    assert len({r["text_group"] for r in rows if r["text_group"]})==481
+    for slug in ("collections","publications"):
+        body=(research/(slug+".html")).read_text(encoding="utf-8")
+        if slug=="collections":
+            catalogue_json=json.dumps(rows).replace("<",r"\u003c")
+            body+=f'<script type="application/json" id="catalogue">{catalogue_json}</script><script src="static/collection.js"></script>'
+        write(slug+".html",slug.title(),body,active=slug,canonical_path=slug+".html",page_class="research-page")
+
     latest=sorted((v[-1] for v in records.values()),key=lambda r:(r["release_date"],r["id"]),reverse=True)
     count=len(latest)
     notes=[r for r in latest if r["id"] in reports]
@@ -547,7 +565,7 @@ def build(out,config,records,css,source_groups=(),discovery_data=None):
         write("updates/index.html","Updates",browse.updates_page(timeline),"../",active="updates",canonical_path="updates/",page_class="prose")
         browse.write_feed(out/"updates/feed.xml",base,timeline)
         downloads=out/"data"
-        downloads.mkdir()
+        downloads.mkdir(exist_ok=True)
         browse.write_data(downloads,base,data,versions_by_key,timeline)
         shutil.copy2(ROOT/"discovery.schema.json",downloads/"discovery.schema.json")
     note_rows=[]
