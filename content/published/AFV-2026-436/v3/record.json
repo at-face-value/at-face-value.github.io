@@ -1,0 +1,21 @@
+{
+  "title": "The upper shelter-use count in Chicago's right-to-counsel evaluation",
+  "work": "Stout, independent evaluation of the Chicago right-to-counsel pilot, final November 2024 report, section VI, pp. 57–60.",
+  "outcome": "numerical_discrepancy",
+  "claim": "The Chicago evaluation uses an upper count of 548 households in one sentence about modeled repeat use of temporary shelter.",
+  "reported_result": "Nearby calculations use an upper count of 528 households. The repeat-use rate is 38%.",
+  "reconstruction": "The preceding inputs give 527.92 households. Applying 38% to the rounded upper count of 528 gives about 201 repeat shelter episodes. Applying it to 548 would give about 208.",
+  "scope": "The modeled Chicago shelter-use calculation and the reported total fiscal-benefit range.",
+  "implications": "The reported housing subtotal is consistent with 528 and the published benefit-to-appropriation ratios still reproduce. The isolated 548 does not drive the reported range.",
+  "limitations": "The shelter figures model fallback use from client outcomes and responses without a matched comparison group lacking counsel. The assigned funding per household does not show how much additional shelter use would cost at the margin.",
+  "id": "AFV-2026-436",
+  "version": 3,
+  "release_date": "2026-12-31",
+  "sources": [
+    {
+      "label": "Final evaluation, section VI, pp. 57–60",
+      "url": "https://www.stout.com/-/media/pdf/evictions/stout-independent-evaluation-of-chicago-rtc_final_2024-11-08-clean.pdf"
+    }
+  ],
+  "author_response": "The evaluation team confirmed that the upper estimate is 528 households, consistent with the calculation in the report."
+}

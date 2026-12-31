@@ -1,0 +1,21 @@
+{
+  "title": "Medicine awards and attainable purchasing costs in Peru",
+  "work": "Revista Ciencia, Política y Regulación Farmacéutica (2025) 2(4):20–33, DOI 10.64750/rcprf.2025.2.4.65, pp. 26 and 28–31.",
+  "outcome": "accounting_discrepancy",
+  "claim": "The article compares decentralized orders with prices from Peru’s central medicines procurement and estimates what matched quantities could have cost at the award prices.",
+  "reported_result": "Table 6 shows 308 products in one total row. A separate block in the same table puts 321 and 91 products at 79.9% and 20.1%. For the matched orders, the article reports S/83.9 million spent and estimates S/33.1 million above central award prices.",
+  "reconstruction": "The product bins sum to 321. Of 412 products, 321 and 91 are 77.9% and 22.1%. The estimated difference is about 39.5% of the reported matched spending.",
+  "scope": "Product counts and a separate repricing of 12,236 matched orders at central award prices from January to July 2024. The product, order and spending denominators differ.",
+  "implications": "The published ratios of spending reproduce at displayed precision. They describe the repriced matched purchases. A procurement decision also depends on available quantities, timing and delivery.",
+  "limitations": "The source does not provide an item-level repricing bridge or establish whether those award prices could be obtained for the specific lots. The 91 products outside the price comparison lack an available central award-price match.",
+  "id": "AFV-2026-595",
+  "version": 3,
+  "release_date": "2026-12-31",
+  "sources": [
+    {
+      "label": "Original DIGEMID journal article and Table 6",
+      "url": "https://www.digemid.minsa.gob.pe/revista/index.php/rcprf/libraryFiles/downloadPublic/55#page=34"
+    }
+  ],
+  "author_response": "An author confirmed the total of 321 matched products and the shares of 77.9% and 22.1%, and agreed that an award price alone does not establish availability for a specific order."
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Currency and expenditure figures in Thailand's dialysis budget comparison",
+  "work": "Thailand Universal Coverage Scheme dialysis choice analysis, published article PMC13087778, Methods, Figure 2 and supplementary Table S4.",
+  "outcome": "source_discrepancy",
+  "claim": "The study reports 2024 kidney replacement therapy spending of about THB15.0 billion and US$452 million.",
+  "reported_result": "The Methods give 0.2945 US dollars per baht. Figure 2 and supplementary Table S4 use 0.02945.",
+  "reconstruction": "At US$0.02945 per baht, US$452.1 million implies THB15.35 billion. Table S4 gives a share of 9.3% using US$4,874.7 million. Its denominator matches the medical capitation line to displayed precision.",
+  "scope": "FY2024 kidney replacement therapy spending, the currency conversion and the definition of the Universal Coverage Scheme budget.",
+  "implications": "Using the scheme budget excluding provider salaries as specified in the supplement gives about 10.05% for FY2024. Our earlier note incorrectly treated the stated budget definition as verified.",
+  "limitations": "The comparison holds spending fixed and excludes separate contingency funding. Rounded figures limit precision. This check does not establish a revised trend or the effect of the policy.",
+  "id": "AFV-2026-454",
+  "version": 3,
+  "release_date": "2026-12-31",
+  "sources": [
+    {
+      "label": "Published article, Figure 2 and Methods",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13087778/"
+    },
+    {
+      "label": "Publisher supplement, Table S4",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2468024926026082-mmc1.pdf"
+    },
+    {
+      "label": "Thailand National Health Security Office, FY2025 annual report, Table 2-2, p. 101",
+      "url": "https://media.nhso.go.th/assets/portals/1/files/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A2568.pdf"
+    }
+  ],
+  "author_response": "An author confirmed the exchange rate of US$0.02945 per baht and agreed that the published budget share used a different denominator from the one specified."
+}

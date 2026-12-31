@@ -444,6 +444,26 @@
     "AFV-2026-620/v3": {
       "kind": "author_response",
       "summary": "Accuracy subgroup and cost scope confirmed."
+    },
+    "AFV-2026-241/v2": {
+      "kind": "author_response",
+      "summary": "Added an author response on cycle length and discounting."
+    },
+    "AFV-2026-436/v3": {
+      "kind": "author_response",
+      "summary": "Added the evaluation team?s confirmation of the shelter count."
+    },
+    "AFV-2026-595/v3": {
+      "kind": "author_response",
+      "summary": "Added an author response on product counts and award prices."
+    },
+    "AFV-2026-454/v3": {
+      "kind": "report_revision",
+      "summary": "Corrected our description of the FY2024 budget and added an author response."
+    },
+    "AFV-2026-570/v3": {
+      "kind": "report_revision",
+      "summary": "Clarified the comparable cost and reconstructed the benefits for the evaluated scope."
     }
   }
 }

@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+
+\AFVMeta{AFV-2026-241}{1}{16 December 2026}{https://at-face-value.github.io/records/AFV-2026-241/}
+\begin{document}
+\emergencystretch=1em
+\AFVTitle{Bounds on quality-adjusted life years in an Italian heart failure model}
+\AFVAbstract{A published cost-utility analysis reports discounted QALY totals above the maximum attainable with its displayed fixed utilities, model horizon and cohort size. The displayed costs and QALYs reproduce the approximate reported incremental ratio.}
+
+\AFVSection{Published values}
+Narducci and colleagues specify 1,000 people per arm, 15 years in six-month cycles, and 3\% yearly discounting. Table 1 gives the highest base-case utilities as 0.791 with cardiac contractility modulation and 0.682 for control. Table 2 reports discounted totals of 12,731 and 11,237 QALYs.
+
+\AFVSection{Reconstruction}
+If nobody dies and everyone in each arm spends the entire horizon at its highest fixed utility, the maximum before discounting is 11,865 and 10,230 QALYs. Allowing the utilities to round upwards and adding an extra half-year still gives 12,268.25 and 10,578.75, both below the reported totals. Positive discounting or time in lower-utility states lowers those bounds. At conventional utilities of at most one, the start-of-cycle discounted ceiling is 12,205.88 QALYs for either arm.
+
+\AFVSection{Scope}
+The reported costs and effects imply about EUR 7,033 per QALY, consistent with the printed ratio after rounding. The bounds apply with fixed published utility estimates. Table 2 includes intervals. The paper also specifies lognormal utility inputs for uncertainty analyses, which can exceed one. These checks do not bound every simulated draw or establish how Table 2 point estimates were generated. The check identifies a reconstruction problem without establishing the original model's error or a replacement estimate.
+
+{\small
+\begin{thebibliography}{1}
+\bibitem{source} Narducci ML, Nurchis MC, Ballacci F, et al. Cost--utility of cardiac contractility modulation in patients with heart failure with reduced ejection fraction in Italy. \emph{ESC Heart Fail}. 2024;11:229--239. Methods and Tables 1--2. \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC10804153/}{Primary publication}.
+\end{thebibliography}
+}
+\end{document}

@@ -4665,6 +4665,20 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-241/v2": {
+      "topic": [
+        "cardio"
+      ],
+      "evaluation": [
+        "cua"
+      ],
+      "mechanism": [
+        "calculation"
+      ],
+      "context": [
+        "deterministic"
+      ]
     }
   }
 }

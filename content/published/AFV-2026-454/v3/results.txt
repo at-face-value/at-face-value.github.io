@@ -1,0 +1,9 @@
+Methods to figure rate ratio: 10.0
+THB billion implied by USD 452.1m: 15.351
+USD million implied by THB 15.0bn: 441.75
+Table S4 share: 9.274%
+Medical capitation USD million: 4874.7
+UCS excluding salaries THB million: 152738.24
+Share excluding salaries: 10.0508%
+Share including separate contingency: 9.68%
+Spending growth from 2018: 73.88%

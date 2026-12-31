@@ -1,0 +1,6 @@
+Construction gap GBP million: 24
+Forecast and evaluated costs GBP million: 236, 209
+Forecast BCR: 6.17
+Benefit components GBP million: 283.9
+Evaluated scope ratio: 1.36
+Using unadjusted cost for comparison only: 1.53
