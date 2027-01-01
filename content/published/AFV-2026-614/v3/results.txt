@@ -1,0 +1,2 @@
+Conditional same-scope undiscounted incremental cost EUR 45.60
+Table 2 discounted incremental cost EUR -21.10

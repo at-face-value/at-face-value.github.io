@@ -1,0 +1,4 @@
+B6 reduction, billions: 1.98690331146169
+B6 reduction, millions: 1986.90331146169000
+Multiple of printed 2.0 million: 993.451655730845
+All 13 reductions, billions: 17.7191728899185156

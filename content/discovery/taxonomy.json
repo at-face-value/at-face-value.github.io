@@ -4679,6 +4679,20 @@
       "context": [
         "deterministic"
       ]
+    },
+    "AFV-2026-305/v3": {
+      "topic": [
+        "health-other"
+      ],
+      "evaluation": [
+        "cost"
+      ],
+      "mechanism": [
+        "scale"
+      ],
+      "context": [
+        "scenario"
+      ]
     }
   }
 }

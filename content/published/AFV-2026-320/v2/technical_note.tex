@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\input{afv-note.sty}
+\AFVMeta{AFV-2026-320}{1}{25 December 2026}{https://at-face-value.github.io/records/AFV-2026-320/}
+\begin{document}
+\AFVTitle{Competing input and coproduct values in a waste PET upcycling cost model}
+\AFVAbstract{A published polyglycolic acid cost model reports two raw-material arithmetic inconsistencies and different headline costs in the abstract and Results. The displayed terephthalic acid quantity and price imply a US\$2,325 credit instead of US\$2,015. The displayed PET inputs imply US\$1,540.50 rather than US\$1,762.80. Plausible substitutions change whether the result is below polyethylene and polypropylene prices. The public data leave the governing model inputs unresolved.}
+
+\AFVSection{Reproducing the two cost entries}
+Wang et al.\ report techno-economic results per tonne of polyglycolic acid (PGA). Supplementary Table~11 lists 3.95 tonnes of waste PET at US\$390 per tonne, implying US\$1,540.50. It gives US\$1,762.80, equivalent to 4.52 tonnes at that price. Supplementary Table~14 corroborates 3.95 tonnes. The coproduct row lists 3.1 tonnes of terephthalic acid (TPA) at US\$750 per tonne, implying a US\$2,325 credit. The individual row gives US\$2,015, exactly the credit at US\$650 per tonne. Rounding the shown inputs cannot explain either gap \cite{paper,si}.
+
+\AFVSection{Alternative reconciliation and comparison}
+The displayed gross costs total US\$4,341.99. Deducting the published aggregate coproduct credit of US\$2,984.40 gives US\$1,357.59, close to the Results value of US\$1,363.85. The US\$6.26 gap alone could be explained by a slightly lower unrounded TPA quantity. Using the individual credits gives US\$1,667.59. Substituting the literal PET quantity lowers these two reconstructions to US\$1,135.29 and US\$1,445.29, respectively. The first falls below the reported polyethylene and polypropylene benchmarks of US\$1,288.76 and US\$1,155.50. The second exceeds both. The abstract's US\$1,240.12 lies between the two benchmarks \cite[Fig. 6 and abstract]{paper}\cite[Tables 11 and 15]{si}.
+
+The separate US\$650 credit explains the printed row exactly, while the aggregate supports the US\$750 calculation. The reported product purity does not resolve saleable output or the appropriate price. The source files do not provide a complete, model-linked Fig.~6 calculation, and the abstract does not specify a different set of economic assumptions. The comparison with polyethylene and polypropylene is therefore conditional on the input choices. All tested values remain below the three displayed biodegradable benchmarks. The accompanying script reproduces the alternatives.
+
+\begin{thebibliography}{2}
+\bibitem{paper} Wang Y, Liu F, Chen J, et al. Scale-up upcycling of waste polyethylene terephthalate plastics to biodegradable polyglycolic acid plastics. \emph{Nature Communications}. 2025. Abstract, Results and Fig.~6. \href{https://doi.org/10.1038/s41467-025-59667-5}{doi:10.1038/s41467-025-59667-5}.
+\bibitem{si} Wang Y, et al. Supplementary Information. Tables 11, 14 and 15. \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC12075683.1/41467_2025_59667_MOESM1_ESM.pdf#page=50}{Publisher supplement}.
+\end{thebibliography}
+\end{document}
+

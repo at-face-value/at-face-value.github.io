@@ -464,6 +464,18 @@
     "AFV-2026-570/v3": {
       "kind": "report_revision",
       "summary": "Clarified the comparable cost and reconstructed the benefits for the evaluated scope."
+    },
+    "AFV-2026-320/v2": {
+      "kind": "author_response",
+      "summary": "Added an author response on the PET and TPA quantities."
+    },
+    "AFV-2026-614/v3": {
+      "kind": "author_response",
+      "summary": "Added the author clarification of the Scenario C filling costs."
+    },
+    "AFV-2026-305/v3": {
+      "kind": "author_response",
+      "summary": "Recorded a second author confirmation of the vitamin B6 unit error."
     }
   }
 }
